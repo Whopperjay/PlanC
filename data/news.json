@@ -1,7 +1,178 @@
 {
-  "last_updated": "2026-11-28T20:25:03Z",
+  "last_updated": "2026-11-28T23:28:19Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "bad0420a5e9d",
+      "title": "Ferrari floored by poor Qatar GP pace: \"We're closer to Racing Bulls than to Red Bull\"",
+      "title_fr": "Ferrari en difficulté sur le Qatar, Leclerc 7e",
+      "title_en": "Ferrari struggles at Qatar, Leclerc 7th",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YK15VXB0/s6/charles-leclerc-ferrari.jpg",
+      "published_at": "2026-11-28T21:54:18+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Ferrari a été déconcerté par son manque de vitesse au Qatar, Charles Leclerc se qualifiant septième, à seulement un second de George Russell. L'équipe lutte contre les Racing Bulls en milieu de peloton.",
+      "summary_en": "Ferrari was baffled by its lack of pace at Qatar, with Charles Leclerc qualifying seventh, just a second behind George Russell. The team is battling the Racing Bulls in midfield."
+    },
+    {
+      "id": "dc81b02d0763",
+      "title": "F1 2026 qualifying head-to-head: Qatar GP",
+      "title_fr": "Statistiques de qualification Qatar 2026 : le duel entre coéquipiers",
+      "title_en": "Qatar 2026 Qualifying Head‑to‑Head: Team‑Mate Battles",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YP74peG2/s6/george-russell-mercedes-andrea.jpg",
+      "published_at": "2026-11-28T21:36:44+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Motorsport.com publie le tableau des confrontations entre coéquipiers en qualification, sans tenir compte des pénalités de grille. Les incidents techniques ou accidents sont indiqués dans le tableau.",
+      "summary_en": "Motorsport.com releases a head‑to‑head table of team‑mate battles in qualifying, ignoring grid penalties. Technical issues or incidents are noted in the chart."
+    },
+    {
+      "id": "1f1cec4c65bc",
+      "title": "FIA president faces criticism as question to George Russell and Lando Norris goes viral",
+      "title_fr": "Président de la FIA critiqué après question virale à Russell et Norris",
+      "title_en": "FIA president faces backlash after viral question to Russell and Norris",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/fia-president-faces-criticism-as-question-to-george-russell-and-lando-norris-goes-viral/10878845/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEDLab0/s6/fia-president-mohammed-ben-sul-a10878845-b708-2.jpg",
+      "published_at": "2026-11-28T21:17:39+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le président de la FIA, Mohammed Ben Sulayem, a suscité la polémique en demandant à George Russell et Lando Norris si le Qatar était plus dangereux à visiter que le Mexique ou le Brésil. La question a fait tour réseaux.",
+      "summary_en": "FIA president Mohammed Ben Sulayem sparked controversy by asking George Russell and Lando Norris whether Qatar was more dangerous to visit than Mexico or Brazil. The question went viral online."
+    },
+    {
+      "id": "7f10feda9c07",
+      "title": "Verstappen points out why Mercedes has dominated in Qatar",
+      "title_fr": "Verstappen souligne la domination de Mercedes à Qatar",
+      "title_en": "Verstappen points out Mercedes' dominance in Qatar",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNxBA2/s6/max-verstappen-red-bull-racing-2.jpg",
+      "published_at": "2026-11-28T21:16:14+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a qualifié la performance de Mercedes à Lusail comme dominante, affirmant que Red Bull ne peut pas rivaliser. Après quatre victoires en six grands prix, Mercedes reste la force dominante à Qatar",
+      "summary_en": "Max Verstappen says Red Bull cannot match Mercedes at Lusail, noting the German team's dominance. After four wins in six races, Mercedes remains the leading force in Qatar"
+    },
+    {
+      "id": "8a362cb01bad",
+      "title": "Max Verstappen pinpoints Mercedes’ key strength in Qatar: “If I try that, I’ll spin straight away!”",
+      "title_fr": "Verstappen pointe l'avantage Mercedes à Lusail",
+      "title_en": "Verstappen highlights Mercedes' advantage at Lusail",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-pinpoints-mercedes-key-strength-in-qatar-if-i-try-that-ill-spin-straight-away/10878830/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68VwpjV2/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-11-28T21:09:17+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen, qualifié sixième, affirme que Mercedes domine le circuit de Lusail, rappelant la supériorité de la marque au début de la saison.",
+      "summary_en": "Max Verstappen, who qualified sixth, says Mercedes dominates the Lusail circuit, echoing the team's early-season superiority."
+    },
+    {
+      "id": "d0d79b4e1682",
+      "title": "Lewis Hamilton casts doubt on F1 Qatar GP overtaking potential: \"Line of cars\"",
+      "title_fr": "Hamilton doute de dépassements au Qatar",
+      "title_en": "Hamilton doubts overtaking at Qatar",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-casts-doubt-on-f1-qatar-gp-overtaking-potential-line-of-cars/10878832/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaDXg2/s6/lewis-hamilton-ferrari-a10878832-b704-2.jpg",
+      "published_at": "2026-11-28T21:00:56+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton exprime son scepticisme quant aux dépassements au Qatar, qualifiant le circuit de Losail d’une ligne voitures. George Russell a décroché le pole, suivi de Kimi Antonelli, tandis que Lando Norris et Oscar Piastri débutent à la troisième place.",
+      "summary_en": "Lewis Hamilton doubts overtaking at the Qatar GP, calling the Losail circuit a 'line of cars'. George Russell took pole, joined by Kimi Antonelli on the front row, while Lando Norris and Oscar Piastri start third."
+    },
+    {
+      "id": "b4f13dbe3095",
+      "title": "Lando Norris 'shocked' by dominant Mercedes at F1's Qatar GP",
+      "title_fr": "Norris choqué par la domination de Mercedes au Qatar",
+      "title_en": "Norris shocked by Mercedes' dominance at Qatar GP",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lando-norris-shocked-by-dominant-mercedes-at-f1s-qatar-gp/10878824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL1ZQ0/s6/lando-norris-mclaren.jpg",
+      "published_at": "2026-11-28T20:56:26+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris a exprimé son étonnement face à la supériorité des Mercedes au Qatar, soulignant que cette performance donne à McLaren une indication claire du niveau requis pour la saison 2027.",
+      "summary_en": "Lando Norris was shocked by Mercedes' dominant pace at the Qatar GP, noting that the performance gives McLaren a clear benchmark for the level needed in the 2027 season."
+    },
+    {
+      "id": "d2c5a4fabe5e",
+      "title": "George Russell sets a low bar after Qatar pole with joke response: \"Keep it out the wall\"",
+      "title_fr": "Russell décroche position de tête à Qatar en un clin d’œil",
+      "title_en": "Russell grabs Qatar pole in a flash",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/george-russell-sets-blunt-two-point-goal-to-convert-qatar-gp-pole-keep-it-out-of-the-wall/10878805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7La8rY/s6/george-russell-mercedes-a10878805-b705-2.jpg",
+      "published_at": "2026-11-28T20:39:09+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "George Russell a franchi la ligne d’arrivée en position de tête à Losail, après avoir dominé les trois séances de qualification. Sa performance montre qu’il maîtrise la vitesse, mais la conversion en victoire reste un défi.",
+      "summary_en": "George Russell secured pole position at Losail, topping all three qualifying sessions. His speed is unquestioned, but turning that into a race win remains a challenge."
+    },
+    {
+      "id": "61f67ad7cb54",
+      "title": "Rafael Camara handed grid drop for impeding Gabriel Bortoleto in Qatar F1 qualifying",
+      "title_fr": "Camara pénalisé de trois places pour gêner Bortoleto",
+      "title_en": "Camara penalised three places for impeding Bortoleto",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/rafael-camara-handed-grid-drop-for-impeding-gabriel-bortoleto-in-qatar-f1-qualifying/10878798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKNewY/s6/rafael-camara-haas-f1.jpg",
+      "published_at": "2026-11-28T20:26:35+00:00",
+      "race_id": "brazil",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "Le rookie Haas, Rafael Camara, a reçu une pénalité de trois places de grille après avoir gêné le Brésilien Gabriel Bortoleto lors de la qualification au Qatar.",
+      "summary_en": "Haas rookie Rafael Camara was handed a three‑place grid penalty after impeding Brazilian Gabriel Bortoleto in Q2 at the Qatar Grand Prix."
+    },
     {
       "id": "a2cf188c3b3b",
       "title": "Kimi Antonelli explains Qatar GP qualifying frustration: \"It definitely had an impact, I wanted to be last on track\"",
@@ -153,6 +324,25 @@
       "is_breaking": false,
       "summary_fr": "Kimi Antonelli, champion 2026, a exprimé son mécontentement après que Mercedes l'ait placé en tête des dernières boucles de qualification au Qatar, lui faisant perdre la pole à George Russell.",
       "summary_en": "Kimi Antonelli, 2026 champion, voiced frustration after Mercedes put him first in the final Q3 runs at Qatar, costing him pole to teammate George Russell."
+    },
+    {
+      "id": "995b6f59d004",
+      "title": "F1 Qatar GP: Russell beats Antonelli to pole",
+      "title_fr": "Russell décroche le pole du Qatar GP",
+      "title_en": "Russell takes pole at Qatar GP",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDagl0/s6/george-russell-mercedes-2.jpg",
+      "published_at": "2026-11-28T19:15:17+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "George Russell a décroché le pole du Grand Prix du Qatar, battant son coéquipier Kimi Antonelli. Mercedes a dominé chaque session, montrant un avantage de freinage et de virage sur le circuit de Lusail.",
+      "summary_en": "George Russell secured pole for the Qatar Grand Prix, beating teammate Kimi Antonelli. Mercedes dominated every session, showcasing a clear advantage in braking and cornering on Lusail's high-downforce circuit."
     },
     {
       "id": "eee58fe57a5c",
@@ -571,196 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Les équipes confirment que la course à la façon de NASCAR à Las Vegas restera sur certains circuits malgré les changements de règlement de 2027.",
       "summary_en": "Team principals say the extreme 'yo‑yo' racing seen in Las Vegas will remain on some tracks despite the 2027 rule changes."
-    },
-    {
-      "id": "9266bb4cc68a",
-      "title": "Max Verstappen feels a “disconnect” as Red Bull looks to solve “massive limitation” in Qatar GP practice",
-      "title_fr": "Verstappen ressent un décalage à Lusail",
-      "title_en": "Verstappen feels a disconnect at Lusail",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-feels-a-disconnect-as-red-bull-looks-to-solve-massive-limitation-in-qatar-gp-practice/10878436/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoRawY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-11-27T20:13:38+00:00",
-      "race_id": "lasvegas",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Après sa victoire à Las Vegas, Max Verstappen signale un décalage sur le circuit de Lusail, où Red Bull cherche à corriger une limitation massive identifiée lors des séances d’essai.",
-      "summary_en": "After winning in Las Vegas, Max Verstappen reports a disconnect on Lusail’s circuit, prompting Red Bull to tackle a massive limitation spotted during practice sessions."
-    },
-    {
-      "id": "ffdbe60ac5b2",
-      "title": "Lando Norris: Mercedes “at a different level” in Qatar",
-      "title_fr": "Antonelli et Russell dominent les essais de Qatar",
-      "title_en": "Antonelli and Russell dominate Qatar practice",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lando-norris-mercedes-at-a-different-level-in-qatar/10878432/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKmZkY/s6/george-russell-mercedes.jpg",
-      "published_at": "2026-11-27T20:04:37+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le nouveau champion Kimi Antonelli et George Russell ont mené les deux séances d’essai du Grand Prix de Qatar, affichant un rythme inégalé sur le circuit à haute vitesse.",
-      "summary_en": "New world champion Kimi Antonelli and George Russell topped both practice sessions at the Qatar Grand Prix, setting blistering lap times on the high‑speed circuit."
-    },
-    {
-      "id": "d907ff28c8f8",
-      "title": "“Not worth thinking about” being able to beat Mercedes even with new floor – Norris | Formula 1",
-      "title_fr": "Norris : \"Pas la peine de viser Mercedes malgré le nouveau plancher\"",
-      "title_en": "Norris: 'Not Worth Thinking About' Beating Mercedes with New Floor",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/27/not-worth-thinking-about-being-able-to-beat-mercedes-even-with-new-floor-norris/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-27-17-24-30-5-2307130336.jpg",
-      "published_at": "2026-11-27T19:36:06+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris estime que Mercedes est trop en avance pour que McLaren les rattrape, même après le passage à leur nouveau plancher demain.",
-      "summary_en": "Lando Norris says Mercedes are too far ahead for McLaren to catch, even after switching to their new floor tomorrow."
-    },
-    {
-      "id": "c1f9caa1a9bc",
-      "title": "How to follow Qatar Grand Prix on the BBC",
-      "title_fr": "Suivez le Grand Prix du Qatar sur la BBC",
-      "title_en": "How to follow the Qatar Grand Prix on the BBC",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cjzx912pyekdo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17e7/live/e3d9fed0-ea94-11f1-8d0e-57e68ad3d9a9.jpg",
-      "published_at": "2026-11-27T19:05:27+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "La BBC propose une couverture complète du Grand Prix du Qatar, du 27 au 29 novembre. Retrouvez les diffusions en direct, les analyses et les commentaires sur la chaîne et son site web.",
-      "summary_en": "The BBC offers comprehensive coverage of the Qatar Grand Prix from 27 to 29 November. Watch live broadcasts, analyses, and commentary on the channel and its website."
-    },
-    {
-      "id": "d7a029922212",
-      "title": "F1 Qatar GP: Antonelli remains on top in FP2 stalled by two red flags",
-      "title_fr": "Antonelli domine la FP2 du Qatar malgré deux feux rouges",
-      "title_en": "Antonelli dominates Qatar FP2 despite two red flags",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-fp2-report/10878347/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LeR4Y/s6/andrea-kimi-antonelli-mercedes-3.jpg",
-      "published_at": "2026-11-27T18:20:55+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli a mené la séance de FP2 du Grand Prix du Qatar, malgré deux feux rouges qui ont interrompu la course. La session s'est déroulée dans des conditions plus fraîches que la FP1.",
-      "summary_en": "Kimi Antonelli topped Qatar's FP2, despite two red flags that halted the session. The practice ran in cooler conditions than FP1."
-    },
-    {
-      "id": "43497d6b875c",
-      "title": "F1 Qatar GP: Kimi Antonelli leads Mercedes charge in twice red-flagged FP2",
-      "title_fr": "Antonelli mène la FP2 du Qatar GP après deux drapeaux rouges",
-      "title_en": "Antonelli leads Qatar GP FP2 after two red flags",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-fp2-report/10878345/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7Lek4Y/s6/pierre-gasly-alpine-2.jpg",
-      "published_at": "2026-11-27T18:20:21+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli a mené la séance FP2 du Qatar GP, après deux drapeaux rouges, avec des températures plus fraîches, offrant un aperçu favorable avant la qualification.",
-      "summary_en": "Kimi Antonelli topped the Qatar GP FP2 after two red flags, with cooler track temperatures, giving a favorable preview before qualifying."
-    },
-    {
-      "id": "718fdbdb3a7c",
-      "title": "Antonelli leads another Mercedes one-two despite red flag interruptions | Formula 1",
-      "title_fr": "Antonelli mène le duo Mercedes malgré les interruptions",
-      "title_en": "Antonelli leads Mercedes one-two despite red-flag interruptions",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/27/antonelli-leads-another-mercedes-one-two-despite-red-flag-interruptions/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-27-20-12-58-6-17-friday-lusail-2026.jpg",
-      "published_at": "2026-11-27T18:15:44+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Andrea Kimi Antonelli a franchi la barre des temps les plus rapides lors de la deuxième séance de formation consécutive, malgré les interruptions de drapeau rouge. Le pilote Mercedes a établi son meilleur tour sur les pneus médiums.",
-      "summary_en": "Andrea Kimi Antonelli topped the times in the second consecutive practice session, setting his best lap on the medium compound tyres despite red-flag interruptions. The Mercedes driver secured the fastest lap."
-    },
-    {
-      "id": "56bb83183c93",
-      "title": "Audi appeal against Yuki Tsunoda dismissed – here’s why",
-      "title_fr": "Audi rejette l'appel de Tsunoda après Monza",
-      "title_en": "Audi dismisses Tsunoda appeal after Monza",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/audi-appeal-against-yuki-tsunoda-dismissed-heres-why/10878357/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvL9EY/s6/yuki-tsunoda-racing-bulls.jpg",
-      "published_at": "2026-11-27T17:59:03+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Après la course de Monza, Audi a vu son appel contre Yuki Tsunoda rejeté, estimant qu'il ne méritait pas de pénalité pour un éventuel non-respect du redémarrage.",
-      "summary_en": "After Monza, Audi's appeal against Yuki Tsunoda was dismissed, arguing he did not deserve a penalty for a potential restart infringement."
-    },
-    {
-      "id": "90ea86ec2042",
-      "title": "Audi loses F1 appeal over Tsunoda’s Italian GP restart – here’s why",
-      "title_fr": "Audi rejette l'appel de Tsunoda sur le redémarrage de Monza",
-      "title_en": "Audi loses appeal over Tsunoda restart at Monza",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/audi-appeal-against-yuki-tsunoda-dismissed-heres-why/10878359/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvL9EY/s6/yuki-tsunoda-racing-bulls.jpg",
-      "published_at": "2026-11-27T17:58:05+00:00",
-      "race_id": "italy",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Audi a son appel contre Yuki Tsunoda, accusé d'infraction au redémarrage, rejeté. Le résultat du Grand Prix d'Italie à Monza est confirmé.",
-      "summary_en": "Audi's appeal against Yuki Tsunoda for a restart infringement was dismissed, confirming the Italian Grand Prix result at Monza."
-    },
-    {
-      "id": "35ef634df5b4",
-      "title": "FIA confirms F1 engine freeze and imposes testing restrictions ahead of V8 return",
-      "title_fr": "FIA impose gel des moteurs F1 avant le retour du V8",
-      "title_en": "FIA imposes F1 engine freeze ahead of V8 return",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fia-confirms-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878333/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0arED5G2/s6/arvid-lindblad-racing-bulls-an.jpg",
-      "published_at": "2026-11-27T17:15:13+00:00",
-      "race_id": "lasvegas",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "La FIA a annoncé que les constructeurs ne pourront plus travailler sur les unités de puissance actuelles à partir de mi-2028. Cette mesure vise à éviter qu'ils gèrent deux projets simultanément.",
-      "summary_en": "The FIA has confirmed that manufacturers will no longer be able to work on current power units from mid‑2028. The rule aims to prevent teams from juggling two projects at once."
     }
   ]
 }
