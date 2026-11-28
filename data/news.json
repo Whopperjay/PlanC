@@ -1,7 +1,178 @@
 {
-  "last_updated": "2026-11-28T17:22:18Z",
+  "last_updated": "2026-11-28T20:25:03Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "a2cf188c3b3b",
+      "title": "Kimi Antonelli explains Qatar GP qualifying frustration: \"It definitely had an impact, I wanted to be last on track\"",
+      "title_fr": "Antonelli dénonce la décision de Mercedes en qualification du Qatar",
+      "title_en": "Antonelli criticises Mercedes' decision in Qatar qualifying",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/kimi-antonelli-explains-qatar-f1-frustration-it-definitely-had-an-impact-i-wanted-to-be-last-on-tra/10878778/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdK9VQY/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": "2026-11-28T20:18:44+00:00",
+      "race_id": "qatar",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Kimi Antonelli déplore que Mercedes ait pris une décision contraire à ses souhaits, ce qui a affecté sa qualification. George Russell a pris le pole avec 0,128 s d'avance.",
+      "summary_en": "Kimi Antonelli says Mercedes' decision against his wishes hurt his qualifying. George Russell took pole with a 0.128-second advantage."
+    },
+    {
+      "id": "a325b5b6b93a",
+      "title": "Max Verstappen writes off Mercedes threat after rough Qatar qualifying",
+      "title_fr": "Verstappen se déclare sans souci face à Mercedes après Qatar",
+      "title_en": "Verstappen writes off Mercedes threat after rough Qatar qualifying",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/verstappen-writes-off-mercedes-threat-after-rough-qatar-qualifying-as-nine-point-mclaren-fight-take/10878772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6Alv8GDY/s6/max-verstappen-red-bull-racing-a10878772-b707-2.jpg",
+      "published_at": "2026-11-28T20:18:12+00:00",
+      "race_id": "lasvegas",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen, champion du monde à quatre titres, a déclaré qu'il ne se préoccupe plus de Mercedes après une séance de qualification difficile au Qatar. Il se concentre désormais sur la limitation des dommages pour la course.",
+      "summary_en": "Max Verstappen, the four-time world champion, said he no longer worries about Mercedes after a rough qualifying session in Qatar. He now focuses on limiting damage for the race."
+    },
+    {
+      "id": "3c028ac10e0f",
+      "title": "Red Bull's Isack Hadjar explains cockpit bouncing during Qatar F1 qualifying",
+      "title_fr": "Hadjar explique ses sauts de cockpit en qualification au Qatar",
+      "title_en": "Hadjar explains cockpit bouncing in Qatar qualifying",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bulls-isack-hadjar-explains-cockpit-bouncing-during-qatar-f1-qualifying/10878775/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6n7bejo0/s6/isack-hadjar-red-bull-racing-a10878775-b707-2.jpg",
+      "published_at": "2026-11-28T20:00:43+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar a admis qu'il se balançait dans le cockpit comme un pilote de kart pour gagner de la vitesse sur les lignes droites lors de la qualification du Grand Prix du Qatar",
+      "summary_en": "Isack Hadjar admitted he was bouncing in the cockpit like a kart driver to gain extra speed on the straights during the Qatar Grand Prix qualifying"
+    },
+    {
+      "id": "f7d8aed752a0",
+      "title": "Why Mercedes caused an unhappy Antonelli in Q3 at F1's Qatar GP",
+      "title_fr": "Mercedes provoque l'insatisfaction d'Antonelli en Q3 à Qatar",
+      "title_en": "Mercedes sparks Antonelli’s frustration in Q3 at Qatar",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeXpJ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "published_at": "2026-11-28T19:59:06+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff a expliqué pourquoi Mercedes a ignoré les souhaits de Kimi Antonelli lors de la qualification du Grand Prix de Qatar. L’équipe a pris 1-2, laissant Antonelli à la deuxième place, 0,128 s derrière Russell.",
+      "summary_en": "Toto Wolff explained why Mercedes went against Kimi Antonelli’s wishes during Q3 at the Qatar Grand Prix. The team secured 1-2, leaving Antonelli 0.128 seconds behind Russell."
+    },
+    {
+      "id": "3126c601770b",
+      "title": "Why Mercedes caused an unhappy Kimi Antonelli in Q3 at F1's Qatar GP",
+      "title_fr": "Mercedes ignore les souhaits d'Antonelli en Q3 du Qatar",
+      "title_en": "Mercedes ignores Antonelli's wishes in Q3 at Qatar GP",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878755/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6Alv8BoY/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": "2026-11-28T19:55:46+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff explique pourquoi Mercedes a ignoré les souhaits de Kimi Antonelli en Q3 du Grand Prix du Qatar, malgré une performance solide. Le pilote Aston Martin a terminé à la deuxième place, à 0,128 s de son coéquipier George Russell.",
+      "summary_en": "Toto Wolff explains why Mercedes ignored Kimi Antonelli's wishes in Q3 at the Qatar Grand Prix, despite a solid performance. The Aston Martin driver finished second, 0.128 seconds behind teammate George Russell."
+    },
+    {
+      "id": "5fc499821ef5",
+      "title": "Toto Wolff stands firm after Kimi Antonelli’s furious Qatar qualifying radio",
+      "title_fr": "Wolff reste ferme après la radio furieuse d'Antonelli",
+      "title_en": "Wolff stays firm after Antonelli's furious Qatar qualifying radio",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/toto-wolff-stands-firm-after-antonellis-furious-qatar-qualifying-radio-sometimes-its-feasible-somet/10878751/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NooQX0/s6/toto-wolff-mercedes-a10878751-b705-2.jpg",
+      "published_at": "2026-11-28T19:55:02+00:00",
+      "race_id": "qatar",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff a réaffirmé la position de Mercedes après que Kimi Antonelli ait exprimé son mécontentement sur la radio pendant la qualification du Grand Prix du Qatar. Le pilote a perdu la pole au profit de George Russell.",
+      "summary_en": "Toto Wolff reaffirmed Mercedes' stance after Kimi Antonelli vented his frustration on the radio during Qatar qualifying. The driver lost pole to teammate George Russell."
+    },
+    {
+      "id": "724081006293",
+      "title": "George Russell bet Kimi Antonelli $1million he couldn’t dunk in Qatar - then immediately regretted it",
+      "title_fr": "Russell parie 1 million de dollars sur Kimi Antonelli",
+      "title_en": "Russell bets $1 million on Kimi Antonelli",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/george-russell-bet-kimi-antonelli-1-million-he-couldnt-dunk-in-qatar-then-immediately-regretted-it/10878724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAKvk0/s6/george-russell-mercedes-andrea-a10878724-b705-2.jpg",
+      "published_at": "2026-11-28T19:45:55+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Sur la scène des fans du circuit de Losail, George Russell a misé un million de dollars sur Kimi Antonelli pour qu’il puisse faire un dunk. Le pilote a rapidement regretté son pari.",
+      "summary_en": "At the Losail fan stage, George Russell bet $1 million on Kimi Antonelli to dunk. The driver quickly regretted the wager."
+    },
+    {
+      "id": "71032d97fa08",
+      "title": "Kimi Antonelli questions Mercedes F1 Qatar qualifying call: \"Need to review\"",
+      "title_fr": "Antonelli dénonce la décision de Mercedes",
+      "title_en": "Antonelli questions Mercedes' decision to put him first in Q3",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/kimi-antonelli-questions-mercedes-f1-qatar-qualifying-call-need-to-review/10878748/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAevx0/s6/andrea-kimi-antonelli-mercedes-a10878748-b705-2.jpg",
+      "published_at": "2026-11-28T19:31:49+00:00",
+      "race_id": "italy",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Kimi Antonelli, champion 2026, a exprimé son mécontentement après que Mercedes l'ait placé en tête des dernières boucles de qualification au Qatar, lui faisant perdre la pole à George Russell.",
+      "summary_en": "Kimi Antonelli, 2026 champion, voiced frustration after Mercedes put him first in the final Q3 runs at Qatar, costing him pole to teammate George Russell."
+    },
+    {
+      "id": "eee58fe57a5c",
+      "title": "F1 Qatar GP: George Russell beats Kimi Antonelli to pole",
+      "title_fr": "Russell remporte le pole du Qatar GP",
+      "title_en": "Russell takes Qatar GP pole over Antonelli",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-q-report/10878731/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKJ5MY/s6/george-russell-mercedes.jpg",
+      "published_at": "2026-11-28T19:13:13+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "George Russell a décroché le pole du Grand Prix du Qatar, battant son coéquipier Kimi Antonelli. Mercedes a dominé les sessions, verrouillant la première ligne.",
+      "summary_en": "George Russell secured pole for the Qatar Grand Prix, beating teammate Kimi Antonelli. Mercedes dominated all sessions, locking out the front row."
+    },
     {
       "id": "403b7c7d5382",
       "title": "Spotlight: Formula 1 could reintroduce DRS along with V8 turbo hybrids in 2030 | Brief",
@@ -590,177 +761,6 @@
       "is_breaking": false,
       "summary_fr": "La FIA a annoncé que les constructeurs ne pourront plus travailler sur les unités de puissance actuelles à partir de mi-2028. Cette mesure vise à éviter qu'ils gèrent deux projets simultanément.",
       "summary_en": "The FIA has confirmed that manufacturers will no longer be able to work on current power units from mid‑2028. The rule aims to prevent teams from juggling two projects at once."
-    },
-    {
-      "id": "01b1a0775f89",
-      "title": "FIA details F1 engine freeze and imposes testing restrictions ahead of V8 return",
-      "title_fr": "FIA impose gel des moteurs et limite les tests avant le retour du V8",
-      "title_en": "FIA freezes engine development and limits testing ahead of V8 return",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/fia-details-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbRdK2/s6/arvid-lindblad-racing-bulls-la-2.jpg",
-      "published_at": "2026-11-27T17:14:37+00:00",
-      "race_id": "lasvegas",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "La FIA a annoncé que les constructeurs ne pourront plus travailler sur les unités de puissance actuelles à partir de mi-2028, et a imposé des restrictions de tests pour éviter qu'ils ne gèrent deux projets simultanément.",
-      "summary_en": "The FIA announced that manufacturers will no longer be able to work on current power units from mid‑2028, and has imposed testing restrictions to prevent them from juggling two projects at once."
-    },
-    {
-      "id": "bda1bdf6b238",
-      "title": "Court of Appeal rejects Audi’s call for Tsunoda penalty in Italian Grand Prix | Formula 1",
-      "title_fr": "Cour d'appel rejette la demande d'Audi pour pénalité de Tsunoda",
-      "title_en": "Court of Appeal rejects Audi's call for Tsunoda penalty",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/27/court-of-appeal-rejects-audis-call-for-tsunoda-penalty-in-italian-grand-prix/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/09/racefansdotnet-24-09-06-15-50-43-2-SI202609060786_hires_jpeg_24bit_rgb.jpg",
-      "published_at": "2026-11-27T17:09:21+00:00",
-      "race_id": "italy",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "La Cour d'appel internationale a rejeté la demande d'Audi visant à infliger une pénalité à Yuki Tsunoda lors du Grand Prix d'Italie.",
-      "summary_en": "The International Court of Appeal rejected Audi's attempt to impose a penalty on Yuki Tsunoda in the Italian Grand Prix."
-    },
-    {
-      "id": "fcd75f29dfa7",
-      "title": "Spotlight: Some F1 broadcasters choose not to attend Qatar Grand Prix | Brief",
-      "title_fr": "Certaines chaînes F1 ne suivent pas le Qatar GP",
-      "title_en": "Some F1 broadcasters skip Qatar GP",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/27/spotlight-some-f1-broadcasters-choose-not-to-attend-qatar-grand-prix/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-27-16-53-35-1-2307123932.jpg",
-      "published_at": "2026-11-27T15:27:27+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Des diffuseurs de Formule 1 ont choisi de ne pas envoyer de délégation au Grand Prix du Qatar, laissant les équipes sans couverture locale.",
-      "summary_en": "Some Formula 1 broadcasters opted not to send a delegation to the Qatar Grand Prix, leaving teams without local coverage."
-    },
-    {
-      "id": "fd1ba035825b",
-      "title": "Antonelli leads Russell in Qatar first practice",
-      "title_fr": "Antonelli mène Russell en première séance de Qatar",
-      "title_en": "Antonelli leads Russell in Qatar first practice",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqpv903y40jko?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128a/live/573b1260-ea6d-11f1-a828-d384c0290f6b.jpg",
-      "published_at": "2026-11-27T14:42:31+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Le champion du monde Kimi Antonelli a pris l’avantage sur son coéquipier George Russell lors de la première séance de pratique à Doha, la deuxième à l’épreuve de fin de saison.",
-      "summary_en": "World champion Kimi Antonelli topped George Russell in the first practice session at the penultimate Qatar race."
-    },
-    {
-      "id": "89eb00edd935",
-      "title": "F1 Qatar GP: Kimi Antonelli leads Mercedes 1-2 in tricky FP1",
-      "title_fr": "Antonelli mène la Mercedes 1-2 en FP1 à Lusail",
-      "title_en": "Antonelli leads Mercedes 1-2 in FP1 at Lusail",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-fp1-report-10878251/10878251/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8mM46/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": "2026-11-27T14:40:58+00:00",
-      "race_id": "lasvegas",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Le champion du monde 2026, Kimi Antonelli, a dominé la première séance d'essais libres du Grand Prix du Qatar, dépassant George Russell sur le circuit difficile de Lusail.",
-      "summary_en": "2026 world champion Kimi Antonelli topped the first free practice at the Qatar Grand Prix, beating teammate George Russell on the tricky Lusail circuit."
-    },
-    {
-      "id": "e3e2e69745af",
-      "title": "Antonelli quickest by half a second on medium tyre compound in first practice | Formula 1",
-      "title_fr": "Antonelli en tête du premier test du Qatar",
-      "title_en": "Antonelli fastest in first practice of Qatar GP",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/27/antonelli-quickest-by-half-a-second-on-medium-tyre-compound-in-first-practice/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-27-16-53-27-1-4-friday-lusail-2026.jpg",
-      "published_at": "2026-11-27T14:40:22+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Andrea Kimi Antonelli a été le plus rapide lors de la première séance d’essai du Grand Prix du Qatar, dépassant ses rivaux d'une demi-seconde grâce à la bande de pneus intermédiaires.",
-      "summary_en": "Andrea Kimi Antonelli was the fastest in the opening practice for the Qatar Grand Prix, beating rivals by half a second on the medium tyre compound."
-    },
-    {
-      "id": "46a85a81b5d2",
-      "title": "F1 Qatar GP: Antonelli leads Russell in opening practice",
-      "title_fr": "Antonelli mène Russell en première séance d’essai",
-      "title_en": "Antonelli leads Russell in opening practice",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-fp1-report-10878259/10878259/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YP74Vj82/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": "2026-11-27T14:39:27+00:00",
-      "race_id": "lasvegas",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Le champion Kimi Antonelli a dominé la première séance d’essai du Grand Prix du Qatar, surpassant son coéquipier George Russell sur le circuit de Lusail.",
-      "summary_en": "World champion Kimi Antonelli topped the first practice session at the Qatar Grand Prix, holding off teammate George Russell on the Lusail circuit."
-    },
-    {
-      "id": "41ea937d2cff",
-      "title": "Spotlight: Why the best thing about Las Vegas for Antonelli is its F1 track | Brief",
-      "title_fr": "Antonelli trouve son bonheur sur le circuit de Las Vegas",
-      "title_en": "Antonelli finds his joy on Las Vegas track",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/27/spotlight-why-the-best-thing-about-las-vegas-for-antonelli-is-its-f1-track/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-27-11-59-39-3-M655505_F1_Grand_Prix_of_Las_Vegas_Qualifying.jpg",
-      "published_at": "2026-11-27T12:09:47+00:00",
-      "race_id": "lasvegas",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Antonelli affirme que le circuit de Las Vegas est la meilleure chose de la ville. Il déclare qu'il n'est pas assez vieux pour faire autre chose que conduire.",
-      "summary_en": "Antonelli says Las Vegas' track is the best thing about the city. He says he's not old enough to do anything else but drive."
-    },
-    {
-      "id": "d5fc9e33a1b8",
-      "title": "Sainz proposes intriguing DRS solution for F1 2030",
-      "title_fr": "Sainz propose une solution DRS intrigante pour la F1 2030",
-      "title_en": "Sainz proposes intriguing DRS solution for F1 2030",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vBrV6/s6/carlos-sainz-williams-2.jpg",
-      "published_at": "2026-11-27T11:48:18+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Carlos Sainz détaille une proposition de système DRS visant à optimiser la performance des moteurs V8 turbo de 2030. Le pilote évoque un dispositif plus simple et plus léger pour la prochaine génération.",
-      "summary_en": "Carlos Sainz outlines an intriguing DRS concept aimed at enhancing the upcoming V8 turbo engines of 2030. He highlights a simpler, lighter system to boost performance for the next generation."
     }
   ]
 }
