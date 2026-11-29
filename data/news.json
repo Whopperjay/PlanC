@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-11-29T11:38:40Z",
+  "last_updated": "2026-11-29T14:41:48Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "94f0bcc2d3cb",
+      "title": "Max Verstappen expects \"tyres with no rubber left\" in Qatar, despite Pirelli simulations",
+      "title_fr": "Verstappen prédit pneus sans caoutchouc au Qatar",
+      "title_en": "Verstappen predicts 'no rubber left' tyres in Qatar",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-expects-tyres-with-no-rubber-left-in-qatar-despite-pirelli-simulations/10879025/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVj7AJY/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-11-29T14:08:47+00:00",
+      "race_id": "qatar",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen s'attend à ce que les pneus soient presque usés au Qatar, malgré les simulations de Pirelli. La société a fixé la limite de 27 tours, deux de plus que l'an dernier.",
+      "summary_en": "Max Verstappen expects tyres to be almost worn out in Qatar, despite Pirelli's simulations. The company has set a maximum stint of 27 laps, two more than last year."
+    },
+    {
+      "id": "9675183760d4",
+      "title": "Oliver Bearman feels \"stupid\" for celebrating 11th in F1 Qatar GP qualifying",
+      "title_fr": "Bearman se sent stupide après sa 11e place en qualification au Qatar",
+      "title_en": "Bearman feels 'stupid' after 11th place in Qatar GP qualifying",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/oliver-bearman-feels-stupid-for-celebrating-11th-in-f1-qatar-gp-qualifying/10878999/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0JXR5VRY/s6/oliver-bearman-haas-f1-team.jpg",
+      "published_at": "2026-11-29T13:18:40+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Haas Oliver Bearman a déclaré se sentir stupide après avoir célébré sa 11e place en qualification au Grand Prix du Qatar, son meilleur résultat de 2026. Il estime que son tour était parfait.",
+      "summary_en": "Haas driver Oliver Bearman said he felt 'stupid' after celebrating his 11th place in Qatar GP qualifying, his best result of 2026. He believes the lap was perfect."
+    },
+    {
+      "id": "1374ae53fdb3",
+      "title": "Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
+      "title_fr": "Verstappen voit le Qatar comme un coup de pouce pour Red Bull",
+      "title_en": "Verstappen sees Qatar GP as a boost for Red Bull",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw5lG2/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-11-29T12:35:32+00:00",
+      "race_id": "spain-barcelona",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen estime que le Grand Prix du Qatar constitue un test positif pour Red Bull, après une série de performances solides depuis Madrid. Le pilote souligne que la course pourrait consolider la position de l’équipe.",
+      "summary_en": "Max Verstappen says the Qatar GP is a positive reality check for Red Bull, following a string of strong results since Madrid. He believes the race could cement the team's standing."
+    },
+    {
+      "id": "5cdc66dff089",
+      "title": "Why Max Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
+      "title_fr": "Verstappen voit le Grand Prix du Qatar comme un coup de pouce pour Red Bull",
+      "title_en": "Verstappen sees Qatar GP as a boost for Red Bull",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10878994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw5lG2/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-11-29T12:33:35+00:00",
+      "race_id": "spain-barcelona",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen estime que la vérification de la réalité du Grand Prix du Qatar est bénéfique pour Red Bull, soulignant la progression de l’équipe depuis Madrid.",
+      "summary_en": "Max Verstappen says the Qatar GP reality check is actually positive for Red Bull, noting the team's upward trend since Madrid."
+    },
     {
       "id": "9a297cf13064",
       "title": "McLaren asks for \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Ferrari a déclaré que les pilotes doivent faire preuve de plus de fermeté envers Hamilton et Leclerc pour éviter de futures répercussions.",
       "summary_en": "Ferrari said its drivers must show more firmness towards Hamilton and Leclerc to avoid future repercussions."
-    },
-    {
-      "id": "8f13d1759e7b",
-      "title": "FIA explores DRS return alongside push-to-pass system for F1’s V8 engines",
-      "title_fr": "FIA envisage le retour du DRS et du système pousser‑à‑passer pour les moteurs V8",
-      "title_en": "FIA considers DRS return and push‑to‑pass for V8 engines",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fia-considering-return-of-drs-alongside-push-to-pass-for-f1-in-2030/10878475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68VWnDB2/s6/nikolas-tombazis-fia.jpg",
-      "published_at": "2026-11-28T12:04:46+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "La FIA étudie l’introduction du DRS et d’un système pousser‑à‑passer pour les moteurs V8 afin d’améliorer les dépassements en 2026. Les détails restent à préciser.",
-      "summary_en": "The FIA is studying the reintroduction of DRS and a push‑to‑pass system for V8 engines to boost overtaking in 2026, with details still to be ironed out."
-    },
-    {
-      "id": "eaf20ba06a9a",
-      "title": "FIA explores DRS return alongside push-to-pass system for F1’s V8 engines",
-      "title_fr": "FIA envisage le retour du DRS et un système push-to-pass pour les moteurs V8",
-      "title_en": "FIA explores DRS return and push-to-pass system for V8 engines",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/fia-explores-drs-return-alongside-push-to-pass-system-for-f1s-v8-engines/10878582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68VWnDB2/s6/nikolas-tombazis-fia.jpg",
-      "published_at": "2026-11-28T12:04:31+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "La FIA étudie le retour du DRS et l’introduction d’un système push-to-pass pour les moteurs V8 de 2026, afin de favoriser les dépassements tout en réduisant la charge électrique.",
-      "summary_en": "The FIA is studying a DRS return and a push-to-pass system for 2026 V8 engines to boost overtaking while cutting electrical load."
-    },
-    {
-      "id": "5448c7b07e4c",
-      "title": "George Russell softens stance on Max Verstappen’s infamous 2024 “in the wall” threat",
-      "title_fr": "Russell adoucit son avis sur la menace de Verstappen",
-      "title_en": "Russell softens stance on Verstappen threat",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/two-years-later-george-russell-softens-stance-on-max-verstappens-infamous-2024-in-the-wall-threat/10878305/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZArn2/s6/george-russell-mercedes-a10878305-b705-2.jpg",
-      "published_at": "2026-11-28T11:55:02+00:00",
-      "race_id": "netherlands",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "George Russell, après deux ans de tension à Losail, a adouci son positionnement sur la menace de Max Verstappen, déclarant qu'il ne se sent plus menacé.",
-      "summary_en": "After two years of tension at Losail, George Russell has softened his stance on Max Verstappen's threat, saying he no longer feels threatened."
-    },
-    {
-      "id": "9c05e6bd2017",
-      "title": "Why Williams breached the 2025 F1 cost cap",
-      "title_fr": "Williams enfreint le plafond de dépenses 2025",
-      "title_en": "Williams breaches 2025 cost cap",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QeqOXY/s6/alexander-albon-williams-2.jpg",
-      "published_at": "2026-11-28T10:41:51+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Williams a violé le plafond de dépenses 2025 en raison d’une divergence d’interprétation entre son équipe financière et les arbitres de la FIA, suite à la réorganisation de l’équipe. La violation s’élevait à 627 000 livres sterling.",
-      "summary_en": "Williams breached the 2025 cost cap due to a disagreement between its finance team and FIA adjudicators over the team's restructuring into a new limited liability partnership. The breach amounted to £627,000."
     }
   ]
 }
