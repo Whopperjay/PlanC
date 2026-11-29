@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-11-29T19:32:01Z",
+  "last_updated": "2026-11-29T19:42:20Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "fbfba5f5b5b5",
+      "title": "2026 Qatar Grand Prix interactive data: lap charts, times and tyres | 2026 Qatar Grand Prix interactive data",
+      "title_fr": "Pirelli impose double arrêt aux pilotes du Qatar",
+      "title_en": "Pirelli forces double pit stops at Qatar GP",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-interactive-data-lap-charts-times-and-tyres/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/qatar-lap-chart-2026.jpg",
+      "published_at": "2026-11-29T19:32:12+00:00",
+      "race_id": "qatar",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Pirelli a interdit aux équipes d’utiliser plus de 27 tours sur un même jeu de pneus, obligeant chaque pilote à faire deux arrêts aux stands lors du Grand Prix du Qatar.",
+      "summary_en": "Pirelli banned teams from running more than 27 laps on a single set of tyres, forcing every driver to pit twice during the Qatar Grand Prix."
+    },
     {
       "id": "09944b75138e",
       "title": "Max Verstappen reveals Red Bull damage at Qatar GP: 'Half my car was full of holes'",
@@ -20,6 +39,25 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a expliqué que la moitié de son Red Bull était pleine de trous après que son coéquipier Isack Hadjar se soit écarté devant lui. Il a quand même gagné deux places, terminant quatrième.",
       "summary_en": "Max Verstappen said half of his Red Bull was full of holes after teammate Isack Hadjar spun ahead. He still gained two places, finishing fourth."
+    },
+    {
+      "id": "529851860694",
+      "title": "Wolff explains why he told Russell and Antonelli to stop racing each other | Formula 1",
+      "title_fr": "Wolff ordonne à Russell et Antonelli d'arrêter de se battre",
+      "title_en": "Wolff tells Russell and Antonelli to stop racing each other",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/29/wolff-explains-why-he-told-russell-and-antonelli-to-stop-racing-each-other/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-19-03-30-1-mercedes.jpg",
+      "published_at": "2026-11-29T19:04:33+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le directeur de Mercedes, Toto Wolff, a expliqué que la rivalité entre ses pilotes était trop intense pour leur bien-être. Il a donc demandé à Russell et Antonelli de cesser de se battre sur la piste.",
+      "summary_en": "Mercedes team principal Toto Wolff said the scrap between his drivers was too much for their wellbeing, so he told Russell and Antonelli to stop racing each other."
     },
     {
       "id": "db18d9e1e3ff",
@@ -60,6 +98,25 @@
       "summary_en": "McLaren driver Lando Norris suggested changes to the Losail circuit to improve overtaking, such as adding slow-speed corners and redesigning the final turn. He finished fifth, 40 seconds behind winner Kimi Antonelli"
     },
     {
+      "id": "e730b56f907f",
+      "title": "Stroll’s latest retirement breaks record for most non-classifications in a season | Formula 1",
+      "title_fr": "Stroll retire du Qatar, établit record de non-classifications",
+      "title_en": "Stroll withdraws from Qatar GP, sets record for most non-classifications",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/29/strolls-latest-retirement-breaks-record-for-most-non-classifications-in-a-season/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/03/racefansdotnet-24-03-23-21-03-36-1-AMR01343.jpg",
+      "published_at": "2026-11-29T18:25:49+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Lance Stroll a retiré sa participation du Grand Prix du Qatar en raison d'une douleur dorsale, franchissant ainsi un record de 15 non-classifications cette saison.",
+      "summary_en": "Lance Stroll withdrew from the Qatar Grand Prix due to back pain, setting a record with 15 non-classifications this season."
+    },
+    {
       "id": "5e41d102c36e",
       "title": "Toto Wolff reveals extent of George Russell's Qatar GP damage: \"Had no tools to fight back\"",
       "title_fr": "Wolff révèle l'ampleur des dégâts de Russell au Qatar",
@@ -96,6 +153,25 @@
       "is_breaking": false,
       "summary_fr": "George Russell a perdu la victoire de Qatar après avoir endommagé sa voiture en traversant un champ de débris. Le champion Kimi Antonelli a remporté son dixième succès de la saison.",
       "summary_en": "George Russell lost the Qatar win after damaging his car in a debris field. Champion Kimi Antonelli took his tenth victory of the season."
+    },
+    {
+      "id": "b66bca663816",
+      "title": "Lindblad criticises team mate Lawson over “rude” first-lap move | Formula 1",
+      "title_fr": "Lindblad critique Lawson pour son geste brusque en première ligne",
+      "title_en": "Lindblad slams Lawson over rude first‑lap move",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/29/lindblad-criticises-team-mate-lawson-over-rude-first-lap-move/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-18-05-56-1-SI202611280322.jpg",
+      "published_at": "2026-11-29T18:10:05+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Arvid Lindblad a reproché à Liam Lawson son geste brusque en première ligne, qui a mis fin prématurément à la course de Lawson au Qatar.",
+      "summary_en": "Arvid Lindblad blamed Liam Lawson for a rude first‑lap move that ended Lawson’s Qatar race early."
     },
     {
       "id": "eb95a8e4087f",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Les commissaires ont infligé à Rafael Camara une pénalité de trois places de grille pour avoir gêné le pilote Bortoleto lors du Grand Prix du Qatar.",
       "summary_en": "Stewards handed Rafael Camara a three-place grid penalty for impeding Bortoleto at the Qatar Grand Prix."
-    },
-    {
-      "id": "3c028ac10e0f",
-      "title": "Red Bull's Isack Hadjar explains cockpit bouncing during Qatar F1 qualifying",
-      "title_fr": "Hadjar explique ses sauts de cockpit en qualification au Qatar",
-      "title_en": "Hadjar explains cockpit bouncing in Qatar qualifying",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bulls-isack-hadjar-explains-cockpit-bouncing-during-qatar-f1-qualifying/10878775/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6n7bejo0/s6/isack-hadjar-red-bull-racing-a10878775-b707-2.jpg",
-      "published_at": "2026-11-28T20:00:43+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar a admis qu'il se balançait dans le cockpit comme un pilote de kart pour gagner de la vitesse sur les lignes droites lors de la qualification du Grand Prix du Qatar",
-      "summary_en": "Isack Hadjar admitted he was bouncing in the cockpit like a kart driver to gain extra speed on the straights during the Qatar Grand Prix qualifying"
-    },
-    {
-      "id": "f7d8aed752a0",
-      "title": "Why Mercedes caused an unhappy Antonelli in Q3 at F1's Qatar GP",
-      "title_fr": "Mercedes provoque l'insatisfaction d'Antonelli en Q3 à Qatar",
-      "title_en": "Mercedes sparks Antonelli’s frustration in Q3 at Qatar",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeXpJ0/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": "2026-11-28T19:59:06+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff a expliqué pourquoi Mercedes a ignoré les souhaits de Kimi Antonelli lors de la qualification du Grand Prix de Qatar. L’équipe a pris 1-2, laissant Antonelli à la deuxième place, 0,128 s derrière Russell.",
-      "summary_en": "Toto Wolff explained why Mercedes went against Kimi Antonelli’s wishes during Q3 at the Qatar Grand Prix. The team secured 1-2, leaving Antonelli 0.128 seconds behind Russell."
-    },
-    {
-      "id": "3126c601770b",
-      "title": "Why Mercedes caused an unhappy Kimi Antonelli in Q3 at F1's Qatar GP",
-      "title_fr": "Mercedes ignore les souhaits d'Antonelli en Q3 du Qatar",
-      "title_en": "Mercedes ignores Antonelli's wishes in Q3 at Qatar GP",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878755/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6Alv8BoY/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": "2026-11-28T19:55:46+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff explique pourquoi Mercedes a ignoré les souhaits de Kimi Antonelli en Q3 du Grand Prix du Qatar, malgré une performance solide. Le pilote Aston Martin a terminé à la deuxième place, à 0,128 s de son coéquipier George Russell.",
-      "summary_en": "Toto Wolff explains why Mercedes ignored Kimi Antonelli's wishes in Q3 at the Qatar Grand Prix, despite a solid performance. The Aston Martin driver finished second, 0.128 seconds behind teammate George Russell."
-    },
-    {
-      "id": "5fc499821ef5",
-      "title": "Toto Wolff stands firm after Kimi Antonelli’s furious Qatar qualifying radio",
-      "title_fr": "Wolff reste ferme après la radio furieuse d'Antonelli",
-      "title_en": "Wolff stays firm after Antonelli's furious Qatar qualifying radio",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/toto-wolff-stands-firm-after-antonellis-furious-qatar-qualifying-radio-sometimes-its-feasible-somet/10878751/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NooQX0/s6/toto-wolff-mercedes-a10878751-b705-2.jpg",
-      "published_at": "2026-11-28T19:55:02+00:00",
-      "race_id": "qatar",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff a réaffirmé la position de Mercedes après que Kimi Antonelli ait exprimé son mécontentement sur la radio pendant la qualification du Grand Prix du Qatar. Le pilote a perdu la pole au profit de George Russell.",
-      "summary_en": "Toto Wolff reaffirmed Mercedes' stance after Kimi Antonelli vented his frustration on the radio during Qatar qualifying. The driver lost pole to teammate George Russell."
     }
   ]
 }
