@@ -1,7 +1,140 @@
 {
-  "last_updated": "2026-11-29T19:42:20Z",
+  "last_updated": "2026-11-29T22:45:15Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "f07a5a427c18",
+      "title": "Lewis Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
+      "title_fr": "Hamilton subit problème de volant en Qatar",
+      "title_en": "Hamilton's steering wheel glitch costs him eight seconds in Qatar",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg",
+      "published_at": "2026-11-29T22:12:58+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Lewis Hamilton a subi un problème de volant qui lui a coûté jusqu’à huit secondes, le faisant terminer à la sixième place. Ferrari reste deuxième du championnat des constructeurs.",
+      "summary_en": "Lewis Hamilton suffered a steering wheel problem that cost him up to eight seconds, finishing sixth. Ferrari remains second in the constructors' championship."
+    },
+    {
+      "id": "6f2d78f1760e",
+      "title": "What was the \"crazy\" steering wheel issue that cost Lewis Hamilton up to eight seconds in Qatar GP?",
+      "title_fr": "Hamilton pénalisé par un volant défectueux à Qatar",
+      "title_en": "Hamilton penalised by faulty steering wheel in Qatar",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-crazy-steering-wheel-issue-that-cost-him-up-to-eight-seconds-in-qatar-gp/10879272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAeKL0/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": "2026-11-29T22:10:28+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Lewis Hamilton a perdu jusqu’à huit secondes à l’épreuve de Qatar à cause d’un problème de volant. La défaillance a pénalisé son temps de course, le laissant à la sixième place.",
+      "summary_en": "Lewis Hamilton lost up to eight seconds in the Qatar GP due to a steering wheel malfunction, which cost him time and left him in sixth place."
+    },
+    {
+      "id": "0486c2521015",
+      "title": "\"I have to pay for many pizzas\" – How McLaren's team boss lost a Max Verstappen-Lando Norris bet",
+      "title_fr": "McLaren : le directeur d'équipe perd un pari avec Verstappen et Norris",
+      "title_en": "McLaren's team boss loses bet with Verstappen and Norris",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/i-have-to-pay-for-many-pizzas-how-mclarens-team-boss-lost-a-max-verstappen-lando-norris-bet/10879251/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAeON0/s6/max-verstappen-red-bull-racing-2.jpg",
+      "published_at": "2026-11-29T21:03:27+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le directeur d'équipe de McLaren a perdu un pari avec Max Verstappen et Lando Norris, alors que l'équipe gagne des points sur Red Bull dans la bataille pour la troisième place du championnat des constructeurs.",
+      "summary_en": "McLaren's team boss lost a bet with Max Verstappen and Lando Norris, even as the team gains points on Red Bull in the fight for third place in the constructors' championship."
+    },
+    {
+      "id": "2481994c519e",
+      "title": "Toto Wolff: Mercedes needed a \"chainsaw\" to help George Russell with Qatar GP damage",
+      "title_fr": "Wolff : une tronçonneuse a sauvé Russell à Qatar",
+      "title_en": "Wolff says a chainsaw saved Russell at Qatar",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/toto-wolff-mercedes-needed-a-chainsaw-to-help-george-russell/10879246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QaEy6/s6/george-russell-mercedes.jpg",
+      "published_at": "2026-11-29T20:51:09+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff a déclaré que Mercedes aurait besoin d’une tronçonneuse pour aider George Russell après les dégâts subis à l’ouverture du Qatar Grand Prix.",
+      "summary_en": "Toto Wolff said Mercedes needed a chainsaw to help George Russell after damage at the opening of the Qatar Grand Prix."
+    },
+    {
+      "id": "8cf71eb3d010",
+      "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
+      "title_fr": "Russell subit un choc de débris à Qatar",
+      "title_en": "Russell hits debris field at Qatar",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8eeN6/s6/george-russell-mercedes-2.jpg",
+      "published_at": "2026-11-29T20:49:15+00:00",
+      "race_id": "qatar",
+      "category": "accident",
+      "tags": [
+        "accident"
+      ],
+      "importance": 90,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Mercedes, George Russell, a perdu son avance après avoir touché un champ de débris contenant la plaque d’aileron de Lindblad et des morceaux de polystyrène. L’incident a bouleversé le départ du Qatar.",
+      "summary_en": "Mercedes driver George Russell lost his lead after hitting a debris field that included Lindblad's front‑wing endplate and polystyrene pieces. The incident disrupted the Qatar start."
+    },
+    {
+      "id": "54a7ddb9b778",
+      "title": "Red Bull reveals the extent of Max Verstappen's damage in F1 Qatar Grand Prix",
+      "title_fr": "Verstappen quatrième malgré un gros dommage à Lusail",
+      "title_en": "Verstappen fourth despite heavy damage at Lusail",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bull-reveals-the-extent-of-max-verstappens-damage-in-f1-qatar-grand-prix/10879233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBeNE6/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-11-29T20:16:07+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a terminé quatrième au Grand Prix du Qatar, mais a révélé que son Aston Martin avait subi d’importants dommages, notamment une aile avant délaminée et des trous dans les sidepods, suite à un contact avec Isack.",
+      "summary_en": "Max Verstappen finished fourth at the Qatar Grand Prix, but revealed his Aston Martin suffered heavy damage, including a delaminated front wing and holes in the sidepods after a contact with Isack."
+    },
+    {
+      "id": "e4d9a8512dd0",
+      "title": "Winners and losers from F1's lacklustre Qatar Grand Prix",
+      "title_fr": "Les gagnants et perdants du Qatar Grand Prix",
+      "title_en": "Winners and losers of the Qatar Grand Prix",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-lacklustre-qatar-grand-prix/10879223/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAeJq0/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": "2026-11-29T19:56:07+00:00",
+      "race_id": "lasvegas",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Le Qatar Grand Prix a confirmé le manque d'opportunités de dépassement sur le circuit de Lusail, où la présence de gravier et de débris a dominé la compétition. Les pilotes ont dû faire face à un spectacle peu excitant.",
+      "summary_en": "The Qatar Grand Prix highlighted a lack of overtaking opportunities on Lusail, with gravel and debris dominating the race. Drivers faced a dull spectacle, underscoring the circuit's unsuitability for F1."
+    },
     {
       "id": "fbfba5f5b5b5",
       "title": "2026 Qatar Grand Prix interactive data: lap charts, times and tyres | 2026 Qatar Grand Prix interactive data",
@@ -628,139 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Lewis Hamilton exprime son scepticisme quant aux dépassements au Qatar, qualifiant le circuit de Losail d’une ligne voitures. George Russell a décroché le pole, suivi de Kimi Antonelli, tandis que Lando Norris et Oscar Piastri débutent à la troisième place.",
       "summary_en": "Lewis Hamilton doubts overtaking at the Qatar GP, calling the Losail circuit a 'line of cars'. George Russell took pole, joined by Kimi Antonelli on the front row, while Lando Norris and Oscar Piastri start third."
-    },
-    {
-      "id": "b4f13dbe3095",
-      "title": "Lando Norris 'shocked' by dominant Mercedes at F1's Qatar GP",
-      "title_fr": "Norris choqué par la domination de Mercedes au Qatar",
-      "title_en": "Norris shocked by Mercedes' dominance at Qatar GP",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lando-norris-shocked-by-dominant-mercedes-at-f1s-qatar-gp/10878824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL1ZQ0/s6/lando-norris-mclaren.jpg",
-      "published_at": "2026-11-28T20:56:26+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris a exprimé son étonnement face à la supériorité des Mercedes au Qatar, soulignant que cette performance donne à McLaren une indication claire du niveau requis pour la saison 2027.",
-      "summary_en": "Lando Norris was shocked by Mercedes' dominant pace at the Qatar GP, noting that the performance gives McLaren a clear benchmark for the level needed in the 2027 season."
-    },
-    {
-      "id": "d2c5a4fabe5e",
-      "title": "George Russell sets a low bar after Qatar pole with joke response: \"Keep it out the wall\"",
-      "title_fr": "Russell décroche position de tête à Qatar en un clin d’œil",
-      "title_en": "Russell grabs Qatar pole in a flash",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/george-russell-sets-blunt-two-point-goal-to-convert-qatar-gp-pole-keep-it-out-of-the-wall/10878805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7La8rY/s6/george-russell-mercedes-a10878805-b705-2.jpg",
-      "published_at": "2026-11-28T20:39:09+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "George Russell a franchi la ligne d’arrivée en position de tête à Losail, après avoir dominé les trois séances de qualification. Sa performance montre qu’il maîtrise la vitesse, mais la conversion en victoire reste un défi.",
-      "summary_en": "George Russell secured pole position at Losail, topping all three qualifying sessions. His speed is unquestioned, but turning that into a race win remains a challenge."
-    },
-    {
-      "id": "4ff0e1f91296",
-      "title": "Video: Ben Sulayem asks drivers if Qatar is more dangerous than other F1 venues | Brief",
-      "title_fr": "Ben Sulayem interroge les pilotes sur le danger du Qatar",
-      "title_en": "Ben Sulayem asks drivers about Qatar's danger",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/28/video-ben-sulayem-asks-drivers-if-qatar-is-more-dangerous-than-other-f1-venues/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/mbs-scaled.jpg",
-      "published_at": "2026-11-28T20:27:57+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Ben Sulayem a demandé aux pilotes si le Qatar est plus dangereux que le Mexique. Le pilote a sollicité leurs avis sur la sécurité du circuit.",
-      "summary_en": "Ben Sulayem asked drivers whether Qatar is more dangerous than Mexico. He sought their opinions on the circuit's safety."
-    },
-    {
-      "id": "61f67ad7cb54",
-      "title": "Rafael Camara handed grid drop for impeding Gabriel Bortoleto in Qatar F1 qualifying",
-      "title_fr": "Camara pénalisé de trois places pour gêner Bortoleto",
-      "title_en": "Camara penalised three places for impeding Bortoleto",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/rafael-camara-handed-grid-drop-for-impeding-gabriel-bortoleto-in-qatar-f1-qualifying/10878798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKNewY/s6/rafael-camara-haas-f1.jpg",
-      "published_at": "2026-11-28T20:26:35+00:00",
-      "race_id": "brazil",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "Le rookie Haas, Rafael Camara, a reçu une pénalité de trois places de grille après avoir gêné le Brésilien Gabriel Bortoleto lors de la qualification au Qatar.",
-      "summary_en": "Haas rookie Rafael Camara was handed a three‑place grid penalty after impeding Brazilian Gabriel Bortoleto in Q2 at the Qatar Grand Prix."
-    },
-    {
-      "id": "a2cf188c3b3b",
-      "title": "Kimi Antonelli explains Qatar GP qualifying frustration: \"It definitely had an impact, I wanted to be last on track\"",
-      "title_fr": "Antonelli dénonce la décision de Mercedes en qualification du Qatar",
-      "title_en": "Antonelli criticises Mercedes' decision in Qatar qualifying",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/kimi-antonelli-explains-qatar-f1-frustration-it-definitely-had-an-impact-i-wanted-to-be-last-on-tra/10878778/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdK9VQY/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": "2026-11-28T20:18:44+00:00",
-      "race_id": "qatar",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli déplore que Mercedes ait pris une décision contraire à ses souhaits, ce qui a affecté sa qualification. George Russell a pris le pole avec 0,128 s d'avance.",
-      "summary_en": "Kimi Antonelli says Mercedes' decision against his wishes hurt his qualifying. George Russell took pole with a 0.128-second advantage."
-    },
-    {
-      "id": "a325b5b6b93a",
-      "title": "Max Verstappen writes off Mercedes threat after rough Qatar qualifying",
-      "title_fr": "Verstappen se déclare sans souci face à Mercedes après Qatar",
-      "title_en": "Verstappen writes off Mercedes threat after rough Qatar qualifying",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/verstappen-writes-off-mercedes-threat-after-rough-qatar-qualifying-as-nine-point-mclaren-fight-take/10878772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6Alv8GDY/s6/max-verstappen-red-bull-racing-a10878772-b707-2.jpg",
-      "published_at": "2026-11-28T20:18:12+00:00",
-      "race_id": "lasvegas",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen, champion du monde à quatre titres, a déclaré qu'il ne se préoccupe plus de Mercedes après une séance de qualification difficile au Qatar. Il se concentre désormais sur la limitation des dommages pour la course.",
-      "summary_en": "Max Verstappen, the four-time world champion, said he no longer worries about Mercedes after a rough qualifying session in Qatar. He now focuses on limiting damage for the race."
-    },
-    {
-      "id": "d25ff0a25330",
-      "title": "Camara handed three-place grid drop for impeding Bortoleto | Formula 1",
-      "title_fr": "Camara pénalisé de trois places pour gêner Bortoleto",
-      "title_en": "Camara handed three-place grid penalty for impeding Bortoleto",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/28/camara-handed-three-place-grid-drop-for-impeding-bortoleto/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-27-16-31-31-3-2307122029-506.jpg",
-      "published_at": "2026-11-28T20:08:51+00:00",
-      "race_id": "qatar",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "Les commissaires ont infligé à Rafael Camara une pénalité de trois places de grille pour avoir gêné le pilote Bortoleto lors du Grand Prix du Qatar.",
-      "summary_en": "Stewards handed Rafael Camara a three-place grid penalty for impeding Bortoleto at the Qatar Grand Prix."
     }
   ]
 }
