@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:00:22Z",
+  "generated_at": "2026-11-29T13:00:34Z",
   "model": "claude",
   "predictions": [
     {
@@ -220,27 +220,27 @@
       "p1": "russell",
       "p2": "antonelli",
       "p3": "norris",
-      "reasoning_fr": "La grille de départ place Russell en pole sur le circuit de Lusail, où la maîtrise du tracé est cruciale. Mercedes montre une supériorité claire en vitesse et en gestion des pneus, Antonelli a dominé les séances libres et qualifié deuxième. Norris, bien placé en troisième, bénéficie d’un bon rythme en qualification et d’une performance solide à Las Vegas. Red Bull montre un déficit de vitesse, Fer",
-      "reasoning_en": "Starting from pole, Russell benefits from the best track position on Lusail, a circuit where overtaking is hard. Mercedes has demonstrated clear pace superiority and tyre‑management advantage, with Antonelli topping all free‑practice sessions and qualifying second. Norris, third on the grid, combines a strong qualifying lap with a recent podium in Las Vegas, giving him solid race pace. Red Bull ap",
-      "confidence": "high",
-      "key_factor_fr": "Dominance Mercedes, pole de Russell",
+      "reasoning_fr": "Russell part de la pole sur une Mercedes au rythme dominant tout le week-end, et à Lusail, dépasser est difficile. Antonelli démarre juste derrière et reste une menace sérieuse dans le premier relais. Norris complète la première ligne, mais McLaren paraît moins à l'aise avec la limite Pirelli de 27 tours. Ferrari est en difficulté : Leclerc ne part que 7e.",
+      "reasoning_en": "Russell starts from pole in a Mercedes that has had dominant pace all weekend, and overtaking is hard at Lusail. Antonelli starts right behind him and is a real threat in the opening stint. Norris completes the front rows, but McLaren looks less comfortable with Pirelli's 27-lap limit. Ferrari is struggling, with Leclerc starting only 7th.",
+      "confidence": "medium",
+      "key_factor_fr": "Pole de Russell et rythme Mercedes, dépassements difficiles à Lusail",
       "news_used_ids": [],
-      "generated_at": "2026-11-29T02:30:55Z"
+      "generated_at": "2026-11-29T13:00:13Z"
     },
     {
       "event_id": "abu_dhabi_qualifying",
       "race_id": "abu_dhabi",
       "session_type": "qualifying",
       "session_date": "2026-12-05T14:00:00+00:00",
-      "p1": "antonelli",
-      "p2": "russell",
-      "p3": "max_verstappen",
-      "reasoning_fr": "Mercedes domine la fin de saison 2026 : son rythme au Qatar a impressionné, et même Verstappen le reconnaît. Antonelli, leader avec 98 points d'avance, est en confiance sur un tour lancé. Yas Marina, avec ses longues lignes droites et ses virages lents, favorise la motricité et l'efficacité moteur de Mercedes. Russell reste un excellent qualifieur. Verstappen et Red Bull sont les seuls outsiders c",
-      "reasoning_en": "Mercedes dominates late 2026: its Qatar pace impressed, and even Verstappen acknowledges it. Antonelli, the championship leader by 98 points, is confident over one lap. Yas Marina's long straights and slow corners reward Mercedes' traction and power-unit efficiency. Russell remains an elite qualifier. Verstappen and Red Bull are the only credible outsiders, as Ferrari has struggled recently.",
+      "p1": "russell",
+      "p2": "antonelli",
+      "p3": "norris",
+      "reasoning_fr": "Mercedes domine le samedi en fin de saison : Russell a signé la pole au Qatar devant Antonelli, avec un rythme jugé effrayant par les rivaux. Russell est le meilleur qualifieur de l'équipe sur un tour lancé. Yas Marina, avec sa traction et son dernier secteur sinueux, convient bien à la W17. Norris reste la principale menace, Ferrari est en retrait.",
+      "reasoning_en": "Mercedes dominate Saturdays late in the season: Russell took pole in Qatar ahead of Antonelli, with pace rivals called frightening. Russell is the team's sharpest one-lap qualifier. Yas Marina, with its traction zones and twisty final sector, suits the W17. Norris remains the main threat, while Ferrari are off the pace.",
       "confidence": "medium",
-      "key_factor_fr": "Domination Mercedes en rythme sur un tour, confirmée au Qatar",
+      "key_factor_fr": "Rythme Mercedes sur un tour, Russell en pole au Qatar",
       "news_used_ids": [],
-      "generated_at": "2026-11-29T05:00:22Z"
+      "generated_at": "2026-11-29T13:00:34Z"
     },
     {
       "event_id": "abu_dhabi_grand_prix",
@@ -250,12 +250,12 @@
       "p1": "antonelli",
       "p2": "russell",
       "p3": "max_verstappen",
-      "reasoning_fr": "Mercedes a dominé au Qatar avec un rythme impressionnant, et Antonelli, largement en tête du championnat, arrive en pleine confiance. À Yas Marina, la piste est fluide et les dépassements sont difficiles, donc la qualification et la gestion des pneus comptent beaucoup. Russell devrait suivre. Verstappen reste le meilleur adversaire hors Mercedes, Ferrari est en difficulté.",
-      "reasoning_en": "Mercedes dominated Qatar with impressive pace, and Antonelli, far ahead in the championship, arrives full of confidence. Yas Marina is a smooth track where overtaking is hard, so qualifying and tyre management matter a lot. Russell should follow. Verstappen remains the strongest challenger outside Mercedes, while Ferrari is struggling.",
+      "reasoning_fr": "Mercedes domine la fin de saison 2026 : rythme impressionnant au Qatar, avec Russell en pole et Antonelli 2e sur la grille. Antonelli, leader avec 98 points d'avance, a été le pilote le plus régulier. Yas Marina récompense l'efficacité en traction et le bon rythme en qualifs. Russell devrait suivre de près. Verstappen reste le meilleur des autres pilotes, devant McLaren et une Ferrari en difficult",
+      "reasoning_en": "Mercedes dominates late 2026: frightening pace in Qatar, with Russell on pole and Antonelli second on the grid. Antonelli leads by 98 points and has been the most consistent driver. Yas Marina rewards traction efficiency and qualifying pace. Russell should follow closely. Verstappen remains the best of the rest, ahead of McLaren and a struggling Ferrari.",
       "confidence": "medium",
-      "key_factor_fr": "Domination Mercedes confirmée au Qatar, Ferrari en recul",
+      "key_factor_fr": "Rythme dominant de Mercedes confirmé au Qatar",
       "news_used_ids": [],
-      "generated_at": "2026-11-29T05:00:13Z"
+      "generated_at": "2026-11-29T13:00:24Z"
     }
   ]
 }
