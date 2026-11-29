@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-11-28T23:28:19Z",
+  "last_updated": "2026-11-29T02:30:39Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "9ab80824e0bd",
+      "title": "Mercedes sends “a bit of a message” to F1 rivals with frightening Qatar pace",
+      "title_fr": "Mercedes envoie un message a ses rivaux avec un rythme effrayant a Qatar",
+      "title_en": "Mercedes sends a message to rivals with frightening Qatar pace",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mercedes-sends-a-bit-of-a-message-to-f1-rivals-with-frightening-qatar-pace/10878874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyvMa6/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": "2026-11-29T01:50:51+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Mercedes a dominee le circuit de Lusail, laissant ses rivaux impressionnes. Kimi Antonelli a pris toutes les seances libres, tandis que George Russell a decroche le pole en qualification.",
+      "summary_en": "Mercedes dominated Lusail, sending a clear message to rivals. Kimi Antonelli swept the free practice sessions, while George Russell secured pole in qualifying."
+    },
     {
       "id": "bad0420a5e9d",
       "title": "Ferrari floored by poor Qatar GP pace: \"We're closer to Racing Bulls than to Red Bull\"",
@@ -20,6 +39,25 @@
       "is_breaking": false,
       "summary_fr": "Ferrari a été déconcerté par son manque de vitesse au Qatar, Charles Leclerc se qualifiant septième, à seulement un second de George Russell. L'équipe lutte contre les Racing Bulls en milieu de peloton.",
       "summary_en": "Ferrari was baffled by its lack of pace at Qatar, with Charles Leclerc qualifying seventh, just a second behind George Russell. The team is battling the Racing Bulls in midfield."
+    },
+    {
+      "id": "a3e716f5ea63",
+      "title": "“Substantially quicker” turn 12 approach causing “immense” tyre wear – Russell | Formula 1",
+      "title_fr": "Pirelli confirme une usure des pneus plus importante à Losail",
+      "title_en": "Pirelli confirms higher than expected tyre wear at Losail",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/28/substantially-quicker-turn-12-approach-causing-immense-tyre-wear-russell/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-28-21-24-14-4-M659090_F1_Grand_Prix_of_Qatar_Qualifying.jpg",
+      "published_at": "2026-11-28T21:39:52+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Pirelli a confirmé que l'usure des pneus à Losail est plus importante que prévu, mais ne prévoit pas de modifier la durée maximale de stint de 27 tours.",
+      "summary_en": "Pirelli confirmed that tyre wear at Losail is higher than expected, but will not change the maximum stint length of 27 laps."
     },
     {
       "id": "dc81b02d0763",
@@ -77,6 +115,25 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a qualifié la performance de Mercedes à Lusail comme dominante, affirmant que Red Bull ne peut pas rivaliser. Après quatre victoires en six grands prix, Mercedes reste la force dominante à Qatar",
       "summary_en": "Max Verstappen says Red Bull cannot match Mercedes at Lusail, noting the German team's dominance. After four wins in six races, Mercedes remains the leading force in Qatar"
+    },
+    {
+      "id": "c8c97a46b067",
+      "title": "Hadjar says Red Bull “could have done better” despite beating Verstappen | Formula 1",
+      "title_fr": "Hadjar critique Red Bull malgré la victoire sur Verstappen",
+      "title_en": "Hadjar says Red Bull could have done better despite beating Verstappen",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/28/hadjar-says-red-bull-could-have-done-better-despite-beating-verstappen/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-27-13-59-35-2-SI202611270358.jpg",
+      "published_at": "2026-11-28T21:14:51+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar a déclaré que Red Bull aurait pu se qualifier plus haut que la troisième rangée, même s'il a battu son coéquipier Verstappen.",
+      "summary_en": "Isack Hadjar said Red Bull could have qualified higher than the third row, even though he out-qualified teammate Verstappen."
     },
     {
       "id": "8a362cb01bad",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Kimi Antonelli, favori du Qatar, a mené la séance de pratique du vendredi, affichant une avance moyenne de 0,83 seconde sur Max Verstappen lors des longs tours. Le champion du monde a consolidé son avantage.",
       "summary_en": "Kimi Antonelli, the Qatar practice favourite, led Friday's session, averaging 0.83 seconds per lap ahead of Max Verstappen on long runs. The reigning world champion cemented his advantage."
-    },
-    {
-      "id": "2838a619807a",
-      "title": "Vowles explains why Williams exceeded F1’s cost cap by £627,000 | Formula 1",
-      "title_fr": "Vowles explique le dépassement de la limite de dépenses de Williams",
-      "title_en": "Vowles explains Williams' cost cap breach",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/27/vowles-explains-why-williams-exceeded-f1s-cost-cap-by-627000/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-10-09-17-41-55-1-2299355189.jpg",
-      "published_at": "2026-11-27T21:02:37+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "James Vowles, directeur de Williams, a déclaré que la violation du plafond de dépenses de 627 000 livres montre que l’équipe est en position de faiblesse.",
-      "summary_en": "James Vowles, Williams' team principal, said the 627,000 pounds cost‑cap breach shows the team is on the back foot."
-    },
-    {
-      "id": "a6bf43acee89",
-      "title": "Charles Leclerc explains Qatar GP practice spin after painfully \"slow\" day for Ferrari",
-      "title_fr": "Leclerc explique son virage à Doha après une journée lente",
-      "title_en": "Leclerc explains Qatar spin after slow day",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/charles-leclerc-explains-qatar-spin-after-painfully-slow-day-for-ferrari/10878445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8m7b6/s6/charles-leclerc-ferrari-2.jpg",
-      "published_at": "2026-11-27T20:52:17+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Charles Leclerc a qualifié la séance de FP2 à Doha de « très difficile » après une journée lente, attribuant son virage à un manque d'adhérence sur la SF‑26.",
-      "summary_en": "Charles Leclerc described the FP2 session in Doha as “very, very difficult” after a slow day, blaming his spin on a lack of grip in the SF‑26."
-    },
-    {
-      "id": "f7a34b4acd4d",
-      "title": "F1’s ‘NASCAR-style’ racing at Las Vegas won’t disappear in 2027, say teams | Formula 1",
-      "title_fr": "Course à la NASCAR à Las Vegas persiste en 2027, déclarent les équipes",
-      "title_en": "NASCAR-style racing at Las Vegas will stay in 2027, say teams",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/27/f1s-nascar-style-racing-at-las-vegas-wont-disappear-in-2027-say-teams/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-22-13-16-02-3-M656880_F1_LAS_VEGAS_GRAND_PRIX_2026.jpg",
-      "published_at": "2026-11-27T20:46:32+00:00",
-      "race_id": "lasvegas",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Les équipes confirment que la course à la façon de NASCAR à Las Vegas restera sur certains circuits malgré les changements de règlement de 2027.",
-      "summary_en": "Team principals say the extreme 'yo‑yo' racing seen in Las Vegas will remain on some tracks despite the 2027 rule changes."
     }
   ]
 }
