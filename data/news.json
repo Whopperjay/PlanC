@@ -1,7 +1,159 @@
 {
-  "last_updated": "2026-11-29T17:44:30Z",
+  "last_updated": "2026-11-29T19:32:01Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "09944b75138e",
+      "title": "Max Verstappen reveals Red Bull damage at Qatar GP: 'Half my car was full of holes'",
+      "title_fr": "Verstappen révèle les dégâts de sa Red Bull à Qatar",
+      "title_en": "Verstappen reveals Red Bull damage at Qatar",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-reveals-red-bull-damage-at-qatar-gp-half-my-car-was-full-of-holes/10879198/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeXB90/s6/max-verstappen-red-bull-racing-a10879198-b707-2.jpg",
+      "published_at": "2026-11-29T19:07:03+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a expliqué que la moitié de son Red Bull était pleine de trous après que son coéquipier Isack Hadjar se soit écarté devant lui. Il a quand même gagné deux places, terminant quatrième.",
+      "summary_en": "Max Verstappen said half of his Red Bull was full of holes after teammate Isack Hadjar spun ahead. He still gained two places, finishing fourth."
+    },
+    {
+      "id": "db18d9e1e3ff",
+      "title": "Lewis Hamilton opens up on toll of F1 season, jokes \"I don't know how I'm still doing this\"",
+      "title_fr": "Hamilton se confie sur la fatigue de la saison",
+      "title_en": "Hamilton opens up on the toll of the season",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-opens-up-on-toll-of-f1-season-jokes-i-dont-know-how-im-still-doing-this/10879191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyxxk6/s6/lewis-hamilton-ferrari-a10879191-b704-2.jpg",
+      "published_at": "2026-11-29T18:51:40+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton, septuple champion, a avoué à son physiothérapeute qu'il ne sait pas comment il continue après le Grand Prix du Qatar, soulignant l'impact physique d'une saison de 24 courses.",
+      "summary_en": "Lewis Hamilton, a seven‑time champion, told his physio that he doesn’t know how he’s still doing it after the Qatar Grand Prix, highlighting the physical toll of a 24‑race season."
+    },
+    {
+      "id": "33b9fd128c3f",
+      "title": "Lando Norris proposes Qatar GP changes to increase overtaking opportunities",
+      "title_fr": "Norris propose des changements au Qatar GP pour favoriser les dépassements",
+      "title_en": "Norris suggests Qatar GP changes to boost overtaking",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lando-norris-proposes-qatar-gp-changes-to-increase-overtaking-opportunities/10879178/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBaAL6/s6/lando-norris-mclaren-a10879178-b706-2.jpg",
+      "published_at": "2026-11-29T18:35:49+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote McLaren Lando Norris a proposé des modifications au circuit de Losail pour augmenter les dépassements, notamment en ajoutant des virages à basse vitesse et en retravaillant le dernier virage. Il a terminé cinquième, 40 secondes derrière Kimi Antonelli",
+      "summary_en": "McLaren driver Lando Norris suggested changes to the Losail circuit to improve overtaking, such as adding slow-speed corners and redesigning the final turn. He finished fifth, 40 seconds behind winner Kimi Antonelli"
+    },
+    {
+      "id": "5e41d102c36e",
+      "title": "Toto Wolff reveals extent of George Russell's Qatar GP damage: \"Had no tools to fight back\"",
+      "title_fr": "Wolff révèle l'ampleur des dégâts de Russell au Qatar",
+      "title_en": "Wolff reveals extent of Russell's damage at Qatar",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/toto-wolff-reveals-extent-of-george-russells-qatar-gp-damage-had-no-tools-to-fight-back/10879164/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10879164-b705-2.jpg",
+      "published_at": "2026-11-29T18:17:38+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff a expliqué que les dégâts subis par George Russell au Qatar auraient coûté presque une seconde par tour. Le pilote Mercedes a pris des débris dès le deuxième tour, endommageant son plancher.",
+      "summary_en": "Toto Wolff explained that the damage George Russell suffered at the Qatar GP could have cost almost a second per lap. The Mercedes driver picked up debris on the second lap, damaging his floor."
+    },
+    {
+      "id": "72a43eee2e65",
+      "title": "\"Unacceptable\" - George Russell questions lack of VSC as debris leads to Qatar F1 heartbreak",
+      "title_fr": "Russell déçu par la débris de Qatar",
+      "title_en": "Russell disappointed by Qatar debris",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/unacceptable-george-russell-questions-lack-of-vsc-as-debris-leads-to-qatar-f1-heartbreak/10879161/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NobbE0/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": "2026-11-29T18:17:01+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "George Russell a perdu la victoire de Qatar après avoir endommagé sa voiture en traversant un champ de débris. Le champion Kimi Antonelli a remporté son dixième succès de la saison.",
+      "summary_en": "George Russell lost the Qatar win after damaging his car in a debris field. Champion Kimi Antonelli took his tenth victory of the season."
+    },
+    {
+      "id": "eb95a8e4087f",
+      "title": "George Russell: Qatar GP debris \"unacceptable\" after costly floor damage",
+      "title_fr": "Russell dénonce les débris du Qatar GP",
+      "title_en": "Russell calls Qatar GP debris 'unacceptable'",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/george-russell-qatar-gp-debris-unacceptable-after-costly-floor-damage/10879149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6grQeejY/s6/george-russell-mercedes-a10879149-b705-2.jpg",
+      "published_at": "2026-11-29T17:52:48+00:00",
+      "race_id": "uk",
+      "category": "accident",
+      "tags": [
+        "accident"
+      ],
+      "importance": 90,
+      "is_breaking": false,
+      "summary_fr": "George Russell a qualifié les débris qui ont endommagé son plancher au Qatar GP d'inacceptable et a reproché l'absence de neutralisation avec un VSC.",
+      "summary_en": "George Russell branded the debris that damaged his floor at the Qatar GP as 'unacceptable' and criticised the lack of a virtual safety car neutralisation."
+    },
+    {
+      "id": "40f64e66ad6b",
+      "title": "F1 Qatar GP: Kimi Antonelli takes 10th win of season over luckless George Russell",
+      "title_fr": "Antonelli remporte son 10e victoire en Qatar, Russell à la traîne",
+      "title_en": "Antonelli claims 10th win in Qatar, Russell falls behind",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-report/10879106/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vOjJ6/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "published_at": "2026-11-29T17:45:22+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Kimi Antonelli a remporté son 10e victoire de la saison en Qatar, dépassant George Russell après un dommage précoce. Max Verstappen s'est classé deuxième du championnat.",
+      "summary_en": "Kimi Antonelli secured his 10th season victory in Qatar, overtaking George Russell after early car damage. Max Verstappen finished second in the championship."
+    },
+    {
+      "id": "7d6951837155",
+      "title": "F1 Qatar GP: Antonelli wins after Russell sustains Mercedes car damage",
+      "title_fr": "Antonelli remporte le Qatar GP, Russell subit un dommage",
+      "title_en": "Antonelli wins Qatar GP, Russell suffers damage",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-report/10879111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKamyY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "published_at": "2026-11-29T17:44:44+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Kimi Antonelli a remporté son dixième victoire de la saison en battant George Russell, qui a subi un dommage à sa voiture Mercedes. Max Verstappen a terminé deuxième du championnat.",
+      "summary_en": "Kimi Antonelli captured his tenth win of the season at the Qatar GP, beating George Russell who suffered damage to his Mercedes. Max Verstappen finished second in the championship."
+    },
     {
       "id": "6643c9a21b49",
       "title": "2026 Qatar Grand Prix race result and championship points | Formula 1",
@@ -609,158 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Toto Wolff a réaffirmé la position de Mercedes après que Kimi Antonelli ait exprimé son mécontentement sur la radio pendant la qualification du Grand Prix du Qatar. Le pilote a perdu la pole au profit de George Russell.",
       "summary_en": "Toto Wolff reaffirmed Mercedes' stance after Kimi Antonelli vented his frustration on the radio during Qatar qualifying. The driver lost pole to teammate George Russell."
-    },
-    {
-      "id": "724081006293",
-      "title": "George Russell bet Kimi Antonelli $1million he couldn’t dunk in Qatar - then immediately regretted it",
-      "title_fr": "Russell parie 1 million de dollars sur Kimi Antonelli",
-      "title_en": "Russell bets $1 million on Kimi Antonelli",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/george-russell-bet-kimi-antonelli-1-million-he-couldnt-dunk-in-qatar-then-immediately-regretted-it/10878724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAKvk0/s6/george-russell-mercedes-andrea-a10878724-b705-2.jpg",
-      "published_at": "2026-11-28T19:45:55+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Sur la scène des fans du circuit de Losail, George Russell a misé un million de dollars sur Kimi Antonelli pour qu’il puisse faire un dunk. Le pilote a rapidement regretté son pari.",
-      "summary_en": "At the Losail fan stage, George Russell bet $1 million on Kimi Antonelli to dunk. The driver quickly regretted the wager."
-    },
-    {
-      "id": "1804c9aa0af6",
-      "title": "Wolff explains why Mercedes did not follow Antonelli’s request in qualifying | Formula 1",
-      "title_fr": "Mercedes refuse la seconde course d'Antonelli à Losail",
-      "title_en": "Mercedes denies Antonelli a second run at Losail",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/28/wolff-explains-why-mercedes-did-not-follow-antonellis-request-in-qualifying/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-28-15-23-14-1-M658829_F1_Grand_Prix_of_Qatar_Practice.jpg",
-      "published_at": "2026-11-28T19:36:24+00:00",
-      "race_id": "lasvegas",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Après avoir obtenu le pole à Las Vegas en roulant en dernier, Andrea Kimi Antonelli n'a pas pu répéter la séance à Losail, car Mercedes a refusé sa demande, selon Wolff.",
-      "summary_en": "After securing pole in Las Vegas by running last, Andrea Kimi Antonelli was denied a second qualifying run at Losail, as Mercedes refused his request, explains Wolff."
-    },
-    {
-      "id": "71032d97fa08",
-      "title": "Kimi Antonelli questions Mercedes F1 Qatar qualifying call: \"Need to review\"",
-      "title_fr": "Antonelli dénonce la décision de Mercedes",
-      "title_en": "Antonelli questions Mercedes' decision to put him first in Q3",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/kimi-antonelli-questions-mercedes-f1-qatar-qualifying-call-need-to-review/10878748/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAevx0/s6/andrea-kimi-antonelli-mercedes-a10878748-b705-2.jpg",
-      "published_at": "2026-11-28T19:31:49+00:00",
-      "race_id": "italy",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli, champion 2026, a exprimé son mécontentement après que Mercedes l'ait placé en tête des dernières boucles de qualification au Qatar, lui faisant perdre la pole à George Russell.",
-      "summary_en": "Kimi Antonelli, 2026 champion, voiced frustration after Mercedes put him first in the final Q3 runs at Qatar, costing him pole to teammate George Russell."
-    },
-    {
-      "id": "995b6f59d004",
-      "title": "F1 Qatar GP: Russell beats Antonelli to pole",
-      "title_fr": "Russell décroche le pole du Qatar GP",
-      "title_en": "Russell takes pole at Qatar GP",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDagl0/s6/george-russell-mercedes-2.jpg",
-      "published_at": "2026-11-28T19:15:17+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "George Russell a décroché le pole du Grand Prix du Qatar, battant son coéquipier Kimi Antonelli. Mercedes a dominé chaque session, montrant un avantage de freinage et de virage sur le circuit de Lusail.",
-      "summary_en": "George Russell secured pole for the Qatar Grand Prix, beating teammate Kimi Antonelli. Mercedes dominated every session, showcasing a clear advantage in braking and cornering on Lusail's high-downforce circuit."
-    },
-    {
-      "id": "eee58fe57a5c",
-      "title": "F1 Qatar GP: George Russell beats Kimi Antonelli to pole",
-      "title_fr": "Russell remporte le pole du Qatar GP",
-      "title_en": "Russell takes Qatar GP pole over Antonelli",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-q-report/10878731/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKJ5MY/s6/george-russell-mercedes.jpg",
-      "published_at": "2026-11-28T19:13:13+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "George Russell a décroché le pole du Grand Prix du Qatar, battant son coéquipier Kimi Antonelli. Mercedes a dominé les sessions, verrouillant la première ligne.",
-      "summary_en": "George Russell secured pole for the Qatar Grand Prix, beating teammate Kimi Antonelli. Mercedes dominated all sessions, locking out the front row."
-    },
-    {
-      "id": "bfd0b67d93af",
-      "title": "Russell beats frustrated Antonelli for pole as Mercedes dominate Losail qualifying | 2026 Qatar Grand Prix qualifying report",
-      "title_fr": "Russell remporte le pole face à Antonelli, Mercedes domine Losail",
-      "title_en": "Russell beats Antonelli for pole as Mercedes dominate Losail qualifying",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/28/russell-beats-frustrated-antonelli-for-pole-as-mercedes-dominate-losail-qualifying/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-27-16-52-41-3-3-friday-lusail-2026.jpg",
-      "published_at": "2026-11-28T19:11:19+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "George Russell a décroché la pole position pour la sixième fois cette saison, tandis que son coéquipier Antonelli a exprimé son mécontentement face à la stratégie de qualification de Mercedes.",
-      "summary_en": "George Russell secured pole for the sixth time this season, while teammate Antonelli voiced frustration over Mercedes' qualifying strategy."
-    },
-    {
-      "id": "39d83ff6d68a",
-      "title": "2026 Qatar Grand Prix grid | Formula 1",
-      "title_fr": "Russell en pole provisoire pour le Qatar",
-      "title_en": "Russell takes provisional pole for Qatar",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-27-20-11-42-5-16-friday-lusail-2026.jpg",
-      "published_at": "2026-11-28T19:02:19+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "George Russell a franchi la ligne d’arrivée en pole provisoire pour le Qatar Grand Prix, devant Andrea Kimi Antonelli et Lando Norris.",
-      "summary_en": "George Russell secured provisional pole for the Qatar Grand Prix, ahead of Andrea Kimi Antonelli and Lando Norris."
-    },
-    {
-      "id": "403b7c7d5382",
-      "title": "Spotlight: Formula 1 could reintroduce DRS along with V8 turbo hybrids in 2030 | Brief",
-      "title_fr": "FIA envisage de réintroduire le DRS en 2030",
-      "title_en": "FIA considers reintroducing DRS in 2030",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/28/spotlight-formula-1-could-reintroduce-drs-along-with-v8-turbo-hybrids-in-2030/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2024/03/racefansdotnet-24-03-08-13-56-40-7-GP2402_135640_67A8086.jpg",
-      "published_at": "2026-11-28T15:56:50+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "La FIA étudie la réintroduction du DRS et des moteurs V8 turbo-hybrides pour la saison 2030, une évolution majeure du règlement.",
-      "summary_en": "The FIA is studying a return of DRS and V8 turbo‑hybrid engines for the 2030 season, a major regulatory shift."
     }
   ]
 }
