@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-11-29T08:36:10Z",
+  "last_updated": "2026-11-29T11:38:40Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "9a297cf13064",
+      "title": "McLaren asks for \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
+      "title_fr": "McLaren réclame des précisions alors que Pirelli maintient la limite de durée au Qatar",
+      "title_en": "McLaren seeks clarity as Pirelli keeps Qatar stint limit",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YK15yDO0/s6/oscar-piastri-mclaren-2.jpg",
+      "published_at": "2026-11-29T11:29:29+00:00",
+      "race_id": "qatar",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le directeur de McLaren, Andrea Stella, demande des éclaircissements à Pirelli après que le fournisseur de pneus a confirmé qu’il ne réduira pas la limite de durée de 27 tours au Qatar. Les pilotes resteront donc soumis à cette contrainte.",
+      "summary_en": "McLaren's director Andrea Stella has asked Pirelli for clarification after the tyre supplier confirmed it will not lower the stint limit to 27 laps at the Qatar Grand Prix. Drivers will therefore remain subject to this restriction."
+    },
+    {
+      "id": "bde6b7f837a4",
+      "title": "McLaren requests \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
+      "title_fr": "McLaren réclame des précisions alors que Pirelli maintient la limite de 27 tours au Qatar",
+      "title_en": "McLaren seeks clarity as Pirelli keeps Qatar stint limit",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclaren-pushes-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878970/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjgElY/s6/lando-norris-mclaren.jpg",
+      "published_at": "2026-11-29T11:26:12+00:00",
+      "race_id": "qatar",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le directeur de McLaren, Andrea Stella, demande des éclaircissements à Pirelli après que le fournisseur a confirmé qu’il ne réduira pas la limite de 27 tours au Qatar. Les pilotes resteront soumis à la même contrainte.",
+      "summary_en": "McLaren boss Andrea Stella has asked Pirelli for clarification after the tyre supplier confirmed it will not lower the stint limit to 27 laps at the Qatar Grand Prix. Drivers will therefore remain subject to the same restriction."
+    },
+    {
+      "id": "ff48d29dc935",
+      "title": "George Russell: I need to convert Qatar GP pole into win after “pretty rubbish” performances",
+      "title_fr": "Russell veut transformer sa pole de Qatar en victoire",
+      "title_en": "Russell aims to turn Qatar pole into win",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/george-russell-i-need-to-convert-qatar-gp-pole-into-win-after-pretty-rubbish-performances/10878953/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7La8rY/s6/george-russell-mercedes.jpg",
+      "published_at": "2026-11-29T10:48:42+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "George Russell, pilote Mercedes, a obtenu son premier pole depuis l'Azerbaïdjan et doit le convertir en victoire à Qatar après une série de performances décevantes.",
+      "summary_en": "George Russell, Mercedes driver, secured his first pole since Azerbaijan and must convert it into a win at Qatar after a run of disappointing performances."
+    },
     {
       "id": "d9fea3308583",
       "title": "2026 F1 Qatar Grand Prix starting grid",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Williams a violé le plafond de dépenses 2025 en raison d’une divergence d’interprétation entre son équipe financière et les arbitres de la FIA, suite à la réorganisation de l’équipe. La violation s’élevait à 627 000 livres sterling.",
       "summary_en": "Williams breached the 2025 cost cap due to a disagreement between its finance team and FIA adjudicators over the team's restructuring into a new limited liability partnership. The breach amounted to £627,000."
-    },
-    {
-      "id": "94a35abee4e6",
-      "title": "Why Williams breached the 2025 F1 cost cap",
-      "title_fr": "Williams enfreint le plafond de dépenses 2025",
-      "title_en": "Williams breaches 2025 cost cap",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878544/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QeqOXY/s6/alexander-albon-williams-2.jpg",
-      "published_at": "2026-11-28T10:40:10+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Williams a dépassé le plafond de dépenses de 627 000 £ en 2025, faute d'interprétation différente entre son équipe financière et les arbitres de la FIA, suite à la réorganisation de l'équipe.",
-      "summary_en": "Williams exceeded the 2025 cost cap by £627,000 due to a differing interpretation between its finance team and FIA adjudicators following a team reorganisation."
-    },
-    {
-      "id": "3c7785af4117",
-      "title": "George Russell says Lewis Hamilton offers a different example from Max Verstappen",
-      "title_fr": "Russell compare Hamilton à Verstappen",
-      "title_en": "Russell compares Hamilton to Verstappen",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/george-russell-draws-pointed-contrast-between-hamiltons-grace-and-dignity-and-verstappens-style/10878293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdemoV0/s6/george-russell-mercedes-a10878293-b705-3.jpg",
-      "published_at": "2026-11-28T09:42:58+00:00",
-      "race_id": "lasvegas",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "George Russell a déclaré que Lewis Hamilton représente un exemple différent de Max Verstappen, soulignant la différence de style entre les deux pilotes. Le commentaire intervient alors que la rivalité à Las Vegas se ravive.",
-      "summary_en": "George Russell said Lewis Hamilton offers a different example from Max Verstappen, highlighting the contrast in their styles. The comment comes as the Las Vegas rivalry heats up."
-    },
-    {
-      "id": "481a06732c22",
-      "title": "100% wear in 15 laps – F1’s tyre challenges in Qatar far more extreme than Pirelli expected",
-      "title_fr": "Pirelli subit une usure totale en 15 tours à Lusail",
-      "title_en": "Pirelli faces total tyre wear in 15 laps at Lusail",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-far-more-extreme-than-pirelli-expected/10878519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6O7z5j56/s6/pierre-gasly-alpine.jpg",
-      "published_at": "2026-11-28T09:11:29+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Les pneus Pirelli ont subi une usure totale en seulement 15 tours sur le circuit de Lusail, bien au-delà des simulations prévues. Le fournisseur doit revoir ses prévisions pour la prochaine saison.",
-      "summary_en": "Pirelli's tyres suffered total wear in just 15 laps on Lusail's circuit, far exceeding pre-event simulations. The supplier must adjust its predictions for the upcoming season."
     }
   ]
 }
