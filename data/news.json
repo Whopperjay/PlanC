@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-11-29T05:33:14Z",
+  "last_updated": "2026-11-29T08:36:10Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "d9fea3308583",
+      "title": "2026 F1 Qatar Grand Prix starting grid",
+      "title_fr": "Russell, Antonelli et Norris en tête du grid du Qatar 2026",
+      "title_en": "Russell, Antonelli and Norris lead the 2026 Qatar GP grid",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/2026-f1-qatar-grand-prix-starting-grid/10878891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vwp9V2/s6/george-russell-mercedes-2.jpg",
+      "published_at": "2026-11-29T07:30:27+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "George Russell, Kimi Antonelli et Lando Norris occupent les trois premières places du grid du Grand Prix du Qatar 2026. Le pilote Mercedes Russell ouvre la ligne de départ, suivi de son coéquipier Antonelli, puis du McLaren Norris.",
+      "summary_en": "George Russell, Kimi Antonelli and Lando Norris take the top three spots on the 2026 Qatar GP starting grid. The Mercedes driver Russell leads the line, followed by teammate Antonelli and McLaren's Norris."
+    },
     {
       "id": "9ab80824e0bd",
       "title": "Mercedes sends “a bit of a message” to F1 rivals with frightening Qatar pace",
@@ -478,6 +497,44 @@
       "summary_en": "George Russell secured pole for the Qatar Grand Prix, beating teammate Kimi Antonelli. Mercedes dominated all sessions, locking out the front row."
     },
     {
+      "id": "bfd0b67d93af",
+      "title": "Russell beats frustrated Antonelli for pole as Mercedes dominate Losail qualifying | 2026 Qatar Grand Prix qualifying report",
+      "title_fr": "Russell remporte le pole face à Antonelli, Mercedes domine Losail",
+      "title_en": "Russell beats Antonelli for pole as Mercedes dominate Losail qualifying",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/28/russell-beats-frustrated-antonelli-for-pole-as-mercedes-dominate-losail-qualifying/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-27-16-52-41-3-3-friday-lusail-2026.jpg",
+      "published_at": "2026-11-28T19:11:19+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "George Russell a décroché la pole position pour la sixième fois cette saison, tandis que son coéquipier Antonelli a exprimé son mécontentement face à la stratégie de qualification de Mercedes.",
+      "summary_en": "George Russell secured pole for the sixth time this season, while teammate Antonelli voiced frustration over Mercedes' qualifying strategy."
+    },
+    {
+      "id": "39d83ff6d68a",
+      "title": "2026 Qatar Grand Prix grid | Formula 1",
+      "title_fr": "Russell en pole provisoire pour le Qatar",
+      "title_en": "Russell takes provisional pole for Qatar",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/28/2026-qatar-grand-prix-grid/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-27-20-11-42-5-16-friday-lusail-2026.jpg",
+      "published_at": "2026-11-28T19:02:19+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "George Russell a franchi la ligne d’arrivée en pole provisoire pour le Qatar Grand Prix, devant Andrea Kimi Antonelli et Lando Norris.",
+      "summary_en": "George Russell secured provisional pole for the Qatar Grand Prix, ahead of Andrea Kimi Antonelli and Lando Norris."
+    },
+    {
       "id": "403b7c7d5382",
       "title": "Spotlight: Formula 1 could reintroduce DRS along with V8 turbo hybrids in 2030 | Brief",
       "title_fr": "FIA envisage de réintroduire le DRS en 2030",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Les pneus Pirelli ont subi une usure totale en seulement 15 tours sur le circuit de Lusail, bien au-delà des simulations prévues. Le fournisseur doit revoir ses prévisions pour la prochaine saison.",
       "summary_en": "Pirelli's tyres suffered total wear in just 15 laps on Lusail's circuit, far exceeding pre-event simulations. The supplier must adjust its predictions for the upcoming season."
-    },
-    {
-      "id": "b077f48247a3",
-      "title": "100% wear in 15 laps – F1’s tyre challenges in Qatar far more extreme than Pirelli expected",
-      "title_fr": "Pirelli subit un essai de pneus extrême à Lusail",
-      "title_en": "Pirelli faces extreme tyre wear at Lusail",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-more-extreme-than-pirelli-expected/10878479/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6O7z5j56/s6/pierre-gasly-alpine.jpg",
-      "published_at": "2026-11-28T08:45:03+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Les pneus Pirelli ont subi une usure de 100% en 15 tours à Lusail, bien au-delà des simulations. Le circuit de Qatar impose une limite de 27 tours par set, mais la réalité dépasse les prévisions.",
-      "summary_en": "Pirelli's tyres suffered 100% wear in 15 laps at Lusail, far exceeding simulations. The Qatar circuit imposes a 27-lap limit per set, but reality outstrips expectations."
-    },
-    {
-      "id": "4b2bee4000c7",
-      "title": "Hankook tipped to enter race for F1 tyre supply contract",
-      "title_fr": "Hankook vise le contrat de pneus F1",
-      "title_en": "Hankook eyes F1 tyre supply contract",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/hankook-tipped-to-enter-race-for-f1-tyre-supply-contract/10878383/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGyxNY/s6/gettyimages-2257247174.jpg",
-      "published_at": "2026-11-28T08:00:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Hankook, nouveau prétendant, pourrait rejoindre la course pour le contrat exclusif de pneus de la Formule 1.",
-      "summary_en": "Hankook, a new contender, could join the race for Formula 1's exclusive tyre supply contract, potentially replacing Pirelli."
-    },
-    {
-      "id": "093046ef1e70",
-      "title": "Hankook poised to enter race for F1 tyre supply contract",
-      "title_fr": "Hankook vise le contrat de pneus F1",
-      "title_en": "Hankook eyes F1 tyre supply contract",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/hankook-poised-to-enter-race-for-f1-tyre-supply-contract/10878399/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGyxNY/s6/gettyimages-2257247174.jpg",
-      "published_at": "2026-11-28T08:00:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Hankook se prépare à concurrencer Pirelli pour le contrat exclusif de pneus de la Formule 1, marquant une nouvelle rivalité dans le secteur.",
-      "summary_en": "Hankook is positioning itself to challenge Pirelli for Formula 1's exclusive tyre supply contract, signalling a fresh rivalry in the industry."
     }
   ]
 }
