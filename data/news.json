@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-11-29T14:41:48Z",
+  "last_updated": "2026-11-29T17:44:30Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "6643c9a21b49",
+      "title": "2026 Qatar Grand Prix race result and championship points | Formula 1",
+      "title_fr": "Antonelli remporte le Grand Prix du Qatar pour Mercedes",
+      "title_en": "Antonelli wins Qatar Grand Prix for Mercedes",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-race-result-and-championship-points/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-28-15-23-14-1-M658829_F1_Grand_Prix_of_Qatar_Practice.jpg",
+      "published_at": "2026-11-29T17:37:48+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Andrea Kimi Antonelli a remporté le Grand Prix du Qatar, propulsant Mercedes en tête du championnat. McLaren et Red Bull se partagent la troisième place des constructeurs.",
+      "summary_en": "Andrea Kimi Antonelli won the Qatar Grand Prix, putting Mercedes ahead in the championship. McLaren and Red Bull tied for third in the constructors' standings."
+    },
+    {
+      "id": "13921bf19d20",
+      "title": "Five quick takeaways from F1's Qatar GP",
+      "title_fr": "Antonelli envoie un message pour 2027 après son titre mondial",
+      "title_en": "Antonelli sends a message for 2027 after winning the title",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-qatar-gp/10879092/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AakbY/s6/george-russell-mercedes.jpg",
+      "published_at": "2026-11-29T17:28:54+00:00",
+      "race_id": "italy",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Kimi Antonelli, champion du monde 2026, a déjà planifié la saison 2027. Il veut éviter un regain de puissance comme celui de Nico Rosberg en 2015-16 et maintient la pression sur George Russell.",
+      "summary_en": "Kimi Antonelli, 2026 world champion, is already eyeing 2027. He wants to avoid a momentum swing like Nico Rosberg's 2015-16 surge and keeps pressure on George Russell."
+    },
+    {
+      "id": "c16f889d55ab",
+      "title": "F1 drivers pay tribute after Marc Marquez announces MotoGP retirement",
+      "title_fr": "F1 : pilotes rendent hommage à Marc Marquez après son retrait MotoGP",
+      "title_en": "F1 drivers pay tribute to Marc Marquez after MotoGP retirement",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-drivers-pay-tribute-after-marc-marquez-announces-motogp-retirement/10879109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXR8aM6/s6/marc-marquez-in-the-audi-f1-te-a10879109-b708-2.jpg",
+      "published_at": "2026-11-29T17:14:22+00:00",
+      "race_id": "spain-barcelona",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Marc Marquez, champion MotoGP à huit titres, a annoncé son retrait après la session d'essais de vendredi à Valence. Plusieurs pilotes de Formule 1 ont exprimé leur respect et leurs vœux de succès.",
+      "summary_en": "Eight-time MotoGP champion Marc Marquez announced his retirement after Friday’s practice at Valencia. Several Formula 1 drivers have expressed respect and best wishes."
+    },
+    {
+      "id": "093d8e4f4f47",
+      "title": "A shocked Fernando Alonso assumed Marc Marquez retirement news was fake",
+      "title_fr": "Alonso surpris par la retraite de Marquez",
+      "title_en": "Alonso shocked by Marquez's retirement",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/a-shocked-fernando-alonso-assumed-marc-marquez-retirement-news-was-fake/10879016/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgZoOY/s6/gettyimages-494870501.jpg",
+      "published_at": "2026-11-29T14:43:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le champion de Formule 1 Fernando Alonso a été stupéfait par l'annonce de la retraite de Marc Marquez, qu'il a d'abord prise pour une rumeur, avant de confirmer la décision du champion espagnol.",
+      "summary_en": "Formula 1 champion Fernando Alonso was stunned by Marc Marquez's sudden retirement announcement, initially thinking it was a hoax before confirming the Spanish rider's decision."
+    },
     {
       "id": "94f0bcc2d3cb",
       "title": "Max Verstappen expects \"tyres with no rubber left\" in Qatar, despite Pirelli simulations",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "La FIA étudie la réintroduction du DRS et des moteurs V8 turbo-hybrides pour la saison 2030, une évolution majeure du règlement.",
       "summary_en": "The FIA is studying a return of DRS and V8 turbo‑hybrid engines for the 2030 season, a major regulatory shift."
-    },
-    {
-      "id": "28baf9f7b85c",
-      "title": "Antonelli and Mercedes complete clean sweep of practice sessions in Losail | Formula 1",
-      "title_fr": "Mercedes domine les séances de test à Losail",
-      "title_en": "Mercedes sweeps all practice sessions in Losail",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/28/antonelli-and-mercedes-complete-clean-sweep-of-practice-sessions-in-losail/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-28-15-22-49-2-M658551.jpg",
-      "published_at": "2026-11-28T15:41:14+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Andrea Kimi Antonelli et George Russell ont mené les trois séances de pratique du Grand Prix du Qatar, assurant une victoire totale pour Mercedes à Losail.",
-      "summary_en": "Andrea Kimi Antonelli and George Russell topped all three practice sessions for the Qatar Grand Prix, giving Mercedes a clean sweep at Losail."
-    },
-    {
-      "id": "37d4d55d7d34",
-      "title": "F1 Qatar GP: Kimi Antonelli completes practice clean sweep as Mercedes dominates",
-      "title_fr": "Antonelli domine les séances de pratique au Qatar",
-      "title_en": "Antonelli dominates Qatar practice sessions",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-fp3-report/10878644/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKBMrY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": "2026-11-28T15:39:28+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli a mené les trois séances de pratique du Qatar GP, laissant Mercedes en tête avant la qualification. Le pilote a affiché des temps record sur le circuit à haute portance de Lusail.",
-      "summary_en": "Kimi Antonelli dominated all three practice sessions at the Qatar GP, giving Mercedes a clear advantage heading into qualifying. The driver posted record lap times on Lusail's high-downforce circuit."
-    },
-    {
-      "id": "f116b1d65301",
-      "title": "F1 Qatar GP: Antonelli takes clean sweep of top spot in practice",
-      "title_fr": "Antonelli domine les séances de formation du Qatar GP",
-      "title_en": "Antonelli dominates Qatar GP practice sessions",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8mQ86/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": "2026-11-28T15:36:53+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli a donné à Mercedes un contrôle complet des séances de formation du Grand Prix du Qatar, assurant la première place et un avantage considérable pour la qualification.",
-      "summary_en": "Kimi Antonelli gave Mercedes a clean sweep of Qatar GP practice sessions, securing the top spot and a substantial advantage heading into qualifying."
-    },
-    {
-      "id": "38d2b97e085d",
-      "title": "Featured Comment: Ferrari drivers must know more incidents will lead to repercussion | Brief",
-      "title_fr": "Ferrari exige plus de fermeté de Hamilton et Leclerc",
-      "title_en": "Ferrari demands more firmness from Hamilton and Leclerc",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/28/featured-comment-ferrari-drivers-must-know-more-incidents-will-lead-to-repercussion/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-01-14-03-24-2-2-sunday-mexico-2026.jpg",
-      "published_at": "2026-11-28T12:05:23+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Ferrari a déclaré que les pilotes doivent faire preuve de plus de fermeté envers Hamilton et Leclerc pour éviter de futures répercussions.",
-      "summary_en": "Ferrari said its drivers must show more firmness towards Hamilton and Leclerc to avoid future repercussions."
     }
   ]
 }
