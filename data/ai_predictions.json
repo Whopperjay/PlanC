@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T02:30:56Z",
-  "model": "openai/gpt-oss-120b",
+  "generated_at": "2026-11-29T05:00:22Z",
+  "model": "claude",
   "predictions": [
     {
       "event_id": "barcelona_grand_prix",
@@ -233,14 +233,29 @@
       "session_type": "qualifying",
       "session_date": "2026-12-05T14:00:00+00:00",
       "p1": "antonelli",
-      "p2": "max_verstappen",
-      "p3": "russell",
-      "reasoning_fr": "Antonelli domine 2026 avec 98 points d'avance : la Mercedes semble être la référence sur un tour. Yas Marina récompense la motricité et le freinage tardif dans le dernier secteur, ce qui sert bien la W17. Verstappen a souvent pris la pole ici et sort tout de la Red Bull. Russell, très fort en qualif, complète le podium.",
-      "reasoning_en": "Antonelli dominates 2026 with a 98-point lead, and Mercedes looks like the benchmark over one lap. Yas Marina rewards traction and late braking in the final sector, which suits the W17. Verstappen has often taken pole here and gets everything out of the Red Bull. Russell, a strong qualifier, completes the top three.",
+      "p2": "russell",
+      "p3": "max_verstappen",
+      "reasoning_fr": "Mercedes domine la fin de saison 2026 : son rythme au Qatar a impressionné, et même Verstappen le reconnaît. Antonelli, leader avec 98 points d'avance, est en confiance sur un tour lancé. Yas Marina, avec ses longues lignes droites et ses virages lents, favorise la motricité et l'efficacité moteur de Mercedes. Russell reste un excellent qualifieur. Verstappen et Red Bull sont les seuls outsiders c",
+      "reasoning_en": "Mercedes dominates late 2026: its Qatar pace impressed, and even Verstappen acknowledges it. Antonelli, the championship leader by 98 points, is confident over one lap. Yas Marina's long straights and slow corners reward Mercedes' traction and power-unit efficiency. Russell remains an elite qualifier. Verstappen and Red Bull are the only credible outsiders, as Ferrari has struggled recently.",
       "confidence": "medium",
-      "key_factor_fr": "Vitesse Mercedes sur un tour et forme d'Antonelli",
+      "key_factor_fr": "Domination Mercedes en rythme sur un tour, confirmée au Qatar",
       "news_used_ids": [],
-      "generated_at": "2026-11-28T13:00:36Z"
+      "generated_at": "2026-11-29T05:00:22Z"
+    },
+    {
+      "event_id": "abu_dhabi_grand_prix",
+      "race_id": "abu_dhabi",
+      "session_type": "grand_prix",
+      "session_date": "2026-12-06T13:00:00+00:00",
+      "p1": "antonelli",
+      "p2": "russell",
+      "p3": "max_verstappen",
+      "reasoning_fr": "Mercedes a dominé au Qatar avec un rythme impressionnant, et Antonelli, largement en tête du championnat, arrive en pleine confiance. À Yas Marina, la piste est fluide et les dépassements sont difficiles, donc la qualification et la gestion des pneus comptent beaucoup. Russell devrait suivre. Verstappen reste le meilleur adversaire hors Mercedes, Ferrari est en difficulté.",
+      "reasoning_en": "Mercedes dominated Qatar with impressive pace, and Antonelli, far ahead in the championship, arrives full of confidence. Yas Marina is a smooth track where overtaking is hard, so qualifying and tyre management matter a lot. Russell should follow. Verstappen remains the strongest challenger outside Mercedes, while Ferrari is struggling.",
+      "confidence": "medium",
+      "key_factor_fr": "Domination Mercedes confirmée au Qatar, Ferrari en recul",
+      "news_used_ids": [],
+      "generated_at": "2026-11-29T05:00:13Z"
     }
   ]
 }
