@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T13:00:36Z",
-  "model": "claude",
+  "generated_at": "2026-11-29T02:30:56Z",
+  "model": "openai/gpt-oss-120b",
   "predictions": [
     {
       "event_id": "barcelona_grand_prix",
@@ -217,15 +217,15 @@
       "race_id": "qatar",
       "session_type": "grand_prix",
       "session_date": "2026-11-29T16:00:00+00:00",
-      "p1": "antonelli",
-      "p2": "max_verstappen",
-      "p3": "russell",
-      "reasoning_fr": "Antonelli domine la saison avec 98 points d'avance et une Mercedes très efficace dans les virages rapides. Verstappen reste redoutable à Lusail, où il a souvent gagné, et Red Bull gère bien la dégradation. Russell profite du rythme de la Mercedes. L'usure extrême des Pirelli imposera plusieurs arrêts : la stratégie et la gestion des pneus feront la différence.",
-      "reasoning_en": "Antonelli dominates the season with a 98-point lead and a Mercedes that is very strong in fast corners. Verstappen remains formidable at Lusail, where he has often won, and Red Bull manages degradation well. Russell benefits from Mercedes' pace. Extreme Pirelli wear will force multiple stops, so strategy and tyre management will decide the race.",
-      "confidence": "medium",
-      "key_factor_fr": "Gestion de l'usure extrême des pneus Pirelli à Lusail",
+      "p1": "russell",
+      "p2": "antonelli",
+      "p3": "norris",
+      "reasoning_fr": "La grille de départ place Russell en pole sur le circuit de Lusail, où la maîtrise du tracé est cruciale. Mercedes montre une supériorité claire en vitesse et en gestion des pneus, Antonelli a dominé les séances libres et qualifié deuxième. Norris, bien placé en troisième, bénéficie d’un bon rythme en qualification et d’une performance solide à Las Vegas. Red Bull montre un déficit de vitesse, Fer",
+      "reasoning_en": "Starting from pole, Russell benefits from the best track position on Lusail, a circuit where overtaking is hard. Mercedes has demonstrated clear pace superiority and tyre‑management advantage, with Antonelli topping all free‑practice sessions and qualifying second. Norris, third on the grid, combines a strong qualifying lap with a recent podium in Las Vegas, giving him solid race pace. Red Bull ap",
+      "confidence": "high",
+      "key_factor_fr": "Dominance Mercedes, pole de Russell",
       "news_used_ids": [],
-      "generated_at": "2026-11-28T13:00:14Z"
+      "generated_at": "2026-11-29T02:30:55Z"
     },
     {
       "event_id": "abu_dhabi_qualifying",
