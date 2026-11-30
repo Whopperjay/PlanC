@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-11-30T04:50:50Z",
+  "last_updated": "2026-11-30T07:53:59Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "32f9b4fa9121",
+      "title": "Russell can’t wait for “atrocious” season to end | Formula 1",
+      "title_fr": "Russell réclame la fin de la saison après l'accident à Losail",
+      "title_en": "Russell wants season to end after Losail mishap",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/30/russell-cant-wait-for-atrocious-season-to-end/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-20-30-37-2-M659766_F1_QATAR_GRAND_PRIX_20262.jpg",
+      "published_at": "2026-11-30T07:15:25+00:00",
+      "race_id": null,
+      "category": "accident",
+      "tags": [
+        "accident"
+      ],
+      "importance": 90,
+      "is_breaking": false,
+      "summary_fr": "George Russell exprime son exaspération après l'accident qui l'a fait perdre la tête de course à Losail. Le pilote Mercedes souhaite que la saison se termine rapidement.",
+      "summary_en": "George Russell expresses frustration after the mishap that cost him the lead at Losail. The Mercedes driver wants the season to end quickly."
+    },
     {
       "id": "0931193b9bcf",
       "title": "Mercedes boss Toto Wolff reveals his heavy-lifting routine and zero-supplement diet",
@@ -478,6 +497,25 @@
       "summary_en": "Kimi Antonelli captured his tenth win of the season at the Qatar GP, beating George Russell who suffered damage to his Mercedes. Max Verstappen finished second in the championship."
     },
     {
+      "id": "6f3004a63cfd",
+      "title": "Antonelli wins in Losail after debris destroys Russell’s victory hopes | 2026 Qatar Grand Prix report",
+      "title_fr": "Antonelli remporte Losail après débris qui ont ruiné Russell",
+      "title_en": "Antonelli wins Losail after debris wreck Russell's hopes",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/29/antonelli-wins-in-losail-after-debris-destroys-russells-victory-hopes/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-20-42-59-5-14-sunday-lusail-2026.jpg",
+      "published_at": "2026-11-29T17:44:29+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Andrea Kimi Antonelli a remporté le Qatar Grand Prix à Losail après que George Russell ait été touché par des débris dès le deuxième tour, mettant fin à ses chances de victoire.",
+      "summary_en": "Andrea Kimi Antonelli won the Qatar Grand Prix at Losail after George Russell was hit by debris on lap two, ending his chances of victory."
+    },
+    {
       "id": "6643c9a21b49",
       "title": "2026 Qatar Grand Prix race result and championship points | Formula 1",
       "title_fr": "Antonelli remporte le Grand Prix du Qatar pour Mercedes",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Mercedes a dominee le circuit de Lusail, laissant ses rivaux impressionnes. Kimi Antonelli a pris toutes les seances libres, tandis que George Russell a decroche le pole en qualification.",
       "summary_en": "Mercedes dominated Lusail, sending a clear message to rivals. Kimi Antonelli swept the free practice sessions, while George Russell secured pole in qualifying."
-    },
-    {
-      "id": "bad0420a5e9d",
-      "title": "Ferrari floored by poor Qatar GP pace: \"We're closer to Racing Bulls than to Red Bull\"",
-      "title_fr": "Ferrari en difficulté sur le Qatar, Leclerc 7e",
-      "title_en": "Ferrari struggles at Qatar, Leclerc 7th",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/ferrari-floored-by-poor-qatar-gp-pace-were-closer-to-racing-bulls-than-to-red-bull/10878854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YK15VXB0/s6/charles-leclerc-ferrari.jpg",
-      "published_at": "2026-11-28T21:54:18+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Ferrari a été déconcerté par son manque de vitesse au Qatar, Charles Leclerc se qualifiant septième, à seulement un second de George Russell. L'équipe lutte contre les Racing Bulls en milieu de peloton.",
-      "summary_en": "Ferrari was baffled by its lack of pace at Qatar, with Charles Leclerc qualifying seventh, just a second behind George Russell. The team is battling the Racing Bulls in midfield."
-    },
-    {
-      "id": "a3e716f5ea63",
-      "title": "“Substantially quicker” turn 12 approach causing “immense” tyre wear – Russell | Formula 1",
-      "title_fr": "Pirelli confirme une usure des pneus plus importante à Losail",
-      "title_en": "Pirelli confirms higher than expected tyre wear at Losail",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/28/substantially-quicker-turn-12-approach-causing-immense-tyre-wear-russell/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-28-21-24-14-4-M659090_F1_Grand_Prix_of_Qatar_Qualifying.jpg",
-      "published_at": "2026-11-28T21:39:52+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Pirelli a confirmé que l'usure des pneus à Losail est plus importante que prévu, mais ne prévoit pas de modifier la durée maximale de stint de 27 tours.",
-      "summary_en": "Pirelli confirmed that tyre wear at Losail is higher than expected, but will not change the maximum stint length of 27 laps."
     }
   ]
 }
