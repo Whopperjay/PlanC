@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:00:04Z",
+  "generated_at": "2026-11-30T13:00:20Z",
   "model": "claude",
   "predictions": [
     {
@@ -232,30 +232,30 @@
       "race_id": "abu_dhabi",
       "session_type": "qualifying",
       "session_date": "2026-12-05T14:00:00+00:00",
-      "p1": "russell",
-      "p2": "antonelli",
-      "p3": "norris",
-      "reasoning_fr": "Russell a dominé la dernière qualification (P1) et montre une excellente adaptation à la piste. Antonelli, champion, a terminé 2e en Q au Qatar et a gagné la course, confirmant son rythme sur un tour. Norris, en progression constante et soutenu par la dynamique McLaren, était 3e en Q et bénéficie d’une évolution rapide du revêtement à Yas Marina. Ces éléments combinés placent ces trois en tête.",
-      "reasoning_en": "Russell topped the previous qualifying and demonstrates strong one‑lap pace. Antonelli, the championship leader, qualified second in Qatar and won the race, confirming his speed. Norris has been consistently improving, was third in Qatar qualifying and benefits from the fast track evolution at Yas Marina. Together these factors make them the most likely top three.",
+      "p1": "antonelli",
+      "p2": "russell",
+      "p3": "max_verstappen",
+      "reasoning_fr": "Antonelli domine 2026 avec 427 pts et une Mercedes de référence sur un samedi. Yas Marina récompense la motricité et la stabilité au freinage, deux points forts de la W17. Russell reste un excellent qualifieur malgré l'accident à Losail. Verstappen sait sortir des tours décisifs et peut s'intercaler entre les deux Mercedes.",
+      "reasoning_en": "Antonelli has dominated 2026 with 427 pts, and Mercedes has been the benchmark car on Saturdays. Yas Marina rewards traction and braking stability, two strengths of the W17. Russell remains an elite qualifier despite his Losail crash. Verstappen can produce standout laps and could split the two Mercedes.",
       "confidence": "medium",
-      "key_factor_fr": "Forme récente en qualification et évolution du revêtement",
+      "key_factor_fr": "Rythme Mercedes sur un tour et confiance d'Antonelli",
       "news_used_ids": [],
-      "generated_at": "2026-11-30T01:48:45Z"
+      "generated_at": "2026-11-30T13:00:20Z"
     },
     {
       "event_id": "abu_dhabi_grand_prix",
       "race_id": "abu_dhabi",
       "session_type": "grand_prix",
       "session_date": "2026-12-06T13:00:00+00:00",
-      "p1": "russell",
-      "p2": "antonelli",
-      "p3": "norris",
-      "reasoning_fr": "Russell part en pole et bénéficie du bon rythme de Mercedes, malgré le léger incident de débris qui n’a pas compromis gravement sa voiture. Antonelli, champion en titre, a montré une forme exceptionnelle en course et en qualification (2e) et son équipe Mercedes offre une excellente gestion des pneus sur Yas Marina. Norris, troisième en qualification et soutenu par la dynamique positive de McLaren,",
-      "reasoning_en": "Russell starts from pole and benefits from Mercedes’ strong race pace, and the debris incident he suffered did not cause serious damage, preserving his competitiveness. Antonelli, the championship leader, displayed excellent form by finishing on the podium in Qatar and qualifying second, and Mercedes’ tyre management suits the high‑degradation Yas Marina circuit. Norris, third on the grid, is back",
-      "confidence": "high",
-      "key_factor_fr": "Position de départ et gestion des pneus à Yas Marina",
+      "p1": "antonelli",
+      "p2": "max_verstappen",
+      "p3": "russell",
+      "reasoning_fr": "Antonelli domine 2026 avec 111 points d'avance : la Mercedes est la référence. Verstappen, deuxième du championnat, a remporté Abu Dhabi à plusieurs reprises et maximise une Red Bull efficace dans le dernier secteur. Russell dispose de la même Mercedes, mais son accident à Losail et sa lassitude affichée le placent légèrement en retrait. Ferrari et McLaren restent des outsiders.",
+      "reasoning_en": "Antonelli has dominated 2026 with a 111-point lead, and Mercedes is the benchmark car. Verstappen, second in the standings, has won in Abu Dhabi several times and gets the most out of a Red Bull that is strong in the final sector. Russell has the same Mercedes, but his Losail crash and visible fatigue leave him slightly behind. Ferrari and McLaren remain outside threats.",
+      "confidence": "medium",
+      "key_factor_fr": "Supériorité Mercedes et maîtrise de Verstappen à Yas Marina",
       "news_used_ids": [],
-      "generated_at": "2026-11-30T01:48:33Z"
+      "generated_at": "2026-11-30T13:00:12Z"
     }
   ]
 }
