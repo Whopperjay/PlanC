@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T13:00:34Z",
-  "model": "claude",
+  "generated_at": "2026-11-30T01:48:46Z",
+  "model": "openai/gpt-oss-120b",
   "predictions": [
     {
       "event_id": "barcelona_grand_prix",
@@ -235,27 +235,27 @@
       "p1": "russell",
       "p2": "antonelli",
       "p3": "norris",
-      "reasoning_fr": "Mercedes domine le samedi en fin de saison : Russell a signé la pole au Qatar devant Antonelli, avec un rythme jugé effrayant par les rivaux. Russell est le meilleur qualifieur de l'équipe sur un tour lancé. Yas Marina, avec sa traction et son dernier secteur sinueux, convient bien à la W17. Norris reste la principale menace, Ferrari est en retrait.",
-      "reasoning_en": "Mercedes dominate Saturdays late in the season: Russell took pole in Qatar ahead of Antonelli, with pace rivals called frightening. Russell is the team's sharpest one-lap qualifier. Yas Marina, with its traction zones and twisty final sector, suits the W17. Norris remains the main threat, while Ferrari are off the pace.",
+      "reasoning_fr": "Russell a dominé la dernière qualification (P1) et montre une excellente adaptation à la piste. Antonelli, champion, a terminé 2e en Q au Qatar et a gagné la course, confirmant son rythme sur un tour. Norris, en progression constante et soutenu par la dynamique McLaren, était 3e en Q et bénéficie d’une évolution rapide du revêtement à Yas Marina. Ces éléments combinés placent ces trois en tête.",
+      "reasoning_en": "Russell topped the previous qualifying and demonstrates strong one‑lap pace. Antonelli, the championship leader, qualified second in Qatar and won the race, confirming his speed. Norris has been consistently improving, was third in Qatar qualifying and benefits from the fast track evolution at Yas Marina. Together these factors make them the most likely top three.",
       "confidence": "medium",
-      "key_factor_fr": "Rythme Mercedes sur un tour, Russell en pole au Qatar",
+      "key_factor_fr": "Forme récente en qualification et évolution du revêtement",
       "news_used_ids": [],
-      "generated_at": "2026-11-29T13:00:34Z"
+      "generated_at": "2026-11-30T01:48:45Z"
     },
     {
       "event_id": "abu_dhabi_grand_prix",
       "race_id": "abu_dhabi",
       "session_type": "grand_prix",
       "session_date": "2026-12-06T13:00:00+00:00",
-      "p1": "antonelli",
-      "p2": "russell",
-      "p3": "max_verstappen",
-      "reasoning_fr": "Mercedes domine la fin de saison 2026 : rythme impressionnant au Qatar, avec Russell en pole et Antonelli 2e sur la grille. Antonelli, leader avec 98 points d'avance, a été le pilote le plus régulier. Yas Marina récompense l'efficacité en traction et le bon rythme en qualifs. Russell devrait suivre de près. Verstappen reste le meilleur des autres pilotes, devant McLaren et une Ferrari en difficult",
-      "reasoning_en": "Mercedes dominates late 2026: frightening pace in Qatar, with Russell on pole and Antonelli second on the grid. Antonelli leads by 98 points and has been the most consistent driver. Yas Marina rewards traction efficiency and qualifying pace. Russell should follow closely. Verstappen remains the best of the rest, ahead of McLaren and a struggling Ferrari.",
-      "confidence": "medium",
-      "key_factor_fr": "Rythme dominant de Mercedes confirmé au Qatar",
+      "p1": "russell",
+      "p2": "antonelli",
+      "p3": "norris",
+      "reasoning_fr": "Russell part en pole et bénéficie du bon rythme de Mercedes, malgré le léger incident de débris qui n’a pas compromis gravement sa voiture. Antonelli, champion en titre, a montré une forme exceptionnelle en course et en qualification (2e) et son équipe Mercedes offre une excellente gestion des pneus sur Yas Marina. Norris, troisième en qualification et soutenu par la dynamique positive de McLaren,",
+      "reasoning_en": "Russell starts from pole and benefits from Mercedes’ strong race pace, and the debris incident he suffered did not cause serious damage, preserving his competitiveness. Antonelli, the championship leader, displayed excellent form by finishing on the podium in Qatar and qualifying second, and Mercedes’ tyre management suits the high‑degradation Yas Marina circuit. Norris, third on the grid, is back",
+      "confidence": "high",
+      "key_factor_fr": "Position de départ et gestion des pneus à Yas Marina",
       "news_used_ids": [],
-      "generated_at": "2026-11-29T13:00:24Z"
+      "generated_at": "2026-11-30T01:48:33Z"
     }
   ]
 }
