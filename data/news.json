@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T01:48:24Z",
+  "last_updated": "2026-11-30T04:50:50Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
     {
@@ -193,6 +193,25 @@
       "summary_en": "The Qatar Grand Prix highlighted a lack of overtaking opportunities on Lusail, with gravel and debris dominating the race. Drivers faced a dull spectacle, underscoring the circuit's unsuitability for F1."
     },
     {
+      "id": "29488d4f17e8",
+      "title": "Verstappen says Hadjar’s gravel spray on first lap left his car “full of holes” | Formula 1",
+      "title_fr": "Verstappen dénonce la pulvérisation de gravier de Hadjar qui a endommagé sa voiture",
+      "title_en": "Verstappen blames Hadjar's gravel spray for damaging his car",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/29/verstappen-says-hadjars-gravel-spray-on-first-lap-left-his-car-full-of-holes/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-17-03-48-1-SI202611290793.jpg",
+      "published_at": "2026-11-29T19:54:59+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a déclaré que la pulvérisation de gravier de son coéquipier Hadjar au premier tour avait laissé sa voiture « pleine de trous », compromettant ainsi sa course",
+      "summary_en": "Max Verstappen said that the gravel spray from teammate Hadjar on the first lap left his car “full of holes”, compromising his race"
+    },
+    {
       "id": "fbfba5f5b5b5",
       "title": "2026 Qatar Grand Prix interactive data: lap charts, times and tyres | 2026 Qatar Grand Prix interactive data",
       "title_fr": "Pirelli impose double arrêt aux pilotes du Qatar",
@@ -364,6 +383,25 @@
       "summary_en": "Arvid Lindblad blamed Liam Lawson for a rude first‑lap move that ended Lawson’s Qatar race early."
     },
     {
+      "id": "f29877f0cdc6",
+      "title": "Debris left on track was “unacceptable” says Russell after damage ruins his race | Formula 1",
+      "title_fr": "Russell dénonce la présence de débris sur la piste du Grand Prix du Qatar",
+      "title_en": "Russell calls debris on Qatar track \"unacceptable\"",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/29/debris-left-on-track-was-unacceptable-says-russell-after-damage-ruins-his-race/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-28-21-25-29-1-M658942_F1_Grand_Prix_of_Qatar_Final_Practice.jpg",
+      "published_at": "2026-11-29T17:57:24+00:00",
+      "race_id": "qatar",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "George Russell a qualifié la présence de débris sur la piste du Grand Prix du Qatar d'« inacceptable ». Le pilote a exprimé son mécontentement après que ces débris aient entravé sa course.",
+      "summary_en": "George Russell called the debris on the Qatar track 'unacceptable' after it disrupted his race."
+    },
+    {
       "id": "eb95a8e4087f",
       "title": "George Russell: Qatar GP debris \"unacceptable\" after costly floor damage",
       "title_fr": "Russell dénonce les débris du Qatar GP",
@@ -381,6 +419,25 @@
       "is_breaking": false,
       "summary_fr": "George Russell a qualifié les débris qui ont endommagé son plancher au Qatar GP d'inacceptable et a reproché l'absence de neutralisation avec un VSC.",
       "summary_en": "George Russell branded the debris that damaged his floor at the Qatar GP as 'unacceptable' and criticised the lack of a virtual safety car neutralisation."
+    },
+    {
+      "id": "76bedfa7b6c1",
+      "title": "Vote for your 2026 Qatar Grand Prix Driver of the Weekend | Formula 1",
+      "title_fr": "Votez pour le pilote du week-end du Grand Prix du Qatar 2026",
+      "title_en": "Vote for the 2026 Qatar Grand Prix Driver of the Weekend",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/29/vote-for-your-2026-qatar-grand-prix-driver-of-the-weekend/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-19-04-26-4-2307385502.jpg",
+      "published_at": "2026-11-29T17:47:26+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le Grand Prix du Qatar 2026 a vu plusieurs performances remarquables. Les fans sont invités à voter pour le pilote qui a dominé le week-end.",
+      "summary_en": "The 2026 Qatar Grand Prix saw several standout performances. Fans are invited to vote for the driver who dominated the weekend."
     },
     {
       "id": "40f64e66ad6b",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Pirelli a confirmé que l'usure des pneus à Losail est plus importante que prévu, mais ne prévoit pas de modifier la durée maximale de stint de 27 tours.",
       "summary_en": "Pirelli confirmed that tyre wear at Losail is higher than expected, but will not change the maximum stint length of 27 laps."
-    },
-    {
-      "id": "dc81b02d0763",
-      "title": "F1 2026 qualifying head-to-head: Qatar GP",
-      "title_fr": "Statistiques de qualification Qatar 2026 : le duel entre coéquipiers",
-      "title_en": "Qatar 2026 Qualifying Head‑to‑Head: Team‑Mate Battles",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-qatar-gp/10878850/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YP74peG2/s6/george-russell-mercedes-andrea.jpg",
-      "published_at": "2026-11-28T21:36:44+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Motorsport.com publie le tableau des confrontations entre coéquipiers en qualification, sans tenir compte des pénalités de grille. Les incidents techniques ou accidents sont indiqués dans le tableau.",
-      "summary_en": "Motorsport.com releases a head‑to‑head table of team‑mate battles in qualifying, ignoring grid penalties. Technical issues or incidents are noted in the chart."
-    },
-    {
-      "id": "1f1cec4c65bc",
-      "title": "FIA president faces criticism as question to George Russell and Lando Norris goes viral",
-      "title_fr": "Président de la FIA critiqué après question virale à Russell et Norris",
-      "title_en": "FIA president faces backlash after viral question to Russell and Norris",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fia-president-faces-criticism-as-question-to-george-russell-and-lando-norris-goes-viral/10878845/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEDLab0/s6/fia-president-mohammed-ben-sul-a10878845-b708-2.jpg",
-      "published_at": "2026-11-28T21:17:39+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le président de la FIA, Mohammed Ben Sulayem, a suscité la polémique en demandant à George Russell et Lando Norris si le Qatar était plus dangereux à visiter que le Mexique ou le Brésil. La question a fait tour réseaux.",
-      "summary_en": "FIA president Mohammed Ben Sulayem sparked controversy by asking George Russell and Lando Norris whether Qatar was more dangerous to visit than Mexico or Brazil. The question went viral online."
-    },
-    {
-      "id": "7f10feda9c07",
-      "title": "Verstappen points out why Mercedes has dominated in Qatar",
-      "title_fr": "Verstappen souligne la domination de Mercedes à Qatar",
-      "title_en": "Verstappen points out Mercedes' dominance in Qatar",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNxBA2/s6/max-verstappen-red-bull-racing-2.jpg",
-      "published_at": "2026-11-28T21:16:14+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a qualifié la performance de Mercedes à Lusail comme dominante, affirmant que Red Bull ne peut pas rivaliser. Après quatre victoires en six grands prix, Mercedes reste la force dominante à Qatar",
-      "summary_en": "Max Verstappen says Red Bull cannot match Mercedes at Lusail, noting the German team's dominance. After four wins in six races, Mercedes remains the leading force in Qatar"
     }
   ]
 }
