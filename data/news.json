@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-11-30T13:59:19Z",
+  "last_updated": "2026-11-30T17:01:41Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "f2fd6e0191d2",
+      "title": "\"All show, no substance\" - Toto Wolff critical of mooted Cadillac TWG sale",
+      "title_fr": "Wolff critique la vente rapide de Cadillac, qualifiant l'équipe de \"tout spectacle, pas de substance\"",
+      "title_en": "Wolff Criticises Quick Sale of Cadillac Shares, Calls Team 'All Show, No Substance'",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vjra6/s6/sergio-perez-cadillac-racing.jpg",
+      "published_at": "2026-11-30T14:59:35+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff dénonce la vente rapide des parts de Cadillac, affirmant que l'équipe n'a pas la substance attendue après l'acceptation de la 11e franchise.",
+      "summary_en": "Toto Wolff criticises the swift sale of Cadillac shares, saying the team lacks substance after F1 accepted the 11th franchise."
+    },
+    {
+      "id": "f9a0eba35979",
+      "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
+      "title_fr": "Wolff critique la vente de Cadillac TWG : tout spectacle, pas de substance",
+      "title_en": "Wolff criticises proposed Cadillac TWG sale: 'all show, no substance'",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-2.jpg",
+      "published_at": "2026-11-30T14:56:30+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff dénonce la vente rapide des parts de Cadillac TWG, jugeant l'équipe 'tout spectacle, pas de substance'. Le constructeur a enfin fait son entrée en F1 cette année après un long processus d'admission.",
+      "summary_en": "Toto Wolff denounces the quick sale of Cadillac TWG shares, calling the team 'all show, no substance'. The manufacturer finally debuted in F1 this year after a lengthy entry process."
+    },
+    {
+      "id": "17703e21fc42",
+      "title": "Fernando Alonso: Dakar challenger \"more robust\" than Aston Martin F1 car",
+      "title_fr": "Alonso se moque de l'Aston Martin en évoquant son Dakar",
+      "title_en": "Alonso mocks Aston Martin, says Dakar car is more robust",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/fernando-alonso-dakar-challenger-more-robust-than-aston-martin-f1-car/10879411/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAeEN0/s6/fernando-alonso-aston-martin-r.jpg",
+      "published_at": "2026-11-30T14:23:45+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Après son abandon au Qatar, Fernando Alonso a plaisanté en déclarant que son véhicule Dakar est plus robuste que son Aston Martin de Formule 1. Le champion a quitté la course après 34 tours à cause d’une panne de batterie.",
+      "summary_en": "After retiring at Qatar, Fernando Alonso joked that his Dakar car is more robust than his Aston Martin F1 car. The champion left the race after 34 laps due to a battery failure."
+    },
+    {
+      "id": "aa65c583664f",
+      "title": "Viral F1 yacht video captures ultimate luxury Abu Dhabi GP experience: \"Legend living the life\"",
+      "title_fr": "Yacht à Abu Dhabi : le luxe ultime du GP",
+      "title_en": "Yacht video shows ultimate luxury at Abu Dhabi GP",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/viral-f1-yacht-video-captures-ultimate-luxury-abu-dhabi-gp-experience-legend-living-the-life/10879464/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68VWoRQ2/s6/w-abu-dhabi-yas-marina-hotel-a10879464-b708-2.jpg",
+      "published_at": "2026-11-30T14:21:05+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Un clip de 12 secondes d'un yacht à Yas Marina montre un spectateur de F1 dans un cadre de luxe, suscitant l'étonnement des spectateurs.",
+      "summary_en": "A 12‑second clip of a yacht at Yas Marina shows a F1 spectator in ultimate luxury, sparking spectators' astonishment."
+    },
     {
       "id": "a591f7f81e95",
       "title": "George Russell inspects 'fidget spinner' Mercedes damage as Qatar GP \"sums up our season\"",
@@ -134,6 +210,25 @@
       "is_breaking": false,
       "summary_fr": "Lance Stroll, pilote Aston Martin, est en suspens pour le Grand Prix d'Abu Dhabi après avoir quitté le Qatar en raison d'une douleur dorsale. Il n'a couru que 25 des 57 tours.",
       "summary_en": "Aston Martin driver Lance Stroll is a fitness doubt for Abu Dhabi GP after retiring from Qatar due to back pain. He completed only 25 of 57 laps."
+    },
+    {
+      "id": "1d387999a042",
+      "title": "Formula 1 “will always be hybrid”, says Domenicali | Formula 1",
+      "title_fr": "Domenicali : la F1 restera toujours hybride",
+      "title_en": "Domenicali: F1 will always stay hybrid",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/30/formula-1-will-always-be-hybrid-says-domenicali/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/05/racefansdotnet-24-05-01-10-34-12-1-2274023494.jpg",
+      "published_at": "2026-11-30T10:26:07+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le directeur général Stefano Domenicali affirme que la Formule 1 ne quittera jamais son mélange d’énergie thermique et électrique.",
+      "summary_en": "CEO Stefano Domenicali says Formula 1 will never abandon its blend of combustion and electric power."
     },
     {
       "id": "4e83d63f4ab3",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Kimi Antonelli a remporté son 10e victoire de la saison en Qatar, dépassant George Russell après un dommage précoce. Max Verstappen s'est classé deuxième du championnat.",
       "summary_en": "Kimi Antonelli secured his 10th season victory in Qatar, overtaking George Russell after early car damage. Max Verstappen finished second in the championship."
-    },
-    {
-      "id": "7d6951837155",
-      "title": "F1 Qatar GP: Antonelli wins after Russell sustains Mercedes car damage",
-      "title_fr": "Antonelli remporte le Qatar GP, Russell subit un dommage",
-      "title_en": "Antonelli wins Qatar GP, Russell suffers damage",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-report/10879111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKamyY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": "2026-11-29T17:44:44+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli a remporté son dixième victoire de la saison en battant George Russell, qui a subi un dommage à sa voiture Mercedes. Max Verstappen a terminé deuxième du championnat.",
-      "summary_en": "Kimi Antonelli captured his tenth win of the season at the Qatar GP, beating George Russell who suffered damage to his Mercedes. Max Verstappen finished second in the championship."
-    },
-    {
-      "id": "6f3004a63cfd",
-      "title": "Antonelli wins in Losail after debris destroys Russell’s victory hopes | 2026 Qatar Grand Prix report",
-      "title_fr": "Antonelli remporte Losail après débris qui ont ruiné Russell",
-      "title_en": "Antonelli wins Losail after debris wreck Russell's hopes",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/29/antonelli-wins-in-losail-after-debris-destroys-russells-victory-hopes/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-20-42-59-5-14-sunday-lusail-2026.jpg",
-      "published_at": "2026-11-29T17:44:29+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Andrea Kimi Antonelli a remporté le Qatar Grand Prix à Losail après que George Russell ait été touché par des débris dès le deuxième tour, mettant fin à ses chances de victoire.",
-      "summary_en": "Andrea Kimi Antonelli won the Qatar Grand Prix at Losail after George Russell was hit by debris on lap two, ending his chances of victory."
-    },
-    {
-      "id": "6643c9a21b49",
-      "title": "2026 Qatar Grand Prix race result and championship points | Formula 1",
-      "title_fr": "Antonelli remporte le Grand Prix du Qatar pour Mercedes",
-      "title_en": "Antonelli wins Qatar Grand Prix for Mercedes",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-race-result-and-championship-points/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-28-15-23-14-1-M658829_F1_Grand_Prix_of_Qatar_Practice.jpg",
-      "published_at": "2026-11-29T17:37:48+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Andrea Kimi Antonelli a remporté le Grand Prix du Qatar, propulsant Mercedes en tête du championnat. McLaren et Red Bull se partagent la troisième place des constructeurs.",
-      "summary_en": "Andrea Kimi Antonelli won the Qatar Grand Prix, putting Mercedes ahead in the championship. McLaren and Red Bull tied for third in the constructors' standings."
-    },
-    {
-      "id": "13921bf19d20",
-      "title": "Five quick takeaways from F1's Qatar GP",
-      "title_fr": "Antonelli envoie un message pour 2027 après son titre mondial",
-      "title_en": "Antonelli sends a message for 2027 after winning the title",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-qatar-gp/10879092/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AakbY/s6/george-russell-mercedes.jpg",
-      "published_at": "2026-11-29T17:28:54+00:00",
-      "race_id": "italy",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli, champion du monde 2026, a déjà planifié la saison 2027. Il veut éviter un regain de puissance comme celui de Nico Rosberg en 2015-16 et maintient la pression sur George Russell.",
-      "summary_en": "Kimi Antonelli, 2026 world champion, is already eyeing 2027. He wants to avoid a momentum swing like Nico Rosberg's 2015-16 surge and keeps pressure on George Russell."
-    },
-    {
-      "id": "c16f889d55ab",
-      "title": "F1 drivers pay tribute after Marc Marquez announces MotoGP retirement",
-      "title_fr": "F1 : pilotes rendent hommage à Marc Marquez après son retrait MotoGP",
-      "title_en": "F1 drivers pay tribute to Marc Marquez after MotoGP retirement",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-drivers-pay-tribute-after-marc-marquez-announces-motogp-retirement/10879109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXR8aM6/s6/marc-marquez-in-the-audi-f1-te-a10879109-b708-2.jpg",
-      "published_at": "2026-11-29T17:14:22+00:00",
-      "race_id": "spain-barcelona",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Marc Marquez, champion MotoGP à huit titres, a annoncé son retrait après la session d'essais de vendredi à Valence. Plusieurs pilotes de Formule 1 ont exprimé leur respect et leurs vœux de succès.",
-      "summary_en": "Eight-time MotoGP champion Marc Marquez announced his retirement after Friday’s practice at Valencia. Several Formula 1 drivers have expressed respect and best wishes."
     }
   ]
 }
