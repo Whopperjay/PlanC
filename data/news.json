@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T20:03:33Z",
+  "last_updated": "2026-11-30T23:05:28Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
     {
@@ -497,6 +497,25 @@
       "summary_en": "Toto Wolff said Mercedes needed a chainsaw to help George Russell after damage at the opening of the Qatar Grand Prix."
     },
     {
+      "id": "5424dbeaa9dd",
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "title_fr": "BBC couvre le Grand Prix d'Abu Dhabi du 4 au 6 décembre",
+      "title_en": "BBC covers Abu Dhabi Grand Prix from Dec 4-6",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebf5/live/ed47a9e0-ec33-11f1-8af5-9744093ca9e9.jpg",
+      "published_at": "2026-11-29T20:50:07+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "La BBC propose une couverture complète du Grand Prix d'Abu Dhabi, du 4 au 6 décembre, avec des commentaires en direct, des analyses d'experts et un accès aux images en temps réel.",
+      "summary_en": "BBC will provide comprehensive coverage of the Abu Dhabi Grand Prix from Dec 4-6, featuring live commentary, expert analysis, and real‑time footage."
+    },
+    {
       "id": "8cf71eb3d010",
       "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
       "title_fr": "Russell subit un choc de débris à Qatar",
@@ -668,6 +687,25 @@
       "summary_en": "Lewis Hamilton, a seven‑time champion, told his physio that he doesn’t know how he’s still doing it after the Qatar Grand Prix, highlighting the physical toll of a 24‑race season."
     },
     {
+      "id": "b179147423c4",
+      "title": "Antonelli wins in Qatar despite offering victory to Russell",
+      "title_fr": "Antonelli triomphe au Qatar malgré l'offre de victoire à Russell",
+      "title_en": "Antonelli wins in Qatar despite offering victory to Russell",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f370/live/9b13c9f0-ec20-11f1-b11d-3991e70125bb.jpg",
+      "published_at": "2026-11-29T18:40:36+00:00",
+      "race_id": "qatar",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Kimi Antonelli a remporté la course du Qatar en battant George Russell lors d’une bataille privée Mercedes. Le Briton a été retardé par des dommages à sa voiture, ce qui a permis à l’italien de prendre la tête.",
+      "summary_en": "Kimi Antonelli won the Qatar race after beating George Russell in a private Mercedes showdown. Russell was delayed by car damage, allowing the Italian to take the lead."
+    },
+    {
       "id": "33b9fd128c3f",
       "title": "Lando Norris proposes Qatar GP changes to increase overtaking opportunities",
       "title_fr": "Norris propose des changements au Qatar GP pour favoriser les dépassements",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Toto Wolff a expliqué que les dégâts subis par George Russell au Qatar auraient coûté presque une seconde par tour. Le pilote Mercedes a pris des débris dès le deuxième tour, endommageant son plancher.",
       "summary_en": "Toto Wolff explained that the damage George Russell suffered at the Qatar GP could have cost almost a second per lap. The Mercedes driver picked up debris on the second lap, damaging his floor."
-    },
-    {
-      "id": "72a43eee2e65",
-      "title": "\"Unacceptable\" - George Russell questions lack of VSC as debris leads to Qatar F1 heartbreak",
-      "title_fr": "Russell déçu par la débris de Qatar",
-      "title_en": "Russell disappointed by Qatar debris",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/unacceptable-george-russell-questions-lack-of-vsc-as-debris-leads-to-qatar-f1-heartbreak/10879161/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NobbE0/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": "2026-11-29T18:17:01+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "George Russell a perdu la victoire de Qatar après avoir endommagé sa voiture en traversant un champ de débris. Le champion Kimi Antonelli a remporté son dixième succès de la saison.",
-      "summary_en": "George Russell lost the Qatar win after damaging his car in a debris field. Champion Kimi Antonelli took his tenth victory of the season."
-    },
-    {
-      "id": "b66bca663816",
-      "title": "Lindblad criticises team mate Lawson over “rude” first-lap move | Formula 1",
-      "title_fr": "Lindblad critique Lawson pour son geste brusque en première ligne",
-      "title_en": "Lindblad slams Lawson over rude first‑lap move",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/29/lindblad-criticises-team-mate-lawson-over-rude-first-lap-move/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-18-05-56-1-SI202611280322.jpg",
-      "published_at": "2026-11-29T18:10:05+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Arvid Lindblad a reproché à Liam Lawson son geste brusque en première ligne, qui a mis fin prématurément à la course de Lawson au Qatar.",
-      "summary_en": "Arvid Lindblad blamed Liam Lawson for a rude first‑lap move that ended Lawson’s Qatar race early."
     }
   ]
 }
