@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-11-30T07:53:59Z",
+  "last_updated": "2026-11-30T10:56:02Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "196b2f928345",
+      "title": "Lance Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
+      "title_fr": "Stroll en suspens pour le Grand Prix d'Abu Dhabi après douleur dorsale",
+      "title_en": "Stroll in doubt for Abu Dhabi GP after back pain",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lance-stroll-in-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879372/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAe1x0/s6/lance-stroll-aston-martin-raci-2.jpg",
+      "published_at": "2026-11-30T10:36:37+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Aston Martin, Lance Stroll, est en suspens pour le Grand Prix d'Abu Dhabi après avoir quitté le Qatar en raison d'une douleur dorsale. Il n'a couru que 25 des 57 tours à Lusail",
+      "summary_en": "Aston Martin driver Lance Stroll is in doubt for the Abu Dhabi GP after leaving the Qatar Grand Prix with back pain. He completed only 25 of the 57 laps at Lusail"
+    },
+    {
+      "id": "35c04d5ead9f",
+      "title": "Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
+      "title_fr": "Stroll en suspens pour le Grand Prix d'Abu Dhabi après douleur dorsale au Qatar",
+      "title_en": "Stroll a doubt for Abu Dhabi GP after back pain",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgK1MQY/s6/lance-stroll-aston-martin-raci-2.jpg",
+      "published_at": "2026-11-30T10:36:11+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Lance Stroll, pilote Aston Martin, est en suspens pour le Grand Prix d'Abu Dhabi après avoir quitté le Qatar en raison d'une douleur dorsale. Il n'a couru que 25 des 57 tours.",
+      "summary_en": "Aston Martin driver Lance Stroll is a fitness doubt for Abu Dhabi GP after retiring from Qatar due to back pain. He completed only 25 of 57 laps."
+    },
+    {
+      "id": "4e83d63f4ab3",
+      "title": "Lewis Hamilton credits his own Ferrari requests after constructors' P2 sealed",
+      "title_fr": "Hamilton félicite ses propres demandes Ferrari après la clôture du deuxième du championnat des constructeurs",
+      "title_en": "Hamilton praises his own Ferrari requests after P2 sealed",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-leclerc-followed-ferrari-upgrades-he-asked-for/10879339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YK15V8X0/s6/lewis-hamilton-ferrari-a10879339-b704-2.jpg",
+      "published_at": "2026-11-30T10:23:24+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a salué ses propres demandes de la Scuderia après que Ferrari ait scellé la deuxième place du championnat des constructeurs, grâce à un 1-2 dominant de Mercedes et un 0,483s de marge sur Leclerc.",
+      "summary_en": "Lewis Hamilton praised his own Ferrari requests after the Scuderia sealed second place in the constructors' championship, thanks to a dominant Mercedes 1-2 and a 0.483‑second margin over Leclerc."
+    },
+    {
+      "id": "747b6dec8d29",
+      "title": "Oscar Piastri's \"unmatched\" humour praised as Qatar GP cooldown room comment goes viral",
+      "title_fr": "Piastri fait rire après le Qatar GP",
+      "title_en": "Piastri's humour sparks laughter after Qatar GP",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/oscar-piastris-unmatched-humour-praised-as-qatar-gp-cooldown-room-comment-goes-viral/10879349/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7B33o2/s6/oscar-piastri-mclaren-a10879349-b706-2.jpg",
+      "published_at": "2026-11-30T10:04:41+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Piastri fait rire après le Qatar GP en demandant à Antonelli et Russell pourquoi ils ne se sont pas fait la tête.",
+      "summary_en": "McLaren's Oscar Piastri made headlines after the Qatar Grand Prix when he quipped to Mercedes' Kimi Antonelli and George Russell why they hadn't taken each other out. The joke went viral from the cooldown room replay."
+    },
+    {
+      "id": "1e0d13797019",
+      "title": "Who slept worst last night: Mohammed Ben Sulayem",
+      "title_fr": "Ben Sulayem, le président de l'FIA, fait la une",
+      "title_en": "Ben Sulayem, FIA president, makes headlines",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/who-slept-worst-last-night-mohammed-ben-sulayem/10879341/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdK9ZVY/s6/george-russell-mercedes-lando-.jpg",
+      "published_at": "2026-11-30T09:45:50+00:00",
+      "race_id": "qatar",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le président de l'FIA, Mohammed Ben Sulayem, a suscité l'attention après une question controversée posée à deux pilotes de Formule 1. L'affaire a alimenté les discussions sur la régulation de la discipline.",
+      "summary_en": "FIA president Mohammed Ben Sulayem sparked debate after a controversial question posed to two Formula 1 drivers, fueling discussions on the sport's regulations."
+    },
     {
       "id": "32f9b4fa9121",
       "title": "Russell can’t wait for “atrocious” season to end | Formula 1",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen estime que la vérification de la réalité du Grand Prix du Qatar est bénéfique pour Red Bull, soulignant la progression de l’équipe depuis Madrid.",
       "summary_en": "Max Verstappen says the Qatar GP reality check is actually positive for Red Bull, noting the team's upward trend since Madrid."
-    },
-    {
-      "id": "9a297cf13064",
-      "title": "McLaren asks for \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
-      "title_fr": "McLaren réclame des précisions alors que Pirelli maintient la limite de durée au Qatar",
-      "title_en": "McLaren seeks clarity as Pirelli keeps Qatar stint limit",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YK15yDO0/s6/oscar-piastri-mclaren-2.jpg",
-      "published_at": "2026-11-29T11:29:29+00:00",
-      "race_id": "qatar",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le directeur de McLaren, Andrea Stella, demande des éclaircissements à Pirelli après que le fournisseur de pneus a confirmé qu’il ne réduira pas la limite de durée de 27 tours au Qatar. Les pilotes resteront donc soumis à cette contrainte.",
-      "summary_en": "McLaren's director Andrea Stella has asked Pirelli for clarification after the tyre supplier confirmed it will not lower the stint limit to 27 laps at the Qatar Grand Prix. Drivers will therefore remain subject to this restriction."
-    },
-    {
-      "id": "bde6b7f837a4",
-      "title": "McLaren requests \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
-      "title_fr": "McLaren réclame des précisions alors que Pirelli maintient la limite de 27 tours au Qatar",
-      "title_en": "McLaren seeks clarity as Pirelli keeps Qatar stint limit",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclaren-pushes-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878970/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjgElY/s6/lando-norris-mclaren.jpg",
-      "published_at": "2026-11-29T11:26:12+00:00",
-      "race_id": "qatar",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le directeur de McLaren, Andrea Stella, demande des éclaircissements à Pirelli après que le fournisseur a confirmé qu’il ne réduira pas la limite de 27 tours au Qatar. Les pilotes resteront soumis à la même contrainte.",
-      "summary_en": "McLaren boss Andrea Stella has asked Pirelli for clarification after the tyre supplier confirmed it will not lower the stint limit to 27 laps at the Qatar Grand Prix. Drivers will therefore remain subject to the same restriction."
-    },
-    {
-      "id": "ff48d29dc935",
-      "title": "George Russell: I need to convert Qatar GP pole into win after “pretty rubbish” performances",
-      "title_fr": "Russell veut transformer sa pole de Qatar en victoire",
-      "title_en": "Russell aims to turn Qatar pole into win",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/george-russell-i-need-to-convert-qatar-gp-pole-into-win-after-pretty-rubbish-performances/10878953/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7La8rY/s6/george-russell-mercedes.jpg",
-      "published_at": "2026-11-29T10:48:42+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "George Russell, pilote Mercedes, a obtenu son premier pole depuis l'Azerbaïdjan et doit le convertir en victoire à Qatar après une série de performances décevantes.",
-      "summary_en": "George Russell, Mercedes driver, secured his first pole since Azerbaijan and must convert it into a win at Qatar after a run of disappointing performances."
-    },
-    {
-      "id": "d9fea3308583",
-      "title": "2026 F1 Qatar Grand Prix starting grid",
-      "title_fr": "Russell, Antonelli et Norris en tête du grid du Qatar 2026",
-      "title_en": "Russell, Antonelli and Norris lead the 2026 Qatar GP grid",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/2026-f1-qatar-grand-prix-starting-grid/10878891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vwp9V2/s6/george-russell-mercedes-2.jpg",
-      "published_at": "2026-11-29T07:30:27+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "George Russell, Kimi Antonelli et Lando Norris occupent les trois premières places du grid du Grand Prix du Qatar 2026. Le pilote Mercedes Russell ouvre la ligne de départ, suivi de son coéquipier Antonelli, puis du McLaren Norris.",
-      "summary_en": "George Russell, Kimi Antonelli and Lando Norris take the top three spots on the 2026 Qatar GP starting grid. The Mercedes driver Russell leads the line, followed by teammate Antonelli and McLaren's Norris."
-    },
-    {
-      "id": "9ab80824e0bd",
-      "title": "Mercedes sends “a bit of a message” to F1 rivals with frightening Qatar pace",
-      "title_fr": "Mercedes envoie un message a ses rivaux avec un rythme effrayant a Qatar",
-      "title_en": "Mercedes sends a message to rivals with frightening Qatar pace",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mercedes-sends-a-bit-of-a-message-to-f1-rivals-with-frightening-qatar-pace/10878874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyvMa6/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": "2026-11-29T01:50:51+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Mercedes a dominee le circuit de Lusail, laissant ses rivaux impressionnes. Kimi Antonelli a pris toutes les seances libres, tandis que George Russell a decroche le pole en qualification.",
-      "summary_en": "Mercedes dominated Lusail, sending a clear message to rivals. Kimi Antonelli swept the free practice sessions, while George Russell secured pole in qualifying."
     }
   ]
 }
