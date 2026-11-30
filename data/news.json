@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T17:01:41Z",
+  "last_updated": "2026-11-30T20:03:33Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
     {
@@ -288,6 +288,25 @@
       "summary_en": "FIA president Mohammed Ben Sulayem sparked debate after a controversial question posed to two Formula 1 drivers, fueling discussions on the sport's regulations."
     },
     {
+      "id": "19b1bb8f4ac9",
+      "title": "Spotlight: McLaren and former designer Murray in legal battle over F1 supercar | Brief",
+      "title_fr": "McLaren et Gordon Murray en procès pour le supercar F1",
+      "title_en": "McLaren and Gordon Murray in legal battle over F1 supercar",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/30/spotlight-mclaren-and-former-designer-murray-in-legal-battle-over-f1-supercar/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-30-09-40-37-1-GMH-Gordon-Murray-CBE.jpg",
+      "published_at": "2026-11-30T09:44:46+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "McLaren poursuit Gordon Murray, ancien designer du légendaire MP4/4, pour l’usage de son supercar F1. Le litige soulève des questions sur la propriété intellectuelle et les droits de conception.",
+      "summary_en": "McLaren is suing former MP4/4 designer Gordon Murray over the use of its F1 supercar. The lawsuit raises issues of intellectual property and design rights."
+    },
+    {
       "id": "32f9b4fa9121",
       "title": "Russell can’t wait for “atrocious” season to end | Formula 1",
       "title_fr": "Russell réclame la fin de la saison après l'accident à Losail",
@@ -305,6 +324,25 @@
       "is_breaking": false,
       "summary_fr": "George Russell exprime son exaspération après l'accident qui l'a fait perdre la tête de course à Losail. Le pilote Mercedes souhaite que la saison se termine rapidement.",
       "summary_en": "George Russell expresses frustration after the mishap that cost him the lead at Losail. The Mercedes driver wants the season to end quickly."
+    },
+    {
+      "id": "c894e688ba57",
+      "title": "How to watch the 2026 Abu Dhabi Grand Prix live this weekend | TV Times",
+      "title_fr": "Comment suivre le Grand Prix d'Abu Dhabi 2026 en direct ce week-end",
+      "title_en": "How to watch the 2026 Abu Dhabi Grand Prix live this weekend",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/11/30/how-to-watch-the-2026-abu-dhabi-grand-prix-live-this-weekend/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2025/12/racefansdotnet-24-12-07-13-24-49-2-SI202512070150.jpg",
+      "published_at": "2026-11-30T06:58:58+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "La Formule 1 s'apprête à prendre Yas Marina pour le Grand Prix d'Abu Dhabi 2026. Voici les horaires et les chaînes pour suivre la course en direct.",
+      "summary_en": "Formula 1 heads to Yas Marina for the 2026 Abu Dhabi Grand Prix. Here are the times and channels to watch the race live."
     },
     {
       "id": "0931193b9bcf",
@@ -402,6 +440,25 @@
       "summary_en": "Russell showed a video of the part of Lando Norris’s wing that got stuck to his car. The incident did not affect the race."
     },
     {
+      "id": "b2e4a6f3b9df",
+      "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
+      "title_fr": "Russell subit la malchance, Ferrari se termine douloureusement",
+      "title_en": "Russell suffers bad luck again, Ferrari ends season painfully",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2de4/live/6bb3e2a0-ec3c-11f1-be29-e31c0c0834eb.jpg",
+      "published_at": "2026-11-29T21:39:57+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "George Russell a de nouveau été victime de la malchance alors que Ferrari termine la saison de façon douloureuse. Les deux équipes ont vu leurs espoirs s'effondrer en fin de course.",
+      "summary_en": "George Russell again fell victim to bad luck as Ferrari ends the season painfully. Both teams saw their hopes collapse at the end of the race."
+    },
+    {
       "id": "0486c2521015",
       "title": "\"I have to pay for many pizzas\" – How McLaren's team boss lost a Max Verstappen-Lando Norris bet",
       "title_fr": "McLaren : le directeur d'équipe perd un pari avec Verstappen et Norris",
@@ -457,6 +514,25 @@
       "is_breaking": false,
       "summary_fr": "Le pilote Mercedes, George Russell, a perdu son avance après avoir touché un champ de débris contenant la plaque d’aileron de Lindblad et des morceaux de polystyrène. L’incident a bouleversé le départ du Qatar.",
       "summary_en": "Mercedes driver George Russell lost his lead after hitting a debris field that included Lindblad's front‑wing endplate and polystyrene pieces. The incident disrupted the Qatar start."
+    },
+    {
+      "id": "3b9a3b66d633",
+      "title": "What more could Russell have done? Driver ratings",
+      "title_fr": "Russell : qu'est-ce qu'il aurait pu faire de plus ?",
+      "title_en": "What more could Russell have done?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cvrlg2800jewo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fda/live/4ec0d910-ec31-11f1-8af5-9744093ca9e9.jpg",
+      "published_at": "2026-11-29T20:36:52+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le commentateur Harry Benjamin de BBC Radio 5 Live a évalué les performances des pilotes lors du Grand Prix du Qatar, soulignant les points forts et les faiblesses de chacun.",
+      "summary_en": "BBC Radio 5 Live F1 commentator Harry Benjamin rated the drivers' performances at the Qatar Grand Prix, highlighting each driver's strengths and weaknesses."
     },
     {
       "id": "54a7ddb9b778",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Arvid Lindblad a reproché à Liam Lawson son geste brusque en première ligne, qui a mis fin prématurément à la course de Lawson au Qatar.",
       "summary_en": "Arvid Lindblad blamed Liam Lawson for a rude first‑lap move that ended Lawson’s Qatar race early."
-    },
-    {
-      "id": "f29877f0cdc6",
-      "title": "Debris left on track was “unacceptable” says Russell after damage ruins his race | Formula 1",
-      "title_fr": "Russell dénonce la présence de débris sur la piste du Grand Prix du Qatar",
-      "title_en": "Russell calls debris on Qatar track \"unacceptable\"",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/29/debris-left-on-track-was-unacceptable-says-russell-after-damage-ruins-his-race/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-28-21-25-29-1-M658942_F1_Grand_Prix_of_Qatar_Final_Practice.jpg",
-      "published_at": "2026-11-29T17:57:24+00:00",
-      "race_id": "qatar",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "George Russell a qualifié la présence de débris sur la piste du Grand Prix du Qatar d'« inacceptable ». Le pilote a exprimé son mécontentement après que ces débris aient entravé sa course.",
-      "summary_en": "George Russell called the debris on the Qatar track 'unacceptable' after it disrupted his race."
-    },
-    {
-      "id": "eb95a8e4087f",
-      "title": "George Russell: Qatar GP debris \"unacceptable\" after costly floor damage",
-      "title_fr": "Russell dénonce les débris du Qatar GP",
-      "title_en": "Russell calls Qatar GP debris 'unacceptable'",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/george-russell-qatar-gp-debris-unacceptable-after-costly-floor-damage/10879149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6grQeejY/s6/george-russell-mercedes-a10879149-b705-2.jpg",
-      "published_at": "2026-11-29T17:52:48+00:00",
-      "race_id": "uk",
-      "category": "accident",
-      "tags": [
-        "accident"
-      ],
-      "importance": 90,
-      "is_breaking": false,
-      "summary_fr": "George Russell a qualifié les débris qui ont endommagé son plancher au Qatar GP d'inacceptable et a reproché l'absence de neutralisation avec un VSC.",
-      "summary_en": "George Russell branded the debris that damaged his floor at the Qatar GP as 'unacceptable' and criticised the lack of a virtual safety car neutralisation."
-    },
-    {
-      "id": "76bedfa7b6c1",
-      "title": "Vote for your 2026 Qatar Grand Prix Driver of the Weekend | Formula 1",
-      "title_fr": "Votez pour le pilote du week-end du Grand Prix du Qatar 2026",
-      "title_en": "Vote for the 2026 Qatar Grand Prix Driver of the Weekend",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/29/vote-for-your-2026-qatar-grand-prix-driver-of-the-weekend/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-19-04-26-4-2307385502.jpg",
-      "published_at": "2026-11-29T17:47:26+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le Grand Prix du Qatar 2026 a vu plusieurs performances remarquables. Les fans sont invités à voter pour le pilote qui a dominé le week-end.",
-      "summary_en": "The 2026 Qatar Grand Prix saw several standout performances. Fans are invited to vote for the driver who dominated the weekend."
-    },
-    {
-      "id": "40f64e66ad6b",
-      "title": "F1 Qatar GP: Kimi Antonelli takes 10th win of season over luckless George Russell",
-      "title_fr": "Antonelli remporte son 10e victoire en Qatar, Russell à la traîne",
-      "title_en": "Antonelli claims 10th win in Qatar, Russell falls behind",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-report/10879106/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vOjJ6/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": "2026-11-29T17:45:22+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli a remporté son 10e victoire de la saison en Qatar, dépassant George Russell après un dommage précoce. Max Verstappen s'est classé deuxième du championnat.",
-      "summary_en": "Kimi Antonelli secured his 10th season victory in Qatar, overtaking George Russell after early car damage. Max Verstappen finished second in the championship."
     }
   ]
 }
