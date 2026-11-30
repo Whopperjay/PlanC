@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-11-30T10:56:02Z",
+  "last_updated": "2026-11-30T13:59:19Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "a591f7f81e95",
+      "title": "George Russell inspects 'fidget spinner' Mercedes damage as Qatar GP \"sums up our season\"",
+      "title_fr": "Russell examine les dégâts d'un morceau de fibre de carbone sur la Mercedes après le Qatar GP",
+      "title_en": "Russell examines Mercedes damage after Qatar GP",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/like-a-fidget-spinner-george-russell-reveals-staggering-lap-2-damage-after-saying-qatar-gp-sums-up-/10879413/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vwp9V2/s6/george-russell-mercedes-a10879413-b705-2.jpg",
+      "published_at": "2026-11-30T13:25:01+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "George Russell a pris la pole position à Losail, mais a terminé deuxième derrière Kimi Antonelli. Il a partagé des photos du sol avant endommagé par un morceau de fibre de carbone, rappelant la fragilité de la voiture.",
+      "summary_en": "George Russell took pole at Losail but finished second behind teammate Kimi Antonelli. He posted garage photos showing the front floor damaged by a stray carbon‑fiber piece, highlighting the car's fragility."
+    },
+    {
+      "id": "27766693e2d5",
+      "title": "Toto Wolff gives Kimi Antonelli green light to race Nordschleife with Max Verstappen",
+      "title_fr": "Antonelli autorisé à courir Nordschleife avec Verstappen",
+      "title_en": "Antonelli cleared to race Nordschleife with Verstappen",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/toto-wolff-gives-kimi-antonelli-green-light-to-race-nordschleife-with-max-verstappen/10879367/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dLZ990/s6/andrea-kimi-antonelli-mercedes-a10879367-b708-3.jpg",
+      "published_at": "2026-11-30T12:46:58+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Kimi Antonelli a reçu l'autorisation de Toto Wolff pour piloter la Nordschleife aux côtés de Max Verstappen, après que le champion 2026 ait évoqué un partage de voiture.",
+      "summary_en": "Kimi Antonelli has been cleared by Toto Wolff to race the Nordschleife alongside Max Verstappen, after the 2026 champion hinted at sharing a car."
+    },
+    {
+      "id": "4ff155e2b6b3",
+      "title": "Lewis Hamilton claims Ferrari is up to 40 bhp down as Frederic Vasseur reveals 2027 rethink",
+      "title_fr": "Hamilton dénonce 40 chevaux de moins chez Ferrari, Vasseur annonce révision 2027",
+      "title_en": "Hamilton accuses Ferrari of 40 bhp deficit, Vasseur announces 2027 rethink",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-claims-ferrari-is-up-to-40-bhp-down-as-frederic-vasseur-reveals-2027-rethink/10879354/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2eZxe8jY/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": "2026-11-30T12:13:03+00:00",
+      "race_id": "lasvegas",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a déclaré que Ferrari est en déficit d'environ 40 chevaux, tandis que le directeur technique Frédéric Vasseur a annoncé une révision majeure de la voiture pour 2027. La Scuderia doit encore progresser pour viser la première place.",
+      "summary_en": "Lewis Hamilton claims Ferrari is down about 40 bhp, while technical director Frédéric Vasseur announces a major 2027 rethink. The Scuderia still has work to do to aim for the top spot."
+    },
+    {
+      "id": "0bfaf4864166",
+      "title": "Fred Vasseur hits back at Ferrari team orders questions: “Nothing happened today”",
+      "title_fr": "Vasseur riposte sur les ordres de Ferrari : « Rien ne s'est passé aujourd'hui »",
+      "title_en": "Vasseur hits back at Ferrari team orders: 'Nothing happened today'",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/fred-vasseur-hits-back-at-ferrari-team-orders-questions-nothing-happened-today/10879345/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10879345-b704-2.jpg",
+      "published_at": "2026-11-30T11:35:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Après la victoire de Hamilton et Leclerc à Losail, Fred Vasseur a rejeté les accusations d'ordres de Ferrari, affirmant que rien n'avait été fait aujourd'hui.",
+      "summary_en": "After Hamilton and Leclerc finished sixth and seventh at Losail, Fred Vasseur denied Ferrari team‑order allegations, insisting nothing was done today."
+    },
+    {
+      "id": "4f425e4c97cd",
+      "title": "Who slept best last night: Toto Wolff",
+      "title_fr": "Kimi Antonelli propose de laisser passer Wolff à la fin du Qatar Grand Prix",
+      "title_en": "Kimi Antonelli offers to let Wolff pass at Qatar GP finish",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/who-slept-best-last-night-toto-wolff-10879386/10879386/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNLpG2/s6/toto-wolff-mercedes.jpg",
+      "published_at": "2026-11-30T11:04:12+00:00",
+      "race_id": "spain-madrid",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Kimi Antonelli a proposé à l'équipe Mercedes de laisser passer Toto Wolff à la fin du Qatar Grand Prix, surprenant les commentateurs et les spectateurs. Le pilote a déjà accompli tout ce qu'il voulait cette saison.",
+      "summary_en": "Kimi Antonelli offered Mercedes to let Toto Wolff pass at the end of the Qatar Grand Prix, surprising commentators and viewers. The driver has already achieved everything he wanted this season."
+    },
     {
       "id": "196b2f928345",
       "title": "Lance Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Marc Marquez, champion MotoGP à huit titres, a annoncé son retrait après la session d'essais de vendredi à Valence. Plusieurs pilotes de Formule 1 ont exprimé leur respect et leurs vœux de succès.",
       "summary_en": "Eight-time MotoGP champion Marc Marquez announced his retirement after Friday’s practice at Valencia. Several Formula 1 drivers have expressed respect and best wishes."
-    },
-    {
-      "id": "093d8e4f4f47",
-      "title": "A shocked Fernando Alonso assumed Marc Marquez retirement news was fake",
-      "title_fr": "Alonso surpris par la retraite de Marquez",
-      "title_en": "Alonso shocked by Marquez's retirement",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/a-shocked-fernando-alonso-assumed-marc-marquez-retirement-news-was-fake/10879016/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgZoOY/s6/gettyimages-494870501.jpg",
-      "published_at": "2026-11-29T14:43:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le champion de Formule 1 Fernando Alonso a été stupéfait par l'annonce de la retraite de Marc Marquez, qu'il a d'abord prise pour une rumeur, avant de confirmer la décision du champion espagnol.",
-      "summary_en": "Formula 1 champion Fernando Alonso was stunned by Marc Marquez's sudden retirement announcement, initially thinking it was a hoax before confirming the Spanish rider's decision."
-    },
-    {
-      "id": "94f0bcc2d3cb",
-      "title": "Max Verstappen expects \"tyres with no rubber left\" in Qatar, despite Pirelli simulations",
-      "title_fr": "Verstappen prédit pneus sans caoutchouc au Qatar",
-      "title_en": "Verstappen predicts 'no rubber left' tyres in Qatar",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-expects-tyres-with-no-rubber-left-in-qatar-despite-pirelli-simulations/10879025/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVj7AJY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-11-29T14:08:47+00:00",
-      "race_id": "qatar",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen s'attend à ce que les pneus soient presque usés au Qatar, malgré les simulations de Pirelli. La société a fixé la limite de 27 tours, deux de plus que l'an dernier.",
-      "summary_en": "Max Verstappen expects tyres to be almost worn out in Qatar, despite Pirelli's simulations. The company has set a maximum stint of 27 laps, two more than last year."
-    },
-    {
-      "id": "9675183760d4",
-      "title": "Oliver Bearman feels \"stupid\" for celebrating 11th in F1 Qatar GP qualifying",
-      "title_fr": "Bearman se sent stupide après sa 11e place en qualification au Qatar",
-      "title_en": "Bearman feels 'stupid' after 11th place in Qatar GP qualifying",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/oliver-bearman-feels-stupid-for-celebrating-11th-in-f1-qatar-gp-qualifying/10878999/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0JXR5VRY/s6/oliver-bearman-haas-f1-team.jpg",
-      "published_at": "2026-11-29T13:18:40+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Haas Oliver Bearman a déclaré se sentir stupide après avoir célébré sa 11e place en qualification au Grand Prix du Qatar, son meilleur résultat de 2026. Il estime que son tour était parfait.",
-      "summary_en": "Haas driver Oliver Bearman said he felt 'stupid' after celebrating his 11th place in Qatar GP qualifying, his best result of 2026. He believes the lap was perfect."
-    },
-    {
-      "id": "1374ae53fdb3",
-      "title": "Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
-      "title_fr": "Verstappen voit le Qatar comme un coup de pouce pour Red Bull",
-      "title_en": "Verstappen sees Qatar GP as a boost for Red Bull",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw5lG2/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-11-29T12:35:32+00:00",
-      "race_id": "spain-barcelona",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen estime que le Grand Prix du Qatar constitue un test positif pour Red Bull, après une série de performances solides depuis Madrid. Le pilote souligne que la course pourrait consolider la position de l’équipe.",
-      "summary_en": "Max Verstappen says the Qatar GP is a positive reality check for Red Bull, following a string of strong results since Madrid. He believes the race could cement the team's standing."
-    },
-    {
-      "id": "5cdc66dff089",
-      "title": "Why Max Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
-      "title_fr": "Verstappen voit le Grand Prix du Qatar comme un coup de pouce pour Red Bull",
-      "title_en": "Verstappen sees Qatar GP as a boost for Red Bull",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10878994/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw5lG2/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-11-29T12:33:35+00:00",
-      "race_id": "spain-barcelona",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen estime que la vérification de la réalité du Grand Prix du Qatar est bénéfique pour Red Bull, soulignant la progression de l’équipe depuis Madrid.",
-      "summary_en": "Max Verstappen says the Qatar GP reality check is actually positive for Red Bull, noting the team's upward trend since Madrid."
     }
   ]
 }
