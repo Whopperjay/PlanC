@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-01T08:10:49Z",
+  "last_updated": "2026-12-01T11:13:21Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "38963e327b1d",
+      "title": "FIA reviews procedures after Qatar GP started with a marshal on the grid | Formula 1",
+      "title_fr": "FIA examine procédures après incident de marshal à Qatar",
+      "title_en": "FIA reviews procedures after marshal incident at Qatar GP",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/01/fia-reviews-procedures-after-qatar-gp-started-with-a-marshal-on-the-grid/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-marshalontrack-2.jpg",
+      "published_at": "2026-12-01T11:02:57+00:00",
+      "race_id": "qatar",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Un marshal se tenait en position dangereuse devant les voitures au départ du Grand Prix de Qatar, provoquant une révision des procédures de sécurité par la FIA.",
+      "summary_en": "A marshal stood in a dangerous position in front of the cars at the start of the Qatar Grand Prix, prompting the FIA to review safety procedures."
+    },
+    {
+      "id": "ea229ab42dea",
+      "title": "Toto Wolff has “not a lot of sympathy” for Cadillac shareholders “flipping the entry”",
+      "title_fr": "Wolff critique les actionnaires de Cadillac sur la vente potentielle",
+      "title_en": "Wolff criticises Cadillac shareholders over potential sale",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NooQX0/s6/toto-wolff-mercedes-a10879361-b705-2.jpg",
+      "published_at": "2026-12-01T11:00:03+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Après la victoire 1-2 de Mercedes au Grand Prix du Qatar 2026, Toto Wolff a dénoncé les discussions de vente d’actions de Cadillac, soulignant l’impact sur la polémique d’expansion de la F1.",
+      "summary_en": "Following Mercedes' 1-2 finish at the 2026 Qatar Grand Prix, Toto Wolff slammed reports that Cadillac shareholders are considering a sale, warning it could reignite F1's expansion debate."
+    },
+    {
+      "id": "2539a38e54f2",
+      "title": "What would you like to ask Juan Pablo Montoya?",
+      "title_fr": "Montoya interviewé à Abu Dhabi",
+      "title_en": "Montoya interviewed at Abu Dhabi",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVokDzY/s6/juan-pablo-montoya-2.jpg",
+      "published_at": "2026-12-01T10:07:47+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Juan Pablo Montoya sera l'invité final de la série You Ask The Questions lors du Grand Prix d'Abu Dhabi. Il partagera ses souvenirs de carrière et ses réflexions sur la F1.",
+      "summary_en": "Juan Pablo Montoya will be the final guest of the You Ask The Questions series at the Abu Dhabi Grand Prix, sharing career memories and his thoughts on F1."
+    },
+    {
+      "id": "fbd4d568c69c",
+      "title": "Scheckter “sad” F1 chose Rwanda over South Africa for grand prix return | Formula 1",
+      "title_fr": "Scheckter dénonce le manque de l'Afrique du Sud pour le Grand Prix",
+      "title_en": "Scheckter calls South Africa's missed Grand Prix opportunity 'madness'",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/01/scheckter-sad-f1-chose-rwanda-over-south-africa-for-grand-prix-return/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2020/06/racefansdotnet-20200627-220522-1.jpg",
+      "published_at": "2026-12-01T09:48:15+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le champion du monde sud-africain Jody Scheckter qualifie d'« folie » le fait que son pays n'ait pas relancé son Grand Prix. Il déplore cette perte d'opportunité.",
+      "summary_en": "South African world champion Jody Scheckter calls the missed opportunity to revive his home country's Grand Prix a 'madness'. He laments the lost chance."
+    },
+    {
+      "id": "be8495ae051a",
+      "title": "Liam Lawson apologises for \"rude\" clash with Arvid Lindblad in Qatar GP",
+      "title_fr": "Lawson s'excuse après l'accident de première manche",
+      "title_en": "Lawson apologises after first-lap clash with Lindblad",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPaOm0/s6/liam-lawson-racing-bulls-2.jpg",
+      "published_at": "2026-12-01T09:20:34+00:00",
+      "race_id": "qatar",
+      "category": "accident",
+      "tags": [
+        "accident"
+      ],
+      "importance": 90,
+      "is_breaking": false,
+      "summary_fr": "Liam Lawson a présenté ses excuses pour le choc de manche avec Arvid Lindblad lors du Grand Prix du Qatar. Le pilote de Bulls a quitté la ligne de départ en 10e pour se retrouver derrière Lewis Hamilton, déclenchant l'incident.",
+      "summary_en": "Liam Lawson apologized for the first‑lap clash with teammate Arvid Lindblad at the Qatar Grand Prix. The Racing Bulls driver, starting 10th, collided with Lindblad after dropping behind Lewis Hamilton, prompting Lawson to issue a public apology."
+    },
     {
       "id": "903d6b700740",
       "title": "Mercedes' rivals in 2027, Honda and penalties - F1 Q&A",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Pirelli a interdit aux équipes d’utiliser plus de 27 tours sur un même jeu de pneus, obligeant chaque pilote à faire deux arrêts aux stands lors du Grand Prix du Qatar.",
       "summary_en": "Pirelli banned teams from running more than 27 laps on a single set of tyres, forcing every driver to pit twice during the Qatar Grand Prix."
-    },
-    {
-      "id": "09944b75138e",
-      "title": "Max Verstappen reveals Red Bull damage at Qatar GP: 'Half my car was full of holes'",
-      "title_fr": "Verstappen révèle les dégâts de sa Red Bull à Qatar",
-      "title_en": "Verstappen reveals Red Bull damage at Qatar",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-reveals-red-bull-damage-at-qatar-gp-half-my-car-was-full-of-holes/10879198/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeXB90/s6/max-verstappen-red-bull-racing-a10879198-b707-2.jpg",
-      "published_at": "2026-11-29T19:07:03+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a expliqué que la moitié de son Red Bull était pleine de trous après que son coéquipier Isack Hadjar se soit écarté devant lui. Il a quand même gagné deux places, terminant quatrième.",
-      "summary_en": "Max Verstappen said half of his Red Bull was full of holes after teammate Isack Hadjar spun ahead. He still gained two places, finishing fourth."
-    },
-    {
-      "id": "529851860694",
-      "title": "Wolff explains why he told Russell and Antonelli to stop racing each other | Formula 1",
-      "title_fr": "Wolff ordonne à Russell et Antonelli d'arrêter de se battre",
-      "title_en": "Wolff tells Russell and Antonelli to stop racing each other",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/29/wolff-explains-why-he-told-russell-and-antonelli-to-stop-racing-each-other/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-19-03-30-1-mercedes.jpg",
-      "published_at": "2026-11-29T19:04:33+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le directeur de Mercedes, Toto Wolff, a expliqué que la rivalité entre ses pilotes était trop intense pour leur bien-être. Il a donc demandé à Russell et Antonelli de cesser de se battre sur la piste.",
-      "summary_en": "Mercedes team principal Toto Wolff said the scrap between his drivers was too much for their wellbeing, so he told Russell and Antonelli to stop racing each other."
-    },
-    {
-      "id": "db18d9e1e3ff",
-      "title": "Lewis Hamilton opens up on toll of F1 season, jokes \"I don't know how I'm still doing this\"",
-      "title_fr": "Hamilton se confie sur la fatigue de la saison",
-      "title_en": "Hamilton opens up on the toll of the season",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-opens-up-on-toll-of-f1-season-jokes-i-dont-know-how-im-still-doing-this/10879191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyxxk6/s6/lewis-hamilton-ferrari-a10879191-b704-2.jpg",
-      "published_at": "2026-11-29T18:51:40+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton, septuple champion, a avoué à son physiothérapeute qu'il ne sait pas comment il continue après le Grand Prix du Qatar, soulignant l'impact physique d'une saison de 24 courses.",
-      "summary_en": "Lewis Hamilton, a seven‑time champion, told his physio that he doesn’t know how he’s still doing it after the Qatar Grand Prix, highlighting the physical toll of a 24‑race season."
-    },
-    {
-      "id": "b179147423c4",
-      "title": "Antonelli wins in Qatar despite offering victory to Russell",
-      "title_fr": "Antonelli triomphe au Qatar malgré l'offre de victoire à Russell",
-      "title_en": "Antonelli wins in Qatar despite offering victory to Russell",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f370/live/9b13c9f0-ec20-11f1-b11d-3991e70125bb.jpg",
-      "published_at": "2026-11-29T18:40:36+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli a remporté la course du Qatar en battant George Russell lors d’une bataille privée Mercedes. Le Briton a été retardé par des dommages à sa voiture, ce qui a permis à l’italien de prendre la tête.",
-      "summary_en": "Kimi Antonelli won the Qatar race after beating George Russell in a private Mercedes showdown. Russell was delayed by car damage, allowing the Italian to take the lead."
-    },
-    {
-      "id": "33b9fd128c3f",
-      "title": "Lando Norris proposes Qatar GP changes to increase overtaking opportunities",
-      "title_fr": "Norris propose des changements au Qatar GP pour favoriser les dépassements",
-      "title_en": "Norris suggests Qatar GP changes to boost overtaking",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lando-norris-proposes-qatar-gp-changes-to-increase-overtaking-opportunities/10879178/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBaAL6/s6/lando-norris-mclaren-a10879178-b706-2.jpg",
-      "published_at": "2026-11-29T18:35:49+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote McLaren Lando Norris a proposé des modifications au circuit de Losail pour augmenter les dépassements, notamment en ajoutant des virages à basse vitesse et en retravaillant le dernier virage. Il a terminé cinquième, 40 secondes derrière Kimi Antonelli",
-      "summary_en": "McLaren driver Lando Norris suggested changes to the Losail circuit to improve overtaking, such as adding slow-speed corners and redesigning the final turn. He finished fifth, 40 seconds behind winner Kimi Antonelli"
     }
   ]
 }
