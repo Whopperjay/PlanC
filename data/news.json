@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-01T05:09:17Z",
+  "last_updated": "2026-12-01T08:10:49Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "903d6b700740",
+      "title": "Mercedes' rivals in 2027, Honda and penalties - F1 Q&A",
+      "title_fr": "Mercedes face à Honda et pénalités en 2027",
+      "title_en": "Mercedes' rivals in 2027, Honda and penalties – F1 Q&A",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6b7/live/01440890-ecce-11f1-9bde-a990e3a760d4.jpg",
+      "published_at": "2026-12-01T07:35:39+00:00",
+      "race_id": "qatar",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "Andrew Benson répond aux questions sur les rivaux de Mercedes en 2027, notamment Honda, et sur les pénalités après le Grand Prix du Qatar.",
+      "summary_en": "Andrew Benson answers questions about Mercedes' 2027 rivals, including Honda, and penalties after the Qatar Grand Prix."
+    },
+    {
+      "id": "88a1b2b38d0c",
+      "title": "Stats: Ferrari slump to biggest one-lap pace deficit since 2023 | 2026 Qatar Grand Prix stats and facts",
+      "title_fr": "Ferrari chute : déficit de vitesse record depuis 2023",
+      "title_en": "Ferrari slump: biggest one‑lap pace deficit since 2023",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/01/stats-ferrari-slump-to-biggest-one-lap-pace-deficit-since-2023/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-17-38-15-2-261129_R22_QATAR_DP_AV5_3184.jpg",
+      "published_at": "2026-12-01T07:15:38+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Ferrari a enregistré le pire weekend de vitesse depuis plus de trois ans à Losail, avec le plus grand déficit d'une seule course depuis 2023. Les statistiques détaillent la performance décevante.",
+      "summary_en": "Ferrari suffered its worst pace weekend in over three years at Losail, recording the biggest one‑lap deficit since 2023. The stats highlight the team's disappointing performance."
+    },
     {
       "id": "f2fd6e0191d2",
       "title": "\"All show, no substance\" - Toto Wolff critical of mooted Cadillac TWG sale",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le pilote McLaren Lando Norris a proposé des modifications au circuit de Losail pour augmenter les dépassements, notamment en ajoutant des virages à basse vitesse et en retravaillant le dernier virage. Il a terminé cinquième, 40 secondes derrière Kimi Antonelli",
       "summary_en": "McLaren driver Lando Norris suggested changes to the Losail circuit to improve overtaking, such as adding slow-speed corners and redesigning the final turn. He finished fifth, 40 seconds behind winner Kimi Antonelli"
-    },
-    {
-      "id": "e730b56f907f",
-      "title": "Stroll’s latest retirement breaks record for most non-classifications in a season | Formula 1",
-      "title_fr": "Stroll retire du Qatar, établit record de non-classifications",
-      "title_en": "Stroll withdraws from Qatar GP, sets record for most non-classifications",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/29/strolls-latest-retirement-breaks-record-for-most-non-classifications-in-a-season/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/03/racefansdotnet-24-03-23-21-03-36-1-AMR01343.jpg",
-      "published_at": "2026-11-29T18:25:49+00:00",
-      "race_id": "qatar",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Lance Stroll a retiré sa participation du Grand Prix du Qatar en raison d'une douleur dorsale, franchissant ainsi un record de 15 non-classifications cette saison.",
-      "summary_en": "Lance Stroll withdrew from the Qatar Grand Prix due to back pain, setting a record with 15 non-classifications this season."
-    },
-    {
-      "id": "5e41d102c36e",
-      "title": "Toto Wolff reveals extent of George Russell's Qatar GP damage: \"Had no tools to fight back\"",
-      "title_fr": "Wolff révèle l'ampleur des dégâts de Russell au Qatar",
-      "title_en": "Wolff reveals extent of Russell's damage at Qatar",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/toto-wolff-reveals-extent-of-george-russells-qatar-gp-damage-had-no-tools-to-fight-back/10879164/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10879164-b705-2.jpg",
-      "published_at": "2026-11-29T18:17:38+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff a expliqué que les dégâts subis par George Russell au Qatar auraient coûté presque une seconde par tour. Le pilote Mercedes a pris des débris dès le deuxième tour, endommageant son plancher.",
-      "summary_en": "Toto Wolff explained that the damage George Russell suffered at the Qatar GP could have cost almost a second per lap. The Mercedes driver picked up debris on the second lap, damaging his floor."
     }
   ]
 }
