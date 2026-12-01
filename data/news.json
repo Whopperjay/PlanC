@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-01T11:13:21Z",
+  "last_updated": "2026-12-01T14:16:13Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "47ecc88c9236",
+      "title": "Mercedes issues apology after mistakenly blaming Ferrari for George Russell’s Qatar GP damage",
+      "title_fr": "Mercedes s'excuse auprès de Ferrari après erreur de Toto Wolff",
+      "title_en": "Mercedes apologises to Ferrari after Toto Wolff mistake",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mercedes-apologises-to-ferrari-after-toto-wolff-wrongly-blames-ferrari-for-russells-qatar-gp-damage/10879406/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoejBY/s6/george-russell-mercedes-a10879406-b705-2.jpg",
+      "published_at": "2026-12-01T14:00:02+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Mercedes a présenté des excuses à Ferrari après que Toto Wolff ait, par erreur, blâmé l'équipe pour les dégâts causés à George Russell lors du Grand Prix du Qatar.",
+      "summary_en": "Mercedes issued an apology to Ferrari after Toto Wolff mistakenly blamed the team for the damage that ruined George Russell's race at the Qatar Grand Prix."
+    },
+    {
+      "id": "3b6c3b5309c9",
+      "title": "Oscar Piastri: Power units “aren’t really the cause of my struggles” in 2026",
+      "title_fr": "Piastri décroche le troisième à Losail",
+      "title_en": "Piastri takes third at Losail",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/oscar-piastri-power-units-arent-really-the-cause-of-my-struggles-in-2026/10879389/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7B33o2/s6/oscar-piastri-mclaren-a10879389-b706-2.jpg",
+      "published_at": "2026-12-01T13:00:02+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri a terminé troisième à Losail, remportant le titre de pilote du jour. McLaren a égalisé Red Bull avec 456 points, tandis que le pilote affirme que les unités de puissance ne sont pas la cause de ses difficultés.",
+      "summary_en": "Oscar Piastri finished third at Losail, earning Driver of the Day honours. McLaren matched Red Bull with 456 points, and the driver said power units were not the main cause of his struggles."
+    },
+    {
+      "id": "f371311989a3",
+      "title": "Red Bull admits “we owe him one” after Isack Hadjar’s Qatar front wing failure",
+      "title_fr": "Red Bull reconnaît qu’il doit une victoire à Hadjar après la panne d’aile",
+      "title_en": "Red Bull admits it owes Hadjar a result after front wing failure",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bull-admits-we-owe-him-one-after-isack-hadjars-qatar-front-wing-failure/10879382/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNZV72/s6/isack-hadjar-red-bull-racing-a10879382-b707-2.jpg",
+      "published_at": "2026-12-01T12:00:03+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Red Bull reconnaît qu’il doit une victoire à Isack Hadjar après la panne de son aile avant au Qatar. Le pilote a battu Max Verstappen avant de voir son véhicule se détériorer dès le premier tour.",
+      "summary_en": "Red Bull admits it owes Isack Hadjar a result after his front wing failed at the Qatar GP. The 22-year-old had outqualified Max Verstappen before the car broke down on lap one."
+    },
+    {
+      "id": "613d18bae1f4",
+      "title": "What actually went wrong with Hamilton’s steering wheel in Qatar",
+      "title_fr": "Volant de Hamilton défectueux à Qatar",
+      "title_en": "Hamilton's steering wheel fails in Qatar",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/hamiltons-steering-wheel-issue-in-qatar/10879616/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AarjY/s6/lewis-hamilton-ferrari-vsc-end-3.jpg",
+      "published_at": "2026-12-01T11:50:32+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le volant de Lewis Hamilton a présenté un dysfonctionnement lors du Grand Prix de Qatar, contribuant à son retard face à Kimi Antonelli. Ferrari a également lutté pour mettre son SF-26 en service.",
+      "summary_en": "Hamilton's steering wheel malfunctioned during the Qatar Grand Prix, contributing to his lag behind Kimi Antonelli. Ferrari also struggled to get its SF-26 into working order."
+    },
+    {
+      "id": "686780f82a1f",
+      "title": "What actually went wrong with Lewis Hamilton’s steering wheel in F1 Qatar GP",
+      "title_fr": "Volant de Lewis Hamilton défectueux à Qatar",
+      "title_en": "Lewis Hamilton’s steering wheel fails at Qatar GP",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/what-went-wrong-with-lewis-hamiltons-steering-wheel-in-f1-qatar-gp/10879601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AarjY/s6/lewis-hamilton-ferrari-vsc-end-2.jpg",
+      "published_at": "2026-12-01T11:50:09+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le volant de Lewis Hamilton a présenté un dysfonctionnement lors du Grand Prix de Qatar, affectant sa performance. Ferrari a également lutté, Kimi Antonelli terminant une minute devant Hamilton et Charles Leclerc.",
+      "summary_en": "Lewis Hamilton’s steering wheel malfunctioned during the Qatar GP, hampering his race. Ferrari also struggled, with Kimi Antonelli finishing a minute ahead of Hamilton and Charles Leclerc."
+    },
     {
       "id": "38963e327b1d",
       "title": "FIA reviews procedures after Qatar GP started with a marshal on the grid | Formula 1",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le pilote Mercedes, George Russell, a perdu son avance après avoir touché un champ de débris contenant la plaque d’aileron de Lindblad et des morceaux de polystyrène. L’incident a bouleversé le départ du Qatar.",
       "summary_en": "Mercedes driver George Russell lost his lead after hitting a debris field that included Lindblad's front‑wing endplate and polystyrene pieces. The incident disrupted the Qatar start."
-    },
-    {
-      "id": "3b9a3b66d633",
-      "title": "What more could Russell have done? Driver ratings",
-      "title_fr": "Russell : qu'est-ce qu'il aurait pu faire de plus ?",
-      "title_en": "What more could Russell have done?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cvrlg2800jewo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fda/live/4ec0d910-ec31-11f1-8af5-9744093ca9e9.jpg",
-      "published_at": "2026-11-29T20:36:52+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le commentateur Harry Benjamin de BBC Radio 5 Live a évalué les performances des pilotes lors du Grand Prix du Qatar, soulignant les points forts et les faiblesses de chacun.",
-      "summary_en": "BBC Radio 5 Live F1 commentator Harry Benjamin rated the drivers' performances at the Qatar Grand Prix, highlighting each driver's strengths and weaknesses."
-    },
-    {
-      "id": "54a7ddb9b778",
-      "title": "Red Bull reveals the extent of Max Verstappen's damage in F1 Qatar Grand Prix",
-      "title_fr": "Verstappen quatrième malgré un gros dommage à Lusail",
-      "title_en": "Verstappen fourth despite heavy damage at Lusail",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bull-reveals-the-extent-of-max-verstappens-damage-in-f1-qatar-grand-prix/10879233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBeNE6/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-11-29T20:16:07+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a terminé quatrième au Grand Prix du Qatar, mais a révélé que son Aston Martin avait subi d’importants dommages, notamment une aile avant délaminée et des trous dans les sidepods, suite à un contact avec Isack.",
-      "summary_en": "Max Verstappen finished fourth at the Qatar Grand Prix, but revealed his Aston Martin suffered heavy damage, including a delaminated front wing and holes in the sidepods after a contact with Isack."
-    },
-    {
-      "id": "e4d9a8512dd0",
-      "title": "Winners and losers from F1's lacklustre Qatar Grand Prix",
-      "title_fr": "Les gagnants et perdants du Qatar Grand Prix",
-      "title_en": "Winners and losers of the Qatar Grand Prix",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-lacklustre-qatar-grand-prix/10879223/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAeJq0/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": "2026-11-29T19:56:07+00:00",
-      "race_id": "lasvegas",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Le Qatar Grand Prix a confirmé le manque d'opportunités de dépassement sur le circuit de Lusail, où la présence de gravier et de débris a dominé la compétition. Les pilotes ont dû faire face à un spectacle peu excitant.",
-      "summary_en": "The Qatar Grand Prix highlighted a lack of overtaking opportunities on Lusail, with gravel and debris dominating the race. Drivers faced a dull spectacle, underscoring the circuit's unsuitability for F1."
-    },
-    {
-      "id": "29488d4f17e8",
-      "title": "Verstappen says Hadjar’s gravel spray on first lap left his car “full of holes” | Formula 1",
-      "title_fr": "Verstappen dénonce la pulvérisation de gravier de Hadjar qui a endommagé sa voiture",
-      "title_en": "Verstappen blames Hadjar's gravel spray for damaging his car",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/29/verstappen-says-hadjars-gravel-spray-on-first-lap-left-his-car-full-of-holes/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-17-03-48-1-SI202611290793.jpg",
-      "published_at": "2026-11-29T19:54:59+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a déclaré que la pulvérisation de gravier de son coéquipier Hadjar au premier tour avait laissé sa voiture « pleine de trous », compromettant ainsi sa course",
-      "summary_en": "Max Verstappen said that the gravel spray from teammate Hadjar on the first lap left his car “full of holes”, compromising his race"
-    },
-    {
-      "id": "fbfba5f5b5b5",
-      "title": "2026 Qatar Grand Prix interactive data: lap charts, times and tyres | 2026 Qatar Grand Prix interactive data",
-      "title_fr": "Pirelli impose double arrêt aux pilotes du Qatar",
-      "title_en": "Pirelli forces double pit stops at Qatar GP",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-interactive-data-lap-charts-times-and-tyres/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/qatar-lap-chart-2026.jpg",
-      "published_at": "2026-11-29T19:32:12+00:00",
-      "race_id": "qatar",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Pirelli a interdit aux équipes d’utiliser plus de 27 tours sur un même jeu de pneus, obligeant chaque pilote à faire deux arrêts aux stands lors du Grand Prix du Qatar.",
-      "summary_en": "Pirelli banned teams from running more than 27 laps on a single set of tyres, forcing every driver to pit twice during the Qatar Grand Prix."
     }
   ]
 }
