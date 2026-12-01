@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-01T17:18:07Z",
+  "last_updated": "2026-12-01T20:19:18Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "c8fbd44d2caa",
+      "title": "Alex Albon marries long-term partner Lily Muni He: \"Lifetime contract signed\"",
+      "title_fr": "Albon et Lily Muni He se marient",
+      "title_en": "Alex Albon marries Lily Muni He, signs lifetime contract",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/alex-albon-marries-long-term-partner-lily-muni-he-lifetime-contract-signed/10879761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Yv87bRx0/s6/alex-albon-williams-and-lily-m-a10879761-b708-2.jpg",
+      "published_at": "2026-12-01T18:08:27+00:00",
+      "race_id": "uk",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote de l'équipe de Formule 1 Alex Albon a épousé la golfeuse Lily Muni He. Le couple a partagé une photo de leur cérémonie intime, accompagnée d'une Porsche 911.",
+      "summary_en": "Williams driver Alex Albon married professional golfer Lily Muni He. The pair posted a photo of their intimate ceremony, featuring a classic Porsche 911."
+    },
+    {
+      "id": "2c153a5dc456",
+      "title": "Report: Max Verstappen to compete in Rolex 24 at Daytona",
+      "title_fr": "Verstappen se lance à Daytona pour le Rolex 24",
+      "title_en": "Verstappen to compete in Rolex 24 at Daytona",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/imsa/news/report-max-verstappen-to-compete-in-rolex-24-at-daytona/10879741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbr132/s6/max-verstappen-red-bull-racing-2.jpg",
+      "published_at": "2026-12-01T17:33:57+00:00",
+      "race_id": "lasvegas",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Red Bull, Max Verstappen, devrait faire ses débuts au Rolex 24 heures de Daytona en janvier, selon un rapport. Il a déjà voyagé à Daytona pour un tournage avant le Grand Prix de Las Vegas.",
+      "summary_en": "Red Bull driver Max Verstappen is set to debut at the Rolex 24 Hours of Daytona in January, according to a report from The Athletic. He already visited Daytona for a filming trip before the Las Vegas Grand Prix."
+    },
     {
       "id": "998cb549acd3",
       "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Lewis Hamilton a perdu une place à cause du mode VSC qui ne s’est pas désactivé comme prévu après le redémarrage. Le pilote de Mercedes a dû accepter la pénalité.",
       "summary_en": "Lewis Hamilton lost a spot because the Virtual Safety Car mode on his car did not cancel as it should after the restart. The Mercedes driver accepted the penalty."
-    },
-    {
-      "id": "6f2d78f1760e",
-      "title": "What was the \"crazy\" steering wheel issue that cost Lewis Hamilton up to eight seconds in Qatar GP?",
-      "title_fr": "Hamilton pénalisé par un volant défectueux à Qatar",
-      "title_en": "Hamilton penalised by faulty steering wheel in Qatar",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-crazy-steering-wheel-issue-that-cost-him-up-to-eight-seconds-in-qatar-gp/10879272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAeKL0/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": "2026-11-29T22:10:28+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Lewis Hamilton a perdu jusqu’à huit secondes à l’épreuve de Qatar à cause d’un problème de volant. La défaillance a pénalisé son temps de course, le laissant à la sixième place.",
-      "summary_en": "Lewis Hamilton lost up to eight seconds in the Qatar GP due to a steering wheel malfunction, which cost him time and left him in sixth place."
-    },
-    {
-      "id": "c28404961d28",
-      "title": "Video: Russell shows the part of Lindblad’s wing which became stuck to his car | Brief",
-      "title_fr": "Russell montre l’aile de Lindblad coincée sur sa voiture",
-      "title_en": "Russell shows Lindblad's wing stuck to his car",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/29/video-russell-shows-the-part-of-lindblads-wing-which-became-stuck-to-his-car/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/lindblad-russell.jpg",
-      "published_at": "2026-11-29T21:59:25+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Russell a dévoilé sur vidéo la partie de l’aile de Lando Norris qui s’est coincée sur sa voiture. L’incident n’a pas affecté la course.",
-      "summary_en": "Russell showed a video of the part of Lando Norris’s wing that got stuck to his car. The incident did not affect the race."
     }
   ]
 }
