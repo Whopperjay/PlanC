@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-02T05:22:05Z",
+  "last_updated": "2026-12-02T08:22:42Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "0ac4bb1b3bc5",
+      "title": "Nico Rosberg reveals how Toto Wolff, Niki Lauda reacted to his shock F1 exit",
+      "title_fr": "Rosberg révèle la réaction de Wolff et Lauda à son départ soudain",
+      "title_en": "Rosberg reveals how Wolff and Lauda reacted to his shock exit",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/nico-rosberg-reveals-how-toto-wolff-niki-lauda-reacted-to-his-shock-f1-exit/10879571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKJOKY/s6/nico-rosberg-mercedes.jpg",
+      "published_at": "2026-12-02T08:05:41+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Nico Rosberg, champion 2016, explique qu’il n’a rien regretté après son départ de la Formule 1. Il a dû dépasser Lewis Hamilton en 2016, et il partage les réactions de Toto Wolff et Niki Lauda.",
+      "summary_en": "Nico Rosberg, the 2016 champion, says he regrets nothing after leaving Formula 1. He had to outscore Lewis Hamilton that year, and he shares how Toto Wolff and Niki Lauda reacted to his shock exit."
+    },
+    {
+      "id": "6ce6501ae11a",
+      "title": "Red Bull vs McLaren, Haas vs Audi and more talking points for the 2026 Abu Dhabi GP | Formula 1",
+      "title_fr": "Red Bull vs McLaren, Haas vs Audi : points clés pour Abu Dhabi 2026",
+      "title_en": "Red Bull vs McLaren, Haas vs Audi: key talking points for Abu Dhabi 2026",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/02/red-bull-vs-mclaren-haas-vs-audi-and-more-talking-points-for-the-2026-abu-dhabi-grand-prix/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-19-26-12-8-2307387100.jpg",
+      "published_at": "2026-12-02T07:15:29+00:00",
+      "race_id": "abudhabi",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Le Grand Prix d'Abu Dhabi 2026 sera décisif pour le championnat. Les points clés incluent la rivalité Red Bull-McLaren, la bataille Haas-Audi et les stratégies de chaque équipe pour sécuriser la victoire finale.",
+      "summary_en": "The 2026 Abu Dhabi Grand Prix will decide the championship. Key talking points include the Red Bull‑McLaren rivalry, the Haas‑Audi battle, and each team's strategy to secure the final win."
+    },
     {
       "id": "09ef87bbdde9",
       "title": "On This Day: Champion Rosberg shocks Formula 1 by announcing retirement | Brief",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "McLaren poursuit Gordon Murray, ancien designer du légendaire MP4/4, pour l’usage de son supercar F1. Le litige soulève des questions sur la propriété intellectuelle et les droits de conception.",
       "summary_en": "McLaren is suing former MP4/4 designer Gordon Murray over the use of its F1 supercar. The lawsuit raises issues of intellectual property and design rights."
-    },
-    {
-      "id": "32f9b4fa9121",
-      "title": "Russell can’t wait for “atrocious” season to end | Formula 1",
-      "title_fr": "Russell réclame la fin de la saison après l'accident à Losail",
-      "title_en": "Russell wants season to end after Losail mishap",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/30/russell-cant-wait-for-atrocious-season-to-end/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-20-30-37-2-M659766_F1_QATAR_GRAND_PRIX_20262.jpg",
-      "published_at": "2026-11-30T07:15:25+00:00",
-      "race_id": null,
-      "category": "accident",
-      "tags": [
-        "accident"
-      ],
-      "importance": 90,
-      "is_breaking": false,
-      "summary_fr": "George Russell exprime son exaspération après l'accident qui l'a fait perdre la tête de course à Losail. Le pilote Mercedes souhaite que la saison se termine rapidement.",
-      "summary_en": "George Russell expresses frustration after the mishap that cost him the lead at Losail. The Mercedes driver wants the season to end quickly."
-    },
-    {
-      "id": "c894e688ba57",
-      "title": "How to watch the 2026 Abu Dhabi Grand Prix live this weekend | TV Times",
-      "title_fr": "Comment suivre le Grand Prix d'Abu Dhabi 2026 en direct ce week-end",
-      "title_en": "How to watch the 2026 Abu Dhabi Grand Prix live this weekend",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/30/how-to-watch-the-2026-abu-dhabi-grand-prix-live-this-weekend/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2025/12/racefansdotnet-24-12-07-13-24-49-2-SI202512070150.jpg",
-      "published_at": "2026-11-30T06:58:58+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "La Formule 1 s'apprête à prendre Yas Marina pour le Grand Prix d'Abu Dhabi 2026. Voici les horaires et les chaînes pour suivre la course en direct.",
-      "summary_en": "Formula 1 heads to Yas Marina for the 2026 Abu Dhabi Grand Prix. Here are the times and channels to watch the race live."
     }
   ]
 }
