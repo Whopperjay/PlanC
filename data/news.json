@@ -1,7 +1,121 @@
 {
-  "last_updated": "2026-12-02T14:23:50Z",
+  "last_updated": "2026-12-02T17:25:00Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "aa151973d99d",
+      "title": "The lessons Abu Dhabi can give Red Bull as it assesses F1 2027 development",
+      "title_fr": "Abu Dhabi, test décisif pour Red Bull 2027",
+      "title_en": "Abu Dhabi, Red Bull's 2027 Development Test",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/the-lessons-abu-dhabi-can-give-red-bull-as-it-assesses-f1-2027-development/10879946/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7Q4qp6/s6/max-verstappen-red-bull-racing-2.jpg",
+      "published_at": "2026-12-02T17:00:03+00:00",
+      "race_id": "azerbaijan",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Laurent Mekies estime que le Grand Prix d'Abu Dhabi donnera à Red Bull un indicateur clé pour orienter le développement 2027. La saison 2026 se termine ce week-end, l'équipe vise la troisième place après la mise à jour Baku.",
+      "summary_en": "Laurent Mekies says Abu Dhabi GP will give Red Bull a key indicator for 2027 car development. The 2026 season ends this weekend, and the team is targeting third place after the Baku upgrade."
+    },
+    {
+      "id": "0e2747419f57",
+      "title": "Red Bull to use Abu Dhabi GP as key indicator for F1 2027 development",
+      "title_fr": "Red Bull vise Abu Dhabi pour la 2027",
+      "title_en": "Red Bull looks to Abu Dhabi for 2027",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bull-to-use-abu-dhabi-gp-as-important-indicator-for-f1-2027-development/10879875/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKaOpY/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-02T16:57:30+00:00",
+      "race_id": "azerbaijan",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Laurent Mekies estime que le Grand Prix d’Abu Dhabi donnera à Red Bull un indicateur important pour orienter le développement de la voiture en 2027. La saison 2026 se termine ce week‑end, et l’équipe se prépare déjà.",
+      "summary_en": "Laurent Mekies says Abu Dhabi will give Red Bull a key indicator for 2027 car development. The 2026 season ends this weekend, and the team is already planning ahead."
+    },
+    {
+      "id": "1947fb692d95",
+      "title": "Five things to look out for at F1's Abu Dhabi GP",
+      "title_fr": "Cinq points à surveiller lors du Grand Prix d'Abu Dhabi",
+      "title_en": "Five things to watch at the Abu Dhabi GP",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/five-things-to-look-out-for-at-f1s-abu-dhabi-gp/10879931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qe8m832/s6/f1-cars-lined-up-at-the-start-.jpg",
+      "published_at": "2026-12-02T16:05:06+00:00",
+      "race_id": "abudhabi",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Le Grand Prix d'Abu Dhabi, 23e et dernier tour de la saison 2026, se tient au circuit Yas Marina, le plus long de l’histoire. L’article détaille cinq éléments clés à surveiller.",
+      "summary_en": "The Abu Dhabi Grand Prix, the 23rd and final round of the 2026 season, takes place at Yas Marina, the longest circuit in history. The article outlines five key elements to watch."
+    },
+    {
+      "id": "fadd740959b9",
+      "title": "Spotlight: Verstappen to enter next month’s Daytona 24 Hours with Juncadella and Gounon | Brief",
+      "title_fr": "Verstappen confirme son entrée aux 24 Heures de Daytona",
+      "title_en": "Verstappen confirms entry to Daytona 24 Hours",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/02/spotlight-verstappen-to-enter-next-months-daytona-24-hours-with-juncadella-and-gounon/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-02-15-26-15-1-SI202605150223.jpg",
+      "published_at": "2026-12-02T15:28:13+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Red Bull, Max Verstappen, a annoncé qu'il participera aux 24 Heures de Daytona, avec les coéquipiers Juncadella et Gounon. Cette décision marque un nouveau défi hors Formule 1.",
+      "summary_en": "Red Bull driver Max Verstappen has confirmed he will race in the Daytona 24 Hours, teaming up with Juncadella and Gounon. The move signals a new challenge outside Formula 1."
+    },
+    {
+      "id": "1da5fffbd1a8",
+      "title": "Verstappen to contest 2027 Daytona 24 Hours with Mercedes",
+      "title_fr": "Verstappen s'apprête à courir les 24 Heures de Daytona avec Mercedes",
+      "title_en": "Verstappen to race Daytona 24 Hours with Mercedes",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/imsa/news/verstappen-to-contest-daytona-24-hours-with-mercedes/10879912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgZAxY/s6/max-verstappen-verstappen-raci.jpg",
+      "published_at": "2026-12-02T15:05:09+00:00",
+      "race_id": "lasvegas",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen, champion du monde de Formule 1, a confirmé qu'il participera aux 24 Heures de Daytona 2027 avec Mercedes. L'annonce vient après ses propos à Las Vegas.",
+      "summary_en": "Max Verstappen, four-time F1 world champion, has confirmed he will race the 2027 Daytona 24 Hours with Mercedes. The announcement follows his comments in Las Vegas."
+    },
+    {
+      "id": "f2daf304330e",
+      "title": "Official: Max Verstappen to race in Daytona 24 Hours with surprise Mercedes team",
+      "title_fr": "Verstappen en 24h de Daytona avec une équipe Mercedes surprise",
+      "title_en": "Verstappen to race in Daytona 24 Hours with surprise Mercedes team",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/imsa/news/max-verstappen-confirms-daytona-24-hours-entry-with-surprise-mercedes-team/10879908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjgvWY/s6/max-verstappen-verstappen-raci.jpg",
+      "published_at": "2026-12-02T15:04:51+00:00",
+      "race_id": "lasvegas",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen, champion du monde de Formule 1 à quatre titres, a confirmé sa participation aux 24h de Daytona du 28 au 31 janvier 2027, en équipe Mercedes, une annonce qui surprend les fans.",
+      "summary_en": "Max Verstappen, the four-time Formula One world champion, has confirmed his entry for the 24 Hours of Daytona from 28-31 January 2027, racing with a surprise Mercedes team, a move that has surprised fans."
+    },
     {
       "id": "153b2912c754",
       "title": "Drugovich and Zhou to drive for Cadillac in post-season testing | Formula 1",
@@ -647,120 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Kimi Antonelli a reçu l'autorisation de Toto Wolff pour piloter la Nordschleife aux côtés de Max Verstappen, après que le champion 2026 ait évoqué un partage de voiture.",
       "summary_en": "Kimi Antonelli has been cleared by Toto Wolff to race the Nordschleife alongside Max Verstappen, after the 2026 champion hinted at sharing a car."
-    },
-    {
-      "id": "4ff155e2b6b3",
-      "title": "Lewis Hamilton claims Ferrari is up to 40 bhp down as Frederic Vasseur reveals 2027 rethink",
-      "title_fr": "Hamilton dénonce 40 chevaux de moins chez Ferrari, Vasseur annonce révision 2027",
-      "title_en": "Hamilton accuses Ferrari of 40 bhp deficit, Vasseur announces 2027 rethink",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-claims-ferrari-is-up-to-40-bhp-down-as-frederic-vasseur-reveals-2027-rethink/10879354/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2eZxe8jY/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": "2026-11-30T12:13:03+00:00",
-      "race_id": "lasvegas",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a déclaré que Ferrari est en déficit d'environ 40 chevaux, tandis que le directeur technique Frédéric Vasseur a annoncé une révision majeure de la voiture pour 2027. La Scuderia doit encore progresser pour viser la première place.",
-      "summary_en": "Lewis Hamilton claims Ferrari is down about 40 bhp, while technical director Frédéric Vasseur announces a major 2027 rethink. The Scuderia still has work to do to aim for the top spot."
-    },
-    {
-      "id": "0bfaf4864166",
-      "title": "Fred Vasseur hits back at Ferrari team orders questions: “Nothing happened today”",
-      "title_fr": "Vasseur riposte sur les ordres de Ferrari : « Rien ne s'est passé aujourd'hui »",
-      "title_en": "Vasseur hits back at Ferrari team orders: 'Nothing happened today'",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fred-vasseur-hits-back-at-ferrari-team-orders-questions-nothing-happened-today/10879345/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10879345-b704-2.jpg",
-      "published_at": "2026-11-30T11:35:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Après la victoire de Hamilton et Leclerc à Losail, Fred Vasseur a rejeté les accusations d'ordres de Ferrari, affirmant que rien n'avait été fait aujourd'hui.",
-      "summary_en": "After Hamilton and Leclerc finished sixth and seventh at Losail, Fred Vasseur denied Ferrari team‑order allegations, insisting nothing was done today."
-    },
-    {
-      "id": "4f425e4c97cd",
-      "title": "Who slept best last night: Toto Wolff",
-      "title_fr": "Kimi Antonelli propose de laisser passer Wolff à la fin du Qatar Grand Prix",
-      "title_en": "Kimi Antonelli offers to let Wolff pass at Qatar GP finish",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/who-slept-best-last-night-toto-wolff-10879386/10879386/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNLpG2/s6/toto-wolff-mercedes.jpg",
-      "published_at": "2026-11-30T11:04:12+00:00",
-      "race_id": "spain-madrid",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli a proposé à l'équipe Mercedes de laisser passer Toto Wolff à la fin du Qatar Grand Prix, surprenant les commentateurs et les spectateurs. Le pilote a déjà accompli tout ce qu'il voulait cette saison.",
-      "summary_en": "Kimi Antonelli offered Mercedes to let Toto Wolff pass at the end of the Qatar Grand Prix, surprising commentators and viewers. The driver has already achieved everything he wanted this season."
-    },
-    {
-      "id": "196b2f928345",
-      "title": "Lance Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
-      "title_fr": "Stroll en suspens pour le Grand Prix d'Abu Dhabi après douleur dorsale",
-      "title_en": "Stroll in doubt for Abu Dhabi GP after back pain",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lance-stroll-in-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879372/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAe1x0/s6/lance-stroll-aston-martin-raci-2.jpg",
-      "published_at": "2026-11-30T10:36:37+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Aston Martin, Lance Stroll, est en suspens pour le Grand Prix d'Abu Dhabi après avoir quitté le Qatar en raison d'une douleur dorsale. Il n'a couru que 25 des 57 tours à Lusail",
-      "summary_en": "Aston Martin driver Lance Stroll is in doubt for the Abu Dhabi GP after leaving the Qatar Grand Prix with back pain. He completed only 25 of the 57 laps at Lusail"
-    },
-    {
-      "id": "35c04d5ead9f",
-      "title": "Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
-      "title_fr": "Stroll en suspens pour le Grand Prix d'Abu Dhabi après douleur dorsale au Qatar",
-      "title_en": "Stroll a doubt for Abu Dhabi GP after back pain",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgK1MQY/s6/lance-stroll-aston-martin-raci-2.jpg",
-      "published_at": "2026-11-30T10:36:11+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Lance Stroll, pilote Aston Martin, est en suspens pour le Grand Prix d'Abu Dhabi après avoir quitté le Qatar en raison d'une douleur dorsale. Il n'a couru que 25 des 57 tours.",
-      "summary_en": "Aston Martin driver Lance Stroll is a fitness doubt for Abu Dhabi GP after retiring from Qatar due to back pain. He completed only 25 of 57 laps."
-    },
-    {
-      "id": "1d387999a042",
-      "title": "Formula 1 “will always be hybrid”, says Domenicali | Formula 1",
-      "title_fr": "Domenicali : la F1 restera toujours hybride",
-      "title_en": "Domenicali: F1 will always stay hybrid",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/30/formula-1-will-always-be-hybrid-says-domenicali/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/05/racefansdotnet-24-05-01-10-34-12-1-2274023494.jpg",
-      "published_at": "2026-11-30T10:26:07+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le directeur général Stefano Domenicali affirme que la Formule 1 ne quittera jamais son mélange d’énergie thermique et électrique.",
-      "summary_en": "CEO Stefano Domenicali says Formula 1 will never abandon its blend of combustion and electric power."
     }
   ]
 }
