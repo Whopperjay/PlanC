@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T13:00:20Z",
-  "model": "claude",
+  "generated_at": "2026-12-02T02:21:31Z",
+  "model": "openai/gpt-oss-120b",
   "predictions": [
     {
       "event_id": "barcelona_grand_prix",
@@ -232,15 +232,15 @@
       "race_id": "abu_dhabi",
       "session_type": "qualifying",
       "session_date": "2026-12-05T14:00:00+00:00",
-      "p1": "antonelli",
-      "p2": "russell",
-      "p3": "max_verstappen",
-      "reasoning_fr": "Antonelli domine 2026 avec 427 points et 111 d'avance : la Mercedes est la référence sur un tour. Yas Marina, avec ses longues lignes droites et son secteur 3 sinueux, récompense l'efficacité moteur et l'adhérence arrière, deux points forts de la W17. Russell, excellent en qualif, peut créer la surprise. Verstappen reste le seul capable de s'intercaler.",
-      "reasoning_en": "Antonelli dominates 2026 with 427 points and a 111-point lead: Mercedes is the benchmark over one lap. Yas Marina's long straights and twisty final sector reward power-unit efficiency and rear grip, both W17 strengths. Russell, a strong qualifier, could upset him. Verstappen remains the only driver able to split the Mercedes pair.",
-      "confidence": "medium",
-      "key_factor_fr": "Supériorité Mercedes sur un tour et dynamique d'Antonelli",
+      "p1": "russell",
+      "p2": "antonelli",
+      "p3": "norris",
+      "reasoning_fr": "Russell a affiché le meilleur rythme en qualification à Doha, décrochant la pole. Antonelli, champion et très rapide, a confirmé sa forme en se classant deuxième, tandis que Norris, après son problème de départ à Doha, a retrouvé son rythme et profite de l'évolution du grip à Yas Marina. Mercedes domine le tour rapide, McLaren suit de près, et la progression du circuit rend les temps très serrés.",
+      "reasoning_en": "Russell posted the strongest single‑lap pace in Qatar qualifying, taking pole. Champion Antonelli proved his speed by securing second, while Norris, after a Doha start issue, regained form and benefits from the track’s grip evolution at Yas Marina. Mercedes shows superior one‑lap performance, McLaren is close behind, and the circuit’s rapid evolution keeps the top times tightly contested.",
+      "confidence": "high",
+      "key_factor_fr": "Qualif récente + évolution du grip + Mercedes rapide",
       "news_used_ids": [],
-      "generated_at": "2026-12-01T13:00:20Z"
+      "generated_at": "2026-12-02T02:21:30Z"
     },
     {
       "event_id": "abu_dhabi_grand_prix",
@@ -250,12 +250,12 @@
       "p1": "antonelli",
       "p2": "russell",
       "p3": "max_verstappen",
-      "reasoning_fr": "Antonelli arrive à Abu Dhabi déjà sacré avec 111 points d'avance, et la Mercedes reste la référence de la saison 2026. Russell confirme la force de l'équipe, troisième au championnat. Verstappen, qui a remporté de nombreuses victoires à Yas Marina, maximise une Red Bull moins rapide. Les Ferrari et les McLaren sont en retrait sur le rythme de course.",
-      "reasoning_en": "Antonelli arrives in Abu Dhabi as champion with a 111-point lead, and Mercedes remains the benchmark car of 2026. Russell, third in the standings, backs up the team's strength. Verstappen has won many times at Yas Marina and gets the most out of a slower Red Bull. Ferrari and McLaren have lacked race pace by comparison.",
-      "confidence": "medium",
-      "key_factor_fr": "Domination Mercedes en 2026 et Verstappen très fort à Yas Marina",
+      "reasoning_fr": "Antonelli a dominé la course du Qatar et a qualifié 2e, Russell a pris la pole et fini 2e. Mercedes montre une excellente gestion des pneus sur Yas, où le dépassement reste difficile. Verstappen, malgré une qualification 6e, bénéficie d'une stratégie Red Bull solide et d'une vitesse de pointe supérieure, ce qui le place naturellement en podium derrière les deux Mercedes.",
+      "reasoning_en": "Antonelli won the Qatar race and qualified second, while Russell secured pole and finished second. Mercedes demonstrates superior tyre management on Yas, where overtaking is limited. Verstappen, despite a sixth‑place qualifying, has Red Bull’s strong race strategy and higher top‑speed, positioning him naturally on the podium behind the two Mercedes drivers.",
+      "confidence": "high",
+      "key_factor_fr": "Grille de départ + gestion pneus Mercedes",
       "news_used_ids": [],
-      "generated_at": "2026-12-01T13:00:13Z"
+      "generated_at": "2026-12-02T02:21:18Z"
     }
   ]
 }
