@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-02T17:25:00Z",
+  "last_updated": "2026-12-02T20:25:23Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "ddd3519639fb",
+      "title": "Dale Earnhardt Jr. compares Verstappen at Rolex 24 to Dale Sr. running it: \"Maybe even bigger than that\"",
+      "title_fr": "Verstappen débute à la Rolex 24, Dale Earnhardt Jr. le compare à son père",
+      "title_en": "Verstappen debuts at Rolex 24, Dale Earnhardt Jr. compares him to his father",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/imsa/news/dale-earnhardt-jr-compares-verstappen-at-rolex-24-to-dale-sr-running-it-maybe-even-bigger-than-that/10879956/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NobPR0/s6/gettyimages-78605405.jpg",
+      "published_at": "2026-12-02T18:25:16+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen fera son premier départ à la Rolex 24 de Daytona en janvier, accompagné de Jules Gounon et Daniel Juncadella, dans une Mercedes-AMG GT3. Dale Earnhardt Jr. le compare à son père, Dale Sr.",
+      "summary_en": "Max Verstappen will make his Rolex 24 debut at Daytona in January, driving a Mercedes-AMG GT3 with Jules Gounon and Daniel Juncadella. Dale Earnhardt Jr. compares him to his father, Dale Sr."
+    },
+    {
+      "id": "e1bae81313cb",
+      "title": "Verstappen to make debut at Daytona 24-hour race",
+      "title_fr": "Verstappen tente la Daytona 24h",
+      "title_en": "Verstappen to try Daytona 24h",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3493/live/1a395250-ee73-11f1-b90e-97940d1d4fba.jpg",
+      "published_at": "2026-12-02T17:31:31+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le champion du monde de Formule 1, Max Verstappen, prévoit de participer à la Daytona 24h, l'un des plus grands événements de la saison américaine, pendant la pause F1.",
+      "summary_en": "Four-time Formula One world champion Max Verstappen plans to compete in the Daytona 24-hour race, one of America's biggest motorsport events, during the F1 off‑season."
+    },
     {
       "id": "aa151973d99d",
       "title": "The lessons Abu Dhabi can give Red Bull as it assesses F1 2027 development",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Un clip de 12 secondes d'un yacht à Yas Marina montre un spectateur de F1 dans un cadre de luxe, suscitant l'étonnement des spectateurs.",
       "summary_en": "A 12‑second clip of a yacht at Yas Marina shows a F1 spectator in ultimate luxury, sparking spectators' astonishment."
-    },
-    {
-      "id": "a591f7f81e95",
-      "title": "George Russell inspects 'fidget spinner' Mercedes damage as Qatar GP \"sums up our season\"",
-      "title_fr": "Russell examine les dégâts d'un morceau de fibre de carbone sur la Mercedes après le Qatar GP",
-      "title_en": "Russell examines Mercedes damage after Qatar GP",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/like-a-fidget-spinner-george-russell-reveals-staggering-lap-2-damage-after-saying-qatar-gp-sums-up-/10879413/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vwp9V2/s6/george-russell-mercedes-a10879413-b705-2.jpg",
-      "published_at": "2026-11-30T13:25:01+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "George Russell a pris la pole position à Losail, mais a terminé deuxième derrière Kimi Antonelli. Il a partagé des photos du sol avant endommagé par un morceau de fibre de carbone, rappelant la fragilité de la voiture.",
-      "summary_en": "George Russell took pole at Losail but finished second behind teammate Kimi Antonelli. He posted garage photos showing the front floor damaged by a stray carbon‑fiber piece, highlighting the car's fragility."
-    },
-    {
-      "id": "27766693e2d5",
-      "title": "Toto Wolff gives Kimi Antonelli green light to race Nordschleife with Max Verstappen",
-      "title_fr": "Antonelli autorisé à courir Nordschleife avec Verstappen",
-      "title_en": "Antonelli cleared to race Nordschleife with Verstappen",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/toto-wolff-gives-kimi-antonelli-green-light-to-race-nordschleife-with-max-verstappen/10879367/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/25dLZ990/s6/andrea-kimi-antonelli-mercedes-a10879367-b708-3.jpg",
-      "published_at": "2026-11-30T12:46:58+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli a reçu l'autorisation de Toto Wolff pour piloter la Nordschleife aux côtés de Max Verstappen, après que le champion 2026 ait évoqué un partage de voiture.",
-      "summary_en": "Kimi Antonelli has been cleared by Toto Wolff to race the Nordschleife alongside Max Verstappen, after the 2026 champion hinted at sharing a car."
     }
   ]
 }
