@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-01T23:19:31Z",
+  "last_updated": "2026-12-02T02:21:10Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "09ef87bbdde9",
+      "title": "On This Day: Champion Rosberg shocks Formula 1 by announcing retirement | Brief",
+      "title_fr": "Rosberg annonce sa retraite après victoire de champion",
+      "title_en": "Rosberg announces retirement after winning title",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/02/on-this-day-nico-rosberg-announces-retirement/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-11-27-15-25-38-6-XPB_857160_HiRes.jpg",
+      "published_at": "2026-12-02T00:01:00+00:00",
+      "race_id": null,
+      "category": "breaking",
+      "tags": [
+        "breaking"
+      ],
+      "importance": 92,
+      "is_breaking": true,
+      "summary_fr": "Le champion de Formule 1, Nico Rosberg, a annoncé sa retraite cinq jours après avoir remporté le championnat. Sa décision surprend le monde de la F1.",
+      "summary_en": "Formula 1 champion Nico Rosberg announced his retirement five days after winning the title, shocking the sport."
+    },
+    {
+      "id": "6dc850e40cb4",
+      "title": "McLaren apologises to Lando Norris for Qatar start issue: “Should never happen twice”",
+      "title_fr": "McLaren s'excuse auprès de Norris après problème de départ à Qatar",
+      "title_en": "McLaren apologises to Norris after Qatar start issue",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKNAvY/s6/lando-norris-mclaren-a10879394-b706-2.jpg",
+      "published_at": "2026-12-01T23:24:11+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "McLaren a présenté ses excuses à Lando Norris après un problème de départ qui a fait perdre son podium à Qatar. Le pilote a déclaré que cela ne devait pas se reproduire.",
+      "summary_en": "McLaren apologized to Lando Norris after a start issue that cost him a podium in Qatar. The driver said it should never happen again."
+    },
     {
       "id": "c8fbd44d2caa",
       "title": "Alex Albon marries long-term partner Lily Muni He: \"Lifetime contract signed\"",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le directeur de Mercedes, Toto Wolff, explique comment il gère le décalage horaire d’une saison de 24 courses grâce à la musculation intensive et à une alimentation sans compléments.",
       "summary_en": "Mercedes team principal Toto Wolff explains how he copes with a 24-race season's jet lag through heavy weightlifting and a no-supplement diet."
-    },
-    {
-      "id": "f07a5a427c18",
-      "title": "Lewis Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
-      "title_fr": "Hamilton subit problème de volant en Qatar",
-      "title_en": "Hamilton's steering wheel glitch costs him eight seconds in Qatar",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaVM42/s6/lewis-hamilton-ferrari-2.jpg",
-      "published_at": "2026-11-29T22:12:58+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Lewis Hamilton a subi un problème de volant qui lui a coûté jusqu’à huit secondes, le faisant terminer à la sixième place. Ferrari reste deuxième du championnat des constructeurs.",
-      "summary_en": "Lewis Hamilton suffered a steering wheel problem that cost him up to eight seconds, finishing sixth. Ferrari remains second in the constructors' championship."
-    },
-    {
-      "id": "31b1f9cfc60d",
-      "title": "Hamilton says he was stuck in VSC mode after the restart | Formula 1",
-      "title_fr": "Hamilton bloqué en mode VSC après le redémarrage",
-      "title_en": "Hamilton stuck in VSC mode after restart",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/11/29/hamilton-says-he-was-stuck-in-vsc-mode-after-the-restart/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-18-15-45-6-261129_R22_QATAR_DP_VA1_8453.jpg",
-      "published_at": "2026-11-29T22:11:00+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a perdu une place à cause du mode VSC qui ne s’est pas désactivé comme prévu après le redémarrage. Le pilote de Mercedes a dû accepter la pénalité.",
-      "summary_en": "Lewis Hamilton lost a spot because the Virtual Safety Car mode on his car did not cancel as it should after the restart. The Mercedes driver accepted the penalty."
     }
   ]
 }
