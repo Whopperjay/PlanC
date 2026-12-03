@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T13:00:19Z",
-  "model": "claude",
+  "generated_at": "2026-12-03T02:26:05Z",
+  "model": "openai/gpt-oss-120b",
   "predictions": [
     {
       "event_id": "barcelona_grand_prix",
@@ -232,15 +232,15 @@
       "race_id": "abu_dhabi",
       "session_type": "qualifying",
       "session_date": "2026-12-05T14:00:00+00:00",
-      "p1": "antonelli",
-      "p2": "russell",
-      "p3": "max_verstappen",
-      "reasoning_fr": "Mercedes domine la saison 2026 et Red Bull admet ne pas comprendre son avance. Antonelli, leader avec 111 points d'avance, est en pleine confiance et vise le record de Hamilton. Russell, excellent qualifieur et spécialiste de Yas Marina, reste son principal rival. Verstappen est le seul à pouvoir intercaler sa Red Bull, grâce à un tour lancé parfait.",
-      "reasoning_en": "Mercedes has dominated 2026, and Red Bull admits it can't explain their edge. Antonelli leads by 111 points, is full of confidence and is chasing Hamilton's record. Russell, a strong qualifier with a good record at Yas Marina, is his main threat. Verstappen is the only driver likely to split the Mercedes, if he nails his flying lap.",
+      "p1": "russell",
+      "p2": "antonelli",
+      "p3": "norris",
+      "reasoning_fr": "Russell a remporté la dernière qualification à Doha (P1) et montre une excellente constance sur circuits à évolution rapide. Antonelli, deuxième à Doha, domine le championnat et possède un rythme de tour exceptionnel, ce qui le place naturellement en tête. Norris, troisième à Doha, a prouvé sa rapidité en qualification et bénéficie d'une McLaren bien équilibrée pour le circuit de Yas Marina. Ces t",
+      "reasoning_en": "Russell topped the recent Qatar qualifying (P1) and consistently excels on tracks that evolve quickly. Antonelli, second in Qatar, leads the championship and delivers exceptional single‑lap pace, making him a natural front‑runner. Norris, third in Qatar, has shown strong qualifying speed and benefits from a well‑balanced McLaren suited to Yas Marina. Together they reflect recent qualifying form, o",
       "confidence": "medium",
-      "key_factor_fr": "Domination Mercedes sur un tour, Antonelli en confiance",
+      "key_factor_fr": "Forme récente en qualification",
       "news_used_ids": [],
-      "generated_at": "2026-12-02T13:00:19Z"
+      "generated_at": "2026-12-03T02:26:04Z"
     },
     {
       "event_id": "abu_dhabi_grand_prix",
@@ -250,12 +250,12 @@
       "p1": "antonelli",
       "p2": "russell",
       "p3": "max_verstappen",
-      "reasoning_fr": "Mercedes domine 2026 : Antonelli, leader avec 111 points d'avance, est en pleine confiance et vise un record à Abu Dhabi. Russell complète un probable doublé Mercedes sur un circuit qui récompense la traction et l'efficacité moteur. Verstappen reste le meilleur des autres, même si Red Bull admet ne pas comprendre l'écart. Ferrari et McLaren sont un cran derrière.",
-      "reasoning_en": "Mercedes has dominated 2026: Antonelli leads by 111 points, is full of confidence and is chasing a record in Abu Dhabi. Russell should complete a likely Mercedes one-two at a track that rewards traction and power-unit efficiency. Verstappen remains the best of the rest, even though Red Bull admits it can't explain the gap. Ferrari and McLaren look a step behind.",
+      "reasoning_fr": "Antonelli, champion et vainqueur du Qatar, démarre en pole probable grâce à la vitesse pure de Mercedes sur Yas Marina. Russell, deuxième en qualification et très constant, assure la 2e place. Verstappen, malgré son implication à Daytona, reste le meilleur de Red Bull et profite de la stratégie pneus pour monter sur le podium.",
+      "reasoning_en": "Antonelli, the champion and Qatar winner, is likely to start from pole thanks to Mercedes' outright speed at Yas Marina. Russell, second in qualifying and consistently strong, secures P2. Verstappen, despite his Daytona focus, remains Red Bull's fastest and will use tyre strategy to clinch a podium spot.",
       "confidence": "medium",
-      "key_factor_fr": "Domination Mercedes et moteur 2026 supérieur à Yas Marina",
+      "key_factor_fr": "Qualif et supériorité Mercedes sur Yas Marina",
       "news_used_ids": [],
-      "generated_at": "2026-12-02T13:00:12Z"
+      "generated_at": "2026-12-03T02:25:52Z"
     }
   ]
 }
