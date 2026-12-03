@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:00:04Z",
+  "generated_at": "2026-12-03T13:00:20Z",
   "model": "claude",
   "predictions": [
     {
@@ -232,15 +232,15 @@
       "race_id": "abu_dhabi",
       "session_type": "qualifying",
       "session_date": "2026-12-05T14:00:00+00:00",
-      "p1": "russell",
-      "p2": "antonelli",
-      "p3": "norris",
-      "reasoning_fr": "Russell a remporté la dernière qualification à Doha (P1) et montre une excellente constance sur circuits à évolution rapide. Antonelli, deuxième à Doha, domine le championnat et possède un rythme de tour exceptionnel, ce qui le place naturellement en tête. Norris, troisième à Doha, a prouvé sa rapidité en qualification et bénéficie d'une McLaren bien équilibrée pour le circuit de Yas Marina. Ces t",
-      "reasoning_en": "Russell topped the recent Qatar qualifying (P1) and consistently excels on tracks that evolve quickly. Antonelli, second in Qatar, leads the championship and delivers exceptional single‑lap pace, making him a natural front‑runner. Norris, third in Qatar, has shown strong qualifying speed and benefits from a well‑balanced McLaren suited to Yas Marina. Together they reflect recent qualifying form, o",
+      "p1": "antonelli",
+      "p2": "russell",
+      "p3": "max_verstappen",
+      "reasoning_fr": "Antonelli domine 2026 avec 427 pts, 111 d'avance : la Mercedes est la référence du nouveau règlement. Yas Marina, avec ses longues lignes droites et son secteur 3 lent, récompense l'efficacité moteur et la traction, deux points forts de la W17. Russell, excellent qualifieur, complète probablement la première ligne. Verstappen reste la menace principale grâce à son talent sur un tour lancé.",
+      "reasoning_en": "Antonelli dominates 2026 with 427 pts and a 111-point lead: Mercedes is the benchmark of the new regulations. Yas Marina's long straights and slow final sector reward power-unit efficiency and traction, both W17 strengths. Russell, a strong qualifier, likely completes the front row. Verstappen remains the main threat thanks to his one-lap brilliance.",
       "confidence": "medium",
-      "key_factor_fr": "Forme récente en qualification",
+      "key_factor_fr": "Supériorité du moteur Mercedes sur les lignes droites de Yas",
       "news_used_ids": [],
-      "generated_at": "2026-12-03T02:26:04Z"
+      "generated_at": "2026-12-03T13:00:20Z"
     },
     {
       "event_id": "abu_dhabi_grand_prix",
@@ -248,14 +248,14 @@
       "session_type": "grand_prix",
       "session_date": "2026-12-06T13:00:00+00:00",
       "p1": "antonelli",
-      "p2": "russell",
-      "p3": "max_verstappen",
-      "reasoning_fr": "Antonelli, champion et vainqueur du Qatar, démarre en pole probable grâce à la vitesse pure de Mercedes sur Yas Marina. Russell, deuxième en qualification et très constant, assure la 2e place. Verstappen, malgré son implication à Daytona, reste le meilleur de Red Bull et profite de la stratégie pneus pour monter sur le podium.",
-      "reasoning_en": "Antonelli, the champion and Qatar winner, is likely to start from pole thanks to Mercedes' outright speed at Yas Marina. Russell, second in qualifying and consistently strong, secures P2. Verstappen, despite his Daytona focus, remains Red Bull's fastest and will use tyre strategy to clinch a podium spot.",
+      "p2": "max_verstappen",
+      "p3": "russell",
+      "reasoning_fr": "Antonelli domine la saison avec 111 points d'avance et une Mercedes très performante. Yas Marina favorise la traction et la stabilité au freinage, des points forts de la Mercedes. Verstappen reste le meilleur pour tirer le maximum d'une Red Bull, notamment en qualifications. Russell complète le podium grâce à la constance de Mercedes, devant Ferrari et McLaren, moins réguliers.",
+      "reasoning_en": "Antonelli dominates the season with a 111-point lead and a very strong Mercedes. Yas Marina rewards traction and braking stability, both Mercedes strengths. Verstappen is still the best at getting the most out of a Red Bull, especially in qualifying. Russell completes the podium thanks to Mercedes' consistency, ahead of Ferrari and McLaren, who have been less consistent.",
       "confidence": "medium",
-      "key_factor_fr": "Qualif et supériorité Mercedes sur Yas Marina",
+      "key_factor_fr": "Domination Mercedes et forme d'Antonelli en fin de saison",
       "news_used_ids": [],
-      "generated_at": "2026-12-03T02:25:52Z"
+      "generated_at": "2026-12-03T13:00:13Z"
     }
   ]
 }
