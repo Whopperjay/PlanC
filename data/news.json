@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-03T14:31:41Z",
+  "last_updated": "2026-12-03T17:34:56Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "7c5066cfdb90",
+      "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
+      "title_fr": "Norris estime que la F1 2027 sera meilleure sans simulateur",
+      "title_en": "Norris says F1 2027 will be better without a simulator",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/why-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880218/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7B3yA2/s6/lando-norris-mclaren-2.jpg",
+      "published_at": "2026-12-03T16:34:27+00:00",
+      "race_id": "miami",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Lando Norris affirme que la F1 2027 sera plus fluide sans l’usage du simulateur. Les changements réglementaires, notamment le passage à un ratio 60/40 moteur à combustion interne/électrique, devraient améliorer la course.",
+      "summary_en": "Driver Lando Norris says F1 2027 will feel smoother without a simulator. Upcoming regulation changes, including a 60/40 ICE/electric split, are expected to make the sport more natural."
+    },
+    {
+      "id": "968adbceb34e",
+      "title": "\"I hate batteries\" – Why Lando Norris doesn't even need the simulator to know F1 2027 will be better",
+      "title_fr": "Norris : les batteries ne suffisent pas pour 2027",
+      "title_en": "Norris says batteries aren't the key for 2027",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/i-hate-batteries-why-lando-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880210/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL1Wn0/s6/lando-norris-mclaren.jpg",
+      "published_at": "2026-12-03T16:27:18+00:00",
+      "race_id": "miami",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris affirme que les batteries ne suffisent pas pour améliorer la Formule 1 en 2027, soulignant que les pilotes n'ont pas besoin de simulateur pour anticiper les progrès. Il attend des changements techniques majeurs la prochaine saison.",
+      "summary_en": "Lando Norris says batteries alone won't improve Formula 1 in 2027, noting drivers don't need simulators to anticipate progress. He expects major technical changes next season."
+    },
+    {
+      "id": "64f09378cb0b",
+      "title": "Charles Leclerc keeps his Ferrari discussions \"inside\" after Lewis Hamilton reveals intra-team plan",
+      "title_fr": "Leclerc garde ses discussions Ferrari secrètes après l'annonce d'Hamilton",
+      "title_en": "Leclerc keeps Ferrari talks private after Hamilton's plan revealed",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedx9O2/s6/charles-leclerc-ferrari-lewis-a10880189-b704-2.jpg",
+      "published_at": "2026-12-03T15:16:41+00:00",
+      "race_id": "italy",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Charles Leclerc a déclaré qu'il préfère garder ses demandes pour Ferrari confidentielles, après que Lewis Hamilton ait présenté un plan d'équipe à Maranello.",
+      "summary_en": "Charles Leclerc said he prefers to keep his requests to Ferrari private after Lewis Hamilton presented an intra-team plan to Maranello."
+    },
+    {
+      "id": "45aee7060ead",
+      "title": "George Russell 'bottom of the cycle' after incredibly bruising F1 2026",
+      "title_fr": "Russell, l'échec de la saison 2026",
+      "title_en": "Russell's 2026 Campaign Ends in Disappointment",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/george-russell-bottom-of-the-cycle-after-incredibly-bruising-f1-2026/10880183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68VwpXx2/s6/george-russell-mercedes.jpg",
+      "published_at": "2026-12-03T15:07:28+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "George Russell a déclaré que la saison 2026 fut un échec, le Britannique se retrouvant en bas du cycle après avoir perdu le titre à son coéquipier Kimi Antonelli. La Mercedes n'a pas su maîtriser les nouvelles règles.",
+      "summary_en": "George Russell admitted that the 2026 season was a disappointment, finding himself at the bottom of the cycle after losing the title to teammate Kimi Antonelli. Mercedes failed to master the new regulations."
+    },
+    {
+      "id": "05bc7d21e108",
+      "title": "George Russell responds to FIA president's controversial Qatar GP comment",
+      "title_fr": "Russell réagit à la remarque controversée du président de la FIA",
+      "title_en": "Russell responds to FIA president's controversial comment",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/george-russell-responds-to-controversial-fia-president-f1-qatar-gp-comment/10880169/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbr7G2/s6/george-russell-mercedes-a10880169-b705-2.jpg",
+      "published_at": "2026-12-03T14:30:56+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "George Russell a déclaré que les pilotes doivent rester vigilants face aux caméras, refusant de commenter l’échange viral avec le président de la FIA, Mohammed Ben Sulayem, lors du Grand Prix du Qatar",
+      "summary_en": "George Russell said drivers must stay alert to constant filming, declining to discuss the viral exchange with FIA president Mohammed Ben Sulayem during the Qatar Grand Prix"
+    },
     {
       "id": "53525d97080a",
       "title": "Kimi Antonelli eyes 2028 Nürburgring outing with Max Verstappen after Toto Wolff's green light",
@@ -79,6 +174,25 @@
       "summary_en": "Alex Albon says he would love to race in the Daytona 24 Hours, but his 2024 deal fell through. He remains keen on endurance racing."
     },
     {
+      "id": "31b77ba4531f",
+      "title": "Herta will not be Cadillac reserve driver in F1 2027",
+      "title_fr": "Herta ne sera pas pilote de réserve Cadillac en 2027",
+      "title_en": "Herta will not be Cadillac reserve driver in 2027",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
+      "published_at": "2026-12-03T13:03:37+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Colton Herta a refusé le poste de pilote de réserve de Cadillac pour la saison 2027, laissant son avenir en F1 incertain après avoir obtenu sa superlicence.",
+      "summary_en": "Colton Herta declined Cadillac's reserve driver role for the 2027 season, leaving his F1 future uncertain after securing his superlicence."
+    },
+    {
       "id": "487776aba8ef",
       "title": "Colton Herta will not be Cadillac reserve driver in F1 2027",
       "title_fr": "Herta refuse le poste de pilote de réserve Cadillac pour 2027",
@@ -117,6 +231,25 @@
       "summary_en": "Max Verstappen confirmed that the Abu Dhabi Grand Prix will be his last Formula 1 race with Gianpiero Lambiase as his race engineer. The partnership ends, but their friendship remains."
     },
     {
+      "id": "4bd82687fb5e",
+      "title": "Verstappen names the main challenge of racing in the Daytona 24 Hours",
+      "title_fr": "Verstappen identifie le principal défi de la Daytona 24h",
+      "title_en": "Verstappen cites main challenge of Daytona 24 Hours",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880110/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
+      "published_at": "2026-12-03T12:31:49+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a déclaré que le principal défi de son debut à la Daytona 24h sera de s'habituer aux appels de son spotter via la radio. Il conduira une Mercedes-AMG GT3 en catégorie GTD, aux côtés de Lone Star Racing.",
+      "summary_en": "Max Verstappen said the main challenge of his Daytona 24-hour debut will be getting used to his spotter's radio callouts. He'll drive a Mercedes-AMG GT3 in the GTD class alongside Lone Star Racing."
+    },
+    {
       "id": "7fd5a1cc2ba1",
       "title": "Alex Albon shares first details of wedding to Lily Muni He",
       "title_fr": "Albon se marie à Lily Muni He",
@@ -134,6 +267,25 @@
       "is_breaking": false,
       "summary_fr": "Le pilote Williams Alex Albon a annoncé son mariage discret avec la golfeuse Lily Muni He, partageant les premiers détails sur Instagram. La cérémonie a eu lieu à l'abri des médias.",
       "summary_en": "Williams driver Alex Albon announced his quiet wedding to golfer Lily Muni He, sharing first details on Instagram. The ceremony took place away from the press."
+    },
+    {
+      "id": "577b9fa066dd",
+      "title": "Hamilton gave Ferrari a plan on how to manage his battles with Leclerc",
+      "title_fr": "Hamilton propose un plan aux Ferrari pour gerer les affrontements avec Leclerc",
+      "title_en": "Hamilton proposes a plan to Ferrari to manage battles with Leclerc",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-leclerc/10880103/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8Zy7v2/s6/charles-leclerc-ferrari-lewis--2.jpg",
+      "published_at": "2026-12-03T12:16:06+00:00",
+      "race_id": "italy",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a présenté aux Ferrari un plan pour gérer les affrontements entre lui et Charles Leclerc après le Grand Prix d'Italie. Le pilote a proposé des regles de conduite pour eviter les collisions.",
+      "summary_en": "Lewis Hamilton presented Ferrari with a plan to manage the battles between him and Charles Leclerc after the Italian Grand Prix. The driver suggested on-track rules to avoid collisions."
     },
     {
       "id": "af40f0d17419",
@@ -174,6 +326,25 @@
       "summary_en": "Formula One champion Max Verstappen replied to Dale Earnhardt Jr's praise of his entry into the Rolex 24 at Daytona, calling it the biggest thing to happen since 2001. He says he just wants to have fun."
     },
     {
+      "id": "67767a7ecf39",
+      "title": "Cadillac: Wolff speculation on potential F1 team sale is \"unnecessary noise\"",
+      "title_fr": "Cadillac rejette les rumeurs de vente de Toto Wolff",
+      "title_en": "Cadillac dismisses Toto Wolff's sale rumors",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZAXr2/s6/valtteri-bottas-cadillac-racin-3.jpg",
+      "published_at": "2026-12-03T11:58:40+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le directeur de Cadillac, Marcin Budkowski, a qualifié les critiques de Toto Wolff sur la situation de propriété de l’équipe de \"bruit inutile\". La société mère TWG Global envisage une vente partielle, alors qu’une enquête américaine poursuit Mark Walter.",
+      "summary_en": "Cadillac boss Marcin Budkowski dismissed Toto Wolff's criticism of the team's ownership as \"unnecessary noise.\" TWG Global, the majority owner, is reportedly considering a partial sale amid a U.S. probe into Mark Walter's business dealings."
+    },
+    {
       "id": "76c0ba470b2d",
       "title": "Max Verstappen reflects on Gianpiero Lambiase relationship ahead of Abu Dhabi farewell race",
       "title_fr": "Verstappen se prépare à dire au revoir à Lambiase à Abu Dhabi",
@@ -191,6 +362,25 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen confie qu'il manquera certainement son ingénieur de course, Gianpiero Lambiase, lors du Grand Prix d'Abu Dhabi, son dernier duel commun. Lambiase, présent depuis 2016, quittera Red Bull en 2028.",
       "summary_en": "Max Verstappen says he will definitely miss his race engineer Gianpiero Lambiase during the Abu Dhabi Grand Prix, their final race together. Lambiase, who has worked with the Dutchman since 2016, will leave Red Bull in 2028."
+    },
+    {
+      "id": "ab60c1b0d814",
+      "title": "Cadillac: Toto Wolff speculation on potential sale is \"unnecessary noise\"",
+      "title_fr": "Cadillac : Toto Wolff dénonce la spéculation sur une vente",
+      "title_en": "Cadillac: Toto Wolff calls sale speculation 'unnecessary noise'",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880077/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EDr5Y/s6/sergio-perez-cadillac-racing-2.jpg",
+      "published_at": "2026-12-03T11:55:21+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le directeur de Cadillac, Marcin Budkowski, a qualifié les critiques de Toto Wolff sur l'équipe de 'bruit inutile'. TWG Global envisage de céder une partie de son action, alors qu'une enquête américaine s'intéresse aux affaires de Mark Walter.",
+      "summary_en": "Cadillac chief Marcin Budkowski dismissed Toto Wolff's criticism of the team's ownership as 'unnecessary noise'. TWG Global, the majority owner, is reportedly considering selling part of its stake amid a U.S. probe into owner Mark Walter's business dealings."
     },
     {
       "id": "41987d540171",
@@ -571,196 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Felipe Drugovich et Zhou seront aux commandes d’une Cadillac lors du test des jeunes pilotes après la saison. L’équipe prépare son avenir.",
       "summary_en": "Felipe Drugovich and Zhou will drive a Cadillac in the post‑season Young Drivers Test, as the team looks ahead to the next season."
-    },
-    {
-      "id": "dd784197a1cc",
-      "title": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
-      "title_fr": "Antonelli et Verstappen envisagent de conquérir le Nurburgring 24h ensemble",
-      "title_en": "Antonelli and Verstappen eye future Nurburgring 24h conquest together",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBwP76/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": "2026-12-02T13:02:01+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff a donné son accord à Kimi Antonelli pour rejoindre Max Verstappen au Nurburgring 24h 2025. Les deux pilotes ont discuté d’une collaboration, Verstappen ayant déjà piloté une Mercedes GT3 en 2024.",
-      "summary_en": "Toto Wolff has approved Kimi Antonelli to team up with Max Verstappen for the 2025 Nurburgring 24h. The pair discussed a joint effort, with Verstappen already having driven a Mercedes GT3 in 2024."
-    },
-    {
-      "id": "d7e8a219812e",
-      "title": "Will Kimi Antonelli and Max Verstappen form an F1 dream team on the Nordschleife? \"Why not\"",
-      "title_fr": "Antonelli et Verstappen envisagent une équipe de rêve sur la Nordschleife",
-      "title_en": "Antonelli and Verstappen eye a dream team at the Nordschleife",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/will-kimi-antonelli-and-max-verstappen-form-an-f1-dream-team-on-the-nordschleife-why-not/10879798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKk9yY/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": "2026-12-02T12:57:23+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff a donné son accord pour que Kimi Antonelli et Max Verstappen se joignent à la 24 Heures du Nürburgring 2026. Antonelli a confirmé qu'ils discutent d'une collaboration en Mercedes GT3.",
-      "summary_en": "Mercedes team boss Toto Wolff has approved Kimi Antonelli and Max Verstappen to team up for the 2026 Nürburgring 24 Hours. Antonelli confirmed they are discussing a partnership in a Mercedes GT3."
-    },
-    {
-      "id": "675bfd44b506",
-      "title": "The one thing Max Verstappen and Red Bull want to understand about Mercedes' dominance",
-      "title_fr": "Verstappen et Red Bull cherchent à comprendre la domination de Mercedes",
-      "title_en": "Verstappen and Red Bull seek to understand Mercedes' dominance",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/the-one-thing-max-verstappen-and-red-bull-want-to-understand-about-mercedes-dominance/10879817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZeJL2/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": "2026-12-02T10:49:59+00:00",
-      "race_id": "netherlands",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Après quatre victoires en six manches, Max Verstappen a déclaré que la domination de Mercedes était un bon point de départ pour Red Bull. L'équipe voit cela comme une opportunité d'améliorer sa performance en 2027.",
-      "summary_en": "After four wins in six races, Max Verstappen said Mercedes' dominance is a useful reality check for Red Bull. The team sees it as a chance to sharpen its performance heading into 2027."
-    },
-    {
-      "id": "0ac4bb1b3bc5",
-      "title": "Nico Rosberg reveals how Toto Wolff, Niki Lauda reacted to his shock F1 exit",
-      "title_fr": "Rosberg révèle la réaction de Wolff et Lauda à son départ soudain",
-      "title_en": "Rosberg reveals how Wolff and Lauda reacted to his shock exit",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/nico-rosberg-reveals-how-toto-wolff-niki-lauda-reacted-to-his-shock-f1-exit/10879571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKJOKY/s6/nico-rosberg-mercedes.jpg",
-      "published_at": "2026-12-02T08:05:41+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Nico Rosberg, champion 2016, explique qu’il n’a rien regretté après son départ de la Formule 1. Il a dû dépasser Lewis Hamilton en 2016, et il partage les réactions de Toto Wolff et Niki Lauda.",
-      "summary_en": "Nico Rosberg, the 2016 champion, says he regrets nothing after leaving Formula 1. He had to outscore Lewis Hamilton that year, and he shares how Toto Wolff and Niki Lauda reacted to his shock exit."
-    },
-    {
-      "id": "6ce6501ae11a",
-      "title": "Red Bull vs McLaren, Haas vs Audi and more talking points for the 2026 Abu Dhabi GP | Formula 1",
-      "title_fr": "Red Bull vs McLaren, Haas vs Audi : points clés pour Abu Dhabi 2026",
-      "title_en": "Red Bull vs McLaren, Haas vs Audi: key talking points for Abu Dhabi 2026",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/02/red-bull-vs-mclaren-haas-vs-audi-and-more-talking-points-for-the-2026-abu-dhabi-grand-prix/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-19-26-12-8-2307387100.jpg",
-      "published_at": "2026-12-02T07:15:29+00:00",
-      "race_id": "abudhabi",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Le Grand Prix d'Abu Dhabi 2026 sera décisif pour le championnat. Les points clés incluent la rivalité Red Bull-McLaren, la bataille Haas-Audi et les stratégies de chaque équipe pour sécuriser la victoire finale.",
-      "summary_en": "The 2026 Abu Dhabi Grand Prix will decide the championship. Key talking points include the Red Bull‑McLaren rivalry, the Haas‑Audi battle, and each team's strategy to secure the final win."
-    },
-    {
-      "id": "09ef87bbdde9",
-      "title": "On This Day: Champion Rosberg shocks Formula 1 by announcing retirement | Brief",
-      "title_fr": "Rosberg annonce sa retraite après victoire de champion",
-      "title_en": "Rosberg announces retirement after winning title",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/02/on-this-day-nico-rosberg-announces-retirement/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-11-27-15-25-38-6-XPB_857160_HiRes.jpg",
-      "published_at": "2026-12-02T00:01:00+00:00",
-      "race_id": null,
-      "category": "breaking",
-      "tags": [
-        "breaking"
-      ],
-      "importance": 92,
-      "is_breaking": true,
-      "summary_fr": "Le champion de Formule 1, Nico Rosberg, a annoncé sa retraite cinq jours après avoir remporté le championnat. Sa décision surprend le monde de la F1.",
-      "summary_en": "Formula 1 champion Nico Rosberg announced his retirement five days after winning the title, shocking the sport."
-    },
-    {
-      "id": "ef75f61ae0eb",
-      "title": "How Kimi Antonelli can match Lewis Hamilton Mercedes F1 record in Abu Dhabi",
-      "title_fr": "Antonelli vise le record de Hamilton à Abu Dhabi",
-      "title_en": "Antonelli aims to match Hamilton's record in Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/kimi-antonelli-can-match-lewis-hamiltons-mercedes-record-in-abu-dhabi/10879645/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjgN7Y/s6/andrea-kimi-antonelli-mercedes-a10879645-b705-2.jpg",
-      "published_at": "2026-12-01T23:34:16+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli, champion du monde le plus jeune, a la possibilité de toucher le record de Lewis Hamilton en fin de saison 2026. Le 20‑ans a déjà battu le Qatar Grand Prix de 31,476 secondes.",
-      "summary_en": "Kimi Antonelli, the youngest F1 world champion, has a chance to equal Lewis Hamilton's record in the 2026 season. The 20‑year‑old already won the Qatar Grand Prix by 31.476 seconds."
-    },
-    {
-      "id": "6dc850e40cb4",
-      "title": "McLaren apologises to Lando Norris for Qatar start issue: “Should never happen twice”",
-      "title_fr": "McLaren s'excuse auprès de Norris après problème de départ à Qatar",
-      "title_en": "McLaren apologises to Norris after Qatar start issue",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKNAvY/s6/lando-norris-mclaren-a10879394-b706-2.jpg",
-      "published_at": "2026-12-01T23:24:11+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "McLaren a présenté ses excuses à Lando Norris après un problème de départ qui a fait perdre son podium à Qatar. Le pilote a déclaré que cela ne devait pas se reproduire.",
-      "summary_en": "McLaren apologized to Lando Norris after a start issue that cost him a podium in Qatar. The driver said it should never happen again."
-    },
-    {
-      "id": "c8fbd44d2caa",
-      "title": "Alex Albon marries long-term partner Lily Muni He: \"Lifetime contract signed\"",
-      "title_fr": "Albon et Lily Muni He se marient",
-      "title_en": "Alex Albon marries Lily Muni He, signs lifetime contract",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/alex-albon-marries-long-term-partner-lily-muni-he-lifetime-contract-signed/10879761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Yv87bRx0/s6/alex-albon-williams-and-lily-m-a10879761-b708-2.jpg",
-      "published_at": "2026-12-01T18:08:27+00:00",
-      "race_id": "uk",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote de l'équipe de Formule 1 Alex Albon a épousé la golfeuse Lily Muni He. Le couple a partagé une photo de leur cérémonie intime, accompagnée d'une Porsche 911.",
-      "summary_en": "Williams driver Alex Albon married professional golfer Lily Muni He. The pair posted a photo of their intimate ceremony, featuring a classic Porsche 911."
-    },
-    {
-      "id": "2c153a5dc456",
-      "title": "Report: Max Verstappen to compete in Rolex 24 at Daytona",
-      "title_fr": "Verstappen se lance à Daytona pour le Rolex 24",
-      "title_en": "Verstappen to compete in Rolex 24 at Daytona",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/imsa/news/report-max-verstappen-to-compete-in-rolex-24-at-daytona/10879741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbr132/s6/max-verstappen-red-bull-racing-2.jpg",
-      "published_at": "2026-12-01T17:33:57+00:00",
-      "race_id": "lasvegas",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Red Bull, Max Verstappen, devrait faire ses débuts au Rolex 24 heures de Daytona en janvier, selon un rapport. Il a déjà voyagé à Daytona pour un tournage avant le Grand Prix de Las Vegas.",
-      "summary_en": "Red Bull driver Max Verstappen is set to debut at the Rolex 24 Hours of Daytona in January, according to a report from The Athletic. He already visited Daytona for a filming trip before the Las Vegas Grand Prix."
     }
   ]
 }
