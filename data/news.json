@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T17:34:56Z",
+  "last_updated": "2026-12-03T20:37:17Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
     {
@@ -41,6 +41,25 @@
       "summary_en": "Lando Norris says batteries alone won't improve Formula 1 in 2027, noting drivers don't need simulators to anticipate progress. He expects major technical changes next season."
     },
     {
+      "id": "6e9a8ab5a292",
+      "title": "I can do better when racing Leclerc, says Hamilton",
+      "title_fr": "Hamilton affirme pouvoir mieux éviter les conflits avec Leclerc",
+      "title_en": "Hamilton says he can avoid clashes with Leclerc better",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29e3/live/abe23580-ef10-11f1-bd44-5519a705eaf5.jpg",
+      "published_at": "2026-12-03T15:48:27+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton déclare qu'il peut mieux éviter les affrontements sur la piste avec son coéquipier Ferrari, Charles Leclerc, afin d'optimiser leur performance en course.",
+      "summary_en": "Lewis Hamilton says he can better avoid on‑track clashes with teammate Charles Leclerc to improve their race performance."
+    },
+    {
       "id": "64f09378cb0b",
       "title": "Charles Leclerc keeps his Ferrari discussions \"inside\" after Lewis Hamilton reveals intra-team plan",
       "title_fr": "Leclerc garde ses discussions Ferrari secrètes après l'annonce d'Hamilton",
@@ -77,6 +96,25 @@
       "is_breaking": false,
       "summary_fr": "George Russell a déclaré que la saison 2026 fut un échec, le Britannique se retrouvant en bas du cycle après avoir perdu le titre à son coéquipier Kimi Antonelli. La Mercedes n'a pas su maîtriser les nouvelles règles.",
       "summary_en": "George Russell admitted that the 2026 season was a disappointment, finding himself at the bottom of the cycle after losing the title to teammate Kimi Antonelli. Mercedes failed to master the new regulations."
+    },
+    {
+      "id": "05cfc856252d",
+      "title": "“There are kids starving today when there’s a trillionaire out there” – Hamilton | Formula 1",
+      "title_fr": "Hamilton dénonce la faim des enfants à Rafah",
+      "title_en": "Hamilton condemns child hunger in Rafah",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/03/there-are-kids-starving-today-when-theres-a-trillionaire-out-there-hamilton/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-03-14-44-32-1-23080359821.jpg",
+      "published_at": "2026-12-03T15:01:17+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a exprimé son choc après sa visite à Rafah, soulignant la souffrance des enfants dont les visages étaient brûlés. Il rappelle que des millions de nourrissons restent affamés.",
+      "summary_en": "Lewis Hamilton was deeply affected by his visit to Rafah last month, saying he thinks about the children whose faces were completely burnt."
     },
     {
       "id": "05bc7d21e108",
@@ -212,6 +250,25 @@
       "summary_en": "Colton Herta declined Cadillac's reserve driver role for the 2027 season, leaving his F1 future uncertain after securing his super licence."
     },
     {
+      "id": "d0b3b939690e",
+      "title": "“I’ll miss him”: Verstappen prepares for final weekend with long-time engineer Lambiase | Formula 1",
+      "title_fr": "Verstappen prépare son dernier Grand Prix avec Lambiase",
+      "title_en": "Verstappen prepares for final weekend with Lambiase",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/03/ill-miss-him-verstappen-prepares-for-final-weekend-with-long-time-engineer-lambiase/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-03-12-20-45-1-SI202609050118.jpg",
+      "published_at": "2026-12-03T12:39:30+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Après plus de dix ans de collaboration, Max Verstappen s'apprête à faire son dernier départ en Grand Prix avec l'ingénieur de course Gianpiero Lambiase ce week-end.",
+      "summary_en": "After more than ten years together, Max Verstappen is set to make his final Grand Prix start with race engineer Gianpiero Lambiase this weekend."
+    },
+    {
       "id": "c5d50790e7b5",
       "title": "Max Verstappen confirms final F1 race with Gianpiero Lambiase: \"But our friendship will remain\"",
       "title_fr": "Verstappen confirme son dernier Grand Prix avec Lambiase",
@@ -267,6 +324,25 @@
       "is_breaking": false,
       "summary_fr": "Le pilote Williams Alex Albon a annoncé son mariage discret avec la golfeuse Lily Muni He, partageant les premiers détails sur Instagram. La cérémonie a eu lieu à l'abri des médias.",
       "summary_en": "Williams driver Alex Albon announced his quiet wedding to golfer Lily Muni He, sharing first details on Instagram. The ceremony took place away from the press."
+    },
+    {
+      "id": "70f272aa313f",
+      "title": "Verstappen says there’s “always a place” for Antonelli in his Nurburgring 24 Hours team | Formula 1",
+      "title_fr": "Verstappen ouvre les portes à Antonelli pour le 24h du Nurburgring",
+      "title_en": "Verstappen says Antonelli would be welcome for 24h Nurburgring",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/03/verstappen-says-theres-always-a-place-for-antonelli-in-his-nurburgring-24-hours-team/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-03-12-07-57-2-SI202609030172.jpg",
+      "published_at": "2026-12-03T12:16:32+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a déclaré qu’Andrea Kimi Antonelli serait le bienvenu dans son équipe Verstappen Racing pour le 24h du Nurburgring.",
+      "summary_en": "Max Verstappen said Andrea Kimi Antonelli would be welcome in his Verstappen Racing team for the 24h Nurburgring."
     },
     {
       "id": "577b9fa066dd",
@@ -326,6 +402,25 @@
       "summary_en": "Formula One champion Max Verstappen replied to Dale Earnhardt Jr's praise of his entry into the Rolex 24 at Daytona, calling it the biggest thing to happen since 2001. He says he just wants to have fun."
     },
     {
+      "id": "d1ed27a47a96",
+      "title": "Ferrari’s Qatar team orders are not what we want next year – Hamilton | Formula 1",
+      "title_fr": "Hamilton critique les ordres de Ferrari",
+      "title_en": "Hamilton Criticises Ferrari's Qatar Orders",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/03/ferraris-qatar-team-orders-are-not-what-we-want-next-year-hamilton/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-17-40-53-1-261129_R22_QATAR_DP_FGO07070.jpg",
+      "published_at": "2026-12-03T12:00:20+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote de Ferrari a présenté un plan pour la gestion des pilotes l'année prochaine, qu'il souhaite que l'équipe examine.",
+      "summary_en": "Lewis Hamilton presented a plan for how Ferrari should manage its drivers next year, hoping the team will discuss it."
+    },
+    {
       "id": "67767a7ecf39",
       "title": "Cadillac: Wolff speculation on potential F1 team sale is \"unnecessary noise\"",
       "title_fr": "Cadillac rejette les rumeurs de vente de Toto Wolff",
@@ -381,6 +476,25 @@
       "is_breaking": false,
       "summary_fr": "Le directeur de Cadillac, Marcin Budkowski, a qualifié les critiques de Toto Wolff sur l'équipe de 'bruit inutile'. TWG Global envisage de céder une partie de son action, alors qu'une enquête américaine s'intéresse aux affaires de Mark Walter.",
       "summary_en": "Cadillac chief Marcin Budkowski dismissed Toto Wolff's criticism of the team's ownership as 'unnecessary noise'. TWG Global, the majority owner, is reportedly considering selling part of its stake amid a U.S. probe into owner Mark Walter's business dealings."
+    },
+    {
+      "id": "8318a3e7ac2f",
+      "title": "“I hate batteries”: Norris looking forward to F1 ditching current power units in 2030 | Formula 1",
+      "title_fr": "Norris dénonce les batteries : la F1 passe aux nouvelles unités en 2030",
+      "title_en": "Norris hates batteries: F1 to ditch current power units in 2030",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/03/i-hate-batteries-norris-looking-forward-to-f1-ditching-current-power-units-in-2030/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-03-14-48-22-3-2308037447.jpg",
+      "published_at": "2026-12-03T11:41:15+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris exprime son mécontentement face aux batteries actuelles alors que la Formule 1 introduira de nouvelles unités de puissance en 2030. Le pilote de McLaren attend des changements pour rester compétitif.",
+      "summary_en": "Lando Norris has voiced his frustration with the current battery units as Formula 1 prepares to introduce new power units in 2030. The McLaren driver expects changes to keep the team competitive."
     },
     {
       "id": "41987d540171",
@@ -647,120 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Laurent Mekies estime que le Grand Prix d'Abu Dhabi donnera à Red Bull un indicateur clé pour orienter le développement 2027. La saison 2026 se termine ce week-end, l'équipe vise la troisième place après la mise à jour Baku.",
       "summary_en": "Laurent Mekies says Abu Dhabi GP will give Red Bull a key indicator for 2027 car development. The 2026 season ends this weekend, and the team is targeting third place after the Baku upgrade."
-    },
-    {
-      "id": "0e2747419f57",
-      "title": "Red Bull to use Abu Dhabi GP as key indicator for F1 2027 development",
-      "title_fr": "Red Bull vise Abu Dhabi pour la 2027",
-      "title_en": "Red Bull looks to Abu Dhabi for 2027",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bull-to-use-abu-dhabi-gp-as-important-indicator-for-f1-2027-development/10879875/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKaOpY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-02T16:57:30+00:00",
-      "race_id": "azerbaijan",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Laurent Mekies estime que le Grand Prix d’Abu Dhabi donnera à Red Bull un indicateur important pour orienter le développement de la voiture en 2027. La saison 2026 se termine ce week‑end, et l’équipe se prépare déjà.",
-      "summary_en": "Laurent Mekies says Abu Dhabi will give Red Bull a key indicator for 2027 car development. The 2026 season ends this weekend, and the team is already planning ahead."
-    },
-    {
-      "id": "1947fb692d95",
-      "title": "Five things to look out for at F1's Abu Dhabi GP",
-      "title_fr": "Cinq points à surveiller lors du Grand Prix d'Abu Dhabi",
-      "title_en": "Five things to watch at the Abu Dhabi GP",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/five-things-to-look-out-for-at-f1s-abu-dhabi-gp/10879931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qe8m832/s6/f1-cars-lined-up-at-the-start-.jpg",
-      "published_at": "2026-12-02T16:05:06+00:00",
-      "race_id": "abudhabi",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Le Grand Prix d'Abu Dhabi, 23e et dernier tour de la saison 2026, se tient au circuit Yas Marina, le plus long de l’histoire. L’article détaille cinq éléments clés à surveiller.",
-      "summary_en": "The Abu Dhabi Grand Prix, the 23rd and final round of the 2026 season, takes place at Yas Marina, the longest circuit in history. The article outlines five key elements to watch."
-    },
-    {
-      "id": "fadd740959b9",
-      "title": "Spotlight: Verstappen to enter next month’s Daytona 24 Hours with Juncadella and Gounon | Brief",
-      "title_fr": "Verstappen confirme son entrée aux 24 Heures de Daytona",
-      "title_en": "Verstappen confirms entry to Daytona 24 Hours",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/02/spotlight-verstappen-to-enter-next-months-daytona-24-hours-with-juncadella-and-gounon/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-02-15-26-15-1-SI202605150223.jpg",
-      "published_at": "2026-12-02T15:28:13+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Red Bull, Max Verstappen, a annoncé qu'il participera aux 24 Heures de Daytona, avec les coéquipiers Juncadella et Gounon. Cette décision marque un nouveau défi hors Formule 1.",
-      "summary_en": "Red Bull driver Max Verstappen has confirmed he will race in the Daytona 24 Hours, teaming up with Juncadella and Gounon. The move signals a new challenge outside Formula 1."
-    },
-    {
-      "id": "1da5fffbd1a8",
-      "title": "Verstappen to contest 2027 Daytona 24 Hours with Mercedes",
-      "title_fr": "Verstappen s'apprête à courir les 24 Heures de Daytona avec Mercedes",
-      "title_en": "Verstappen to race Daytona 24 Hours with Mercedes",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/imsa/news/verstappen-to-contest-daytona-24-hours-with-mercedes/10879912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgZAxY/s6/max-verstappen-verstappen-raci.jpg",
-      "published_at": "2026-12-02T15:05:09+00:00",
-      "race_id": "lasvegas",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen, champion du monde de Formule 1, a confirmé qu'il participera aux 24 Heures de Daytona 2027 avec Mercedes. L'annonce vient après ses propos à Las Vegas.",
-      "summary_en": "Max Verstappen, four-time F1 world champion, has confirmed he will race the 2027 Daytona 24 Hours with Mercedes. The announcement follows his comments in Las Vegas."
-    },
-    {
-      "id": "f2daf304330e",
-      "title": "Official: Max Verstappen to race in Daytona 24 Hours with surprise Mercedes team",
-      "title_fr": "Verstappen en 24h de Daytona avec une équipe Mercedes surprise",
-      "title_en": "Verstappen to race in Daytona 24 Hours with surprise Mercedes team",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/imsa/news/max-verstappen-confirms-daytona-24-hours-entry-with-surprise-mercedes-team/10879908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjgvWY/s6/max-verstappen-verstappen-raci.jpg",
-      "published_at": "2026-12-02T15:04:51+00:00",
-      "race_id": "lasvegas",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen, champion du monde de Formule 1 à quatre titres, a confirmé sa participation aux 24h de Daytona du 28 au 31 janvier 2027, en équipe Mercedes, une annonce qui surprend les fans.",
-      "summary_en": "Max Verstappen, the four-time Formula One world champion, has confirmed his entry for the 24 Hours of Daytona from 28-31 January 2027, racing with a surprise Mercedes team, a move that has surprised fans."
-    },
-    {
-      "id": "153b2912c754",
-      "title": "Drugovich and Zhou to drive for Cadillac in post-season testing | Formula 1",
-      "title_fr": "Drugovich et Zhou rejoignent Cadillac pour le test post-saison",
-      "title_en": "Drugovich and Zhou to drive for Cadillac in post-season test",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/02/drugovich-and-zhou-to-drive-for-cadillac-in-post-season-testing/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2023/02/racefansdotnet-23-02-26-23-50-54-1.jpg",
-      "published_at": "2026-12-02T13:12:53+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Felipe Drugovich et Zhou seront aux commandes d’une Cadillac lors du test des jeunes pilotes après la saison. L’équipe prépare son avenir.",
-      "summary_en": "Felipe Drugovich and Zhou will drive a Cadillac in the post‑season Young Drivers Test, as the team looks ahead to the next season."
     }
   ]
 }
