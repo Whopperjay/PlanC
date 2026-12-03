@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-03T05:26:12Z",
+  "last_updated": "2026-12-03T08:26:26Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "16ee7cf91de6",
+      "title": "F1 quiz: How well do you remember the 2026 season?",
+      "title_fr": "Quiz F1 : testez votre mémoire de la saison 2026",
+      "title_en": "F1 quiz: test your memory of the 2026 season",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c5rmg7dxklmjo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2255/live/7ebb8ee0-e9a6-11f1-99b6-a35a62fa4264.png",
+      "published_at": "2026-12-03T06:42:14+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "La saison 2026 de Formule 1 touche à sa fin. Profitez du Grand Prix d'Abu Dhabi pour tester vos connaissances sur le championnat.",
+      "summary_en": "The 2026 Formula 1 season is drawing to a close. Take advantage of the Abu Dhabi Grand Prix to test your knowledge of the championship."
+    },
     {
       "id": "ddd3519639fb",
       "title": "Dale Earnhardt Jr. compares Verstappen at Rolex 24 to Dale Sr. running it: \"Maybe even bigger than that\"",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Après son abandon au Qatar, Fernando Alonso a plaisanté en déclarant que son véhicule Dakar est plus robuste que son Aston Martin de Formule 1. Le champion a quitté la course après 34 tours à cause d’une panne de batterie.",
       "summary_en": "After retiring at Qatar, Fernando Alonso joked that his Dakar car is more robust than his Aston Martin F1 car. The champion left the race after 34 laps due to a battery failure."
-    },
-    {
-      "id": "aa65c583664f",
-      "title": "Viral F1 yacht video captures ultimate luxury Abu Dhabi GP experience: \"Legend living the life\"",
-      "title_fr": "Yacht à Abu Dhabi : le luxe ultime du GP",
-      "title_en": "Yacht video shows ultimate luxury at Abu Dhabi GP",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/viral-f1-yacht-video-captures-ultimate-luxury-abu-dhabi-gp-experience-legend-living-the-life/10879464/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68VWoRQ2/s6/w-abu-dhabi-yas-marina-hotel-a10879464-b708-2.jpg",
-      "published_at": "2026-11-30T14:21:05+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Un clip de 12 secondes d'un yacht à Yas Marina montre un spectateur de F1 dans un cadre de luxe, suscitant l'étonnement des spectateurs.",
-      "summary_en": "A 12‑second clip of a yacht at Yas Marina shows a F1 spectator in ultimate luxury, sparking spectators' astonishment."
     }
   ]
 }
