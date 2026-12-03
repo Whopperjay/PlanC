@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-03T20:54:58Z",
+  "last_updated": "2026-12-03T23:56:33Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "66be1dc66a9f",
+      "title": "Social Media: Drivers meet for end-of-season dinner ahead of final race weekend | Brief",
+      "title_fr": "19 pilotes se réunissent pour un dîner de fin de saison",
+      "title_en": "19 drivers gather for end-of-season dinner",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/03/social-media-drivers-meet-for-end-of-season-dinner-ahead-of-final-race-weekend/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/drivers-dinner-2026.jpg",
+      "published_at": "2026-12-03T21:12:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Dix-neuf pilotes de Formule 1 se sont réunis pour un dîner de clôture avant le week-end final. L'événement a rassemblé les concurrents pour échanger en toute convivialité.",
+      "summary_en": "Nineteen Formula 1 drivers gathered for an end-of-season dinner before the final race weekend, exchanging friendly words in a relaxed setting."
+    },
     {
       "id": "7c5066cfdb90",
       "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le champion du monde de Formule 1, Max Verstappen, prévoit de participer à la Daytona 24h, l'un des plus grands événements de la saison américaine, pendant la pause F1.",
       "summary_en": "Four-time Formula One world champion Max Verstappen plans to compete in the Daytona 24-hour race, one of America's biggest motorsport events, during the F1 off‑season."
-    },
-    {
-      "id": "aa151973d99d",
-      "title": "The lessons Abu Dhabi can give Red Bull as it assesses F1 2027 development",
-      "title_fr": "Abu Dhabi, test décisif pour Red Bull 2027",
-      "title_en": "Abu Dhabi, Red Bull's 2027 Development Test",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/the-lessons-abu-dhabi-can-give-red-bull-as-it-assesses-f1-2027-development/10879946/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7Q4qp6/s6/max-verstappen-red-bull-racing-2.jpg",
-      "published_at": "2026-12-02T17:00:03+00:00",
-      "race_id": "azerbaijan",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Laurent Mekies estime que le Grand Prix d'Abu Dhabi donnera à Red Bull un indicateur clé pour orienter le développement 2027. La saison 2026 se termine ce week-end, l'équipe vise la troisième place après la mise à jour Baku.",
-      "summary_en": "Laurent Mekies says Abu Dhabi GP will give Red Bull a key indicator for 2027 car development. The 2026 season ends this weekend, and the team is targeting third place after the Baku upgrade."
     }
   ]
 }
