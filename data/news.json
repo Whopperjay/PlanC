@@ -1,7 +1,197 @@
 {
-  "last_updated": "2026-12-03T11:29:00Z",
+  "last_updated": "2026-12-03T14:31:41Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "53525d97080a",
+      "title": "Kimi Antonelli eyes 2028 Nürburgring outing with Max Verstappen after Toto Wolff's green light",
+      "title_fr": "Antonelli vise Nurburgring 2028 aux côtés de Verstappen",
+      "title_en": "Antonelli targets 2028 Nurburgring with Verstappen",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/kimi-antonelli-eyes-2028-nurburgring-outing-with-max-verstappen-after-toto-wolffs-green-light/10880149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKknyY/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": "2026-12-03T14:07:30+00:00",
+      "race_id": "italy",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le champion du monde Kimi Antonelli souhaite participer aux 24 Heures du Nurburgring 2028 aux côtés de Max Verstappen, après l'approbation de Toto Wolff.",
+      "summary_en": "World champion Kimi Antonelli aims to race the 2028 Nurburgring 24 Hours alongside Max Verstappen, following Toto Wolff's approval."
+    },
+    {
+      "id": "804fd0beb757",
+      "title": "Max Verstappen names the main challenge of racing in the Daytona 24 Hours",
+      "title_fr": "Verstappen se prépare à la Daytona 24h : le spotter, son plus grand défi",
+      "title_en": "Verstappen Prepares for Daytona 24 Hours, Spotter Calls Main Challenge",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
+      "published_at": "2026-12-03T13:27:11+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen, pilote F1, a déclaré que le principal défi de son debut à la Daytona 24h sera de s'habituer aux appels du spotter sur la radio. Il conduira une Mercedes‑AMG GT3 en GTD aux côtés de Lone Star Racing.",
+      "summary_en": "Max Verstappen says the main challenge of his Daytona 24‑hour debut will be getting used to spotter radio calls. He will drive a Mercedes‑AMG GT3 in the GTD class alongside Lone Star Racing."
+    },
+    {
+      "id": "adefe1898cbb",
+      "title": "Nico Rosberg: Ferrari needs Mercedes-style driver rules after \"entertaining\" intra-team battles",
+      "title_fr": "Rosberg critique Ferrari, réclame règles à la Mercedes",
+      "title_en": "Rosberg criticises Ferrari, calls for Mercedes-style driver rules",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/rosberg-tells-fred-vasseur-to-copy-mercedes-code-of-conduct-after-labeling-ferraris-driver-war-very/10879854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAwab0/s6/charles-leclerc-ferrari-lewis-a10879854-b704-2.jpg",
+      "published_at": "2026-12-03T13:24:29+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Nico Rosberg, ancien champion, se moque des affrontements entre Hamilton et Leclerc chez Ferrari, demandant des règles de conduite à la Mercedes",
+      "summary_en": "Former champion Nico Rosberg mocks Ferrari's intra-team battles between Hamilton and Leclerc, urging Mercedes-style driver rules"
+    },
+    {
+      "id": "22958ad231a2",
+      "title": "Alex Albon hopes for future Daytona 24 Hours entry as he reveals 2024 deal fell through",
+      "title_fr": "Albon rêve de Daytona 24 Heures malgré l'échec du contrat",
+      "title_en": "Albon eyes Daytona 24 Hours after deal falls through",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/alex-albon-hopes-for-future-daytona-24-hours-entry-as-he-reveals-2024-deal-fell-through/10880135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vmQ46/s6/alexander-albon-williams-a10880135-b708-2.jpg",
+      "published_at": "2026-12-03T13:08:41+00:00",
+      "race_id": "netherlands",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Alex Albon souhaite participer aux 24 Heures de Daytona, mais son accord a échoué. Il reste motivé pour l'endurance.",
+      "summary_en": "Alex Albon says he would love to race in the Daytona 24 Hours, but his 2024 deal fell through. He remains keen on endurance racing."
+    },
+    {
+      "id": "487776aba8ef",
+      "title": "Colton Herta will not be Cadillac reserve driver in F1 2027",
+      "title_fr": "Herta refuse le poste de pilote de réserve Cadillac pour 2027",
+      "title_en": "Herta declines Cadillac reserve driver role for 2027",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/colton-herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880116/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEowBDY/s6/colton-herta-cadillac-f1-team.jpg",
+      "published_at": "2026-12-03T12:59:15+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Colton Herta a décliné le poste de pilote de réserve de Cadillac pour la saison 2027, laissant son avenir en F1 incertain après avoir obtenu sa superlicence.",
+      "summary_en": "Colton Herta declined Cadillac's reserve driver role for the 2027 season, leaving his F1 future uncertain after securing his super licence."
+    },
+    {
+      "id": "c5d50790e7b5",
+      "title": "Max Verstappen confirms final F1 race with Gianpiero Lambiase: \"But our friendship will remain\"",
+      "title_fr": "Verstappen confirme son dernier Grand Prix avec Lambiase",
+      "title_en": "Verstappen confirms final F1 race with Lambiase",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-confirms-final-f1-race-with-gianpiero-lambiase-but-our-friendship-will-remain/10880104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/254qaPJ0/s6/max-verstappen-red-bull-racing-3.jpg",
+      "published_at": "2026-12-03T12:36:27+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a annoncé que le Grand Prix d'Abu Dhabi sera son dernier en Formule 1 avec Gianpiero Lambiase comme ingénieur de course. La collaboration se termine, mais l'amitié perdure.",
+      "summary_en": "Max Verstappen confirmed that the Abu Dhabi Grand Prix will be his last Formula 1 race with Gianpiero Lambiase as his race engineer. The partnership ends, but their friendship remains."
+    },
+    {
+      "id": "7fd5a1cc2ba1",
+      "title": "Alex Albon shares first details of wedding to Lily Muni He",
+      "title_fr": "Albon se marie à Lily Muni He",
+      "title_en": "Albon marries Lily Muni He",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/alex-albon-shares-first-details-of-wedding-to-lily-muni-he/10880108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YKE7g8b0/s6/alex-albon-williams-and-lily-m-a10880108-b708-2.jpg",
+      "published_at": "2026-12-03T12:24:51+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Williams Alex Albon a annoncé son mariage discret avec la golfeuse Lily Muni He, partageant les premiers détails sur Instagram. La cérémonie a eu lieu à l'abri des médias.",
+      "summary_en": "Williams driver Alex Albon announced his quiet wedding to golfer Lily Muni He, sharing first details on Instagram. The ceremony took place away from the press."
+    },
+    {
+      "id": "af40f0d17419",
+      "title": "Lewis Hamilton reveals he gave Ferrari a \"plan\" on how to manage his battles with Charles Leclerc",
+      "title_fr": "Hamilton propose un plan à Ferrari pour gérer les affrontements avec Leclerc",
+      "title_en": "Hamilton gives Ferrari a plan to manage battles with Leclerc",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-charles-leclerc/10880093/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyxbM6/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": "2026-12-03T12:15:19+00:00",
+      "race_id": "italy",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a annoncé avoir présenté à Ferrari un plan pour réguler les affrontements entre lui et Charles Leclerc. Le pilote de Mercedes souhaite que les deux pilotes de l’équipe italienne se confrontent de façon équitable.",
+      "summary_en": "Lewis Hamilton said he presented Ferrari with a plan to manage the battles between him and Charles Leclerc. The Mercedes driver wants the two Ferrari teammates to compete fairly."
+    },
+    {
+      "id": "181a4ab18898",
+      "title": "Max Verstappen responds to Dale Earnhardt Jr's Daytona praise: \"I just want to have fun\"",
+      "title_fr": "Verstappen répond à la louange de Dale Earnhardt Jr à Daytona",
+      "title_en": "Verstappen responds to Dale Earnhardt Jr's praise at Daytona",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-responds-to-dale-earnhardt-jrs-daytona-praise-i-just-want-to-have-fun/10880097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeXB90/s6/max-verstappen-red-bull-racing-a10880097-b708-2.jpg",
+      "published_at": "2026-12-03T12:06:19+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le champion de Formule 1 Max Verstappen a réagi à la déclaration de Dale Earnhardt Jr, qui a qualifié son entrée à la Rolex 24 de Daytona de la plus grande nouveauté depuis 2001. Il souhaite simplement s'amuser.",
+      "summary_en": "Formula One champion Max Verstappen replied to Dale Earnhardt Jr's praise of his entry into the Rolex 24 at Daytona, calling it the biggest thing to happen since 2001. He says he just wants to have fun."
+    },
+    {
+      "id": "76c0ba470b2d",
+      "title": "Max Verstappen reflects on Gianpiero Lambiase relationship ahead of Abu Dhabi farewell race",
+      "title_fr": "Verstappen se prépare à dire au revoir à Lambiase à Abu Dhabi",
+      "title_en": "Verstappen prepares to bid farewell to Lambiase at Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-reflects-on-four-titles-with-gianpiero-lambiase-ahead-of-abu-dhabi-farewell-race/10880095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y99ebaPY/s6/gianpiero-lambiase-race-engine-a10880095-b707-2.jpg",
+      "published_at": "2026-12-03T11:56:05+00:00",
+      "race_id": "netherlands",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen confie qu'il manquera certainement son ingénieur de course, Gianpiero Lambiase, lors du Grand Prix d'Abu Dhabi, son dernier duel commun. Lambiase, présent depuis 2016, quittera Red Bull en 2028.",
+      "summary_en": "Max Verstappen says he will definitely miss his race engineer Gianpiero Lambiase during the Abu Dhabi Grand Prix, their final race together. Lambiase, who has worked with the Dutchman since 2016, will leave Red Bull in 2028."
+    },
     {
       "id": "41987d540171",
       "title": "Lance Stroll set to contest F1 Abu Dhabi GP despite recent injury",
@@ -571,196 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le pilote Red Bull, Max Verstappen, devrait faire ses débuts au Rolex 24 heures de Daytona en janvier, selon un rapport. Il a déjà voyagé à Daytona pour un tournage avant le Grand Prix de Las Vegas.",
       "summary_en": "Red Bull driver Max Verstappen is set to debut at the Rolex 24 Hours of Daytona in January, according to a report from The Athletic. He already visited Daytona for a filming trip before the Las Vegas Grand Prix."
-    },
-    {
-      "id": "998cb549acd3",
-      "title": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
-      "title_fr": "Wolff interrompt Antonelli après son attaque sur Russell à Qatar",
-      "title_en": "Wolff stops Antonelli after attack on Russell at Qatar",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDaZj0/s6/andrea-kimi-antonelli-mercedes-3.jpg",
-      "published_at": "2026-12-01T17:00:38+00:00",
-      "race_id": "qatar",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff a arrêté Kimi Antonelli lorsqu'il attaquait George Russell lors du Grand Prix de Qatar, rappelant la rivalité Hamilton‑Rosberg de 2016. Les Silver Arrows dominaient la course, Russell partant du pole et Antonelli à la deuxième place.",
-      "summary_en": "Toto Wolff halted Kimi Antonelli after he attacked teammate George Russell at the Qatar Grand Prix, recalling the 2016 Hamilton‑Rosberg rivalry. The Silver Arrows dominated, with Russell on pole and Antonelli second."
-    },
-    {
-      "id": "1b10909d8b35",
-      "title": "Lewis Hamilton suggests Qatar F1 track changes: \"Either that or we don't race here\"",
-      "title_fr": "Hamilton réclame des changements de circuit au Qatar",
-      "title_en": "Hamilton calls for Qatar track changes",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-suggests-qatar-f1-track-changes-either-that-or-we-dont-race-here/10879581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBazn6/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": "2026-12-01T16:48:04+00:00",
-      "race_id": "lasvegas",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a demandé des modifications du circuit qatarien, affirmant que sans changements la F1 ne devrait pas y courir. Le pilote souligne le contraste avec le spectaculaire dépassement de Las Vegas.",
-      "summary_en": "Lewis Hamilton has called for changes to the Qatar track, saying the F1 should not race there without them. He contrasts the circuit with the dramatic overtaking spectacle in Las Vegas."
-    },
-    {
-      "id": "4bebda06ce0a",
-      "title": "F1 Abu Dhabi GP 2026: start time, schedule and how to watch",
-      "title_fr": "Abu Dhabi 2026 : horaire, programme et diffusion",
-      "title_en": "Abu Dhabi 2026: start time, schedule and how to watch",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-2026-start-time-schedule-how-to-watch/10879708/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YEQzbMqY/s6/abu-dhabi-yas-marina-tower.jpg",
-      "published_at": "2026-12-01T16:10:25+00:00",
-      "race_id": "abudhabi",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le Grand Prix d'Abu Dhabi 2026 débutera à 8h00 (ET) le dimanche 6 décembre, avec un départ au coucher du soleil et une course éclairée. Toutes les sessions seront diffusées en direct sur Apple TV.",
-      "summary_en": "The 2026 Abu Dhabi Grand Prix will start at 8 am ET on Sunday, 6 December, with a sunset start and lights. All sessions will be streamed live on Apple TV."
-    },
-    {
-      "id": "489bb7eeb76c",
-      "title": "F1 Abu Dhabi GP 2026: UK times, schedule and how to watch",
-      "title_fr": "Abu Dhabi 2026 : horaires et diffusion en Grande-Bretagne",
-      "title_en": "Abu Dhabi 2026: UK times and how to watch",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-2026-uk-times-schedule-how-to-watch/10879706/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVo3zMY/s6/yas-marina-circuit.jpg",
-      "published_at": "2026-12-01T16:04:56+00:00",
-      "race_id": "abudhabi",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le Grand Prix d'Abu Dhabi 2026 débutera à 13h00 GMT le dimanche 6 décembre. La course, qui se terminera sous les projecteurs à 17h00 heure locale, sera diffusée en direct sur Sky Sports F1.",
-      "summary_en": "The Abu Dhabi Grand Prix 2026 will start at 1pm GMT on Sunday 6 December. The race, ending under floodlights at 5pm local time, will be broadcast live on Sky Sports F1."
-    },
-    {
-      "id": "c0d129f5a923",
-      "title": "The reason why Toto Wolff stopped Kimi Antonelli's fight with George Russell at Qatar GP",
-      "title_fr": "Wolff met fin à l'affrontement Antonelli-Russell à Qatar",
-      "title_en": "Wolff stops Antonelli-Russell clash at Qatar",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/the-reason-for-toto-wolff-stopping-kimi-antonellis-fight-with-george-russell-at-f1s-qatar-gp/10879607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes-2.jpg",
-      "published_at": "2026-12-01T15:13:14+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff a arrêté l'affrontement entre Kimi Antonelli et George Russell lors du Grand Prix de Qatar, rappelant la rivalité Hamilton-Rossberg. Les Silver Arrows dominaient la course.",
-      "summary_en": "Toto Wolff halted the clash between Kimi Antonelli and George Russell at the Qatar Grand Prix, recalling the Hamilton-Rossberg rivalry. The Silver Arrows dominated the race."
-    },
-    {
-      "id": "47ecc88c9236",
-      "title": "Mercedes issues apology after mistakenly blaming Ferrari for George Russell’s Qatar GP damage",
-      "title_fr": "Mercedes s'excuse auprès de Ferrari après erreur de Toto Wolff",
-      "title_en": "Mercedes apologises to Ferrari after Toto Wolff mistake",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mercedes-apologises-to-ferrari-after-toto-wolff-wrongly-blames-ferrari-for-russells-qatar-gp-damage/10879406/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoejBY/s6/george-russell-mercedes-a10879406-b705-2.jpg",
-      "published_at": "2026-12-01T14:00:02+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Mercedes a présenté des excuses à Ferrari après que Toto Wolff ait, par erreur, blâmé l'équipe pour les dégâts causés à George Russell lors du Grand Prix du Qatar.",
-      "summary_en": "Mercedes issued an apology to Ferrari after Toto Wolff mistakenly blamed the team for the damage that ruined George Russell's race at the Qatar Grand Prix."
-    },
-    {
-      "id": "3b6c3b5309c9",
-      "title": "Oscar Piastri: Power units “aren’t really the cause of my struggles” in 2026",
-      "title_fr": "Piastri décroche le troisième à Losail",
-      "title_en": "Piastri takes third at Losail",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/oscar-piastri-power-units-arent-really-the-cause-of-my-struggles-in-2026/10879389/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7B33o2/s6/oscar-piastri-mclaren-a10879389-b706-2.jpg",
-      "published_at": "2026-12-01T13:00:02+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Oscar Piastri a terminé troisième à Losail, remportant le titre de pilote du jour. McLaren a égalisé Red Bull avec 456 points, tandis que le pilote affirme que les unités de puissance ne sont pas la cause de ses difficultés.",
-      "summary_en": "Oscar Piastri finished third at Losail, earning Driver of the Day honours. McLaren matched Red Bull with 456 points, and the driver said power units were not the main cause of his struggles."
-    },
-    {
-      "id": "f371311989a3",
-      "title": "Red Bull admits “we owe him one” after Isack Hadjar’s Qatar front wing failure",
-      "title_fr": "Red Bull reconnaît qu’il doit une victoire à Hadjar après la panne d’aile",
-      "title_en": "Red Bull admits it owes Hadjar a result after front wing failure",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bull-admits-we-owe-him-one-after-isack-hadjars-qatar-front-wing-failure/10879382/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNZV72/s6/isack-hadjar-red-bull-racing-a10879382-b707-2.jpg",
-      "published_at": "2026-12-01T12:00:03+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Red Bull reconnaît qu’il doit une victoire à Isack Hadjar après la panne de son aile avant au Qatar. Le pilote a battu Max Verstappen avant de voir son véhicule se détériorer dès le premier tour.",
-      "summary_en": "Red Bull admits it owes Isack Hadjar a result after his front wing failed at the Qatar GP. The 22-year-old had outqualified Max Verstappen before the car broke down on lap one."
-    },
-    {
-      "id": "613d18bae1f4",
-      "title": "What actually went wrong with Hamilton’s steering wheel in Qatar",
-      "title_fr": "Volant de Hamilton défectueux à Qatar",
-      "title_en": "Hamilton's steering wheel fails in Qatar",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/hamiltons-steering-wheel-issue-in-qatar/10879616/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AarjY/s6/lewis-hamilton-ferrari-vsc-end-3.jpg",
-      "published_at": "2026-12-01T11:50:32+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le volant de Lewis Hamilton a présenté un dysfonctionnement lors du Grand Prix de Qatar, contribuant à son retard face à Kimi Antonelli. Ferrari a également lutté pour mettre son SF-26 en service.",
-      "summary_en": "Hamilton's steering wheel malfunctioned during the Qatar Grand Prix, contributing to his lag behind Kimi Antonelli. Ferrari also struggled to get its SF-26 into working order."
-    },
-    {
-      "id": "686780f82a1f",
-      "title": "What actually went wrong with Lewis Hamilton’s steering wheel in F1 Qatar GP",
-      "title_fr": "Volant de Lewis Hamilton défectueux à Qatar",
-      "title_en": "Lewis Hamilton’s steering wheel fails at Qatar GP",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/what-went-wrong-with-lewis-hamiltons-steering-wheel-in-f1-qatar-gp/10879601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AarjY/s6/lewis-hamilton-ferrari-vsc-end-2.jpg",
-      "published_at": "2026-12-01T11:50:09+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le volant de Lewis Hamilton a présenté un dysfonctionnement lors du Grand Prix de Qatar, affectant sa performance. Ferrari a également lutté, Kimi Antonelli terminant une minute devant Hamilton et Charles Leclerc.",
-      "summary_en": "Lewis Hamilton’s steering wheel malfunctioned during the Qatar GP, hampering his race. Ferrari also struggled, with Kimi Antonelli finishing a minute ahead of Hamilton and Charles Leclerc."
     }
   ]
 }
