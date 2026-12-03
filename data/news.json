@@ -1,7 +1,197 @@
 {
-  "last_updated": "2026-12-03T08:26:26Z",
+  "last_updated": "2026-12-03T11:29:00Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "41987d540171",
+      "title": "Lance Stroll set to contest F1 Abu Dhabi GP despite recent injury",
+      "title_fr": "Stroll prêt à courir à Abu Dhabi malgré son blessure",
+      "title_en": "Stroll ready to race in Abu Dhabi despite injury",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lance-stroll-set-to-contest-f1-abu-dhabi-gp-despite-recent-injury/10880050/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedx7a2/s6/lance-stroll-aston-martin-raci.jpg",
+      "published_at": "2026-12-03T11:09:54+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "L'Aston Martin pilote Lance Stroll a déclaré qu'il serait en forme pour le Grand Prix d'Abu Dhabi, après avoir quitté le Qatar en raison d'une douleur dorsale.",
+      "summary_en": "Aston Martin driver Lance Stroll said he should be fit for Abu Dhabi after withdrawing from Qatar due to back pain."
+    },
+    {
+      "id": "fc7d5e9239d6",
+      "title": "Martin Brundle: Toto Wolff \"still bears the scars\" after halting Mercedes early Qatar GP fight",
+      "title_fr": "Brundle critique l'intervention de Wolff à Qatar",
+      "title_en": "Brundle criticises Wolff's intervention at Qatar",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/brundle-says-toto-wolff-still-bears-the-scars-after-halting-mercedes-early-qatar-gp-fight/10879661/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-a10879661-b705-2.jpg",
+      "published_at": "2026-12-03T11:09:11+00:00",
+      "race_id": "qatar",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Martin Brundle estime que l'intervention rapide de Toto Wolff lors du Grand Prix du Qatar 2026 était motivée par l'histoire douloureuse de Mercedes, plutôt que par les pilotes Kimi Antonelli et George Russell.",
+      "summary_en": "Martin Brundle argues that Toto Wolff’s swift move during the 2026 Qatar GP was driven by Mercedes’ painful legacy, not by Kimi Antonelli or George Russell."
+    },
+    {
+      "id": "7e7a7b6fb42c",
+      "title": "Max Verstappen and Kelly Piquet announce second child together ahead of F1 Abu Dhabi GP",
+      "title_fr": "Verstappen et Piquet annoncent leur deuxième enfant avant Abu Dhabi",
+      "title_en": "Verstappen and Piquet announce second child before Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-and-kelly-piquet-announce-second-child-together-ahead-of-f1-abu-dhabi-gp/10880048/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0a9eXaG0/s6/max-verstappen-red-bull-racing-a10880048-b708-2.jpg",
+      "published_at": "2026-12-03T10:59:44+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le champion Max Verstappen et sa partenaire Kelly Piquet ont annoncé qu'ils attendent leur deuxième enfant. La nouvelle a été partagée sur Instagram avant le Grand Prix d'Abu Dhabi.",
+      "summary_en": "Champion Max Verstappen and partner Kelly Piquet announced they are expecting their second child. The news was shared on Instagram ahead of the Abu Dhabi Grand Prix."
+    },
+    {
+      "id": "5424dbeaa9dd",
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "title_fr": "Suivre le Grand Prix d'Abu Dhabi sur la BBC",
+      "title_en": "How to follow the Abu Dhabi Grand Prix on the BBC",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51fa/live/06c95d00-ef09-11f1-bd44-5519a705eaf5.jpg",
+      "published_at": "2026-12-03T10:50:01+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le guide complet pour suivre le Grand Prix d'Abu Dhabi sur la BBC, couvrant les dates, les horaires et les options de diffusion du 4 au 6 décembre.",
+      "summary_en": "A complete guide to following the Abu Dhabi Grand Prix on the BBC, covering dates, times and broadcast options from December 4 to 6."
+    },
+    {
+      "id": "82db92045d32",
+      "title": "Toto Wolff says Qatar travel risk matched France: \"Have to trust\" F1 and FIA",
+      "title_fr": "Toto Wolff : le risque de voyage au Qatar égal à la France",
+      "title_en": "Toto Wolff: Qatar travel risk matches France",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/toto-wolff-says-qatar-travel-risk-matched-france-as-he-backs-f1-and-fia-over-middle-east-finale/10879657/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10879657-b705-2.jpg",
+      "published_at": "2026-12-03T10:44:54+00:00",
+      "race_id": "qatar",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff a déclaré que le risque de voyage au Qatar était comparable à celui de la France, soulignant la confiance dans la F1 et la FIA pour assurer la finale du Moyen-Orient.",
+      "summary_en": "Toto Wolff said Qatar travel risk matched France, expressing confidence in F1 and FIA to keep the Middle East finale safe."
+    },
+    {
+      "id": "22019921ffbc",
+      "title": "Nico Rosberg recalls \"super painful\" $360,000 2016 crash bill and Toto Wolff's furious reaction",
+      "title_fr": "Rosberg rappelle le coût de son accident de 2016",
+      "title_en": "Rosberg recalls $360,000 bill for 2016 crash",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/nico-rosberg-reveals-360000-email-bill-for-2016-barcelona-crash-and-the-only-time-toto-wolff-lost-h/10879864/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbREm2/s6/nico-rosberg-mercedes-a10879864-b705-2.jpg",
+      "published_at": "2026-12-03T10:19:09+00:00",
+      "race_id": "qatar",
+      "category": "accident",
+      "tags": [
+        "accident"
+      ],
+      "importance": 90,
+      "is_breaking": false,
+      "summary_fr": "Nico Rosberg évoque le coût de son accident de 2016 à Barcelone, s'élevant à 360 000 $, et rappelle la réaction furieuse de Toto Wolff.",
+      "summary_en": "Nico Rosberg recalls the $360,000 bill for his 2016 Barcelona crash and the furious reaction from Toto Wolff."
+    },
+    {
+      "id": "b2f6f4cc8f00",
+      "title": "Vandoorne returns as Aston Martin pair sit out first practice in Abu Dhabi | Formula 1",
+      "title_fr": "Vandoorne revient, les pilotes Aston Martin s'abstiennent de la première séance d'essais à Abu Dhabi",
+      "title_en": "Vandoorne returns as Aston Martin drivers skip first practice in Abu Dhabi",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/03/vandoorne-returns-as-aston-martin-pair-sit-out-first-practice-in-abu-dhabi/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-08-23-13-00-37-1-GP2415_120037_AF28809.jpg",
+      "published_at": "2026-12-03T10:09:54+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Vandoorne revient à l'Aston Martin, mais les deux pilotes de course ne participeront pas à la première séance d'essais du Grand Prix d'Abu Dhabi.",
+      "summary_en": "Vandoorne returns to Aston Martin, but the two race drivers will not take part in the first practice session of the Abu Dhabi Grand Prix."
+    },
+    {
+      "id": "46a94b05a7c1",
+      "title": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
+      "title_fr": "Mercedes teste deux configurations à Abu Dhabi pour évaluer la mise à jour de Sepang",
+      "title_en": "Mercedes runs split-spec cars in Abu Dhabi to test Sepang upgrade",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes.jpg",
+      "published_at": "2026-12-03T10:06:58+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Mercedes prépare la saison 2027 en faisant courir deux versions différentes de son monoplane à Yas Marina. Kimi Antonelli et George Russell testeront des réglages aérodynamiques distincts pour valider la mise à jour introduite à Sepang",
+      "summary_en": "Mercedes will run split-spec cars at the Abu Dhabi GP to test the Sepang upgrade. Kimi Antonelli and George Russell will run different aerodynamic setups to evaluate the changes introduced at the Malaysian Grand Prix"
+    },
+    {
+      "id": "3024e05ea3c1",
+      "title": "Mercedes to run split-spec W17s in Abu Dhabi to evaluate Sepang upgrade",
+      "title_fr": "Mercedes teste deux W17s à Abu Dhabi pour évaluer l’upgrade de Sepang",
+      "title_en": "Mercedes tests split-spec W17s in Abu Dhabi to evaluate Sepang upgrade",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mercedes-to-run-split-spec-w17s-in-abu-dhabi-to-evaluate-sepang-upgrade/10880031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes.jpg",
+      "published_at": "2026-12-03T10:02:39+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Mercedes a décidé de tester deux configurations différentes du W17 à Yas Marina, Kimi Antonelli et George Russell pilotant des variantes aérodynamiques distinctes. L’objectif est de mieux comprendre l’upgrade introduit à Sepang.",
+      "summary_en": "Mercedes will run split-spec W17s at Yas Marina, with Kimi Antonelli and George Russell testing different aerodynamic setups. The aim is to better understand the Sepang upgrade package."
+    },
+    {
+      "id": "39ad6303b319",
+      "title": "Colton Herta absent from F1 Abu Dhabi post-season test",
+      "title_fr": "Herta absent du test post-saison a Abu Dhabi",
+      "title_en": "Herta misses Abu Dhabi post-season test",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/colton-herta-absent-from-f1-abu-dhabi-post-season-test/10880017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qe8P932/s6/colton-herta-hitech-gp.jpg",
+      "published_at": "2026-12-03T09:17:42+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote de reserve de Cadillac, Colton Herta, ne participera pas au test post-saison a Yas Marina, car il examine ses options pour 2027.",
+      "summary_en": "Cadillac reserve driver Colton Herta will skip the Abu Dhabi post-season test as he weighs his 2027 options."
+    },
     {
       "id": "16ee7cf91de6",
       "title": "F1 quiz: How well do you remember the 2026 season?",
@@ -571,196 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le volant de Lewis Hamilton a présenté un dysfonctionnement lors du Grand Prix de Qatar, affectant sa performance. Ferrari a également lutté, Kimi Antonelli terminant une minute devant Hamilton et Charles Leclerc.",
       "summary_en": "Lewis Hamilton’s steering wheel malfunctioned during the Qatar GP, hampering his race. Ferrari also struggled, with Kimi Antonelli finishing a minute ahead of Hamilton and Charles Leclerc."
-    },
-    {
-      "id": "38963e327b1d",
-      "title": "FIA reviews procedures after Qatar GP started with a marshal on the grid | Formula 1",
-      "title_fr": "FIA examine procédures après incident de marshal à Qatar",
-      "title_en": "FIA reviews procedures after marshal incident at Qatar GP",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/01/fia-reviews-procedures-after-qatar-gp-started-with-a-marshal-on-the-grid/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-marshalontrack-2.jpg",
-      "published_at": "2026-12-01T11:02:57+00:00",
-      "race_id": "qatar",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Un marshal se tenait en position dangereuse devant les voitures au départ du Grand Prix de Qatar, provoquant une révision des procédures de sécurité par la FIA.",
-      "summary_en": "A marshal stood in a dangerous position in front of the cars at the start of the Qatar Grand Prix, prompting the FIA to review safety procedures."
-    },
-    {
-      "id": "ea229ab42dea",
-      "title": "Toto Wolff has “not a lot of sympathy” for Cadillac shareholders “flipping the entry”",
-      "title_fr": "Wolff critique les actionnaires de Cadillac sur la vente potentielle",
-      "title_en": "Wolff criticises Cadillac shareholders over potential sale",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/toto-wolff-has-not-a-lot-of-sympathy-for-cadillac-shareholders-flipping-the-entry/10879361/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NooQX0/s6/toto-wolff-mercedes-a10879361-b705-2.jpg",
-      "published_at": "2026-12-01T11:00:03+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Après la victoire 1-2 de Mercedes au Grand Prix du Qatar 2026, Toto Wolff a dénoncé les discussions de vente d’actions de Cadillac, soulignant l’impact sur la polémique d’expansion de la F1.",
-      "summary_en": "Following Mercedes' 1-2 finish at the 2026 Qatar Grand Prix, Toto Wolff slammed reports that Cadillac shareholders are considering a sale, warning it could reignite F1's expansion debate."
-    },
-    {
-      "id": "2539a38e54f2",
-      "title": "What would you like to ask Juan Pablo Montoya?",
-      "title_fr": "Montoya interviewé à Abu Dhabi",
-      "title_en": "Montoya interviewed at Abu Dhabi",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVokDzY/s6/juan-pablo-montoya-2.jpg",
-      "published_at": "2026-12-01T10:07:47+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Juan Pablo Montoya sera l'invité final de la série You Ask The Questions lors du Grand Prix d'Abu Dhabi. Il partagera ses souvenirs de carrière et ses réflexions sur la F1.",
-      "summary_en": "Juan Pablo Montoya will be the final guest of the You Ask The Questions series at the Abu Dhabi Grand Prix, sharing career memories and his thoughts on F1."
-    },
-    {
-      "id": "fbd4d568c69c",
-      "title": "Scheckter “sad” F1 chose Rwanda over South Africa for grand prix return | Formula 1",
-      "title_fr": "Scheckter dénonce le manque de l'Afrique du Sud pour le Grand Prix",
-      "title_en": "Scheckter calls South Africa's missed Grand Prix opportunity 'madness'",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/01/scheckter-sad-f1-chose-rwanda-over-south-africa-for-grand-prix-return/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2020/06/racefansdotnet-20200627-220522-1.jpg",
-      "published_at": "2026-12-01T09:48:15+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le champion du monde sud-africain Jody Scheckter qualifie d'« folie » le fait que son pays n'ait pas relancé son Grand Prix. Il déplore cette perte d'opportunité.",
-      "summary_en": "South African world champion Jody Scheckter calls the missed opportunity to revive his home country's Grand Prix a 'madness'. He laments the lost chance."
-    },
-    {
-      "id": "be8495ae051a",
-      "title": "Liam Lawson apologises for \"rude\" clash with Arvid Lindblad in Qatar GP",
-      "title_fr": "Lawson s'excuse après l'accident de première manche",
-      "title_en": "Lawson apologises after first-lap clash with Lindblad",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/liam-lawson-apologises-for-rude-clash-with-arvid-lindblad-in-qatar-gp/10879481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPaOm0/s6/liam-lawson-racing-bulls-2.jpg",
-      "published_at": "2026-12-01T09:20:34+00:00",
-      "race_id": "qatar",
-      "category": "accident",
-      "tags": [
-        "accident"
-      ],
-      "importance": 90,
-      "is_breaking": false,
-      "summary_fr": "Liam Lawson a présenté ses excuses pour le choc de manche avec Arvid Lindblad lors du Grand Prix du Qatar. Le pilote de Bulls a quitté la ligne de départ en 10e pour se retrouver derrière Lewis Hamilton, déclenchant l'incident.",
-      "summary_en": "Liam Lawson apologized for the first‑lap clash with teammate Arvid Lindblad at the Qatar Grand Prix. The Racing Bulls driver, starting 10th, collided with Lindblad after dropping behind Lewis Hamilton, prompting Lawson to issue a public apology."
-    },
-    {
-      "id": "903d6b700740",
-      "title": "Mercedes' rivals in 2027, Honda and penalties - F1 Q&A",
-      "title_fr": "Mercedes face à Honda et pénalités en 2027",
-      "title_en": "Mercedes' rivals in 2027, Honda and penalties – F1 Q&A",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6b7/live/01440890-ecce-11f1-9bde-a990e3a760d4.jpg",
-      "published_at": "2026-12-01T07:35:39+00:00",
-      "race_id": "qatar",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "Andrew Benson répond aux questions sur les rivaux de Mercedes en 2027, notamment Honda, et sur les pénalités après le Grand Prix du Qatar.",
-      "summary_en": "Andrew Benson answers questions about Mercedes' 2027 rivals, including Honda, and penalties after the Qatar Grand Prix."
-    },
-    {
-      "id": "88a1b2b38d0c",
-      "title": "Stats: Ferrari slump to biggest one-lap pace deficit since 2023 | 2026 Qatar Grand Prix stats and facts",
-      "title_fr": "Ferrari chute : déficit de vitesse record depuis 2023",
-      "title_en": "Ferrari slump: biggest one‑lap pace deficit since 2023",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/01/stats-ferrari-slump-to-biggest-one-lap-pace-deficit-since-2023/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-17-38-15-2-261129_R22_QATAR_DP_AV5_3184.jpg",
-      "published_at": "2026-12-01T07:15:38+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Ferrari a enregistré le pire weekend de vitesse depuis plus de trois ans à Losail, avec le plus grand déficit d'une seule course depuis 2023. Les statistiques détaillent la performance décevante.",
-      "summary_en": "Ferrari suffered its worst pace weekend in over three years at Losail, recording the biggest one‑lap deficit since 2023. The stats highlight the team's disappointing performance."
-    },
-    {
-      "id": "f2fd6e0191d2",
-      "title": "\"All show, no substance\" - Toto Wolff critical of mooted Cadillac TWG sale",
-      "title_fr": "Wolff critique la vente rapide de Cadillac, qualifiant l'équipe de \"tout spectacle, pas de substance\"",
-      "title_en": "Wolff Criticises Quick Sale of Cadillac Shares, Calls Team 'All Show, No Substance'",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879380/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vjra6/s6/sergio-perez-cadillac-racing.jpg",
-      "published_at": "2026-11-30T14:59:35+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff dénonce la vente rapide des parts de Cadillac, affirmant que l'équipe n'a pas la substance attendue après l'acceptation de la 11e franchise.",
-      "summary_en": "Toto Wolff criticises the swift sale of Cadillac shares, saying the team lacks substance after F1 accepted the 11th franchise."
-    },
-    {
-      "id": "f9a0eba35979",
-      "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
-      "title_fr": "Wolff critique la vente de Cadillac TWG : tout spectacle, pas de substance",
-      "title_en": "Wolff criticises proposed Cadillac TWG sale: 'all show, no substance'",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-2.jpg",
-      "published_at": "2026-11-30T14:56:30+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff dénonce la vente rapide des parts de Cadillac TWG, jugeant l'équipe 'tout spectacle, pas de substance'. Le constructeur a enfin fait son entrée en F1 cette année après un long processus d'admission.",
-      "summary_en": "Toto Wolff denounces the quick sale of Cadillac TWG shares, calling the team 'all show, no substance'. The manufacturer finally debuted in F1 this year after a lengthy entry process."
-    },
-    {
-      "id": "17703e21fc42",
-      "title": "Fernando Alonso: Dakar challenger \"more robust\" than Aston Martin F1 car",
-      "title_fr": "Alonso se moque de l'Aston Martin en évoquant son Dakar",
-      "title_en": "Alonso mocks Aston Martin, says Dakar car is more robust",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fernando-alonso-dakar-challenger-more-robust-than-aston-martin-f1-car/10879411/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAeEN0/s6/fernando-alonso-aston-martin-r.jpg",
-      "published_at": "2026-11-30T14:23:45+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Après son abandon au Qatar, Fernando Alonso a plaisanté en déclarant que son véhicule Dakar est plus robuste que son Aston Martin de Formule 1. Le champion a quitté la course après 34 tours à cause d’une panne de batterie.",
-      "summary_en": "After retiring at Qatar, Fernando Alonso joked that his Dakar car is more robust than his Aston Martin F1 car. The champion left the race after 34 laps due to a battery failure."
     }
   ]
 }
