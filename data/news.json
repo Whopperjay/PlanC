@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-04T18:09:00Z",
+  "last_updated": "2026-12-04T21:10:54Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "e286b1f0a3c0",
+      "title": "\"Half a second off\" – Mercedes puzzled by lack of pace in Abu Dhabi after Qatar dominance",
+      "title_fr": "Mercedes perplexe après la perte de vitesse à Abu Dhabi",
+      "title_en": "Mercedes puzzled after losing pace in Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/half-a-second-off-mercedes-puzzled-by-lack-of-pace-in-abu-dhabi-after-qatar-dominance/10880537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgrd9Y/s6/george-russell-mercedes.jpg",
+      "published_at": "2026-12-04T18:59:20+00:00",
+      "race_id": "qatar",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Après une domination sans partage à Lusail, Mercedes se demande si ses performances étaient liées au circuit. Le manque de vitesse à Abu Dhabi soulève des questions sur les dernières améliorations.",
+      "summary_en": "After dominating Lusail, Mercedes wonders whether its performance was circuit‑specific. The lack of pace in Abu Dhabi raises questions about the effectiveness of recent upgrades."
+    },
     {
       "id": "b6be5f60fbdd",
       "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Alex Albon souhaite participer aux 24 Heures de Daytona, mais son accord a échoué. Il reste motivé pour l'endurance.",
       "summary_en": "Alex Albon says he would love to race in the Daytona 24 Hours, but his 2024 deal fell through. He remains keen on endurance racing."
-    },
-    {
-      "id": "31b77ba4531f",
-      "title": "Herta will not be Cadillac reserve driver in F1 2027",
-      "title_fr": "Herta ne sera pas pilote de réserve Cadillac en 2027",
-      "title_en": "Herta will not be Cadillac reserve driver in 2027",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdelPj0/s6/colton-herta-cadillac-f1-team-2.jpg",
-      "published_at": "2026-12-03T13:03:37+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Colton Herta a refusé le poste de pilote de réserve de Cadillac pour la saison 2027, laissant son avenir en F1 incertain après avoir obtenu sa superlicence.",
-      "summary_en": "Colton Herta declined Cadillac's reserve driver role for the 2027 season, leaving his F1 future uncertain after securing his superlicence."
     }
   ]
 }
