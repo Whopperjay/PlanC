@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-04T12:04:06Z",
+  "last_updated": "2026-12-04T15:06:39Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "cb7eeea0d58c",
+      "title": "Why Ferrari may not implement Lewis Hamilton's \"rules of engagement\" plan",
+      "title_fr": "Ferrari refuse la stratégie de Hamilton à Qatar",
+      "title_en": "Ferrari Rejects Hamilton's Engagement Rules at Qatar",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-ferrari-may-not-implement-lewis-hamiltons-rules-of-engagement-plan/10880439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdwZJzY/s6/frederic-vasseur-ferrari.jpg",
+      "published_at": "2026-12-04T14:46:06+00:00",
+      "race_id": "qatar",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Lors du Grand Prix du Qatar, Ferrari a ordonné à ses pilotes de ne pas se battre pour sécuriser la deuxième place du championnat des constructeurs. Les deux pilotes n'ont pas apprécié cette décision.",
+      "summary_en": "At the Qatar Grand Prix, Ferrari instructed its drivers to avoid battling for the second spot in the constructors' championship. Both drivers were unhappy with the move."
+    },
+    {
+      "id": "7271b16c9f4b",
+      "title": "F1 Abu Dhabi GP: Lando Norris leads Max Verstappen in FP2",
+      "title_fr": "Lando Norris mène Max Verstappen en FP2 à Abu Dhabi",
+      "title_en": "Lando Norris leads Max Verstappen in FP2 at Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YK159v10/s6/lando-norris-mclaren.jpg",
+      "published_at": "2026-12-04T14:11:22+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "En séance libre 2 du Grand Prix d'Abu Dhabi, Lando Norris de McLaren a dépassé Max Verstappen de Red Bull, consolidant la bataille pour la troisième place du championnat des constructeurs.",
+      "summary_en": "In Free Practice 2 at the Abu Dhabi Grand Prix, McLaren's Lando Norris outpaced Red Bull's Max Verstappen, tightening the fight for third in the constructors' championship."
+    },
+    {
+      "id": "97fade61e298",
+      "title": "Norris leads second practice as Piastri narrowly avoids crash with Stroll | Formula 1",
+      "title_fr": "Norris en tête, Piastri évite un choc avec Stroll",
+      "title_en": "Norris leads second practice, Piastri narrowly avoids crash with Stroll",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/04/norris-leads-second-practice-as-piastri-narrowly-avoids-crash-with-stroll/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-04-14-04-57-1-2308210904.jpg",
+      "published_at": "2026-12-04T14:09:30+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris a dominé la deuxième séance de formation à Abu Dhabi, laissant Max Verstappen loin derrière. Max Piastri a échappé de justesse à un choc avec Lance Stroll",
+      "summary_en": "Lando Norris dominated the second practice session in Abu Dhabi, leaving Max Verstappen far behind. Max Piastri narrowly avoided a collision with Lance Stroll"
+    },
+    {
+      "id": "ffafb271dedb",
+      "title": "F1 Abu Dhabi GP: Norris leads Verstappen in second practice",
+      "title_fr": "Norris dépasse Verstappen de près d'un dixième en deuxième session d'entraînement",
+      "title_en": "Norris beats Verstappen by nearly a tenth in FP2",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7v57e6/s6/lando-norris-mclaren.jpg",
+      "published_at": "2026-12-04T14:06:20+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris a dépassé Max Verstappen de près d'un dixième de seconde lors de la deuxième session d'entraînement du Grand Prix d'Abu Dhabi. McLaren et Red Bull se disputent la troisième place du championnat des constructeurs.",
+      "summary_en": "Lando Norris beat Max Verstappen by nearly a tenth of a second in the second practice session for the Abu Dhabi Grand Prix. McLaren and Red Bull are battling for third place in the constructors' championship."
+    },
+    {
+      "id": "2294746831d0",
+      "title": "‘Drivers are traumatised kids’ – Toto Wolff’s theory on managing F1 racers",
+      "title_fr": "Toto Wolff : les pilotes, des enfants traumatisés",
+      "title_en": "Toto Wolff: F1 drivers are 'traumatized kids'",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/drivers-are-all-traumatised-kids-toto-wolffs-theory-on-managing-f1-drivers/10880407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68VWP142/s6/lewis-hamilton-ferrari-toto-wo.jpg",
+      "published_at": "2026-12-04T13:00:37+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff a déclaré que les pilotes de Formule 1 sont des enfants traumatisés, soulignant les tensions internes chez Ferrari. Le directeur général insiste sur l'importance de prioriser l'équipe.",
+      "summary_en": "Toto Wolff said F1 drivers are 'traumatized kids', highlighting internal tensions at Ferrari. The team principal stresses that individual ambitions must never outweigh the team's interests."
+    },
     {
       "id": "712e838eac3f",
       "title": "Mercedes unveils ultra-rare performance car - and George Russell bought one on the spot",
@@ -79,6 +174,25 @@
       "summary_en": "Max Verstappen was the clear fastest in Abu Dhabi's opening practice, beating Charles Leclerc by two and a half tenths. He voiced his frustration on the team radio but still leads the session."
     },
     {
+      "id": "39e5a9dc4dd0",
+      "title": "Verstappen leads first practice without using soft tyres | Formula 1",
+      "title_fr": "Verstappen domine le premier entraînement à Abu Dhabi sans pneus mous",
+      "title_en": "Verstappen leads first practice in Abu Dhabi without soft tyres",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/04/verstappen-leads-first-practice-without-using-soft-tyres/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-04-13-00-42-4-SI202612040213.jpg",
+      "published_at": "2026-12-04T10:38:03+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a établi le rythme lors du premier entraînement du Grand Prix d'Abu Dhabi en utilisant les pneus intermédiaires. Le pilote Red Bull a montré une performance dominante sans recourir aux pneus mous.",
+      "summary_en": "Max Verstappen set the pace in the first practice for the Abu Dhabi Grand Prix using medium tyres, showing a dominant performance without soft compounds."
+    },
+    {
       "id": "ea9627c93796",
       "title": "Max Verstappen honours late uncle with touching tribute at F1 Abu Dhabi GP",
       "title_fr": "Verstappen rend hommage à son oncle décédé lors du GP d'Abu Dhabi",
@@ -115,6 +229,25 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a plaisante en annoncent qu'il commanderait tout le menu lors du diner annuel des pilotes. George Russell a finalement regle la note, apres que Kimi Antonelli ait exprime son attente de payer.",
       "summary_en": "Max Verstappen joked he would order the whole menu at the annual drivers' dinner. George Russell ended up paying the bill after Kimi Antonelli said he expected to pick it up."
+    },
+    {
+      "id": "6f3796c2fc33",
+      "title": "Social Media: Gasly’s helmet pays tribute to Prost (and Sonic the Hedgehog) | Brief",
+      "title_fr": "Gasly porte un casque hommage à Prost et Sonic",
+      "title_en": "Gasly wears Prost tribute helmet (and Sonic the Hedgehog)",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/04/social-media-gaslys-helmet-pays-tribute-to-prost-and-sonic-the-hedgehog/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/gasly-helmet-2.jpg",
+      "published_at": "2026-12-04T09:43:41+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Charles Gasly a arboré un casque hommage à Alain Prost et à Sonic the Hedgehog pour son 200e Grand Prix. Le design mélange sport et culture pop.",
+      "summary_en": "Charles Gasly wore a Prost tribute helmet, featuring Sonic the Hedgehog, for his 200th Grand Prix. The design blends racing heritage with pop culture."
     },
     {
       "id": "f491bdb6f4f0",
@@ -628,139 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Lewis Hamilton a annoncé avoir présenté à Ferrari un plan pour réguler les affrontements entre lui et Charles Leclerc. Le pilote de Mercedes souhaite que les deux pilotes de l’équipe italienne se confrontent de façon équitable.",
       "summary_en": "Lewis Hamilton said he presented Ferrari with a plan to manage the battles between him and Charles Leclerc. The Mercedes driver wants the two Ferrari teammates to compete fairly."
-    },
-    {
-      "id": "181a4ab18898",
-      "title": "Max Verstappen responds to Dale Earnhardt Jr's Daytona praise: \"I just want to have fun\"",
-      "title_fr": "Verstappen répond à la louange de Dale Earnhardt Jr à Daytona",
-      "title_en": "Verstappen responds to Dale Earnhardt Jr's praise at Daytona",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-responds-to-dale-earnhardt-jrs-daytona-praise-i-just-want-to-have-fun/10880097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeXB90/s6/max-verstappen-red-bull-racing-a10880097-b708-2.jpg",
-      "published_at": "2026-12-03T12:06:19+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le champion de Formule 1 Max Verstappen a réagi à la déclaration de Dale Earnhardt Jr, qui a qualifié son entrée à la Rolex 24 de Daytona de la plus grande nouveauté depuis 2001. Il souhaite simplement s'amuser.",
-      "summary_en": "Formula One champion Max Verstappen replied to Dale Earnhardt Jr's praise of his entry into the Rolex 24 at Daytona, calling it the biggest thing to happen since 2001. He says he just wants to have fun."
-    },
-    {
-      "id": "d1ed27a47a96",
-      "title": "Ferrari’s Qatar team orders are not what we want next year – Hamilton | Formula 1",
-      "title_fr": "Hamilton critique les ordres de Ferrari",
-      "title_en": "Hamilton Criticises Ferrari's Qatar Orders",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/03/ferraris-qatar-team-orders-are-not-what-we-want-next-year-hamilton/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-29-17-40-53-1-261129_R22_QATAR_DP_FGO07070.jpg",
-      "published_at": "2026-12-03T12:00:20+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote de Ferrari a présenté un plan pour la gestion des pilotes l'année prochaine, qu'il souhaite que l'équipe examine.",
-      "summary_en": "Lewis Hamilton presented a plan for how Ferrari should manage its drivers next year, hoping the team will discuss it."
-    },
-    {
-      "id": "67767a7ecf39",
-      "title": "Cadillac: Wolff speculation on potential F1 team sale is \"unnecessary noise\"",
-      "title_fr": "Cadillac rejette les rumeurs de vente de Toto Wolff",
-      "title_en": "Cadillac dismisses Toto Wolff's sale rumors",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZAXr2/s6/valtteri-bottas-cadillac-racin-3.jpg",
-      "published_at": "2026-12-03T11:58:40+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le directeur de Cadillac, Marcin Budkowski, a qualifié les critiques de Toto Wolff sur la situation de propriété de l’équipe de \"bruit inutile\". La société mère TWG Global envisage une vente partielle, alors qu’une enquête américaine poursuit Mark Walter.",
-      "summary_en": "Cadillac boss Marcin Budkowski dismissed Toto Wolff's criticism of the team's ownership as \"unnecessary noise.\" TWG Global, the majority owner, is reportedly considering a partial sale amid a U.S. probe into Mark Walter's business dealings."
-    },
-    {
-      "id": "76c0ba470b2d",
-      "title": "Max Verstappen reflects on Gianpiero Lambiase relationship ahead of Abu Dhabi farewell race",
-      "title_fr": "Verstappen se prépare à dire au revoir à Lambiase à Abu Dhabi",
-      "title_en": "Verstappen prepares to bid farewell to Lambiase at Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-reflects-on-four-titles-with-gianpiero-lambiase-ahead-of-abu-dhabi-farewell-race/10880095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y99ebaPY/s6/gianpiero-lambiase-race-engine-a10880095-b707-2.jpg",
-      "published_at": "2026-12-03T11:56:05+00:00",
-      "race_id": "netherlands",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen confie qu'il manquera certainement son ingénieur de course, Gianpiero Lambiase, lors du Grand Prix d'Abu Dhabi, son dernier duel commun. Lambiase, présent depuis 2016, quittera Red Bull en 2028.",
-      "summary_en": "Max Verstappen says he will definitely miss his race engineer Gianpiero Lambiase during the Abu Dhabi Grand Prix, their final race together. Lambiase, who has worked with the Dutchman since 2016, will leave Red Bull in 2028."
-    },
-    {
-      "id": "ab60c1b0d814",
-      "title": "Cadillac: Toto Wolff speculation on potential sale is \"unnecessary noise\"",
-      "title_fr": "Cadillac : Toto Wolff dénonce la spéculation sur une vente",
-      "title_en": "Cadillac: Toto Wolff calls sale speculation 'unnecessary noise'",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880077/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EDr5Y/s6/sergio-perez-cadillac-racing-2.jpg",
-      "published_at": "2026-12-03T11:55:21+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le directeur de Cadillac, Marcin Budkowski, a qualifié les critiques de Toto Wolff sur l'équipe de 'bruit inutile'. TWG Global envisage de céder une partie de son action, alors qu'une enquête américaine s'intéresse aux affaires de Mark Walter.",
-      "summary_en": "Cadillac chief Marcin Budkowski dismissed Toto Wolff's criticism of the team's ownership as 'unnecessary noise'. TWG Global, the majority owner, is reportedly considering selling part of its stake amid a U.S. probe into owner Mark Walter's business dealings."
-    },
-    {
-      "id": "8318a3e7ac2f",
-      "title": "“I hate batteries”: Norris looking forward to F1 ditching current power units in 2030 | Formula 1",
-      "title_fr": "Norris dénonce les batteries : la F1 passe aux nouvelles unités en 2030",
-      "title_en": "Norris hates batteries: F1 to ditch current power units in 2030",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/03/i-hate-batteries-norris-looking-forward-to-f1-ditching-current-power-units-in-2030/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-03-14-48-22-3-2308037447.jpg",
-      "published_at": "2026-12-03T11:41:15+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris exprime son mécontentement face aux batteries actuelles alors que la Formule 1 introduira de nouvelles unités de puissance en 2030. Le pilote de McLaren attend des changements pour rester compétitif.",
-      "summary_en": "Lando Norris has voiced his frustration with the current battery units as Formula 1 prepares to introduce new power units in 2030. The McLaren driver expects changes to keep the team competitive."
-    },
-    {
-      "id": "41987d540171",
-      "title": "Lance Stroll set to contest F1 Abu Dhabi GP despite recent injury",
-      "title_fr": "Stroll prêt à courir à Abu Dhabi malgré son blessure",
-      "title_en": "Stroll ready to race in Abu Dhabi despite injury",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lance-stroll-set-to-contest-f1-abu-dhabi-gp-despite-recent-injury/10880050/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedx7a2/s6/lance-stroll-aston-martin-raci.jpg",
-      "published_at": "2026-12-03T11:09:54+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "L'Aston Martin pilote Lance Stroll a déclaré qu'il serait en forme pour le Grand Prix d'Abu Dhabi, après avoir quitté le Qatar en raison d'une douleur dorsale.",
-      "summary_en": "Aston Martin driver Lance Stroll said he should be fit for Abu Dhabi after withdrawing from Qatar due to back pain."
     }
   ]
 }
