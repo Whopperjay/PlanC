@@ -1,7 +1,159 @@
 {
-  "last_updated": "2026-12-04T15:06:39Z",
+  "last_updated": "2026-12-04T18:09:00Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "b6be5f60fbdd",
+      "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
+      "title_fr": "Stroll provoque un moment de panique à Abu Dhabi",
+      "title_en": "Stroll triggers a hair-raising moment with Piastri at Abu Dhabi",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880518/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8NqN6/s6/lance-stroll-aston-martin-raci-2.jpg",
+      "published_at": "2026-12-04T16:46:36+00:00",
+      "race_id": "canada",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Lance Stroll a provoqué un moment de panique lors de la deuxième séance d'essais libres d'Abu Dhabi, lorsqu'un problème de pédale d'accélérateur a failli faire collisionner son Aston Martin avec Oscar Piastri.",
+      "summary_en": "Lance Stroll caused a hair-raising moment during Abu Dhabi's second free practice when a throttle pedal issue nearly led his Aston Martin to collide with Oscar Piastri."
+    },
+    {
+      "id": "64cabe8c764d",
+      "title": "Pit-limiter mishap caused Lance Stroll’s “hairy moment” with Oscar Piastri",
+      "title_fr": "Limiteur de freinage en panne : Stroll en danger face à Piastri",
+      "title_en": "Pit-limiter glitch puts Stroll in danger against Piastri",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880512/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZeDn2/s6/lance-stroll-aston-martin-raci.jpg",
+      "published_at": "2026-12-04T16:43:31+00:00",
+      "race_id": "canada",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Un problème de limiteur de freinage a fait sursauter Lance Stroll lors de la séance d'essais à Abu Dhabi, obligeant Oscar Piastri à éviter le pilote canadien après le virage 2.",
+      "summary_en": "A pit-limiter glitch caused Lance Stroll to freak out during Abu Dhabi practice, forcing Oscar Piastri to narrowly avoid him after Turn 2."
+    },
+    {
+      "id": "f96d94e0fe64",
+      "title": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice",
+      "title_fr": "Red Bull surpris par le rythme de McLaren en séance d'essais à Abu Dhabi",
+      "title_en": "Red Bull surprised by McLaren's pace in Abu Dhabi practice",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing-2.jpg",
+      "published_at": "2026-12-04T16:16:24+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a été surpris par la vitesse de McLaren lors de la séance d'essais d'Abu Dhabi. Les deux équipes se livrent à la bataille pour la troisième place du championnat des constructeurs.",
+      "summary_en": "Red Bull was surprised by McLaren's pace during Abu Dhabi practice. The two teams are battling for third place in the constructors' championship."
+    },
+    {
+      "id": "45bc1e7f6260",
+      "title": "\"We need to find something extra\" – Red Bull surprised by McLaren's pace in Abu Dhabi",
+      "title_fr": "Red Bull surpris par le rythme de McLaren à Abu Dhabi",
+      "title_en": "Red Bull surprised by McLaren's pace in Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDZA70/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-04T16:12:42+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Red Bull et McLaren se livrent à Abu Dhabi pour le troisième du championnat des constructeurs, la victoire offrant plus de 10 millions de dollars de prime supplémentaire.",
+      "summary_en": "Red Bull and McLaren battle for third place in Abu Dhabi, with the winner earning over $10 million in extra prize money."
+    },
+    {
+      "id": "c6531b928ffb",
+      "title": "Toto Wolff softens Cadillac criticism but maintains concern over ownership stability",
+      "title_fr": "Wolff adoucit ses critiques sur Cadillac, mais reste inquiet",
+      "title_en": "Wolff softens criticism of Cadillac but remains concerned",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10880482-b705-2.jpg",
+      "published_at": "2026-12-04T15:46:42+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff, directeur général de Mercedes, a adouci ses critiques sur la direction de Cadillac, mais reste préoccupé par la stabilité du groupe propriétaire. Il rappelle que la F1 avait promis une stabilité à long terme.",
+      "summary_en": "Mercedes CEO Toto Wolff softened his criticism of Cadillac's ownership but remains concerned about the group's stability. He reminded that F1 had promised long-term stability when the American team joined the sport."
+    },
+    {
+      "id": "38b8a603a3cc",
+      "title": "We have two drivers fighting to win, it’s “less the case” at Red Bull – Vasseur | Formula 1",
+      "title_fr": "Vasseur : gérer deux pilotes qui se battent est plus difficile à Red Bull",
+      "title_en": "Vasseur says managing two drivers fighting for victory is tougher at Red Bull",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/04/we-have-two-drivers-fighting-to-win-its-less-the-case-at-red-bull-vasseur/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/10/racefansdotnet-24-10-04-12-07-47-7-261004_R16_BAHREINSEPANG_DP_VA1_0484.jpg",
+      "published_at": "2026-12-04T15:36:32+00:00",
+      "race_id": null,
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Le directeur technique de Ferrari, Frédéric Vasseur, a déclaré que gérer deux pilotes qui se disputent la victoire est plus compliqué lorsqu'ils sont autorisés à se battre, citant l'exemple de Red Bull.",
+      "summary_en": "Ferrari team principal Frédéric Vasseur said managing two drivers who fight for victory is harder when both are allowed to compete, citing Red Bull as an example."
+    },
+    {
+      "id": "4968f83910c2",
+      "title": "Fred Vasseur: Lewis Hamilton's Ferrari influence matters but \"he's not chief of strategy\"",
+      "title_fr": "Vasseur rejette les affirmations de Hamilton sur l'influence Ferrari",
+      "title_en": "Vasseur dismisses Hamilton's claims about Ferrari influence",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamiltons-ferrari-influence-matters-but-hes-not-chief-of-strategy/10880465/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjgPnY/s6/frederic-vasseur-ferrari-a10880465-b704-2.jpg",
+      "published_at": "2026-12-04T15:18:15+00:00",
+      "race_id": "qatar",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le directeur technique de Ferrari, Fred Vasseur, a nié que Lewis Hamilton soit le chef de la stratégie, malgré les déclarations du champion. Vasseur précise que Hamilton n'est pas le concepteur principal.",
+      "summary_en": "Ferrari team principal Fred Vasseur denied that Lewis Hamilton is the chief strategist, despite the champion's claims. Vasseur clarified that Hamilton is not the main designer."
+    },
+    {
+      "id": "36b12114a3e3",
+      "title": "Stroll reprimanded for impeding Piastri after accidentally triggering pit lane speed limiter | Formula 1",
+      "title_fr": "Stroll sanctionné après avoir bloqué Piastri",
+      "title_en": "Stroll reprimanded for impeding Piastri",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/04/stroll-reprimanded-for-impeding-piastri-after-accidentally-triggering-pit-lane-speed-limiter/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-04-17-46-14-8-33-friday-yasmarina-2026.jpg",
+      "published_at": "2026-12-04T15:14:49+00:00",
+      "race_id": null,
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "Lance Stroll a déclenché le limiteur de vitesse de la zone de ravitaillement en frappant le volant, bloquant ainsi le pilote Piastri. Il a reçu une réprimande de la FIA.",
+      "summary_en": "Lance Stroll triggered the pit lane speed limiter by punching the steering wheel, blocking Piastri. He received a reprimand from the FIA."
+    },
     {
       "id": "cb7eeea0d58c",
       "title": "Why Ferrari may not implement Lewis Hamilton's \"rules of engagement\" plan",
@@ -609,158 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Colton Herta a refusé le poste de pilote de réserve de Cadillac pour la saison 2027, laissant son avenir en F1 incertain après avoir obtenu sa superlicence.",
       "summary_en": "Colton Herta declined Cadillac's reserve driver role for the 2027 season, leaving his F1 future uncertain after securing his superlicence."
-    },
-    {
-      "id": "487776aba8ef",
-      "title": "Colton Herta will not be Cadillac reserve driver in F1 2027",
-      "title_fr": "Herta refuse le poste de pilote de réserve Cadillac pour 2027",
-      "title_en": "Herta declines Cadillac reserve driver role for 2027",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/colton-herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880116/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEowBDY/s6/colton-herta-cadillac-f1-team.jpg",
-      "published_at": "2026-12-03T12:59:15+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Colton Herta a décliné le poste de pilote de réserve de Cadillac pour la saison 2027, laissant son avenir en F1 incertain après avoir obtenu sa superlicence.",
-      "summary_en": "Colton Herta declined Cadillac's reserve driver role for the 2027 season, leaving his F1 future uncertain after securing his super licence."
-    },
-    {
-      "id": "d0b3b939690e",
-      "title": "“I’ll miss him”: Verstappen prepares for final weekend with long-time engineer Lambiase | Formula 1",
-      "title_fr": "Verstappen prépare son dernier Grand Prix avec Lambiase",
-      "title_en": "Verstappen prepares for final weekend with Lambiase",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/03/ill-miss-him-verstappen-prepares-for-final-weekend-with-long-time-engineer-lambiase/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-03-12-20-45-1-SI202609050118.jpg",
-      "published_at": "2026-12-03T12:39:30+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Après plus de dix ans de collaboration, Max Verstappen s'apprête à faire son dernier départ en Grand Prix avec l'ingénieur de course Gianpiero Lambiase ce week-end.",
-      "summary_en": "After more than ten years together, Max Verstappen is set to make his final Grand Prix start with race engineer Gianpiero Lambiase this weekend."
-    },
-    {
-      "id": "c5d50790e7b5",
-      "title": "Max Verstappen confirms final F1 race with Gianpiero Lambiase: \"But our friendship will remain\"",
-      "title_fr": "Verstappen confirme son dernier Grand Prix avec Lambiase",
-      "title_en": "Verstappen confirms final F1 race with Lambiase",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-confirms-final-f1-race-with-gianpiero-lambiase-but-our-friendship-will-remain/10880104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/254qaPJ0/s6/max-verstappen-red-bull-racing-3.jpg",
-      "published_at": "2026-12-03T12:36:27+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a annoncé que le Grand Prix d'Abu Dhabi sera son dernier en Formule 1 avec Gianpiero Lambiase comme ingénieur de course. La collaboration se termine, mais l'amitié perdure.",
-      "summary_en": "Max Verstappen confirmed that the Abu Dhabi Grand Prix will be his last Formula 1 race with Gianpiero Lambiase as his race engineer. The partnership ends, but their friendship remains."
-    },
-    {
-      "id": "4bd82687fb5e",
-      "title": "Verstappen names the main challenge of racing in the Daytona 24 Hours",
-      "title_fr": "Verstappen identifie le principal défi de la Daytona 24h",
-      "title_en": "Verstappen cites main challenge of Daytona 24 Hours",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880110/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
-      "published_at": "2026-12-03T12:31:49+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a déclaré que le principal défi de son debut à la Daytona 24h sera de s'habituer aux appels de son spotter via la radio. Il conduira une Mercedes-AMG GT3 en catégorie GTD, aux côtés de Lone Star Racing.",
-      "summary_en": "Max Verstappen said the main challenge of his Daytona 24-hour debut will be getting used to his spotter's radio callouts. He'll drive a Mercedes-AMG GT3 in the GTD class alongside Lone Star Racing."
-    },
-    {
-      "id": "7fd5a1cc2ba1",
-      "title": "Alex Albon shares first details of wedding to Lily Muni He",
-      "title_fr": "Albon se marie à Lily Muni He",
-      "title_en": "Albon marries Lily Muni He",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/alex-albon-shares-first-details-of-wedding-to-lily-muni-he/10880108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YKE7g8b0/s6/alex-albon-williams-and-lily-m-a10880108-b708-2.jpg",
-      "published_at": "2026-12-03T12:24:51+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Williams Alex Albon a annoncé son mariage discret avec la golfeuse Lily Muni He, partageant les premiers détails sur Instagram. La cérémonie a eu lieu à l'abri des médias.",
-      "summary_en": "Williams driver Alex Albon announced his quiet wedding to golfer Lily Muni He, sharing first details on Instagram. The ceremony took place away from the press."
-    },
-    {
-      "id": "70f272aa313f",
-      "title": "Verstappen says there’s “always a place” for Antonelli in his Nurburgring 24 Hours team | Formula 1",
-      "title_fr": "Verstappen ouvre les portes à Antonelli pour le 24h du Nurburgring",
-      "title_en": "Verstappen says Antonelli would be welcome for 24h Nurburgring",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/03/verstappen-says-theres-always-a-place-for-antonelli-in-his-nurburgring-24-hours-team/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-03-12-07-57-2-SI202609030172.jpg",
-      "published_at": "2026-12-03T12:16:32+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a déclaré qu’Andrea Kimi Antonelli serait le bienvenu dans son équipe Verstappen Racing pour le 24h du Nurburgring.",
-      "summary_en": "Max Verstappen said Andrea Kimi Antonelli would be welcome in his Verstappen Racing team for the 24h Nurburgring."
-    },
-    {
-      "id": "577b9fa066dd",
-      "title": "Hamilton gave Ferrari a plan on how to manage his battles with Leclerc",
-      "title_fr": "Hamilton propose un plan aux Ferrari pour gerer les affrontements avec Leclerc",
-      "title_en": "Hamilton proposes a plan to Ferrari to manage battles with Leclerc",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-leclerc/10880103/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8Zy7v2/s6/charles-leclerc-ferrari-lewis--2.jpg",
-      "published_at": "2026-12-03T12:16:06+00:00",
-      "race_id": "italy",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a présenté aux Ferrari un plan pour gérer les affrontements entre lui et Charles Leclerc après le Grand Prix d'Italie. Le pilote a proposé des regles de conduite pour eviter les collisions.",
-      "summary_en": "Lewis Hamilton presented Ferrari with a plan to manage the battles between him and Charles Leclerc after the Italian Grand Prix. The driver suggested on-track rules to avoid collisions."
-    },
-    {
-      "id": "af40f0d17419",
-      "title": "Lewis Hamilton reveals he gave Ferrari a \"plan\" on how to manage his battles with Charles Leclerc",
-      "title_fr": "Hamilton propose un plan à Ferrari pour gérer les affrontements avec Leclerc",
-      "title_en": "Hamilton gives Ferrari a plan to manage battles with Leclerc",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-charles-leclerc/10880093/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyxbM6/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": "2026-12-03T12:15:19+00:00",
-      "race_id": "italy",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a annoncé avoir présenté à Ferrari un plan pour réguler les affrontements entre lui et Charles Leclerc. Le pilote de Mercedes souhaite que les deux pilotes de l’équipe italienne se confrontent de façon équitable.",
-      "summary_en": "Lewis Hamilton said he presented Ferrari with a plan to manage the battles between him and Charles Leclerc. The Mercedes driver wants the two Ferrari teammates to compete fairly."
     }
   ]
 }
