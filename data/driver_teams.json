@@ -126,6 +126,24 @@
   },
   {
     "driver": {
+      "driverId": "vandoorne",
+      "permanentNumber": "2",
+      "code": "VAN",
+      "url": "http://en.wikipedia.org/wiki/Stoffel_Vandoorne",
+      "givenName": "Stoffel",
+      "familyName": "Vandoorne",
+      "dateOfBirth": "1992-03-26",
+      "nationality": "Belgian"
+    },
+    "constructor": {
+      "constructorId": "aston_martin",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One",
+      "name": "Aston Martin",
+      "nationality": "British"
+    }
+  },
+  {
+    "driver": {
       "driverId": "paul_aron",
       "code": "ARO",
       "url": "https://en.wikipedia.org/wiki/Paul_Aron",
