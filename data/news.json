@@ -1,7 +1,197 @@
 {
-  "last_updated": "2026-12-04T09:01:33Z",
+  "last_updated": "2026-12-04T12:04:06Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "712e838eac3f",
+      "title": "Mercedes unveils ultra-rare performance car - and George Russell bought one on the spot",
+      "title_fr": "Mercedes dévoile une édition spéciale PureSpeed, Russell l'achète sur place",
+      "title_en": "Mercedes unveils special edition PureSpeed, Russell buys one on the spot",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/unveils-full-w17-livery-world-champions-2026-amg-purespeed-and-george-russell-bought-one-on-the-spot/10880322/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoeNpY/s6/george-russell-mercedes-a10880322-b708-5.jpg",
+      "published_at": "2026-12-04T11:35:41+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Mercedes-AMG a présenté une édition spéciale de la PureSpeed, entièrement peinte en livery 2026 W17, et George Russell l'a immédiatement acquise. Le coup de théâtre a eu lieu avant le Grand Prix d'Abu Dhabi.",
+      "summary_en": "Mercedes-AMG unveiled a three-car PureSpeed special edition in its 2026 W17 livery, and George Russell immediately purchased one before the Abu Dhabi Grand Prix."
+    },
+    {
+      "id": "f8606ec51007",
+      "title": "Why Mercedes waited until Abu Dhabi to test prototype Macarena wing",
+      "title_fr": "Mercedes teste son prototype Macarena aile à Abu Dhabi",
+      "title_en": "Mercedes tests prototype Macarena wing in Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/james-allison-takes-cheeky-swipe-at-the-fia-as-mercedes-debuts-prototype-macarena-wing-in-abu-dhabi/10880341/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2eZxeKmY/s6/andrea-kimi-antonelli-mercedes-a10880341-b705-2.jpg",
+      "published_at": "2026-12-04T10:44:59+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Mercedes a enfin présenté son prototype de Macarena aile lors de la séance d’essai d’ouverture du Grand Prix d’Abu Dhabi, après avoir attendu jusqu’en décembre. Le directeur technique James Allison a expliqué la décision.",
+      "summary_en": "Mercedes finally unveiled its prototype Macarena wing during the opening practice of the Abu Dhabi Grand Prix, after waiting until December. Technical director James Allison explained the reasoning behind the timing."
+    },
+    {
+      "id": "a5c7b2efc50f",
+      "title": "F1 Abu Dhabi GP: Max Verstappen leads Ferrari in FP1 despite harder tyres",
+      "title_fr": "Verstappen domine la FP1 d'Abu Dhabi malgré les pneus plus durs",
+      "title_en": "Verstappen dominates FP1 in Abu Dhabi despite harder tyres",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880336/10880336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-04T10:39:52+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a mené la première séance d'essais libres d'Abu Dhabi, dépassant Charles Leclerc et Lewis Hamilton de plus de deux dixièmes, même s'il a exprimé son mécontentement sur la radio d'équipe.",
+      "summary_en": "Max Verstappen topped Abu Dhabi's first free practice, beating Charles Leclerc and Lewis Hamilton by more than two-tenths, even as he voiced frustration over the team radio."
+    },
+    {
+      "id": "89a0db1a9c68",
+      "title": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice",
+      "title_fr": "Verstappen domine le premier test d'Abu Dhabi",
+      "title_en": "Verstappen leads Abu Dhabi opening practice",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9E8e5Y/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-04T10:38:24+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a été de loin le plus rapide lors du premier test d'Abu Dhabi, dépassant Charles Leclerc de deux virgules et demie. Il a exprimé son mécontentement en radio, mais reste en tête.",
+      "summary_en": "Max Verstappen was the clear fastest in Abu Dhabi's opening practice, beating Charles Leclerc by two and a half tenths. He voiced his frustration on the team radio but still leads the session."
+    },
+    {
+      "id": "ea9627c93796",
+      "title": "Max Verstappen honours late uncle with touching tribute at F1 Abu Dhabi GP",
+      "title_fr": "Verstappen rend hommage à son oncle décédé lors du GP d'Abu Dhabi",
+      "title_en": "Verstappen pays tribute to late uncle at Abu Dhabi GP",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-honours-late-uncle-with-touching-tribute-at-f1-abu-dhabi-gp/10880343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68VwpqD2/s6/max-verstappen-red-bull-racing-a10880343-b707-2.jpg",
+      "published_at": "2026-12-04T10:30:26+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a affiché un hommage émouvant à son oncle décédé sur son casque lors du Grand Prix d'Abu Dhabi. Le pilote Red Bull a partagé la photo de son oncle sur Instagram.",
+      "summary_en": "Max Verstappen paid a touching tribute to his late uncle on his helmet during the Abu Dhabi Grand Prix. The Red Bull driver shared a photo of his uncle on Instagram."
+    },
+    {
+      "id": "cdb2d4684ba9",
+      "title": "George Russell picks up F1 drivers' dinner bill after Max Verstappen's \"order the whole menu\" joke",
+      "title_fr": "Russell paie le diner des pilotes apres la blague de Verstappen",
+      "title_en": "Russell pays drivers' dinner after Verstappen's joke",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/george-russell-picks-up-f1-drivers-dinner-bill-after-max-verstappens-order-the-whole-menu-joke/10880330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVP7Aq0/s6/max-verstappen-red-bull-racing-a10880330-b708-2.jpg",
+      "published_at": "2026-12-04T10:03:05+00:00",
+      "race_id": "mexico",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a plaisante en annoncent qu'il commanderait tout le menu lors du diner annuel des pilotes. George Russell a finalement regle la note, apres que Kimi Antonelli ait exprime son attente de payer.",
+      "summary_en": "Max Verstappen joked he would order the whole menu at the annual drivers' dinner. George Russell ended up paying the bill after Kimi Antonelli said he expected to pick it up."
+    },
+    {
+      "id": "f491bdb6f4f0",
+      "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
+      "title_fr": "Le paddock épuisé met fin à la saison 2026 à Abu Dhabi",
+      "title_en": "Weary paddock ends 2026 season at Abu Dhabi",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-04T09:40:16+00:00",
+      "race_id": "lasvegas",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le paddock de la Formule 1, fatigué après une saison intensive, a déclaré la fin de 2026 lors du Grand Prix d'Abu Dhabi, marquant la clôture de la saison.",
+      "summary_en": "The Formula 1 paddock, exhausted after a grueling season, declared the end of 2026 at the Abu Dhabi Grand Prix, marking the season's closure."
+    },
+    {
+      "id": "e22368566989",
+      "title": "Nico Rosberg explains why 2014 Bahrain GP sparked Lewis Hamilton fallout",
+      "title_fr": "Rosberg explique la rupture avec Hamilton après Bahreïn 2014",
+      "title_en": "Rosberg explains the fallout with Hamilton after Bahrain 2014",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/nico-rosberg-admits-bahrain-2014-sparked-hamilton-fallout-and-explains-why-paddy-lowe-couldnt-handl/10879892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaDo72/s6/nico-rosberg-mercedes-lewis-ha-a10879892-b705-2.jpg",
+      "published_at": "2026-12-04T09:34:19+00:00",
+      "race_id": "bahrain",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Nico Rosberg a déclaré que le Grand Prix de Bahreïn 2014 a déclenché la rupture entre lui et Lewis Hamilton. Le pilote Mercedes explique que la course a mis en lumière des tensions qui ont mené à leur séparation.",
+      "summary_en": "Nico Rosberg said the 2014 Bahrain GP sparked the split with Lewis Hamilton. The Mercedes driver says the race highlighted tensions that led to their fallout."
+    },
+    {
+      "id": "eaa1fc821ead",
+      "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
+      "title_fr": "Fin de saison : le paddock épuisé met fin à 2026 à Abu Dhabi",
+      "title_en": "End of season: tired paddock ends 2026 at Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/end-of-school-vibes-abu-dhabi-2026-meandering-f1-season-comes-to-a-close/10880303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-04T09:26:30+00:00",
+      "race_id": "lasvegas",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le paddock épuisé de la Formule 1 a déclaré la fin de la saison 2026 lors du Grand Prix d'Abu Dhabi, après une année de courses intenses. Les pilotes et équipes se préparent à la clôture du championnat.",
+      "summary_en": "The exhausted F1 paddock declared the end of the 2026 season at the Abu Dhabi Grand Prix after a year of intense races. Drivers and teams are preparing for the championship's conclusion."
+    },
+    {
+      "id": "8eef9efe3dca",
+      "title": "George Russell tests his fiancée's patience with Abu Dhabi \"impulse purchase\"",
+      "title_fr": "Russell teste la patience de sa fiancée à Abu Dhabi",
+      "title_en": "Russell tests fiancée's patience in Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/george-russell-tests-his-fiancees-patience-with-abu-dhabi-impulse-purchase/10880306/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5Aa8oY/s6/george-russell-mercedes-a10880306-b708-2.jpg",
+      "published_at": "2026-12-04T09:09:47+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "George Russell décrit la saison 2026 comme torride et arrive troisième à Yas Marina, tandis que son coéquipier Kimi Antonelli célèbre le titre. Il affirme n'avoir jamais connu une telle saison en 20 ans.",
+      "summary_en": "George Russell calls the 2026 season torrid and arrives third at Yas Marina, while teammate Kimi Antonelli celebrates the title. He says he has never had a season like this in his 20-year career."
+    },
     {
       "id": "ad3147f096a4",
       "title": "Hamilton queries Rosberg’s claim they shared €720,000 bill for Spain 2016 crash | Formula 1",
@@ -571,196 +761,6 @@
       "is_breaking": false,
       "summary_fr": "L'Aston Martin pilote Lance Stroll a déclaré qu'il serait en forme pour le Grand Prix d'Abu Dhabi, après avoir quitté le Qatar en raison d'une douleur dorsale.",
       "summary_en": "Aston Martin driver Lance Stroll said he should be fit for Abu Dhabi after withdrawing from Qatar due to back pain."
-    },
-    {
-      "id": "fc7d5e9239d6",
-      "title": "Martin Brundle: Toto Wolff \"still bears the scars\" after halting Mercedes early Qatar GP fight",
-      "title_fr": "Brundle critique l'intervention de Wolff à Qatar",
-      "title_en": "Brundle criticises Wolff's intervention at Qatar",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/brundle-says-toto-wolff-still-bears-the-scars-after-halting-mercedes-early-qatar-gp-fight/10879661/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQzjm0/s6/toto-wolff-mercedes-a10879661-b705-2.jpg",
-      "published_at": "2026-12-03T11:09:11+00:00",
-      "race_id": "qatar",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Martin Brundle estime que l'intervention rapide de Toto Wolff lors du Grand Prix du Qatar 2026 était motivée par l'histoire douloureuse de Mercedes, plutôt que par les pilotes Kimi Antonelli et George Russell.",
-      "summary_en": "Martin Brundle argues that Toto Wolff’s swift move during the 2026 Qatar GP was driven by Mercedes’ painful legacy, not by Kimi Antonelli or George Russell."
-    },
-    {
-      "id": "7e7a7b6fb42c",
-      "title": "Max Verstappen and Kelly Piquet announce second child together ahead of F1 Abu Dhabi GP",
-      "title_fr": "Verstappen et Piquet annoncent leur deuxième enfant avant Abu Dhabi",
-      "title_en": "Verstappen and Piquet announce second child before Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-and-kelly-piquet-announce-second-child-together-ahead-of-f1-abu-dhabi-gp/10880048/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0a9eXaG0/s6/max-verstappen-red-bull-racing-a10880048-b708-2.jpg",
-      "published_at": "2026-12-03T10:59:44+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le champion Max Verstappen et sa partenaire Kelly Piquet ont annoncé qu'ils attendent leur deuxième enfant. La nouvelle a été partagée sur Instagram avant le Grand Prix d'Abu Dhabi.",
-      "summary_en": "Champion Max Verstappen and partner Kelly Piquet announced they are expecting their second child. The news was shared on Instagram ahead of the Abu Dhabi Grand Prix."
-    },
-    {
-      "id": "5424dbeaa9dd",
-      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
-      "title_fr": "Suivre le Grand Prix d'Abu Dhabi sur la BBC",
-      "title_en": "How to follow the Abu Dhabi Grand Prix on the BBC",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51fa/live/06c95d00-ef09-11f1-bd44-5519a705eaf5.jpg",
-      "published_at": "2026-12-03T10:50:01+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le guide complet pour suivre le Grand Prix d'Abu Dhabi sur la BBC, couvrant les dates, les horaires et les options de diffusion du 4 au 6 décembre.",
-      "summary_en": "A complete guide to following the Abu Dhabi Grand Prix on the BBC, covering dates, times and broadcast options from December 4 to 6."
-    },
-    {
-      "id": "82db92045d32",
-      "title": "Toto Wolff says Qatar travel risk matched France: \"Have to trust\" F1 and FIA",
-      "title_fr": "Toto Wolff : le risque de voyage au Qatar égal à la France",
-      "title_en": "Toto Wolff: Qatar travel risk matches France",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/toto-wolff-says-qatar-travel-risk-matched-france-as-he-backs-f1-and-fia-over-middle-east-finale/10879657/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10879657-b705-2.jpg",
-      "published_at": "2026-12-03T10:44:54+00:00",
-      "race_id": "qatar",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff a déclaré que le risque de voyage au Qatar était comparable à celui de la France, soulignant la confiance dans la F1 et la FIA pour assurer la finale du Moyen-Orient.",
-      "summary_en": "Toto Wolff said Qatar travel risk matched France, expressing confidence in F1 and FIA to keep the Middle East finale safe."
-    },
-    {
-      "id": "22019921ffbc",
-      "title": "Nico Rosberg recalls \"super painful\" $360,000 2016 crash bill and Toto Wolff's furious reaction",
-      "title_fr": "Rosberg rappelle le coût de son accident de 2016",
-      "title_en": "Rosberg recalls $360,000 bill for 2016 crash",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/nico-rosberg-reveals-360000-email-bill-for-2016-barcelona-crash-and-the-only-time-toto-wolff-lost-h/10879864/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbREm2/s6/nico-rosberg-mercedes-a10879864-b705-2.jpg",
-      "published_at": "2026-12-03T10:19:09+00:00",
-      "race_id": "qatar",
-      "category": "accident",
-      "tags": [
-        "accident"
-      ],
-      "importance": 90,
-      "is_breaking": false,
-      "summary_fr": "Nico Rosberg évoque le coût de son accident de 2016 à Barcelone, s'élevant à 360 000 $, et rappelle la réaction furieuse de Toto Wolff.",
-      "summary_en": "Nico Rosberg recalls the $360,000 bill for his 2016 Barcelona crash and the furious reaction from Toto Wolff."
-    },
-    {
-      "id": "b2f6f4cc8f00",
-      "title": "Vandoorne returns as Aston Martin pair sit out first practice in Abu Dhabi | Formula 1",
-      "title_fr": "Vandoorne revient, les pilotes Aston Martin s'abstiennent de la première séance d'essais à Abu Dhabi",
-      "title_en": "Vandoorne returns as Aston Martin drivers skip first practice in Abu Dhabi",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/03/vandoorne-returns-as-aston-martin-pair-sit-out-first-practice-in-abu-dhabi/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-08-23-13-00-37-1-GP2415_120037_AF28809.jpg",
-      "published_at": "2026-12-03T10:09:54+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Vandoorne revient à l'Aston Martin, mais les deux pilotes de course ne participeront pas à la première séance d'essais du Grand Prix d'Abu Dhabi.",
-      "summary_en": "Vandoorne returns to Aston Martin, but the two race drivers will not take part in the first practice session of the Abu Dhabi Grand Prix."
-    },
-    {
-      "id": "46a94b05a7c1",
-      "title": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
-      "title_fr": "Mercedes teste deux configurations à Abu Dhabi pour évaluer la mise à jour de Sepang",
-      "title_en": "Mercedes runs split-spec cars in Abu Dhabi to test Sepang upgrade",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes.jpg",
-      "published_at": "2026-12-03T10:06:58+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Mercedes prépare la saison 2027 en faisant courir deux versions différentes de son monoplane à Yas Marina. Kimi Antonelli et George Russell testeront des réglages aérodynamiques distincts pour valider la mise à jour introduite à Sepang",
-      "summary_en": "Mercedes will run split-spec cars at the Abu Dhabi GP to test the Sepang upgrade. Kimi Antonelli and George Russell will run different aerodynamic setups to evaluate the changes introduced at the Malaysian Grand Prix"
-    },
-    {
-      "id": "3024e05ea3c1",
-      "title": "Mercedes to run split-spec W17s in Abu Dhabi to evaluate Sepang upgrade",
-      "title_fr": "Mercedes teste deux W17s à Abu Dhabi pour évaluer l’upgrade de Sepang",
-      "title_en": "Mercedes tests split-spec W17s in Abu Dhabi to evaluate Sepang upgrade",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mercedes-to-run-split-spec-w17s-in-abu-dhabi-to-evaluate-sepang-upgrade/10880031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDaxe0/s6/george-russell-mercedes.jpg",
-      "published_at": "2026-12-03T10:02:39+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Mercedes a décidé de tester deux configurations différentes du W17 à Yas Marina, Kimi Antonelli et George Russell pilotant des variantes aérodynamiques distinctes. L’objectif est de mieux comprendre l’upgrade introduit à Sepang.",
-      "summary_en": "Mercedes will run split-spec W17s at Yas Marina, with Kimi Antonelli and George Russell testing different aerodynamic setups. The aim is to better understand the Sepang upgrade package."
-    },
-    {
-      "id": "39ad6303b319",
-      "title": "Colton Herta absent from F1 Abu Dhabi post-season test",
-      "title_fr": "Herta absent du test post-saison a Abu Dhabi",
-      "title_en": "Herta misses Abu Dhabi post-season test",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/colton-herta-absent-from-f1-abu-dhabi-post-season-test/10880017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qe8P932/s6/colton-herta-hitech-gp.jpg",
-      "published_at": "2026-12-03T09:17:42+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote de reserve de Cadillac, Colton Herta, ne participera pas au test post-saison a Yas Marina, car il examine ses options pour 2027.",
-      "summary_en": "Cadillac reserve driver Colton Herta will skip the Abu Dhabi post-season test as he weighs his 2027 options."
-    },
-    {
-      "id": "16ee7cf91de6",
-      "title": "F1 quiz: How well do you remember the 2026 season?",
-      "title_fr": "Quiz F1 : testez votre mémoire de la saison 2026",
-      "title_en": "F1 quiz: test your memory of the 2026 season",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c5rmg7dxklmjo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2255/live/7ebb8ee0-e9a6-11f1-99b6-a35a62fa4264.png",
-      "published_at": "2026-12-03T06:42:14+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "La saison 2026 de Formule 1 touche à sa fin. Profitez du Grand Prix d'Abu Dhabi pour tester vos connaissances sur le championnat.",
-      "summary_en": "The 2026 Formula 1 season is drawing to a close. Take advantage of the Abu Dhabi Grand Prix to test your knowledge of the championship."
     }
   ]
 }
