@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:00:04Z",
+  "generated_at": "2026-12-04T13:00:20Z",
   "model": "claude",
   "predictions": [
     {
@@ -232,30 +232,30 @@
       "race_id": "abu_dhabi",
       "session_type": "qualifying",
       "session_date": "2026-12-05T14:00:00+00:00",
-      "p1": "russell",
+      "p1": "max_verstappen",
       "p2": "antonelli",
-      "p3": "norris",
-      "reasoning_fr": "Russell a affiché le meilleur rythme en qualification au Qatar (pole) et bénéficie d'une Mercedes très stable, ce qui le place en tête sur Yas où la constance d'un tour unique est cruciale. Antonelli, champion et deuxième en qualification à Doha, possède une Mercedes puissante et profite de l'évolution rapide du circuit. Norris, troisième au Qatar, a démontré une excellente gestion du grip et une ",
-      "reasoning_en": "Russell showed the strongest qualifying pace in Qatar (pole) and enjoys a very stable Mercedes, putting him ahead on Yas where a single fast lap is decisive. Antonelli, the championship leader and second in Qatar qualifying, has a powerful Mercedes and will benefit from the rapid track evolution. Norris, third in Qatar qualifying, demonstrated excellent grip management and a McLaren well suited to",
+      "p3": "russell",
+      "reasoning_fr": "Verstappen a dominé la FP1 d'Abu Dhabi malgré des pneus plus durs, ce qui montre une Red Bull très rapide sur un tour. Yas Marina lui réussit historiquement, avec plusieurs poles. Mercedes reste la référence de la saison avec Antonelli, leader du championnat, et Russell, solide en qualif. Mercedes pourrait cependant perdre du temps avec ses essais de l'aile prototype.",
+      "reasoning_en": "Verstappen topped FP1 in Abu Dhabi despite running harder tyres, which shows the Red Bull has strong one-lap pace. Yas Marina has historically suited him, with several poles there. Mercedes remain the benchmark this season through championship leader Antonelli and Russell, who is strong in qualifying. Their prototype wing testing could still cost them some time.",
       "confidence": "medium",
-      "key_factor_fr": "Forme récente en qualification et évolution du circuit",
+      "key_factor_fr": "Verstappen dominant en FP1 malgré des pneus plus durs",
       "news_used_ids": [],
-      "generated_at": "2026-12-04T02:58:42Z"
+      "generated_at": "2026-12-04T13:00:20Z"
     },
     {
       "event_id": "abu_dhabi_grand_prix",
       "race_id": "abu_dhabi",
       "session_type": "grand_prix",
       "session_date": "2026-12-06T13:00:00+00:00",
-      "p1": "antonelli",
-      "p2": "russell",
-      "p3": "norris",
-      "reasoning_fr": "Antonelli a dominé la dernière course et part en tête du championnat, montrant un excellent rythme sur Yas Marina. Russell a été le meilleur en qualification au Qatar et a fini deuxième, prouvant sa constance. Norris, toujours performant et bien placé en qualification, bénéficie d’une bonne stratégie pneus, ce qui le place naturellement en podium. Les autres pilotes, même rapides, sont moins const",
-      "reasoning_en": "Antonelli topped the previous race and leads the championship, showing strong pace suited to Yas Marina. Russell was the fastest in Qatar qualifying and finished second, demonstrating consistency. Norris consistently qualifies well and manages tyre strategy effectively, placing him on the podium. Other drivers, while quick, lack the recent consistency or are further back in the recent results.",
+      "p1": "max_verstappen",
+      "p2": "antonelli",
+      "p3": "russell",
+      "reasoning_fr": "Verstappen a dominé la FP1 avec des pneus plus durs et a gagné ici quatre fois entre 2020 et 2024. Antonelli, champion assuré avec 111 points d'avance, devrait courir proprement pour une deuxième place solide. Russell complète le podium grâce à la constance de Mercedes à Yas Marina et à l'aile testée ce week-end. Ferrari et McLaren restent des menaces.",
+      "reasoning_en": "Verstappen topped FP1 on harder tyres and won here four times from 2020 to 2024. Antonelli, already champion with a 111-point lead, should drive a clean race to a solid second. Russell completes the podium thanks to Mercedes' consistency at Yas Marina and the wing being tested this weekend. Ferrari and McLaren remain threats.",
       "confidence": "medium",
-      "key_factor_fr": "Forme récente + position sur grille",
+      "key_factor_fr": "Rythme de Verstappen en FP1 et sa domination historique ici",
       "news_used_ids": [],
-      "generated_at": "2026-12-04T02:58:30Z"
+      "generated_at": "2026-12-04T13:00:12Z"
     }
   ]
 }
