@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-05T18:28:39Z",
+  "last_updated": "2026-12-05T21:31:51Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "c6991e6a6d5e",
+      "title": "Mad Mike reveals rotary-powered F1 drift car livery to Liam Lawson's approval",
+      "title_fr": "Mad Mike révèle livery de sa voiture de drift F1 à moteur rotatif",
+      "title_en": "Mad Mike reveals livery of his rotary-powered F1 drift car",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QEVe6/s6/si202612040437-a10880707-b708-2.jpg",
+      "published_at": "2026-12-05T18:35:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Mad Mike Whiddett a dévoilé livery de sa voiture de drift F1 à moteur rotatif, FORM1DABUL, construite sur un châssis March 87P. Le pilote de Racing Bulls, Liam Lawson, l'a approuvée.",
+      "summary_en": "Mad Mike Whiddett has unveiled the livery of his rotary-powered F1 drift car, FORM1DABUL, built on a March 87P chassis. Racing Bulls driver Liam Lawson has given it his approval."
+    },
     {
       "id": "94118acfb065",
       "title": "Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale",
@@ -22,6 +41,25 @@
       "summary_en": "Six private yachts have booked berths at Yas Marina Circuit for the season finale, with weekly rates topping €500,000 for the wealthiest fans."
     },
     {
+      "id": "e82d3f551ed4",
+      "title": "McLaren explains pace swing after Abu Dhabi GP qualifying deficit",
+      "title_fr": "McLaren explique la chute de rythme après la qualification à Abu Dhabi",
+      "title_en": "McLaren explains pace swing after Abu Dhabi qualifying",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-2.jpg",
+      "published_at": "2026-12-05T17:59:23+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "McLaren a expliqué pourquoi son rythme s’est détérioré en qualification à Abu Dhabi, malgré un bon départ en pratique. L’équipe reste en lutte contre Red Bull pour la troisième place du championnat des constructeurs.",
+      "summary_en": "McLaren explained why its pace fell in Abu Dhabi qualifying after a strong practice performance. The team remains in a battle with Red Bull for third in the constructors' championship."
+    },
+    {
       "id": "68083464d581",
       "title": "McLaren \"flattered itself\" with practice pace, not surprised by Abu Dhabi GP qualifying deficit",
       "title_fr": "McLaren satisfait de son rythme de pratique, déficit de qualification à Abu Dhabi",
@@ -39,6 +77,44 @@
       "is_breaking": false,
       "summary_fr": "McLaren a été satisfait de son rythme en séance d’essai à Abu Dhabi, mais n’a pas progressé en qualification, laissant un déficit face à Red Bull pour le troisième du championnat des constructeurs.",
       "summary_en": "McLaren was pleased with its practice pace at Abu Dhabi, but did not improve in qualifying, leaving a deficit against Red Bull for third in the constructors' championship."
+    },
+    {
+      "id": "ff1728beded5",
+      "title": "Antonelli was “distracted” by Russell’s error at turn five on final flying lap | Formula 1",
+      "title_fr": "Antonelli perd du temps à cause d'une erreur de Russell",
+      "title_en": "Antonelli loses time due to Russell's mistake",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/05/antonelli-was-distracted-by-russells-error-at-turn-five-on-final-flying-lap/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-05-17-39-43-2.jpg",
+      "published_at": "2026-12-05T17:46:39+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Andrea Kimi Antonelli a perdu du temps lors de son dernier tour de qualification à cause d'une erreur de son coéquipier Russell, qui l'a fait reculer devant lui.",
+      "summary_en": "Andrea Kimi Antonelli lost time on his final flying lap in qualifying because teammate Russell made an error in front of him."
+    },
+    {
+      "id": "69a5a758d85a",
+      "title": "McLaren’s towing tactics didn’t pay off says Piastri after qualifying disappointment | Formula 1",
+      "title_fr": "Piastri critique les remorquages de McLaren après la qualification",
+      "title_en": "Piastri criticises McLaren's towing tactics after disappointing qualifying",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/05/mclarens-towing-tactics-didnt-pay-off-says-piastri-after-qualifying-disappointment/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-05-14-49-54-3.jpg",
+      "published_at": "2026-12-05T17:22:01+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri a déclaré que les remorquages de McLaren n'ont pas porté leurs fruits après une qualification décevante. Il estime qu'il y a encore des marges d'amélioration, mais doute de pouvoir rivaliser avec Red Bull en course.",
+      "summary_en": "Oscar Piastri said McLaren's towing tactics didn't pay off after a disappointing qualifying session. He believes there is room for improvement but doubts the team can challenge Red Bull in the race."
     },
     {
       "id": "90687023099b",
@@ -155,6 +231,25 @@
       "summary_en": "Max Verstappen remains perplexed as his balance issues persist, despite the team's efforts to fix them. The driver is working hard to regain optimal performance."
     },
     {
+      "id": "deae74b84efb",
+      "title": "Hamilton on Hadjar's Abu Dhabi GP pole: Red Bull no longer 'destroying' young drivers without Marko",
+      "title_fr": "Hamilton félicite Hadjar pour son pole à Abu Dhabi",
+      "title_en": "Hamilton praises Hadjar's Abu Dhabi pole",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/hamilton-on-hadjars-abu-dhabi-gp-pole-red-bull-no-longer-destroying-young-drivers-without-marko-/10880765/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg",
+      "published_at": "2026-12-05T16:22:31+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a salué la première pole d'Isack Hadjar chez Red Bull à Abu Dhabi, tout en reprochant l'ancien conseiller Helmut Marko. Il affirme que la direction a changé depuis son départ.",
+      "summary_en": "Lewis Hamilton praised Isack Hadjar's maiden pole at Abu Dhabi for Red Bull, while taking a dig at former advisor Helmut Marko. He said the team has improved since Marko's departure."
+    },
+    {
       "id": "187364c74f2b",
       "title": "\"They got rid of the old guy\" - Lewis Hamilton lands Helmut Marko dig after Isack Hadjar's maiden F1 pole",
       "title_fr": "Hamilton félicite Hadjar, critique Marko",
@@ -191,6 +286,44 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a quitté la séance de qualification à Yas Marina après avoir terminé quatrième, 0,208 s derrière le pole d'Isack Hadjar. Le pilote Red Bull a dû se contenter d'une place en deuxième rang.",
       "summary_en": "Max Verstappen admitted a balance issue after finishing fourth in Yas Marina qualifying, 0.208 seconds behind Isack Hadjar's pole. The Red Bull driver will start from the second row."
+    },
+    {
+      "id": "f87d19374a71",
+      "title": "Laurent Mekies explains why Isack Hadjar found grip that Max Verstappen couldn’t in Abu Dhabi",
+      "title_fr": "Hadjar décroche pole à Abu Dhabi, Verstappen à la 4e place",
+      "title_en": "Hadjar claims pole in Abu Dhabi, Verstappen fourth",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/laurent-mekies-explains-why-isack-hadjar-found-grip-that-max-verstappen-couldnt-in-abu-dhabi-qualif/10880732/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8MeY/s6/isack-hadjar-red-bull-racing-a10880732-b707-5.jpg",
+      "published_at": "2026-12-05T15:53:26+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar a remporté la pole position à Yas Marina, battant Max Verstappen qui n’a pu atteindre que la quatrième place. Le pilote français a mis en évidence une meilleure adhérence que la Red Bull.",
+      "summary_en": "Isack Hadjar secured pole at Yas Marina, while Max Verstappen finished fourth. The Frenchman highlighted superior grip compared to the Red Bull."
+    },
+    {
+      "id": "1d29bad414e7",
+      "title": "2026 F1 Abu Dhabi Grand Prix starting grid",
+      "title_fr": "Hadjar décroche le pole à Abu Dhabi",
+      "title_en": "Hadjar claims pole at Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdpnY/s6/isack-hadjar-red-bull-racing.jpg",
+      "published_at": "2026-12-05T15:26:57+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar de Red Bull a pris le pole position à Abu Dhabi, battant Kimi Antonelli. Le pilote est désormais en tête du grid du Grand Prix 2026.",
+      "summary_en": "Isack Hadjar of Red Bull secured pole at Abu Dhabi, beating Kimi Antonelli. He now leads the 2026 Grand Prix grid."
     },
     {
       "id": "33938e7b83bb",
@@ -628,139 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Après une domination sans partage à Lusail, Mercedes se demande si ses performances étaient liées au circuit. Le manque de vitesse à Abu Dhabi soulève des questions sur les dernières améliorations.",
       "summary_en": "After dominating Lusail, Mercedes wonders whether its performance was circuit‑specific. The lack of pace in Abu Dhabi raises questions about the effectiveness of recent upgrades."
-    },
-    {
-      "id": "b6be5f60fbdd",
-      "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
-      "title_fr": "Stroll provoque un moment de panique à Abu Dhabi",
-      "title_en": "Stroll triggers a hair-raising moment with Piastri at Abu Dhabi",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880518/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8NqN6/s6/lance-stroll-aston-martin-raci-2.jpg",
-      "published_at": "2026-12-04T16:46:36+00:00",
-      "race_id": "canada",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Lance Stroll a provoqué un moment de panique lors de la deuxième séance d'essais libres d'Abu Dhabi, lorsqu'un problème de pédale d'accélérateur a failli faire collisionner son Aston Martin avec Oscar Piastri.",
-      "summary_en": "Lance Stroll caused a hair-raising moment during Abu Dhabi's second free practice when a throttle pedal issue nearly led his Aston Martin to collide with Oscar Piastri."
-    },
-    {
-      "id": "64cabe8c764d",
-      "title": "Pit-limiter mishap caused Lance Stroll’s “hairy moment” with Oscar Piastri",
-      "title_fr": "Limiteur de freinage en panne : Stroll en danger face à Piastri",
-      "title_en": "Pit-limiter glitch puts Stroll in danger against Piastri",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880512/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZeDn2/s6/lance-stroll-aston-martin-raci.jpg",
-      "published_at": "2026-12-04T16:43:31+00:00",
-      "race_id": "canada",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Un problème de limiteur de freinage a fait sursauter Lance Stroll lors de la séance d'essais à Abu Dhabi, obligeant Oscar Piastri à éviter le pilote canadien après le virage 2.",
-      "summary_en": "A pit-limiter glitch caused Lance Stroll to freak out during Abu Dhabi practice, forcing Oscar Piastri to narrowly avoid him after Turn 2."
-    },
-    {
-      "id": "f96d94e0fe64",
-      "title": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice",
-      "title_fr": "Red Bull surpris par le rythme de McLaren en séance d'essais à Abu Dhabi",
-      "title_en": "Red Bull surprised by McLaren's pace in Abu Dhabi practice",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing-2.jpg",
-      "published_at": "2026-12-04T16:16:24+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a été surpris par la vitesse de McLaren lors de la séance d'essais d'Abu Dhabi. Les deux équipes se livrent à la bataille pour la troisième place du championnat des constructeurs.",
-      "summary_en": "Red Bull was surprised by McLaren's pace during Abu Dhabi practice. The two teams are battling for third place in the constructors' championship."
-    },
-    {
-      "id": "45bc1e7f6260",
-      "title": "\"We need to find something extra\" – Red Bull surprised by McLaren's pace in Abu Dhabi",
-      "title_fr": "Red Bull surpris par le rythme de McLaren à Abu Dhabi",
-      "title_en": "Red Bull surprised by McLaren's pace in Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDZA70/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-04T16:12:42+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Red Bull et McLaren se livrent à Abu Dhabi pour le troisième du championnat des constructeurs, la victoire offrant plus de 10 millions de dollars de prime supplémentaire.",
-      "summary_en": "Red Bull and McLaren battle for third place in Abu Dhabi, with the winner earning over $10 million in extra prize money."
-    },
-    {
-      "id": "c6531b928ffb",
-      "title": "Toto Wolff softens Cadillac criticism but maintains concern over ownership stability",
-      "title_fr": "Wolff adoucit ses critiques sur Cadillac, mais reste inquiet",
-      "title_en": "Wolff softens criticism of Cadillac but remains concerned",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/toto-wolff-softens-cadillac-criticism-but-maintains-concern-over-ownership-stability/10880482/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZX99D6/s6/toto-wolff-mercedes-a10880482-b705-2.jpg",
-      "published_at": "2026-12-04T15:46:42+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff, directeur général de Mercedes, a adouci ses critiques sur la direction de Cadillac, mais reste préoccupé par la stabilité du groupe propriétaire. Il rappelle que la F1 avait promis une stabilité à long terme.",
-      "summary_en": "Mercedes CEO Toto Wolff softened his criticism of Cadillac's ownership but remains concerned about the group's stability. He reminded that F1 had promised long-term stability when the American team joined the sport."
-    },
-    {
-      "id": "38b8a603a3cc",
-      "title": "We have two drivers fighting to win, it’s “less the case” at Red Bull – Vasseur | Formula 1",
-      "title_fr": "Vasseur : gérer deux pilotes qui se battent est plus difficile à Red Bull",
-      "title_en": "Vasseur says managing two drivers fighting for victory is tougher at Red Bull",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/04/we-have-two-drivers-fighting-to-win-its-less-the-case-at-red-bull-vasseur/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/10/racefansdotnet-24-10-04-12-07-47-7-261004_R16_BAHREINSEPANG_DP_VA1_0484.jpg",
-      "published_at": "2026-12-04T15:36:32+00:00",
-      "race_id": null,
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Le directeur technique de Ferrari, Frédéric Vasseur, a déclaré que gérer deux pilotes qui se disputent la victoire est plus compliqué lorsqu'ils sont autorisés à se battre, citant l'exemple de Red Bull.",
-      "summary_en": "Ferrari team principal Frédéric Vasseur said managing two drivers who fight for victory is harder when both are allowed to compete, citing Red Bull as an example."
-    },
-    {
-      "id": "4968f83910c2",
-      "title": "Fred Vasseur: Lewis Hamilton's Ferrari influence matters but \"he's not chief of strategy\"",
-      "title_fr": "Vasseur rejette les affirmations de Hamilton sur l'influence Ferrari",
-      "title_en": "Vasseur dismisses Hamilton's claims about Ferrari influence",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fred-vasseur-lewis-hamiltons-ferrari-influence-matters-but-hes-not-chief-of-strategy/10880465/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjgPnY/s6/frederic-vasseur-ferrari-a10880465-b704-2.jpg",
-      "published_at": "2026-12-04T15:18:15+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le directeur technique de Ferrari, Fred Vasseur, a nié que Lewis Hamilton soit le chef de la stratégie, malgré les déclarations du champion. Vasseur précise que Hamilton n'est pas le concepteur principal.",
-      "summary_en": "Ferrari team principal Fred Vasseur denied that Lewis Hamilton is the chief strategist, despite the champion's claims. Vasseur clarified that Hamilton is not the main designer."
     }
   ]
 }
