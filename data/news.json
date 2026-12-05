@@ -1,7 +1,140 @@
 {
-  "last_updated": "2026-12-05T12:22:57Z",
+  "last_updated": "2026-12-05T15:25:54Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "33938e7b83bb",
+      "title": "F1 2026 qualifying head-to-head: Final stats after Abu Dhabi GP",
+      "title_fr": "Statistiques de qualification 2026 : bilan final après Abu Dhabi",
+      "title_en": "2026 Qualifying Head-to-Head: Final Stats After Abu Dhabi GP",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-final-stats-after-abu-dhabi-gp/10880451/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6n7ba7l0/s6/charles-leclerc-ferrari-george.jpg",
+      "published_at": "2026-12-05T15:17:53+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Motorsport.com a publié les résultats de qualification 2026, détaillant les confrontations entre coéquipiers. Les statistiques excluent les pénalités de grille, offrant un aperçu clair des performances de chaque équipe.",
+      "summary_en": "Motorsport.com released the 2026 qualifying stats, detailing teammate battles. The figures exclude grid penalties, giving a clear view of each team's performance."
+    },
+    {
+      "id": "c7b38adfc9dd",
+      "title": "F1 Abu Dhabi GP: Isack Hadjar beats Kimi Antonelli to maiden pole",
+      "title_fr": "Hadjar décroche le pole à Abu Dhabi",
+      "title_en": "Hadjar claims pole at Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-qualifying-report-10880687/10880687/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjEK2/s6/isack-hadjar-red-bull-racing.jpg",
+      "published_at": "2026-12-05T15:15:45+00:00",
+      "race_id": "miami",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar a décroché le pole à Abu Dhabi, battant le champion du monde Kimi Antonelli d'un dixième de seconde. Il devient le premier coéquipier de Max Verstappen à prendre le pole depuis Sergio Perez en 2023.",
+      "summary_en": "Isack Hadjar secured pole at Abu Dhabi, beating world champion Kimi Antonelli by a tenth of a second. He becomes the first Red Bull teammate of Max Verstappen to take pole since Sergio Perez in 2023."
+    },
+    {
+      "id": "99a0cf4a4a0e",
+      "title": "F1 Abu Dhabi GP: Hadjar stuns with maiden pole ahead of Antonelli",
+      "title_fr": "Hadjar prend la pole à Abu Dhabi, surprenant Antonelli",
+      "title_en": "Hadjar shocks with maiden pole ahead of Antonelli",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-qualifying-report/10880692/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing.jpg",
+      "published_at": "2026-12-05T15:15:00+00:00",
+      "race_id": "miami",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar a décroché la pole position à Abu Dhabi, battant le champion du monde 2026 Kimi Antonelli d'un dixième de seconde. Il devient le premier coéquipier de Max Verstappen à prendre la pole depuis Sergio Perez en 2023.",
+      "summary_en": "Isack Hadjar secured his first pole at Abu Dhabi, beating 2026 world champion Kimi Antonelli by a tenth of a second. He becomes Max Verstappen's first teammate to take pole since Sergio Perez in 2023."
+    },
+    {
+      "id": "1f3376cf679c",
+      "title": "Hadjar claims first pole position for Abu Dhabi Grand Prix | 2026 Abu Dhabi GP qualifying report",
+      "title_fr": "Hadjar décroche son premier place de tête à Abu Dhabi",
+      "title_en": "Hadjar claims first pole at Abu Dhabi",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/05/hadjar-claims-first-pole-position-for-abu-dhabi-grand-prix/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-15-01-54-2-SI202612050082.jpg",
+      "published_at": "2026-12-05T15:10:45+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar a obtenu son premier place de tête lors de la qualification du Grand Prix d'Abu Dhabi",
+      "summary_en": "Isack Hadjar secured his first career pole position in Abu Dhabi qualifying, beating the two Mercedes"
+    },
+    {
+      "id": "82f441555120",
+      "title": "Social Media: Albon wears special helmet for final grand prix with race engineer Urwin | Brief",
+      "title_fr": "Albon porte casque spécial pour son dernier Grand Prix, hommage à son ingénieur de course",
+      "title_en": "Albon dons special helmet for final Grand Prix, pays tribute to race engineer",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/05/social-media-albon-wears-special-helmet-for-final-grand-prix-with-race-engineer-urwin/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/albon-urwin.jpg",
+      "published_at": "2026-12-05T14:05:14+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Albon a arboré un casque unique lors de son dernier Grand Prix à Yas Marina, en hommage à son ingénieur de course, Urwin. Ce geste symbolise leur collaboration étroite",
+      "summary_en": "Albon wore a custom helmet during his final Grand Prix at Yas Marina, paying tribute to his race engineer Urwin. The gesture highlighted their close partnership"
+    },
+    {
+      "id": "8bde5433bf63",
+      "title": "Inside Lewis Hamilton's sold-out $19,500 suite at the F1 Abu Dhabi GP",
+      "title_fr": "Suite de Lewis Hamilton à Abu Dhabi : 19 500 $ pour un siège exclusif",
+      "title_en": "Lewis Hamilton's $19,500 Abu Dhabi suite",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/inside-lewis-hamiltons-sold-out-19500-suite-at-the-f1-abu-dhabi-gp/10880695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXb1yK2/s6/lewis-hamilton-ferrari-a10880695-b708-2.jpg",
+      "published_at": "2026-12-05T14:02:56+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Lewis Hamilton a vendu son suite exclusive, la House 44, pour 19 500 $ lors du Grand Prix d'Abu Dhabi. Le siège, situé au-dessus de la pitlane, a été complet en un instant.",
+      "summary_en": "Lewis Hamilton sold his exclusive House 44 suite for $19,500 at the Abu Dhabi Grand Prix. The seat, located above the pitlane, sold out instantly."
+    },
+    {
+      "id": "9c0c164c6af8",
+      "title": "Featured Comment: Stroll got “lenient” penalty for Piastri incident | Formula 1",
+      "title_fr": "Stroll pénalisé de façon indulgente après l'incident Piastri",
+      "title_en": "Stroll receives lenient penalty after Piastri incident",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/05/featured-comment-stroll-got-lenient-penalty-for-piastri-incident/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-13-35-57-1-2308361734.jpg",
+      "published_at": "2026-12-05T13:14:50+00:00",
+      "race_id": null,
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Aston Martin, Lance Stroll, a reçu une pénalité jugée trop clémente pour son action potentiellement dangereuse lors de l'incident avec Oscar Piastri. La sanction a suscité des réactions mitigées.",
+      "summary_en": "Aston Martin driver Lance Stroll received a lenient penalty for his potentially dangerous move in the incident with Oscar Piastri. The sanction sparked mixed reactions."
+    },
     {
       "id": "3d9b9600b79e",
       "title": "Norris leads Russell in uneventful final practice session at Yas Marina | Formula 1",
@@ -628,139 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a été de loin le plus rapide lors du premier test d'Abu Dhabi, dépassant Charles Leclerc de deux virgules et demie. Il a exprimé son mécontentement en radio, mais reste en tête.",
       "summary_en": "Max Verstappen was the clear fastest in Abu Dhabi's opening practice, beating Charles Leclerc by two and a half tenths. He voiced his frustration on the team radio but still leads the session."
-    },
-    {
-      "id": "39e5a9dc4dd0",
-      "title": "Verstappen leads first practice without using soft tyres | Formula 1",
-      "title_fr": "Verstappen domine le premier entraînement à Abu Dhabi sans pneus mous",
-      "title_en": "Verstappen leads first practice in Abu Dhabi without soft tyres",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/04/verstappen-leads-first-practice-without-using-soft-tyres/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-04-13-00-42-4-SI202612040213.jpg",
-      "published_at": "2026-12-04T10:38:03+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a établi le rythme lors du premier entraînement du Grand Prix d'Abu Dhabi en utilisant les pneus intermédiaires. Le pilote Red Bull a montré une performance dominante sans recourir aux pneus mous.",
-      "summary_en": "Max Verstappen set the pace in the first practice for the Abu Dhabi Grand Prix using medium tyres, showing a dominant performance without soft compounds."
-    },
-    {
-      "id": "ea9627c93796",
-      "title": "Max Verstappen honours late uncle with touching tribute at F1 Abu Dhabi GP",
-      "title_fr": "Verstappen rend hommage à son oncle décédé lors du GP d'Abu Dhabi",
-      "title_en": "Verstappen pays tribute to late uncle at Abu Dhabi GP",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-honours-late-uncle-with-touching-tribute-at-f1-abu-dhabi-gp/10880343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68VwpqD2/s6/max-verstappen-red-bull-racing-a10880343-b707-2.jpg",
-      "published_at": "2026-12-04T10:30:26+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a affiché un hommage émouvant à son oncle décédé sur son casque lors du Grand Prix d'Abu Dhabi. Le pilote Red Bull a partagé la photo de son oncle sur Instagram.",
-      "summary_en": "Max Verstappen paid a touching tribute to his late uncle on his helmet during the Abu Dhabi Grand Prix. The Red Bull driver shared a photo of his uncle on Instagram."
-    },
-    {
-      "id": "cdb2d4684ba9",
-      "title": "George Russell picks up F1 drivers' dinner bill after Max Verstappen's \"order the whole menu\" joke",
-      "title_fr": "Russell paie le diner des pilotes apres la blague de Verstappen",
-      "title_en": "Russell pays drivers' dinner after Verstappen's joke",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/george-russell-picks-up-f1-drivers-dinner-bill-after-max-verstappens-order-the-whole-menu-joke/10880330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVP7Aq0/s6/max-verstappen-red-bull-racing-a10880330-b708-2.jpg",
-      "published_at": "2026-12-04T10:03:05+00:00",
-      "race_id": "mexico",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a plaisante en annoncent qu'il commanderait tout le menu lors du diner annuel des pilotes. George Russell a finalement regle la note, apres que Kimi Antonelli ait exprime son attente de payer.",
-      "summary_en": "Max Verstappen joked he would order the whole menu at the annual drivers' dinner. George Russell ended up paying the bill after Kimi Antonelli said he expected to pick it up."
-    },
-    {
-      "id": "6f3796c2fc33",
-      "title": "Social Media: Gasly’s helmet pays tribute to Prost (and Sonic the Hedgehog) | Brief",
-      "title_fr": "Gasly porte un casque hommage à Prost et Sonic",
-      "title_en": "Gasly wears Prost tribute helmet (and Sonic the Hedgehog)",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/04/social-media-gaslys-helmet-pays-tribute-to-prost-and-sonic-the-hedgehog/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/gasly-helmet-2.jpg",
-      "published_at": "2026-12-04T09:43:41+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Charles Gasly a arboré un casque hommage à Alain Prost et à Sonic the Hedgehog pour son 200e Grand Prix. Le design mélange sport et culture pop.",
-      "summary_en": "Charles Gasly wore a Prost tribute helmet, featuring Sonic the Hedgehog, for his 200th Grand Prix. The design blends racing heritage with pop culture."
-    },
-    {
-      "id": "f491bdb6f4f0",
-      "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
-      "title_fr": "Le paddock épuisé met fin à la saison 2026 à Abu Dhabi",
-      "title_en": "Weary paddock ends 2026 season at Abu Dhabi",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-04T09:40:16+00:00",
-      "race_id": "lasvegas",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le paddock de la Formule 1, fatigué après une saison intensive, a déclaré la fin de 2026 lors du Grand Prix d'Abu Dhabi, marquant la clôture de la saison.",
-      "summary_en": "The Formula 1 paddock, exhausted after a grueling season, declared the end of 2026 at the Abu Dhabi Grand Prix, marking the season's closure."
-    },
-    {
-      "id": "e22368566989",
-      "title": "Nico Rosberg explains why 2014 Bahrain GP sparked Lewis Hamilton fallout",
-      "title_fr": "Rosberg explique la rupture avec Hamilton après Bahreïn 2014",
-      "title_en": "Rosberg explains the fallout with Hamilton after Bahrain 2014",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/nico-rosberg-admits-bahrain-2014-sparked-hamilton-fallout-and-explains-why-paddy-lowe-couldnt-handl/10879892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaDo72/s6/nico-rosberg-mercedes-lewis-ha-a10879892-b705-2.jpg",
-      "published_at": "2026-12-04T09:34:19+00:00",
-      "race_id": "bahrain",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Nico Rosberg a déclaré que le Grand Prix de Bahreïn 2014 a déclenché la rupture entre lui et Lewis Hamilton. Le pilote Mercedes explique que la course a mis en lumière des tensions qui ont mené à leur séparation.",
-      "summary_en": "Nico Rosberg said the 2014 Bahrain GP sparked the split with Lewis Hamilton. The Mercedes driver says the race highlighted tensions that led to their fallout."
-    },
-    {
-      "id": "eaa1fc821ead",
-      "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
-      "title_fr": "Fin de saison : le paddock épuisé met fin à 2026 à Abu Dhabi",
-      "title_en": "End of season: tired paddock ends 2026 at Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/end-of-school-vibes-abu-dhabi-2026-meandering-f1-season-comes-to-a-close/10880303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QaGg6/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-04T09:26:30+00:00",
-      "race_id": "lasvegas",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le paddock épuisé de la Formule 1 a déclaré la fin de la saison 2026 lors du Grand Prix d'Abu Dhabi, après une année de courses intenses. Les pilotes et équipes se préparent à la clôture du championnat.",
-      "summary_en": "The exhausted F1 paddock declared the end of the 2026 season at the Abu Dhabi Grand Prix after a year of intense races. Drivers and teams are preparing for the championship's conclusion."
     }
   ]
 }
