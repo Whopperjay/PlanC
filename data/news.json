@@ -1,7 +1,121 @@
 {
-  "last_updated": "2026-12-05T09:20:29Z",
+  "last_updated": "2026-12-05T12:22:57Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "3d9b9600b79e",
+      "title": "Norris leads Russell in uneventful final practice session at Yas Marina | Formula 1",
+      "title_fr": "Norris mène Russell en séance de pratique finale sans incident à Yas Marina",
+      "title_en": "Norris leads Russell in uneventful final practice session at Yas Marina",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/05/norris-leads-russell-in-uneventful-final-practice-session-at-yas-marina/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-05-14-49-32-1.jpg",
+      "published_at": "2026-12-05T11:42:13+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris a mené la séance de pratique finale de 2027 pour McLaren, tandis que les voitures à moteur Mercedes ont occupé les trois premières places. Russell a suivi de près, mais sans incident notable.",
+      "summary_en": "Lando Norris topped the final practice session of 2027 for McLaren, with Mercedes-powered cars claiming the top three spots. Russell followed closely, but the session remained uneventful."
+    },
+    {
+      "id": "d90ac200ce2b",
+      "title": "F1 Abu Dhabi GP: Lando Norris leads spinning George Russell in FP3",
+      "title_fr": "Norris dépasse Russell en FP3 à Abu Dhabi",
+      "title_en": "Norris beats Russell in FP3 at Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YXyK74j6/s6/lando-norris-mclaren-2.jpg",
+      "published_at": "2026-12-05T11:41:59+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris a établi un temps plus d'un dixième de seconde de plus que George Russell en FP3 sur le circuit de Yas Marina. Max Verstappen a eu du mal à gérer le manque de sous-virage, terminant quatrième.",
+      "summary_en": "Lando Norris set a lap more than a tenth of a second faster than George Russell in FP3 at Yas Marina. Max Verstappen struggled with understeer, finishing fourth."
+    },
+    {
+      "id": "7e8c58648bcb",
+      "title": "F1 Abu Dhabi GP: Norris gives McLaren advantage by topping final practice",
+      "title_fr": "Norris donne l'avantage à McLaren en fin de test",
+      "title_en": "Norris gives McLaren advantage by topping final practice",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-norris-gives-mclaren-advantage-by-topping-final-practice/10880639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZJRE2/s6/lando-norris-mclaren.jpg",
+      "published_at": "2026-12-05T11:39:23+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris a franchi la barre du dernier test d'entraînement à Abu Dhabi, dépassant George Russell de plus d'un dixième de seconde. Max Verstappen a été ralenti par un sous-virage, se classant quatrième.",
+      "summary_en": "Lando Norris topped the final practice session at Abu Dhabi, beating George Russell by more than a tenth of a second. Max Verstappen struggled with understeer, finishing fourth."
+    },
+    {
+      "id": "63b7af510d93",
+      "title": "Spotlight: Red Bull adds rotary engine to turn 1987 F1 chassis into drift car | Brief",
+      "title_fr": "Red Bull transforme un monocoque 1987 en voiture de drift",
+      "title_en": "Red Bull turns 1987 F1 chassis into drift car",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/05/spotlight-red-bull-adds-rotary-engine-to-turn-1987-f1-chassis-into-drift-car/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-05-11-15-01-11.jpg",
+      "published_at": "2026-12-05T11:30:15+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a équipé un monocoque de 1987 d'un moteur rotatif pour le convertir en voiture de drift, démontrant l'ingéniosité de la marque dans la réinvention de pièces historiques.",
+      "summary_en": "Red Bull fitted a 1987 F1 chassis with a rotary engine to turn it into a drift car, showcasing the team's ingenuity in repurposing historic components."
+    },
+    {
+      "id": "82f9da2b8dfc",
+      "title": "Pirelli confirms second intermediate tyre and six slick compounds for 2027 season | Formula 1",
+      "title_fr": "Pirelli étend la gamme de pneus F1 à neuf pour 2027",
+      "title_en": "Pirelli expands F1 tyre range to nine for 2027",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/05/pirelli-confirms-second-intermediate-tyre-and-six-slick-compounds-for-2027-season/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-21-11-07-15-02-28-3.jpg",
+      "published_at": "2026-12-05T10:18:39+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Pirelli annonce l’ajout d’un deuxième pneu intermédiaire et de six nouveaux pneus slick, portant la gamme de la Formule 1 de sept à neuf modèles pour la saison 2027.",
+      "summary_en": "Pirelli will add a second intermediate tyre and six new slick compounds, expanding the Formula 1 tyre range from seven to nine models for the 2027 season."
+    },
+    {
+      "id": "55a550183f4b",
+      "title": "Elon Musk hits back at Lewis Hamilton's criticism of the world's richest people",
+      "title_fr": "Musk riposte à la critique de Hamilton sur les riches",
+      "title_en": "Musk fires back at Hamilton's critique of the world's richest",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/elon-musk-hits-back-at-lewis-hamiltons-criticism-of-the-worlds-richest-people/10880607/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKajpY/s6/lewis-hamilton-ferrari-a10880607-b708-2.jpg",
+      "published_at": "2026-12-05T09:31:44+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Elon Musk a qualifié Lewis Hamilton d'hypocrite après que le champion ait dénoncé le fossé entre les riches et les enfants affamés. Hamilton a fait ces remarques lors de la conférence de presse avant le Grand Prix d'Abu Dhabi.",
+      "summary_en": "Elon Musk called Lewis Hamilton a hypocrite after the seven‑time F1 champion criticized the gap between the world's richest and hungry children. Hamilton made the remarks during the drivers' press conference before the Abu Dhabi Grand Prix."
+    },
     {
       "id": "2ab87c6d9f8d",
       "title": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc",
@@ -647,120 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le paddock épuisé de la Formule 1 a déclaré la fin de la saison 2026 lors du Grand Prix d'Abu Dhabi, après une année de courses intenses. Les pilotes et équipes se préparent à la clôture du championnat.",
       "summary_en": "The exhausted F1 paddock declared the end of the 2026 season at the Abu Dhabi Grand Prix after a year of intense races. Drivers and teams are preparing for the championship's conclusion."
-    },
-    {
-      "id": "8eef9efe3dca",
-      "title": "George Russell tests his fiancée's patience with Abu Dhabi \"impulse purchase\"",
-      "title_fr": "Russell teste la patience de sa fiancée à Abu Dhabi",
-      "title_en": "Russell tests fiancée's patience in Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/george-russell-tests-his-fiancees-patience-with-abu-dhabi-impulse-purchase/10880306/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5Aa8oY/s6/george-russell-mercedes-a10880306-b708-2.jpg",
-      "published_at": "2026-12-04T09:09:47+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "George Russell décrit la saison 2026 comme torride et arrive troisième à Yas Marina, tandis que son coéquipier Kimi Antonelli célèbre le titre. Il affirme n'avoir jamais connu une telle saison en 20 ans.",
-      "summary_en": "George Russell calls the 2026 season torrid and arrives third at Yas Marina, while teammate Kimi Antonelli celebrates the title. He says he has never had a season like this in his 20-year career."
-    },
-    {
-      "id": "ad3147f096a4",
-      "title": "Hamilton queries Rosberg’s claim they shared €720,000 bill for Spain 2016 crash | Formula 1",
-      "title_fr": "Hamilton conteste la part de Rosberg sur le coût de la collision espagnole",
-      "title_en": "Hamilton questions Rosberg's claim over shared cost of Spain crash",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/04/hamilton-queries-rosbergs-claim-they-shared-e720000-bill-for-spain-2016-crash/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2025/12/rosb-hami-2016.jpg",
-      "published_at": "2026-12-04T07:15:31+00:00",
-      "race_id": "spain-barcelona",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a remis en doute la déclaration de Nico Rosberg selon laquelle les deux pilotes auraient partagé les frais de la collision du Grand Prix d'Espagne 2016. Le pilote Mercedes affirme que les coûts n'ont pas été partagés.",
-      "summary_en": "Lewis Hamilton has questioned Nico Rosberg's claim that the two drivers shared the cost of the 2016 Spanish Grand Prix collision. The Mercedes driver insists the expenses were not split."
-    },
-    {
-      "id": "146f828b890d",
-      "title": "F1: Chequered Flag",
-      "title_fr": "Hamilton et Leclerc : la rivalité qui secoue Ferrari",
-      "title_en": "Hamilton and Leclerc: the rivalry shaking Ferrari",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sounds/play/p0prcxf2?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0n5q1dv.jpg",
-      "published_at": "2026-12-03T22:51:00+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton évoque sa rivalité avec Charles Leclerc et les prochaines étapes pour Ferrari. Le pilote britannique souligne l’importance de la compétition pour la Scuderia.",
-      "summary_en": "Lewis Hamilton discusses his rivalry with Charles Leclerc and Ferrari's next steps. The British driver stresses the importance of competition for the Scuderia."
-    },
-    {
-      "id": "66be1dc66a9f",
-      "title": "Social Media: Drivers meet for end-of-season dinner ahead of final race weekend | Brief",
-      "title_fr": "19 pilotes se réunissent pour un dîner de fin de saison",
-      "title_en": "19 drivers gather for end-of-season dinner",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/03/social-media-drivers-meet-for-end-of-season-dinner-ahead-of-final-race-weekend/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/drivers-dinner-2026.jpg",
-      "published_at": "2026-12-03T21:12:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Dix-neuf pilotes de Formule 1 se sont réunis pour un dîner de clôture avant le week-end final. L'événement a rassemblé les concurrents pour échanger en toute convivialité.",
-      "summary_en": "Nineteen Formula 1 drivers gathered for an end-of-season dinner before the final race weekend, exchanging friendly words in a relaxed setting."
-    },
-    {
-      "id": "7c5066cfdb90",
-      "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
-      "title_fr": "Norris estime que la F1 2027 sera meilleure sans simulateur",
-      "title_en": "Norris says F1 2027 will be better without a simulator",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/why-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880218/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7B3yA2/s6/lando-norris-mclaren-2.jpg",
-      "published_at": "2026-12-03T16:34:27+00:00",
-      "race_id": "miami",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Lando Norris affirme que la F1 2027 sera plus fluide sans l’usage du simulateur. Les changements réglementaires, notamment le passage à un ratio 60/40 moteur à combustion interne/électrique, devraient améliorer la course.",
-      "summary_en": "Driver Lando Norris says F1 2027 will feel smoother without a simulator. Upcoming regulation changes, including a 60/40 ICE/electric split, are expected to make the sport more natural."
-    },
-    {
-      "id": "968adbceb34e",
-      "title": "\"I hate batteries\" – Why Lando Norris doesn't even need the simulator to know F1 2027 will be better",
-      "title_fr": "Norris : les batteries ne suffisent pas pour 2027",
-      "title_en": "Norris says batteries aren't the key for 2027",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/i-hate-batteries-why-lando-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880210/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL1Wn0/s6/lando-norris-mclaren.jpg",
-      "published_at": "2026-12-03T16:27:18+00:00",
-      "race_id": "miami",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris affirme que les batteries ne suffisent pas pour améliorer la Formule 1 en 2027, soulignant que les pilotes n'ont pas besoin de simulateur pour anticiper les progrès. Il attend des changements techniques majeurs la prochaine saison.",
-      "summary_en": "Lando Norris says batteries alone won't improve Formula 1 in 2027, noting drivers don't need simulators to anticipate progress. He expects major technical changes next season."
     }
   ]
 }
