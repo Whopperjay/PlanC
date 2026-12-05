@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-12-04T21:10:54Z",
+  "last_updated": "2026-12-05T00:13:11Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "c2e2ede2cee0",
+      "title": "On This Day: Hamilton draws level with Verstappen in controversial Saudi Arabian GP | Brief",
+      "title_fr": "Hamilton égalise Verstappen après une course controversée à Jeddah",
+      "title_en": "Hamilton ties Verstappen after controversial Jeddah race",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/05/on-this-day-2021-saudi-arabian-grand-prix/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2021/12/racefansdotnet-21-12-05-19-N-11-3.jpg",
+      "published_at": "2026-12-05T00:01:00+00:00",
+      "race_id": "saudi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Lors de la course de Jeddah, Hamilton a égalisé Verstappen en points, malgré une journée marquée par des tensions et des incidents. Les deux pilotes restent à égalité dans le championnat.",
+      "summary_en": "During the Jeddah race, Hamilton tied Verstappen on points amid a tense, incident‑laden event. Both drivers remain level in the championship standings."
+    },
+    {
+      "id": "1da948a68ddb",
+      "title": "Bradley Lord flags Mercedes Abu Dhabi mystery after Qatar success",
+      "title_fr": "Mercedes subit un choc à Yas Marina après victoire au Qatar",
+      "title_en": "Mercedes suffers crash at Yas Marina after Qatar win",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/bradley-lord-flags-mercedes-urgent-abu-dhabi-mystery-after-qatar-rout-half-a-second-off/10880478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPaaO0/s6/andrea-kimi-antonelli-mercedes-a10880478-b705-2.jpg",
+      "published_at": "2026-12-04T22:53:16+00:00",
+      "race_id": "qatar",
+      "category": "accident",
+      "tags": [
+        "accident"
+      ],
+      "importance": 90,
+      "is_breaking": false,
+      "summary_fr": "Après avoir dominé à Losail, Mercedes a percuté un mur à Yas Marina lors de la séance d’essai du Grand Prix d’Abu Dhabi 2026. L’incident soulève des questions sur la sécurité du véhicule.",
+      "summary_en": "After dominating at Losail, Mercedes crashed into a wall during the second practice for the 2026 Abu Dhabi Grand Prix. The incident raises concerns about the car’s safety."
+    },
+    {
+      "id": "e864d67e0f19",
+      "title": "Fred Vasseur warns Mercedes: George Russell won’t “accept to stay behind” Kimi Antonelli",
+      "title_fr": "Vasseur met en garde Mercedes : Russell ne restera pas derrière Antonelli",
+      "title_en": "Vasseur warns Mercedes: Russell will not stay behind Antonelli",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/fred-vasseur-warns-mercedes-george-russell-wont-accept-to-stay-behind-kimi-antonelli/10880463/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKZbEY/s6/george-russell-mercedes-andrea-a10880463-b705-2.jpg",
+      "published_at": "2026-12-04T22:46:36+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Fred Vasseur a averti Mercedes que George Russell ne tolérerait pas de rester derrière Kimi Antonelli, soulignant que les équipes en titre ne restent jamais tranquilles.",
+      "summary_en": "Fred Vasseur warned Mercedes that George Russell would not accept staying behind Kimi Antonelli, noting that title‑contending teams never stay calm."
+    },
+    {
+      "id": "4c5dfd9f7a61",
+      "title": "Toto Wolff jokes Stefano Domenicali “needs to pay” for missing F1 team bosses’ dinner",
+      "title_fr": "Wolff se moque de Domenicali pour le dîner des chefs d'équipe",
+      "title_en": "Wolff jokes Domenicali over team-boss dinner",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/toto-wolff-stefano-domenicali-needs-to-pay-for-missing-f1-team-bosses-dinner/10880446/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEdzP2/s6/toto-wolff-mercedes-a10880446-b705-2.jpg",
+      "published_at": "2026-12-04T22:02:50+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff a plaisanté lors de la conférence de presse de la FIA, affirmant que Stefano Domenicali devrait payer pour le dîner manqué des chefs d'équipe. Le commentaire a suscité l’attention des dirigeants de Mercedes, Ferrari et Aston Martin.",
+      "summary_en": "Toto Wolff joked at the FIA press conference that Stefano Domenicali should pay for the missed team-boss dinner. The remark drew attention from Mercedes, Ferrari and Aston Martin leaders."
+    },
     {
       "id": "e286b1f0a3c0",
       "title": "\"Half a second off\" – Mercedes puzzled by lack of pace in Abu Dhabi after Qatar dominance",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "George Russell a déclaré que les pilotes doivent rester vigilants face aux caméras, refusant de commenter l’échange viral avec le président de la FIA, Mohammed Ben Sulayem, lors du Grand Prix du Qatar",
       "summary_en": "George Russell said drivers must stay alert to constant filming, declining to discuss the viral exchange with FIA president Mohammed Ben Sulayem during the Qatar Grand Prix"
-    },
-    {
-      "id": "53525d97080a",
-      "title": "Kimi Antonelli eyes 2028 Nürburgring outing with Max Verstappen after Toto Wolff's green light",
-      "title_fr": "Antonelli vise Nurburgring 2028 aux côtés de Verstappen",
-      "title_en": "Antonelli targets 2028 Nurburgring with Verstappen",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/kimi-antonelli-eyes-2028-nurburgring-outing-with-max-verstappen-after-toto-wolffs-green-light/10880149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKknyY/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": "2026-12-03T14:07:30+00:00",
-      "race_id": "italy",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le champion du monde Kimi Antonelli souhaite participer aux 24 Heures du Nurburgring 2028 aux côtés de Max Verstappen, après l'approbation de Toto Wolff.",
-      "summary_en": "World champion Kimi Antonelli aims to race the 2028 Nurburgring 24 Hours alongside Max Verstappen, following Toto Wolff's approval."
-    },
-    {
-      "id": "804fd0beb757",
-      "title": "Max Verstappen names the main challenge of racing in the Daytona 24 Hours",
-      "title_fr": "Verstappen se prépare à la Daytona 24h : le spotter, son plus grand défi",
-      "title_en": "Verstappen Prepares for Daytona 24 Hours, Spotter Calls Main Challenge",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXRaPk6/s6/3-mercedes-amg-team-verstappen.jpg",
-      "published_at": "2026-12-03T13:27:11+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen, pilote F1, a déclaré que le principal défi de son debut à la Daytona 24h sera de s'habituer aux appels du spotter sur la radio. Il conduira une Mercedes‑AMG GT3 en GTD aux côtés de Lone Star Racing.",
-      "summary_en": "Max Verstappen says the main challenge of his Daytona 24‑hour debut will be getting used to spotter radio calls. He will drive a Mercedes‑AMG GT3 in the GTD class alongside Lone Star Racing."
-    },
-    {
-      "id": "adefe1898cbb",
-      "title": "Nico Rosberg: Ferrari needs Mercedes-style driver rules after \"entertaining\" intra-team battles",
-      "title_fr": "Rosberg critique Ferrari, réclame règles à la Mercedes",
-      "title_en": "Rosberg criticises Ferrari, calls for Mercedes-style driver rules",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/rosberg-tells-fred-vasseur-to-copy-mercedes-code-of-conduct-after-labeling-ferraris-driver-war-very/10879854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAwab0/s6/charles-leclerc-ferrari-lewis-a10879854-b704-2.jpg",
-      "published_at": "2026-12-03T13:24:29+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Nico Rosberg, ancien champion, se moque des affrontements entre Hamilton et Leclerc chez Ferrari, demandant des règles de conduite à la Mercedes",
-      "summary_en": "Former champion Nico Rosberg mocks Ferrari's intra-team battles between Hamilton and Leclerc, urging Mercedes-style driver rules"
-    },
-    {
-      "id": "22958ad231a2",
-      "title": "Alex Albon hopes for future Daytona 24 Hours entry as he reveals 2024 deal fell through",
-      "title_fr": "Albon rêve de Daytona 24 Heures malgré l'échec du contrat",
-      "title_en": "Albon eyes Daytona 24 Hours after deal falls through",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/alex-albon-hopes-for-future-daytona-24-hours-entry-as-he-reveals-2024-deal-fell-through/10880135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vmQ46/s6/alexander-albon-williams-a10880135-b708-2.jpg",
-      "published_at": "2026-12-03T13:08:41+00:00",
-      "race_id": "netherlands",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Alex Albon souhaite participer aux 24 Heures de Daytona, mais son accord a échoué. Il reste motivé pour l'endurance.",
-      "summary_en": "Alex Albon says he would love to race in the Daytona 24 Hours, but his 2024 deal fell through. He remains keen on endurance racing."
     }
   ]
 }
