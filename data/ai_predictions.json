@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T13:00:20Z",
-  "model": "claude",
+  "generated_at": "2026-12-05T03:15:40Z",
+  "model": "openai/gpt-oss-120b",
   "predictions": [
     {
       "event_id": "barcelona_grand_prix",
@@ -232,30 +232,30 @@
       "race_id": "abu_dhabi",
       "session_type": "qualifying",
       "session_date": "2026-12-05T14:00:00+00:00",
-      "p1": "max_verstappen",
-      "p2": "antonelli",
-      "p3": "russell",
-      "reasoning_fr": "Verstappen a dominé la FP1 d'Abu Dhabi malgré des pneus plus durs, ce qui montre une Red Bull très rapide sur un tour. Yas Marina lui réussit historiquement, avec plusieurs poles. Mercedes reste la référence de la saison avec Antonelli, leader du championnat, et Russell, solide en qualif. Mercedes pourrait cependant perdre du temps avec ses essais de l'aile prototype.",
-      "reasoning_en": "Verstappen topped FP1 in Abu Dhabi despite running harder tyres, which shows the Red Bull has strong one-lap pace. Yas Marina has historically suited him, with several poles there. Mercedes remain the benchmark this season through championship leader Antonelli and Russell, who is strong in qualifying. Their prototype wing testing could still cost them some time.",
+      "p1": "russell",
+      "p2": "norris",
+      "p3": "antonelli",
+      "reasoning_fr": "Russell a dominé la dernière qualif du Qatar et reste en forme, tandis que Mercedes montre des pertes de vitesse à Yas Marina. McLaren, surprise par son rythme en essais, place Norris en bonne position. Antonelli, leader du championnat, a pourtant été 2e à Doha mais son incident en pratique pourrait le pénaliser légèrement, le maintenant dans le top trois.",
+      "reasoning_en": "Russell topped the Qatar qualifying and stays in strong form, while Mercedes is showing a loss of pace at Yas Marina. McLaren surprised with its pace in free practice, putting Norris in a solid spot. Antonelli, the championship leader, was second in Doha but his practice crash may slightly hamper him, keeping him within the top three.",
       "confidence": "medium",
-      "key_factor_fr": "Verstappen dominant en FP1 malgré des pneus plus durs",
+      "key_factor_fr": "Qualif récente + vitesse McLaren + souci Mercedes",
       "news_used_ids": [],
-      "generated_at": "2026-12-04T13:00:20Z"
+      "generated_at": "2026-12-05T03:15:39Z"
     },
     {
       "event_id": "abu_dhabi_grand_prix",
       "race_id": "abu_dhabi",
       "session_type": "grand_prix",
       "session_date": "2026-12-06T13:00:00+00:00",
-      "p1": "max_verstappen",
-      "p2": "antonelli",
-      "p3": "russell",
-      "reasoning_fr": "Verstappen a dominé la FP1 avec des pneus plus durs et a gagné ici quatre fois entre 2020 et 2024. Antonelli, champion assuré avec 111 points d'avance, devrait courir proprement pour une deuxième place solide. Russell complète le podium grâce à la constance de Mercedes à Yas Marina et à l'aile testée ce week-end. Ferrari et McLaren restent des menaces.",
-      "reasoning_en": "Verstappen topped FP1 on harder tyres and won here four times from 2020 to 2024. Antonelli, already champion with a 111-point lead, should drive a clean race to a solid second. Russell completes the podium thanks to Mercedes' consistency at Yas Marina and the wing being tested this weekend. Ferrari and McLaren remain threats.",
+      "p1": "antonelli",
+      "p2": "russell",
+      "p3": "norris",
+      "reasoning_fr": "Antonelli domine le championnat et a remporté le Qatar, sa Mercedes reste la plus rapide malgré un léger incident en essais à Yas Marina. Russell, toujours très constant, a qualifié P1 à Doha et fini P2, montrant une excellente gestion des pneus. Norris profite de la bonne évolution de la piste et du rythme McLaren en essais, ce qui le place en bonne position pour le podium.",
+      "reasoning_en": "Antonelli leads the championship and won in Qatar, and his Mercedes remains the fastest despite a minor practice crash at Yas Marina. Russell is consistently strong, qualified P1 in Doha and finished P2, showing excellent tyre management. Norris benefits from the improving track and McLaren's strong pace in practice, positioning him well for a podium finish.",
       "confidence": "medium",
-      "key_factor_fr": "Rythme de Verstappen en FP1 et sa domination historique ici",
+      "key_factor_fr": "Grille départ + forme récente + vitesse McLaren",
       "news_used_ids": [],
-      "generated_at": "2026-12-04T13:00:12Z"
+      "generated_at": "2026-12-05T03:15:28Z"
     }
   ]
 }
