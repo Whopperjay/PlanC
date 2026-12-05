@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-05T06:18:10Z",
+  "last_updated": "2026-12-05T09:20:29Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "2ab87c6d9f8d",
+      "title": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc",
+      "title_fr": "Ferrari : Vasseur trouve les pilotes F2 plus compliqués que Hamilton et Leclerc",
+      "title_en": "Ferrari's Vasseur says F2 drivers harder to manage than Hamilton and Leclerc",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgPO4OY/s6/frederic-vasseur-ferrari-lewis-2.jpg",
+      "published_at": "2026-12-05T09:11:00+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le directeur de Ferrari, Fred Vasseur, a déclaré que les pilotes de Formule 2 sont plus difficiles à gérer que Lewis Hamilton et Charles Leclerc, soulignant les tensions internes de l'équipe.",
+      "summary_en": "Ferrari team principal Fred Vasseur said F2 drivers are harder to manage than Lewis Hamilton and Charles Leclerc, highlighting internal tensions within the team."
+    },
+    {
+      "id": "cd90b8f21b08",
+      "title": "Why Ferrari's boss finds F2 drivers harder to manage than Lewis Hamilton and Charles Leclerc",
+      "title_fr": "Vasseur juge les pilotes F2 plus difficiles à gérer que Hamilton et Leclerc",
+      "title_en": "Vasseur finds F2 drivers harder to manage than Hamilton and Leclerc",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880592/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq81zL6/s6/charles-leclerc-ferrari-freder.jpg",
+      "published_at": "2026-12-05T09:04:07+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le directeur de Ferrari, Fred Vasseur, a déclaré que les pilotes de F2 sont plus difficiles à gérer que Lewis Hamilton et Charles Leclerc, soulignant les tensions internes de l'équipe.",
+      "summary_en": "Ferrari's team principal Fred Vasseur said F2 drivers are harder to manage than Lewis Hamilton and Charles Leclerc, highlighting internal tensions within the team."
+    },
+    {
+      "id": "56b62ccce0b0",
+      "title": "Pirelli to boost F1 strategy with softest C6 compound for 2027",
+      "title_fr": "Pirelli introduit un sixième composé C6 pour 2027",
+      "title_en": "Pirelli introduces sixth C6 compound for 2027",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25d3NeM0/s6/ferrari-pirelli-test.jpg",
+      "published_at": "2026-12-05T08:13:28+00:00",
+      "race_id": null,
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Pirelli a annoncé l'introduction d'un sixième composé de pneus C6 pour la saison 2027, élargissant la gamme de C1 à C6 afin d'augmenter le nombre d'arrêts aux stands et de diversifier les stratégies de course.",
+      "summary_en": "Pirelli announced the addition of a sixth dry‑weather compound, C6, for the 2027 season, expanding its range from C1 to C6 to increase pit‑stop options and diversify race strategies."
+    },
+    {
+      "id": "99c8006300a3",
+      "title": "Pirelli to boost F1 strategy with softest C6 compound for 2027",
+      "title_fr": "Pirelli introduit le C6, composé le plus doux, pour 2027",
+      "title_en": "Pirelli adds softest C6 compound for 2027",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmdzA10/s6/cadillac-pirelli-test-2.jpg",
+      "published_at": "2026-12-05T08:11:51+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Pirelli a annoncé l'introduction du composé C6, le plus doux, dans sa gamme 2027, afin d'augmenter le nombre de changements de pneus et de diversifier les stratégies de course.",
+      "summary_en": "Pirelli announced the addition of the softest C6 compound to its 2027 tyre range, aiming to increase pit stops and offer more strategic options."
+    },
+    {
+      "id": "dab039da60aa",
+      "title": "‘They’re little traumatised kids’: Wolff’s take on why F1 drivers find it hard to put the team first | Formula 1",
+      "title_fr": "Wolff explique pourquoi les pilotes F1 peinent à privilégier l’équipe",
+      "title_en": "Wolff explains why F1 drivers struggle to put the team first",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/05/theyre-little-traumatised-kids-wolffs-take-on-why-f1-drivers-find-it-hard-to-put-the-team-first/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-04-16-49-16-5-M660436_F1_Grand_Prix_of_Abu_Dhabi_Practice.jpg",
+      "published_at": "2026-12-05T07:15:54+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff, directeur de Mercedes, affirme que les pilotes de Formule 1 ont du mal à mettre l’équipe en priorité, car ils ont grandi en se battant pour eux-mêmes durant leur carrière junior.",
+      "summary_en": "Mercedes team principal Toto Wolff says F1 drivers find it hard to put the team first because they spent their junior careers fighting for themselves."
+    },
     {
       "id": "c2e2ede2cee0",
       "title": "On This Day: Hamilton draws level with Verstappen in controversial Saudi Arabian GP | Brief",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Lando Norris affirme que les batteries ne suffisent pas pour améliorer la Formule 1 en 2027, soulignant que les pilotes n'ont pas besoin de simulateur pour anticiper les progrès. Il attend des changements techniques majeurs la prochaine saison.",
       "summary_en": "Lando Norris says batteries alone won't improve Formula 1 in 2027, noting drivers don't need simulators to anticipate progress. He expects major technical changes next season."
-    },
-    {
-      "id": "6e9a8ab5a292",
-      "title": "I can do better when racing Leclerc, says Hamilton",
-      "title_fr": "Hamilton affirme pouvoir mieux éviter les conflits avec Leclerc",
-      "title_en": "Hamilton says he can avoid clashes with Leclerc better",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29e3/live/abe23580-ef10-11f1-bd44-5519a705eaf5.jpg",
-      "published_at": "2026-12-03T15:48:27+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton déclare qu'il peut mieux éviter les affrontements sur la piste avec son coéquipier Ferrari, Charles Leclerc, afin d'optimiser leur performance en course.",
-      "summary_en": "Lewis Hamilton says he can better avoid on‑track clashes with teammate Charles Leclerc to improve their race performance."
-    },
-    {
-      "id": "64f09378cb0b",
-      "title": "Charles Leclerc keeps his Ferrari discussions \"inside\" after Lewis Hamilton reveals intra-team plan",
-      "title_fr": "Leclerc garde ses discussions Ferrari secrètes après l'annonce d'Hamilton",
-      "title_en": "Leclerc keeps Ferrari talks private after Hamilton's plan revealed",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedx9O2/s6/charles-leclerc-ferrari-lewis-a10880189-b704-2.jpg",
-      "published_at": "2026-12-03T15:16:41+00:00",
-      "race_id": "italy",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Charles Leclerc a déclaré qu'il préfère garder ses demandes pour Ferrari confidentielles, après que Lewis Hamilton ait présenté un plan d'équipe à Maranello.",
-      "summary_en": "Charles Leclerc said he prefers to keep his requests to Ferrari private after Lewis Hamilton presented an intra-team plan to Maranello."
-    },
-    {
-      "id": "45aee7060ead",
-      "title": "George Russell 'bottom of the cycle' after incredibly bruising F1 2026",
-      "title_fr": "Russell, l'échec de la saison 2026",
-      "title_en": "Russell's 2026 Campaign Ends in Disappointment",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/george-russell-bottom-of-the-cycle-after-incredibly-bruising-f1-2026/10880183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68VwpXx2/s6/george-russell-mercedes.jpg",
-      "published_at": "2026-12-03T15:07:28+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "George Russell a déclaré que la saison 2026 fut un échec, le Britannique se retrouvant en bas du cycle après avoir perdu le titre à son coéquipier Kimi Antonelli. La Mercedes n'a pas su maîtriser les nouvelles règles.",
-      "summary_en": "George Russell admitted that the 2026 season was a disappointment, finding himself at the bottom of the cycle after losing the title to teammate Kimi Antonelli. Mercedes failed to master the new regulations."
-    },
-    {
-      "id": "05cfc856252d",
-      "title": "“There are kids starving today when there’s a trillionaire out there” – Hamilton | Formula 1",
-      "title_fr": "Hamilton dénonce la faim des enfants à Rafah",
-      "title_en": "Hamilton condemns child hunger in Rafah",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/03/there-are-kids-starving-today-when-theres-a-trillionaire-out-there-hamilton/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-03-14-44-32-1-23080359821.jpg",
-      "published_at": "2026-12-03T15:01:17+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a exprimé son choc après sa visite à Rafah, soulignant la souffrance des enfants dont les visages étaient brûlés. Il rappelle que des millions de nourrissons restent affamés.",
-      "summary_en": "Lewis Hamilton was deeply affected by his visit to Rafah last month, saying he thinks about the children whose faces were completely burnt."
-    },
-    {
-      "id": "05bc7d21e108",
-      "title": "George Russell responds to FIA president's controversial Qatar GP comment",
-      "title_fr": "Russell réagit à la remarque controversée du président de la FIA",
-      "title_en": "Russell responds to FIA president's controversial comment",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/george-russell-responds-to-controversial-fia-president-f1-qatar-gp-comment/10880169/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbr7G2/s6/george-russell-mercedes-a10880169-b705-2.jpg",
-      "published_at": "2026-12-03T14:30:56+00:00",
-      "race_id": "qatar",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "George Russell a déclaré que les pilotes doivent rester vigilants face aux caméras, refusant de commenter l’échange viral avec le président de la FIA, Mohammed Ben Sulayem, lors du Grand Prix du Qatar",
-      "summary_en": "George Russell said drivers must stay alert to constant filming, declining to discuss the viral exchange with FIA president Mohammed Ben Sulayem during the Qatar Grand Prix"
     }
   ]
 }
