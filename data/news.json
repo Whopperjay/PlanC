@@ -1,7 +1,197 @@
 {
-  "last_updated": "2026-12-05T15:25:54Z",
+  "last_updated": "2026-12-05T18:28:39Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "94118acfb065",
+      "title": "Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale",
+      "title_fr": "Yachts de luxe à Abu Dhabi : jusqu’à 500 000 € la semaine pour les meilleurs sièges",
+      "title_en": "Luxury yachts in Abu Dhabi: up to €500,000 a week for the best seats",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZXJdV6/s6/lando-norris-mclaren-a10880703-b708-2.jpg",
+      "published_at": "2026-12-05T18:00:04+00:00",
+      "race_id": "monaco",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Six yachts privés ont réservé des places à l’Yas Marina Circuit pour la finale de la saison. Les tarifs hebdomadaires varient jusqu’à 500 000 € pour les fans les plus fortunés.",
+      "summary_en": "Six private yachts have booked berths at Yas Marina Circuit for the season finale, with weekly rates topping €500,000 for the wealthiest fans."
+    },
+    {
+      "id": "68083464d581",
+      "title": "McLaren \"flattered itself\" with practice pace, not surprised by Abu Dhabi GP qualifying deficit",
+      "title_fr": "McLaren satisfait de son rythme de pratique, déficit de qualification à Abu Dhabi",
+      "title_en": "McLaren pleased with practice pace, unshaken by Abu Dhabi qualifying deficit",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YWKAMVBY/s6/oscar-piastri-mclaren.jpg",
+      "published_at": "2026-12-05T17:57:25+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "McLaren a été satisfait de son rythme en séance d’essai à Abu Dhabi, mais n’a pas progressé en qualification, laissant un déficit face à Red Bull pour le troisième du championnat des constructeurs.",
+      "summary_en": "McLaren was pleased with its practice pace at Abu Dhabi, but did not improve in qualifying, leaving a deficit against Red Bull for third in the constructors' championship."
+    },
+    {
+      "id": "90687023099b",
+      "title": "Gabriel Bortoleto furious after Audi mechanical failure in Abu Dhabi GP qualifying as tension in Haas battle intensifies",
+      "title_fr": "Bortoleto en colère après panne mécanique à Abu Dhabi",
+      "title_en": "Bortoleto furious after mechanical failure in Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NoX9X0/s6/gabriel-bortoleto-audi-f1-team.jpg",
+      "published_at": "2026-12-05T17:11:35+00:00",
+      "race_id": "brazil",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le pilote brésilien Gabriel Bortoleto a quitté la séance de qualification d'Abu Dhabi après une défaillance hydraulique de son Audi, provoquant son arrêt immédiat sur la piste.",
+      "summary_en": "Brazilian driver Gabriel Bortoleto was forced out of Abu Dhabi qualifying after a hydraulic leak in his Audi, ending his session on the track."
+    },
+    {
+      "id": "a72fabea6bcf",
+      "title": "Lewis Hamilton: Ferrari's simulations are \"miles off\" every F1 weekend",
+      "title_fr": "Ferrari loin de ses simulations, Hamilton critique la Scuderia",
+      "title_en": "Ferrari's simulations far off, Hamilton criticises Scuderia",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg",
+      "published_at": "2026-12-05T17:03:08+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a dénoncé les simulations de la Ferrari, qui restent loin de la piste. La Scuderia, à la deuxième place du championnat des constructeurs, n'a pas montré de prétentions sérieuses lors de la séance libre à Yas Marina.",
+      "summary_en": "Lewis Hamilton slammed Ferrari's simulations, saying they are far from reality on track. The Scuderia, already second in the constructors' standings, showed no serious pace during free practice at Yas Marina."
+    },
+    {
+      "id": "ef74dd53900f",
+      "title": "Charles Leclerc admits little will make him \"smile\" at Abu Dhabi Grand Prix",
+      "title_fr": "Leclerc reste pessimiste après une qualification en huitième à Abu Dhabi",
+      "title_en": "Leclerc remains pessimistic after eighth-place qualifying in Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJoy0/s6/charles-leclerc-ferrari-a10880763-b704-2.jpg",
+      "published_at": "2026-12-05T16:45:04+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Charles Leclerc, pilote Ferrari, a admis qu'il ne verra pas de raisons de sourire après une qualification en huitième place à Abu Dhabi, 0,434 seconde derrière le pole de Red Bull. Il reste réaliste pour la finale 2026.",
+      "summary_en": "Charles Leclerc admitted he has little optimism after qualifying eighth in Abu Dhabi, 0.434 seconds off pole set by Red Bull. He remains realistic heading into the 2026 season finale."
+    },
+    {
+      "id": "40897a3e7b4f",
+      "title": "Lewis Hamilton shares touching message to Isack Hadjar after maiden F1 pole in Abu Dhabi",
+      "title_fr": "Hamilton félicite Hadjar après son premier pole à Abu Dhabi",
+      "title_en": "Hamilton congratulates Hadjar after his first pole in Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-really-elated-for-isack-hadjar-after-first-pole-i-remember-watching-him-in-formula-2/10880747/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPa4O0/s6/lewis-hamilton-ferrari-a10880747-b704-2.jpg",
+      "published_at": "2026-12-05T16:33:04+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a envoyé un message touchant à Isack Hadjar, qui a décroché son premier pole en Formule 1 à Abu Dhabi, après avoir dominé les trois sessions de qualification.",
+      "summary_en": "Lewis Hamilton sent a heartfelt message to Isack Hadjar, who secured his first Formula 1 pole in Abu Dhabi after sweeping all three qualifying sessions."
+    },
+    {
+      "id": "a8561c96ea13",
+      "title": "George Russell \"nervous\" for wedding speech at Alex Albon's upcoming Thailand celebrations",
+      "title_fr": "Russell nerveux pour son allocution à l'union d'Albon en Thaïlande",
+      "title_en": "Russell nervous about speech at Albon's Thai wedding",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/george-russell-nervous-for-wedding-speech-at-alex-albons-upcoming-thailand-celebrations/10880711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7Qrkp6/s6/george-russell-mercedes-alexan-a10880711-b708-2.jpg",
+      "published_at": "2026-12-05T16:30:02+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "George Russell a annoncé qu'il se rendrait en Thaïlande pour le mariage d'Alex Albon et qu'il devra prononcer un discours. Le pilote Mercedes se prépare à l'événement.",
+      "summary_en": "George Russell said he will travel to Thailand for Alex Albon's wedding and will give a speech. The Mercedes driver is preparing for the event."
+    },
+    {
+      "id": "ab8dc96686d2",
+      "title": "\"On my side, again, it didn't work out\" – Max Verstappen puzzled by persistent balance issues",
+      "title_fr": "Verstappen perplexe par ses problèmes de balance",
+      "title_en": "Verstappen perplexed by persistent balance issues",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/again-it-didnt-work-out-on-my-side-max-verstappen-puzzled-by-persistent-balance-issues/10880759/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKEjEY/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-05T16:26:34+00:00",
+      "race_id": "miami",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen reste perplexe après que ses problèmes de balance persistent, malgré les efforts de l'équipe pour les corriger. Le pilote redouble d'efforts pour retrouver une performance optimale.",
+      "summary_en": "Max Verstappen remains perplexed as his balance issues persist, despite the team's efforts to fix them. The driver is working hard to regain optimal performance."
+    },
+    {
+      "id": "187364c74f2b",
+      "title": "\"They got rid of the old guy\" - Lewis Hamilton lands Helmut Marko dig after Isack Hadjar's maiden F1 pole",
+      "title_fr": "Hamilton félicite Hadjar, critique Marko",
+      "title_en": "Hamilton praises Hadjar, takes a dig at Marko",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/they-got-rid-of-the-old-guy-lewis-hamilton-lands-helmut-marko-dig-after-hadjars-maiden-f1-pole/10880753/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg",
+      "published_at": "2026-12-05T16:18:45+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a félicité Isack Hadjar pour sa première pole en Formule 1, tout en critiquant l'ancien conseiller Helmut Marko, affirmant que des changements positifs ont eu lieu depuis son départ.",
+      "summary_en": "Lewis Hamilton praised Isack Hadjar for his maiden F1 pole, then took a dig at former Red Bull adviser Helmut Marko, saying positive changes have come since the team got rid of the old guy."
+    },
+    {
+      "id": "53ccb373f96e",
+      "title": "Max Verstappen admits “weird” balance struggle as Isack Hadjar takes Abu Dhabi pole",
+      "title_fr": "Verstappen en difficulté de balance, Hadjar décroche le pole à Abu Dhabi",
+      "title_en": "Verstappen admits balance issue as Hadjar takes Abu Dhabi pole",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-admits-weird-balance-struggle-as-isack-hadjar-takes-abu-dhabi-pole/10880740/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNOEx2/s6/max-verstappen-red-bull-racing-a10880740-b707-2.jpg",
+      "published_at": "2026-12-05T16:06:27+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a quitté la séance de qualification à Yas Marina après avoir terminé quatrième, 0,208 s derrière le pole d'Isack Hadjar. Le pilote Red Bull a dû se contenter d'une place en deuxième rang.",
+      "summary_en": "Max Verstappen admitted a balance issue after finishing fourth in Yas Marina qualifying, 0.208 seconds behind Isack Hadjar's pole. The Red Bull driver will start from the second row."
+    },
     {
       "id": "33938e7b83bb",
       "title": "F1 2026 qualifying head-to-head: Final stats after Abu Dhabi GP",
@@ -571,196 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le directeur technique de Ferrari, Fred Vasseur, a nié que Lewis Hamilton soit le chef de la stratégie, malgré les déclarations du champion. Vasseur précise que Hamilton n'est pas le concepteur principal.",
       "summary_en": "Ferrari team principal Fred Vasseur denied that Lewis Hamilton is the chief strategist, despite the champion's claims. Vasseur clarified that Hamilton is not the main designer."
-    },
-    {
-      "id": "36b12114a3e3",
-      "title": "Stroll reprimanded for impeding Piastri after accidentally triggering pit lane speed limiter | Formula 1",
-      "title_fr": "Stroll sanctionné après avoir bloqué Piastri",
-      "title_en": "Stroll reprimanded for impeding Piastri",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/04/stroll-reprimanded-for-impeding-piastri-after-accidentally-triggering-pit-lane-speed-limiter/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-04-17-46-14-8-33-friday-yasmarina-2026.jpg",
-      "published_at": "2026-12-04T15:14:49+00:00",
-      "race_id": null,
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "Lance Stroll a déclenché le limiteur de vitesse de la zone de ravitaillement en frappant le volant, bloquant ainsi le pilote Piastri. Il a reçu une réprimande de la FIA.",
-      "summary_en": "Lance Stroll triggered the pit lane speed limiter by punching the steering wheel, blocking Piastri. He received a reprimand from the FIA."
-    },
-    {
-      "id": "cb7eeea0d58c",
-      "title": "Why Ferrari may not implement Lewis Hamilton's \"rules of engagement\" plan",
-      "title_fr": "Ferrari refuse la stratégie de Hamilton à Qatar",
-      "title_en": "Ferrari Rejects Hamilton's Engagement Rules at Qatar",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-ferrari-may-not-implement-lewis-hamiltons-rules-of-engagement-plan/10880439/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdwZJzY/s6/frederic-vasseur-ferrari.jpg",
-      "published_at": "2026-12-04T14:46:06+00:00",
-      "race_id": "qatar",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Lors du Grand Prix du Qatar, Ferrari a ordonné à ses pilotes de ne pas se battre pour sécuriser la deuxième place du championnat des constructeurs. Les deux pilotes n'ont pas apprécié cette décision.",
-      "summary_en": "At the Qatar Grand Prix, Ferrari instructed its drivers to avoid battling for the second spot in the constructors' championship. Both drivers were unhappy with the move."
-    },
-    {
-      "id": "7271b16c9f4b",
-      "title": "F1 Abu Dhabi GP: Lando Norris leads Max Verstappen in FP2",
-      "title_fr": "Lando Norris mène Max Verstappen en FP2 à Abu Dhabi",
-      "title_en": "Lando Norris leads Max Verstappen in FP2 at Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp2-report/10880417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YK159v10/s6/lando-norris-mclaren.jpg",
-      "published_at": "2026-12-04T14:11:22+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "En séance libre 2 du Grand Prix d'Abu Dhabi, Lando Norris de McLaren a dépassé Max Verstappen de Red Bull, consolidant la bataille pour la troisième place du championnat des constructeurs.",
-      "summary_en": "In Free Practice 2 at the Abu Dhabi Grand Prix, McLaren's Lando Norris outpaced Red Bull's Max Verstappen, tightening the fight for third in the constructors' championship."
-    },
-    {
-      "id": "97fade61e298",
-      "title": "Norris leads second practice as Piastri narrowly avoids crash with Stroll | Formula 1",
-      "title_fr": "Norris en tête, Piastri évite un choc avec Stroll",
-      "title_en": "Norris leads second practice, Piastri narrowly avoids crash with Stroll",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/04/norris-leads-second-practice-as-piastri-narrowly-avoids-crash-with-stroll/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-04-14-04-57-1-2308210904.jpg",
-      "published_at": "2026-12-04T14:09:30+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris a dominé la deuxième séance de formation à Abu Dhabi, laissant Max Verstappen loin derrière. Max Piastri a échappé de justesse à un choc avec Lance Stroll",
-      "summary_en": "Lando Norris dominated the second practice session in Abu Dhabi, leaving Max Verstappen far behind. Max Piastri narrowly avoided a collision with Lance Stroll"
-    },
-    {
-      "id": "ffafb271dedb",
-      "title": "F1 Abu Dhabi GP: Norris leads Verstappen in second practice",
-      "title_fr": "Norris dépasse Verstappen de près d'un dixième en deuxième session d'entraînement",
-      "title_en": "Norris beats Verstappen by nearly a tenth in FP2",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7v57e6/s6/lando-norris-mclaren.jpg",
-      "published_at": "2026-12-04T14:06:20+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris a dépassé Max Verstappen de près d'un dixième de seconde lors de la deuxième session d'entraînement du Grand Prix d'Abu Dhabi. McLaren et Red Bull se disputent la troisième place du championnat des constructeurs.",
-      "summary_en": "Lando Norris beat Max Verstappen by nearly a tenth of a second in the second practice session for the Abu Dhabi Grand Prix. McLaren and Red Bull are battling for third place in the constructors' championship."
-    },
-    {
-      "id": "2294746831d0",
-      "title": "‘Drivers are traumatised kids’ – Toto Wolff’s theory on managing F1 racers",
-      "title_fr": "Toto Wolff : les pilotes, des enfants traumatisés",
-      "title_en": "Toto Wolff: F1 drivers are 'traumatized kids'",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/drivers-are-all-traumatised-kids-toto-wolffs-theory-on-managing-f1-drivers/10880407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68VWP142/s6/lewis-hamilton-ferrari-toto-wo.jpg",
-      "published_at": "2026-12-04T13:00:37+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff a déclaré que les pilotes de Formule 1 sont des enfants traumatisés, soulignant les tensions internes chez Ferrari. Le directeur général insiste sur l'importance de prioriser l'équipe.",
-      "summary_en": "Toto Wolff said F1 drivers are 'traumatized kids', highlighting internal tensions at Ferrari. The team principal stresses that individual ambitions must never outweigh the team's interests."
-    },
-    {
-      "id": "712e838eac3f",
-      "title": "Mercedes unveils ultra-rare performance car - and George Russell bought one on the spot",
-      "title_fr": "Mercedes dévoile une édition spéciale PureSpeed, Russell l'achète sur place",
-      "title_en": "Mercedes unveils special edition PureSpeed, Russell buys one on the spot",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/unveils-full-w17-livery-world-champions-2026-amg-purespeed-and-george-russell-bought-one-on-the-spot/10880322/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoeNpY/s6/george-russell-mercedes-a10880322-b708-5.jpg",
-      "published_at": "2026-12-04T11:35:41+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Mercedes-AMG a présenté une édition spéciale de la PureSpeed, entièrement peinte en livery 2026 W17, et George Russell l'a immédiatement acquise. Le coup de théâtre a eu lieu avant le Grand Prix d'Abu Dhabi.",
-      "summary_en": "Mercedes-AMG unveiled a three-car PureSpeed special edition in its 2026 W17 livery, and George Russell immediately purchased one before the Abu Dhabi Grand Prix."
-    },
-    {
-      "id": "f8606ec51007",
-      "title": "Why Mercedes waited until Abu Dhabi to test prototype Macarena wing",
-      "title_fr": "Mercedes teste son prototype Macarena aile à Abu Dhabi",
-      "title_en": "Mercedes tests prototype Macarena wing in Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/james-allison-takes-cheeky-swipe-at-the-fia-as-mercedes-debuts-prototype-macarena-wing-in-abu-dhabi/10880341/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2eZxeKmY/s6/andrea-kimi-antonelli-mercedes-a10880341-b705-2.jpg",
-      "published_at": "2026-12-04T10:44:59+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Mercedes a enfin présenté son prototype de Macarena aile lors de la séance d’essai d’ouverture du Grand Prix d’Abu Dhabi, après avoir attendu jusqu’en décembre. Le directeur technique James Allison a expliqué la décision.",
-      "summary_en": "Mercedes finally unveiled its prototype Macarena wing during the opening practice of the Abu Dhabi Grand Prix, after waiting until December. Technical director James Allison explained the reasoning behind the timing."
-    },
-    {
-      "id": "a5c7b2efc50f",
-      "title": "F1 Abu Dhabi GP: Max Verstappen leads Ferrari in FP1 despite harder tyres",
-      "title_fr": "Verstappen domine la FP1 d'Abu Dhabi malgré les pneus plus durs",
-      "title_en": "Verstappen dominates FP1 in Abu Dhabi despite harder tyres",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880336/10880336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-04T10:39:52+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a mené la première séance d'essais libres d'Abu Dhabi, dépassant Charles Leclerc et Lewis Hamilton de plus de deux dixièmes, même s'il a exprimé son mécontentement sur la radio d'équipe.",
-      "summary_en": "Max Verstappen topped Abu Dhabi's first free practice, beating Charles Leclerc and Lewis Hamilton by more than two-tenths, even as he voiced frustration over the team radio."
-    },
-    {
-      "id": "89a0db1a9c68",
-      "title": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice",
-      "title_fr": "Verstappen domine le premier test d'Abu Dhabi",
-      "title_en": "Verstappen leads Abu Dhabi opening practice",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9E8e5Y/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-04T10:38:24+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a été de loin le plus rapide lors du premier test d'Abu Dhabi, dépassant Charles Leclerc de deux virgules et demie. Il a exprimé son mécontentement en radio, mais reste en tête.",
-      "summary_en": "Max Verstappen was the clear fastest in Abu Dhabi's opening practice, beating Charles Leclerc by two and a half tenths. He voiced his frustration on the team radio but still leads the session."
     }
   ]
 }
