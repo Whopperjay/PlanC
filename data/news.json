@@ -1,7 +1,140 @@
 {
-  "last_updated": "2026-12-06T15:49:05Z",
+  "last_updated": "2026-12-06T17:02:58Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "5925de46ce4a",
+      "title": "\"From good to terrible\" and an \"embarrassing\" end – Isack Hadjar collapses from pole due to Red Bull issue",
+      "title_fr": "Hadjar passe de pole à défaite après problème Red Bull",
+      "title_en": "Hadjar falls from pole to defeat after Red Bull issue",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg",
+      "published_at": "2026-12-06T16:56:34+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar a décroché le pole à Abu Dhabi, mais a perdu la tête dès le départ et a été dépassé par Max Verstappen, faute d'un problème technique chez Red Bull.",
+      "summary_en": "Isack Hadjar secured pole at Abu Dhabi but lost the lead at the start and was overtaken by Max Verstappen after a Red Bull technical issue."
+    },
+    {
+      "id": "b026090bc2f5",
+      "title": "Kim Kardashian gets behind wheel of Lewis Hamilton's Ferrari ahead of Abu Dhabi GP",
+      "title_fr": "Kim Kardashian prend le volant de la Ferrari de Lewis Hamilton avant Abu Dhabi",
+      "title_en": "Kim Kardashian takes the wheel of Lewis Hamilton's Ferrari before Abu Dhabi GP",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/kim-kardashian-gets-behind-wheel-of-lewis-hamiltons-ferrari-ahead-of-abu-dhabi-gp/10880983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMX3L1L2/s6/kim-kardashian-at-the-podium-c-a10880983-b708-2.jpg",
+      "published_at": "2026-12-06T16:30:04+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Kim Kardashian, partenaire de Lewis Hamilton, a monté dans la SF-26 de la Ferrari avant le Grand Prix d'Abu Dhabi, accompagnée de trois de ses enfants.",
+      "summary_en": "Kim Kardashian, Lewis Hamilton's partner, sat in the Ferrari SF-26 before the Abu Dhabi Grand Prix, accompanied by three of her children."
+    },
+    {
+      "id": "7df4ae593602",
+      "title": "Sergio Perez praised by F1 fans for checking on struggling George Russell after Abu Dhabi GP",
+      "title_fr": "Perez félicité pour son geste envers Russell après Abu Dhabi",
+      "title_en": "Perez praised for checking on Russell after Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/sergio-perez-praised-by-f1-fans-for-checking-on-struggling-george-russell-after-abu-dhabi-gp/10881067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjddJY/s6/george-russell-mercedes-a10881067-b705-2.jpg",
+      "published_at": "2026-12-06T16:21:37+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Sergio Perez a reçu les louanges des fans après avoir vérifié l'état de George Russell, qui semblait étourdi, à l'Abu Dhabi. Le geste a été salué sur les réseaux.",
+      "summary_en": "Sergio Perez was praised by fans after footage showed him checking on a dizzy George Russell at the Abu Dhabi Grand Prix. The gesture was widely applauded online."
+    },
+    {
+      "id": "4d61b5127a41",
+      "title": "George Russell defends Lando Norris pass as Abu Dhabi stewards investigation continues",
+      "title_fr": "Russell défend le passage de Norris alors que l'enquête d'Abu Dhabi se poursuit",
+      "title_en": "Russell defends Norris pass as Abu Dhabi stewards probe continues",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/russell-defends-norris-pass-and-says-abu-dhabi-track-limits-line-should-not-decide-title-fight/10881040/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjddJY/s6/george-russell-mercedes-a10881040-b705-2.jpg",
+      "published_at": "2026-12-06T16:12:39+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "George Russell a défendu le passage de Lando Norris, alors que les commissaires d'Abu Dhabi poursuivent leur enquête. Norris a terminé quatrième, assurant la troisième place du championnat des constructeurs pour McLaren.",
+      "summary_en": "George Russell defended Lando Norris's pass as Abu Dhabi stewards continue their investigation. Norris finished fourth, securing third place in the constructors' championship for McLaren."
+    },
+    {
+      "id": "3fe8d94259e3",
+      "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
+      "title_fr": "Verstappen se remémore sa victoire émotionnelle à Abu Dhabi",
+      "title_en": "Verstappen reflects on emotional Abu Dhabi win",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-06T16:09:32+00:00",
+      "race_id": "netherlands",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a remporté son sixième Grand Prix d'Abu Dhabi, une victoire qui l'a profondément touché. Le pilote a déclaré que le GP semblait sarcastique, révélant une émotion rare.",
+      "summary_en": "Max Verstappen won his sixth Abu Dhabi Grand Prix, a win that moved him deeply. He said the race felt sarcastic, showing an unusual emotional side."
+    },
+    {
+      "id": "8c34d5d442c2",
+      "title": "Max Verstappen reflects on emotional Abu Dhabi win: \"I thought GP was being sarcastic!\"",
+      "title_fr": "Verstappen remporte son sixième Abu Dhabi",
+      "title_en": "Verstappen wins sixth Abu Dhabi GP",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881042/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-06T16:02:04+00:00",
+      "race_id": "netherlands",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a remporté son sixième Grand Prix d'Abu Dhabi, après une remontée spectaculaire en fin de course. Le pilote néerlandais a franchi Oscar Piastri à l'avant-dernier tour pour prendre la victoire.",
+      "summary_en": "Max Verstappen secured his sixth Abu Dhabi Grand Prix after a dramatic late-stage comeback. The Dutchman passed Oscar Piastri on the penultimate lap to claim the win."
+    },
+    {
+      "id": "25421c62d546",
+      "title": "Andrea Stella defends McLaren's Oscar Piastri pit timing in Abu Dhabi: \"Nailed it\"",
+      "title_fr": "Piastri presque champion, McLaren défend son timing",
+      "title_en": "Piastri nearly champion, McLaren defends pit strategy",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/no-regrets-over-piastri-call-stella-says-mclaren-nailed-pit-timing-despite-near-miss/10881029/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNO172/s6/oscar-piastri-mclaren-a10881029-b706-2.jpg",
+      "published_at": "2026-12-06T15:52:14+00:00",
+      "race_id": "abudhabi",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri a failli terminer la saison 2026 sans victoire en arrivant sur le podium à Yas Marina. McLaren a justifié son arrêt unique, mais Verstappen l'a battu de 1,672 s.",
+      "summary_en": "Oscar Piastri nearly ended a winless 2026 season by finishing on the podium in Abu Dhabi. McLaren defended its one‑stop strategy, yet Verstappen beat him by 1.672 seconds."
+    },
     {
       "id": "027c9474822f",
       "title": "McLaren urges stewards to protect racing room after Lando Norris-George Russell Abu Dhabi battle",
@@ -628,139 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Lewis Hamilton a envoyé un message touchant à Isack Hadjar, qui a décroché son premier pole en Formule 1 à Abu Dhabi, après avoir dominé les trois sessions de qualification.",
       "summary_en": "Lewis Hamilton sent a heartfelt message to Isack Hadjar, who secured his first Formula 1 pole in Abu Dhabi after sweeping all three qualifying sessions."
-    },
-    {
-      "id": "a8561c96ea13",
-      "title": "George Russell \"nervous\" for wedding speech at Alex Albon's upcoming Thailand celebrations",
-      "title_fr": "Russell nerveux pour son allocution à l'union d'Albon en Thaïlande",
-      "title_en": "Russell nervous about speech at Albon's Thai wedding",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/george-russell-nervous-for-wedding-speech-at-alex-albons-upcoming-thailand-celebrations/10880711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7Qrkp6/s6/george-russell-mercedes-alexan-a10880711-b708-2.jpg",
-      "published_at": "2026-12-05T16:30:02+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "George Russell a annoncé qu'il se rendrait en Thaïlande pour le mariage d'Alex Albon et qu'il devra prononcer un discours. Le pilote Mercedes se prépare à l'événement.",
-      "summary_en": "George Russell said he will travel to Thailand for Alex Albon's wedding and will give a speech. The Mercedes driver is preparing for the event."
-    },
-    {
-      "id": "ab8dc96686d2",
-      "title": "\"On my side, again, it didn't work out\" – Max Verstappen puzzled by persistent balance issues",
-      "title_fr": "Verstappen perplexe par ses problèmes de balance",
-      "title_en": "Verstappen perplexed by persistent balance issues",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/again-it-didnt-work-out-on-my-side-max-verstappen-puzzled-by-persistent-balance-issues/10880759/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKEjEY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-05T16:26:34+00:00",
-      "race_id": "miami",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen reste perplexe après que ses problèmes de balance persistent, malgré les efforts de l'équipe pour les corriger. Le pilote redouble d'efforts pour retrouver une performance optimale.",
-      "summary_en": "Max Verstappen remains perplexed as his balance issues persist, despite the team's efforts to fix them. The driver is working hard to regain optimal performance."
-    },
-    {
-      "id": "5424dbeaa9dd",
-      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
-      "title_fr": "BBC couvre le Grand Prix d'Abu Dhabi",
-      "title_en": "BBC covers Abu Dhabi Grand Prix",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70e9/live/11532ad0-f0c6-11f1-9105-71ad8febac3b.jpg",
-      "published_at": "2026-12-05T16:26:08+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le Grand Prix d'Abu Dhabi se déroule du 4 au 6 décembre. La BBC propose une couverture complète, incluant les diffusions en direct, les commentaires et les analyses.",
-      "summary_en": "The Abu Dhabi Grand Prix runs from December 4 to 6. BBC offers full coverage, including live broadcasts, commentary and analysis."
-    },
-    {
-      "id": "deae74b84efb",
-      "title": "Hamilton on Hadjar's Abu Dhabi GP pole: Red Bull no longer 'destroying' young drivers without Marko",
-      "title_fr": "Hamilton félicite Hadjar pour son pole à Abu Dhabi",
-      "title_en": "Hamilton praises Hadjar's Abu Dhabi pole",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/hamilton-on-hadjars-abu-dhabi-gp-pole-red-bull-no-longer-destroying-young-drivers-without-marko-/10880765/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg",
-      "published_at": "2026-12-05T16:22:31+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a salué la première pole d'Isack Hadjar chez Red Bull à Abu Dhabi, tout en reprochant l'ancien conseiller Helmut Marko. Il affirme que la direction a changé depuis son départ.",
-      "summary_en": "Lewis Hamilton praised Isack Hadjar's maiden pole at Abu Dhabi for Red Bull, while taking a dig at former advisor Helmut Marko. He said the team has improved since Marko's departure."
-    },
-    {
-      "id": "187364c74f2b",
-      "title": "\"They got rid of the old guy\" - Lewis Hamilton lands Helmut Marko dig after Isack Hadjar's maiden F1 pole",
-      "title_fr": "Hamilton félicite Hadjar, critique Marko",
-      "title_en": "Hamilton praises Hadjar, takes a dig at Marko",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/they-got-rid-of-the-old-guy-lewis-hamilton-lands-helmut-marko-dig-after-hadjars-maiden-f1-pole/10880753/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeRlN0/s6/lewis-hamilton-ferrari-isack-h.jpg",
-      "published_at": "2026-12-05T16:18:45+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a félicité Isack Hadjar pour sa première pole en Formule 1, tout en critiquant l'ancien conseiller Helmut Marko, affirmant que des changements positifs ont eu lieu depuis son départ.",
-      "summary_en": "Lewis Hamilton praised Isack Hadjar for his maiden F1 pole, then took a dig at former Red Bull adviser Helmut Marko, saying positive changes have come since the team got rid of the old guy."
-    },
-    {
-      "id": "fa432b9cad9a",
-      "title": "F1: Chequered Flag",
-      "title_fr": "Hadjar décroche son premier pole en F1 à Abu Dhabi",
-      "title_en": "Hadjar claims maiden F1 pole in Abu Dhabi",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sounds/play/p0prpf13?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0n5q1dv.jpg",
-      "published_at": "2026-12-05T16:17:00+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar a remporté son premier pole en Formule 1 à Abu Dhabi, tandis que Verstappen et McLaren peinent à suivre. Le pilote de l'Alpine a mis en évidence la supériorité de son équipe sur le circuit.",
-      "summary_en": "Isack Hadjar secured his first F1 pole in Abu Dhabi, while Verstappen and McLaren struggled to keep pace. The Alpine driver highlighted his team's dominance on the track."
-    },
-    {
-      "id": "45219fe287ae",
-      "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
-      "title_fr": "Hadjar décroche son premier pole en Formule 1 à Abu Dhabi",
-      "title_en": "Hadjar takes maiden F1 pole in Abu Dhabi",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7344/live/6950fef0-f0c7-11f1-9105-71ad8febac3b.jpg",
-      "published_at": "2026-12-05T16:13:09+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar, pilote de Red Bull, a obtenu son premier pole de la saison lors du Grand Prix d'Abu Dhabi, ouvrant la voie à une finale de championnat pleine de suspense.",
-      "summary_en": "Isack Hadjar, Red Bull's driver, secured his first Formula 1 pole at the Abu Dhabi Grand Prix, setting the stage for a thrilling season finale."
     }
   ]
 }
