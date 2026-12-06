@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T21:31:51Z",
+  "last_updated": "2026-12-06T00:34:48Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
     {
@@ -174,6 +174,25 @@
       "summary_en": "Charles Leclerc admitted he has little optimism after qualifying eighth in Abu Dhabi, 0.434 seconds off pole set by Red Bull. He remains realistic heading into the 2026 season finale."
     },
     {
+      "id": "e60480ff88de",
+      "title": "Verstappen feels “limited” by car’s balance after qualifying behind Hadjar again | Formula 1",
+      "title_fr": "Verstappen limité par l’équilibre de sa voiture après avoir terminé derrière Hadjar",
+      "title_en": "Verstappen feels limited by car balance after finishing behind Hadjar again",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/05/verstappen-feels-limited-by-cars-balance-after-qualifying-behind-hadjar-again/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-16-03-20-3-SI202612050146.jpg",
+      "published_at": "2026-12-05T16:39:36+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a déclaré que l’équilibre de sa voiture ne lui convenait pas ces deux derniers week-ends, après avoir terminé derrière son coéquipier Hadjar. Le pilote redoute une performance réduite.",
+      "summary_en": "Max Verstappen said his car's balance has been unsatisfactory for the last two weekends, after finishing behind teammate Hadjar again. The driver fears a dip in performance."
+    },
+    {
       "id": "40897a3e7b4f",
       "title": "Lewis Hamilton shares touching message to Isack Hadjar after maiden F1 pole in Abu Dhabi",
       "title_fr": "Hamilton félicite Hadjar après son premier pole à Abu Dhabi",
@@ -305,6 +324,44 @@
       "is_breaking": false,
       "summary_fr": "Isack Hadjar a remporté la pole position à Yas Marina, battant Max Verstappen qui n’a pu atteindre que la quatrième place. Le pilote français a mis en évidence une meilleure adhérence que la Red Bull.",
       "summary_en": "Isack Hadjar secured pole at Yas Marina, while Max Verstappen finished fourth. The Frenchman highlighted superior grip compared to the Red Bull."
+    },
+    {
+      "id": "26658a852df9",
+      "title": "2026 Abu Dhabi Grand Prix grid | Formula 1",
+      "title_fr": "Hadjar en pole provisoire pour Abu Dhabi",
+      "title_en": "Hadjar secures provisional pole for Abu Dhabi",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/05/2026-abu-dhabi-grand-prix-grid/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-15-01-44-3-SI202612050093.jpg",
+      "published_at": "2026-12-05T15:51:39+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar a obtenu la pole provisoire pour le Grand Prix d'Abu Dhabi, devant Andrea Kimi Antonelli et George Russell.",
+      "summary_en": "Isack Hadjar secured provisional pole for the Abu Dhabi Grand Prix, ahead of Andrea Kimi Antonelli and George Russell."
+    },
+    {
+      "id": "ca8a14f4db08",
+      "title": "Hadjar says calming his emotions “definitely helped” after taking first pole | Formula 1",
+      "title_fr": "Hadjar obtient son premier pole grâce à une approche plus calme",
+      "title_en": "Hadjar secures first pole with calmer approach",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/05/hadjar-says-calming-his-emotions-definitely-helped-after-taking-first-pole/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-16-03-27-2-SI202612050166.jpg",
+      "published_at": "2026-12-05T15:41:12+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar explique que garder ses émotions sous contrôle lui a permis de gagner les temps nécessaires pour décrocher son premier pole aujourd'hui.",
+      "summary_en": "Isack Hadjar says that keeping his emotions in check helped him gain the time needed to secure his first pole position today."
     },
     {
       "id": "1d29bad414e7",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Après avoir dominé à Losail, Mercedes a percuté un mur à Yas Marina lors de la séance d’essai du Grand Prix d’Abu Dhabi 2026. L’incident soulève des questions sur la sécurité du véhicule.",
       "summary_en": "After dominating at Losail, Mercedes crashed into a wall during the second practice for the 2026 Abu Dhabi Grand Prix. The incident raises concerns about the car’s safety."
-    },
-    {
-      "id": "e864d67e0f19",
-      "title": "Fred Vasseur warns Mercedes: George Russell won’t “accept to stay behind” Kimi Antonelli",
-      "title_fr": "Vasseur met en garde Mercedes : Russell ne restera pas derrière Antonelli",
-      "title_en": "Vasseur warns Mercedes: Russell will not stay behind Antonelli",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fred-vasseur-warns-mercedes-george-russell-wont-accept-to-stay-behind-kimi-antonelli/10880463/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKZbEY/s6/george-russell-mercedes-andrea-a10880463-b705-2.jpg",
-      "published_at": "2026-12-04T22:46:36+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Fred Vasseur a averti Mercedes que George Russell ne tolérerait pas de rester derrière Kimi Antonelli, soulignant que les équipes en titre ne restent jamais tranquilles.",
-      "summary_en": "Fred Vasseur warned Mercedes that George Russell would not accept staying behind Kimi Antonelli, noting that title‑contending teams never stay calm."
-    },
-    {
-      "id": "4c5dfd9f7a61",
-      "title": "Toto Wolff jokes Stefano Domenicali “needs to pay” for missing F1 team bosses’ dinner",
-      "title_fr": "Wolff se moque de Domenicali pour le dîner des chefs d'équipe",
-      "title_en": "Wolff jokes Domenicali over team-boss dinner",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/toto-wolff-stefano-domenicali-needs-to-pay-for-missing-f1-team-bosses-dinner/10880446/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEdzP2/s6/toto-wolff-mercedes-a10880446-b705-2.jpg",
-      "published_at": "2026-12-04T22:02:50+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff a plaisanté lors de la conférence de presse de la FIA, affirmant que Stefano Domenicali devrait payer pour le dîner manqué des chefs d'équipe. Le commentaire a suscité l’attention des dirigeants de Mercedes, Ferrari et Aston Martin.",
-      "summary_en": "Toto Wolff joked at the FIA press conference that Stefano Domenicali should pay for the missed team-boss dinner. The remark drew attention from Mercedes, Ferrari and Aston Martin leaders."
-    },
-    {
-      "id": "e286b1f0a3c0",
-      "title": "\"Half a second off\" – Mercedes puzzled by lack of pace in Abu Dhabi after Qatar dominance",
-      "title_fr": "Mercedes perplexe après la perte de vitesse à Abu Dhabi",
-      "title_en": "Mercedes puzzled after losing pace in Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/half-a-second-off-mercedes-puzzled-by-lack-of-pace-in-abu-dhabi-after-qatar-dominance/10880537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgrd9Y/s6/george-russell-mercedes.jpg",
-      "published_at": "2026-12-04T18:59:20+00:00",
-      "race_id": "qatar",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Après une domination sans partage à Lusail, Mercedes se demande si ses performances étaient liées au circuit. Le manque de vitesse à Abu Dhabi soulève des questions sur les dernières améliorations.",
-      "summary_en": "After dominating Lusail, Mercedes wonders whether its performance was circuit‑specific. The lack of pace in Abu Dhabi raises questions about the effectiveness of recent upgrades."
     }
   ]
 }
