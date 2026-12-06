@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T03:38:48Z",
+  "last_updated": "2026-12-06T06:41:01Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
     {
@@ -324,6 +324,25 @@
       "is_breaking": false,
       "summary_fr": "Lewis Hamilton a félicité Isack Hadjar pour sa première pole en Formule 1, tout en critiquant l'ancien conseiller Helmut Marko, affirmant que des changements positifs ont eu lieu depuis son départ.",
       "summary_en": "Lewis Hamilton praised Isack Hadjar for his maiden F1 pole, then took a dig at former Red Bull adviser Helmut Marko, saying positive changes have come since the team got rid of the old guy."
+    },
+    {
+      "id": "fa432b9cad9a",
+      "title": "F1: Chequered Flag",
+      "title_fr": "Hadjar décroche son premier pole en F1 à Abu Dhabi",
+      "title_en": "Hadjar claims maiden F1 pole in Abu Dhabi",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sounds/play/p0prpf13?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0n5q1dv.jpg",
+      "published_at": "2026-12-05T16:17:00+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar a remporté son premier pole en Formule 1 à Abu Dhabi, tandis que Verstappen et McLaren peinent à suivre. Le pilote de l'Alpine a mis en évidence la supériorité de son équipe sur le circuit.",
+      "summary_en": "Isack Hadjar secured his first F1 pole in Abu Dhabi, while Verstappen and McLaren struggled to keep pace. The Alpine driver highlighted his team's dominance on the track."
     },
     {
       "id": "45219fe287ae",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Pirelli a annoncé l'introduction d'un sixième composé de pneus C6 pour la saison 2027, élargissant la gamme de C1 à C6 afin d'augmenter le nombre d'arrêts aux stands et de diversifier les stratégies de course.",
       "summary_en": "Pirelli announced the addition of a sixth dry‑weather compound, C6, for the 2027 season, expanding its range from C1 to C6 to increase pit‑stop options and diversify race strategies."
-    },
-    {
-      "id": "99c8006300a3",
-      "title": "Pirelli to boost F1 strategy with softest C6 compound for 2027",
-      "title_fr": "Pirelli introduit le C6, composé le plus doux, pour 2027",
-      "title_en": "Pirelli adds softest C6 compound for 2027",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmdzA10/s6/cadillac-pirelli-test-2.jpg",
-      "published_at": "2026-12-05T08:11:51+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Pirelli a annoncé l'introduction du composé C6, le plus doux, dans sa gamme 2027, afin d'augmenter le nombre de changements de pneus et de diversifier les stratégies de course.",
-      "summary_en": "Pirelli announced the addition of the softest C6 compound to its 2027 tyre range, aiming to increase pit stops and offer more strategic options."
     }
   ]
 }
