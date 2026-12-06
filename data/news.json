@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-06T17:14:14Z",
+  "last_updated": "2026-12-06T20:16:07Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "147796eab7d4",
+      "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
+      "title_fr": "Abu Dhabi : les vainqueurs et les perdants du dernier Grand Prix",
+      "title_en": "Abu Dhabi: Winners and Losers of the Final Grand Prix",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg",
+      "published_at": "2026-12-06T19:04:46+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Le Grand Prix d'Abu Dhabi a clôturé la saison 2026 avec des résultats inattendus. Les pilotes ont dû faire face à un circuit peu stratégique, mais la finale a offert un spectacle mémorable.",
+      "summary_en": "The Abu Dhabi Grand Prix wrapped up the 2026 season with surprising results. Drivers faced a circuit with limited strategy, yet the finale delivered a memorable spectacle."
+    },
+    {
+      "id": "efa4f82e4307",
+      "title": "Piastri suspects late pit stop cost him best chance to win | Formula 1",
+      "title_fr": "Piastri déplore un arrêt tardif qui l'a privé de la victoire",
+      "title_en": "Piastri blames late pit stop for missing victory",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/06/piastri-suspects-late-pit-stop-cost-him-best-chance-to-win/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-18-17-30-1-2308535055.jpg",
+      "published_at": "2026-12-06T18:32:49+00:00",
+      "race_id": null,
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri a déclaré qu'un arrêt de ravitaillement un tour plus tôt aurait été très utile pour maintenir Max Verstappen derrière. Il estime que cette décision a coûté sa meilleure chance de victoire.",
+      "summary_en": "Oscar Piastri said a pit stop a lap earlier would have been \"quite helpful\" in keeping Max Verstappen behind, and he believes the late stop cost him his best chance at victory."
+    },
+    {
+      "id": "9e0228e09b24",
+      "title": "Verstappen is “very happy that I never have to drive this car again” | Formula 1",
+      "title_fr": "Verstappen refuse de toucher à son Red Bull",
+      "title_en": "Verstappen says he will never touch his Red Bull again",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/06/verstappen-is-very-happy-that-i-never-have-to-drive-this-car-again/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-18-03-22-1-SI202612060455.jpg",
+      "published_at": "2026-12-06T18:05:26+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a déclaré qu'il ne toucherait plus jamais à son Red Bull et qu'il ne participerait pas aux essais post-saison.",
+      "summary_en": "Max Verstappen said he will never touch his Red Bull again and will skip post-season testing."
+    },
+    {
+      "id": "378a5a673b85",
+      "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
+      "title_fr": "Norris pénalisé, McLaren perd la troisième place du championnat des constructeurs",
+      "title_en": "Norris penalised, McLaren loses third place in constructors' championship",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren-2.jpg",
+      "published_at": "2026-12-06T17:51:59+00:00",
+      "race_id": "abudhabi",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris a reçu une pénalité de cinq secondes à Abu Dhabi, faisant perdre à McLaren la troisième place du championnat des constructeurs au profit de Red Bull.",
+      "summary_en": "Lando Norris received a five‑second penalty at Abu Dhabi, causing McLaren to lose third place in the constructors' championship to Red Bull."
+    },
+    {
+      "id": "56fd52add784",
+      "title": "McLaren loses third place in F1 constructors' championship after Lando Norris penalty",
+      "title_fr": "Norris pénalise McLaren, qui perd la troisième place du championnat",
+      "title_en": "Norris penalises McLaren, who loses third place in constructors' championship",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-lando-norris-time-penalty/10881105/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QE4e6/s6/lando-norris-mclaren.jpg",
+      "published_at": "2026-12-06T17:50:53+00:00",
+      "race_id": "abudhabi",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris a reçu une pénalité de cinq secondes après l'Abu Dhabi, faisant perdre à McLaren la troisième place du championnat des constructeurs au profit de Red Bull.",
+      "summary_en": "Lando Norris received a five-second penalty after Abu Dhabi, causing McLaren to lose third place in the constructors' championship to Red Bull."
+    },
     {
       "id": "5925de46ce4a",
       "title": "\"From good to terrible\" and an \"embarrassing\" end – Isack Hadjar collapses from pole due to Red Bull issue",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Lewis Hamilton exprime son extase après qu'Isack Hadjar ait décroché son premier pole en Formule 1 à Abu Dhabi. Le pilote Aston Martin a salué la performance de son coéquipier.",
       "summary_en": "Lewis Hamilton is ecstatic after Isack Hadjar secured his first Formula 1 pole at Abu Dhabi. The Aston Martin driver praised his teammate's performance."
-    },
-    {
-      "id": "94118acfb065",
-      "title": "Up to €500,000 a week: The superyachts with the best seats at F1's Abu Dhabi finale",
-      "title_fr": "Yachts de luxe à Abu Dhabi : jusqu’à 500 000 € la semaine pour les meilleurs sièges",
-      "title_en": "Luxury yachts in Abu Dhabi: up to €500,000 a week for the best seats",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/up-to-500000-a-week-the-superyachts-with-the-best-seats-at-f1s-abu-dhabi-finale/10880703/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZXJdV6/s6/lando-norris-mclaren-a10880703-b708-2.jpg",
-      "published_at": "2026-12-05T18:00:04+00:00",
-      "race_id": "monaco",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Six yachts privés ont réservé des places à l’Yas Marina Circuit pour la finale de la saison. Les tarifs hebdomadaires varient jusqu’à 500 000 € pour les fans les plus fortunés.",
-      "summary_en": "Six private yachts have booked berths at Yas Marina Circuit for the season finale, with weekly rates topping €500,000 for the wealthiest fans."
-    },
-    {
-      "id": "e82d3f551ed4",
-      "title": "McLaren explains pace swing after Abu Dhabi GP qualifying deficit",
-      "title_fr": "McLaren explique la chute de rythme après la qualification à Abu Dhabi",
-      "title_en": "McLaren explains pace swing after Abu Dhabi qualifying",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-2.jpg",
-      "published_at": "2026-12-05T17:59:23+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "McLaren a expliqué pourquoi son rythme s’est détérioré en qualification à Abu Dhabi, malgré un bon départ en pratique. L’équipe reste en lutte contre Red Bull pour la troisième place du championnat des constructeurs.",
-      "summary_en": "McLaren explained why its pace fell in Abu Dhabi qualifying after a strong practice performance. The team remains in a battle with Red Bull for third in the constructors' championship."
-    },
-    {
-      "id": "68083464d581",
-      "title": "McLaren \"flattered itself\" with practice pace, not surprised by Abu Dhabi GP qualifying deficit",
-      "title_fr": "McLaren satisfait de son rythme de pratique, déficit de qualification à Abu Dhabi",
-      "title_en": "McLaren pleased with practice pace, unshaken by Abu Dhabi qualifying deficit",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclaren-flattered-itself-with-practice-pace-not-surprised-by-abu-dhabi-f1-quali-deficit/10880824/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YWKAMVBY/s6/oscar-piastri-mclaren.jpg",
-      "published_at": "2026-12-05T17:57:25+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "McLaren a été satisfait de son rythme en séance d’essai à Abu Dhabi, mais n’a pas progressé en qualification, laissant un déficit face à Red Bull pour le troisième du championnat des constructeurs.",
-      "summary_en": "McLaren was pleased with its practice pace at Abu Dhabi, but did not improve in qualifying, leaving a deficit against Red Bull for third in the constructors' championship."
-    },
-    {
-      "id": "ff1728beded5",
-      "title": "Antonelli was “distracted” by Russell’s error at turn five on final flying lap | Formula 1",
-      "title_fr": "Antonelli perd du temps à cause d'une erreur de Russell",
-      "title_en": "Antonelli loses time due to Russell's mistake",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/05/antonelli-was-distracted-by-russells-error-at-turn-five-on-final-flying-lap/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-05-17-39-43-2.jpg",
-      "published_at": "2026-12-05T17:46:39+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Andrea Kimi Antonelli a perdu du temps lors de son dernier tour de qualification à cause d'une erreur de son coéquipier Russell, qui l'a fait reculer devant lui.",
-      "summary_en": "Andrea Kimi Antonelli lost time on his final flying lap in qualifying because teammate Russell made an error in front of him."
-    },
-    {
-      "id": "69a5a758d85a",
-      "title": "McLaren’s towing tactics didn’t pay off says Piastri after qualifying disappointment | Formula 1",
-      "title_fr": "Piastri critique les remorquages de McLaren après la qualification",
-      "title_en": "Piastri criticises McLaren's towing tactics after disappointing qualifying",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/05/mclarens-towing-tactics-didnt-pay-off-says-piastri-after-qualifying-disappointment/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-05-14-49-54-3.jpg",
-      "published_at": "2026-12-05T17:22:01+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Oscar Piastri a déclaré que les remorquages de McLaren n'ont pas porté leurs fruits après une qualification décevante. Il estime qu'il y a encore des marges d'amélioration, mais doute de pouvoir rivaliser avec Red Bull en course.",
-      "summary_en": "Oscar Piastri said McLaren's towing tactics didn't pay off after a disappointing qualifying session. He believes there is room for improvement but doubts the team can challenge Red Bull in the race."
     }
   ]
 }
