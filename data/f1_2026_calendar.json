@@ -1,5 +1,7 @@
 {
-  "season": 2026,
+  "season": 2027,
+  "times_provisional": true,
+  "_comment": "Horaires provisoires reconstruits depuis 2026 (voir scripts/tools/make_calendar_template.py) ; Jolpi les remplace des qu'il publie la saison.",
   "races": [
     {
       "id": "winter-test-1",
@@ -11,164 +13,67 @@
         {
           "id": "test1-day1",
           "type": "winter_test",
-          "date_time": "2026-02-11T09:00:00+01:00",
+          "date_time": "2027-02-24T07:00:00Z",
           "race_name": "Winter Test 1 - Day 1"
         },
         {
           "id": "test1-day2",
           "type": "winter_test",
-          "date_time": "2026-02-12T09:00:00+01:00",
+          "date_time": "2027-02-25T07:00:00Z",
           "race_name": "Winter Test 1 - Day 2"
         },
         {
           "id": "test1-day3",
           "type": "winter_test",
-          "date_time": "2026-02-13T09:00:00+01:00",
+          "date_time": "2027-02-26T07:00:00Z",
           "race_name": "Winter Test 1 - Day 3"
+        },
+        {
+          "id": "test1-day4",
+          "type": "winter_test",
+          "date_time": "2027-02-27T07:00:00Z",
+          "race_name": "Winter Test 1 - Day 4"
         }
       ]
     },
     {
-      "id": "winter-test-2",
-      "name": "Winter Test 2",
+      "id": "bahrain",
+      "name": "Bahrain Grand Prix",
       "country": "Bahrain",
       "circuit": "Bahrain International Circuit",
       "flag_emoji": "🇧🇭",
+      "round": 1,
+      "sprint": true,
       "events": [
         {
-          "id": "test2-day1",
-          "type": "winter_test",
-          "date_time": "2026-02-18T09:00:00+01:00",
-          "race_name": "Winter Test 2 - Day 1"
-        },
-        {
-          "id": "test2-day2",
-          "type": "winter_test",
-          "date_time": "2026-02-19T09:00:00+01:00",
-          "race_name": "Winter Test 2 - Day 2"
-        },
-        {
-          "id": "test2-day3",
-          "type": "winter_test",
-          "date_time": "2026-02-20T09:00:00+01:00",
-          "race_name": "Winter Test 2 - Day 3"
-        }
-      ]
-    },
-    {
-      "id": "australia",
-      "name": "Australian Grand Prix",
-      "country": "Australia",
-      "circuit": "Albert Park Circuit",
-      "flag_emoji": "🇦🇺",
-      "events": [
-        {
-          "id": "australia-fp1",
+          "id": "bahrain-fp1",
           "type": "fp1",
-          "date_time": "2026-03-06T01:30:00Z",
-          "race_name": "Australian Grand Prix"
+          "date_time": "2027-03-12T11:30:00Z",
+          "race_name": "Bahrain Grand Prix"
         },
         {
-          "id": "australia-fp2",
-          "type": "fp2",
-          "date_time": "2026-03-06T05:00:00Z",
-          "race_name": "Australian Grand Prix"
-        },
-        {
-          "id": "australia-fp3",
-          "type": "fp3",
-          "date_time": "2026-03-07T01:30:00Z",
-          "race_name": "Australian Grand Prix"
-        },
-        {
-          "id": "australia-quali",
-          "type": "qualifying",
-          "date_time": "2026-03-07T05:00:00Z",
-          "race_name": "Australian Grand Prix"
-        },
-        {
-          "id": "australia-gp",
-          "type": "grand_prix",
-          "date_time": "2026-03-08T04:00:00Z",
-          "race_name": "Australian Grand Prix"
-        }
-      ]
-    },
-    {
-      "id": "china",
-      "name": "Chinese Grand Prix",
-      "country": "China",
-      "circuit": "Shanghai International Circuit",
-      "flag_emoji": "🇨🇳",
-      "events": [
-        {
-          "id": "china-fp1",
-          "type": "fp1",
-          "date_time": "2026-03-13T03:30:00Z",
-          "race_name": "Chinese Grand Prix"
-        },
-        {
-          "id": "china-sq",
+          "id": "bahrain-sq",
           "type": "sprint_qualifying",
-          "date_time": "2026-03-13T07:30:00Z",
-          "race_name": "Chinese Grand Prix"
+          "date_time": "2027-03-12T15:30:00Z",
+          "race_name": "Bahrain Grand Prix"
         },
         {
-          "id": "china-sprint",
+          "id": "bahrain-sprint",
           "type": "sprint",
-          "date_time": "2026-03-14T03:00:00Z",
-          "race_name": "Chinese Grand Prix"
+          "date_time": "2027-03-13T11:00:00Z",
+          "race_name": "Bahrain Grand Prix"
         },
         {
-          "id": "china-quali",
+          "id": "bahrain-quali",
           "type": "qualifying",
-          "date_time": "2026-03-14T07:00:00Z",
-          "race_name": "Chinese Grand Prix"
+          "date_time": "2027-03-13T15:00:00Z",
+          "race_name": "Bahrain Grand Prix"
         },
         {
-          "id": "china-gp",
+          "id": "bahrain-gp",
           "type": "grand_prix",
-          "date_time": "2026-03-15T07:00:00Z",
-          "race_name": "Chinese Grand Prix"
-        }
-      ]
-    },
-    {
-      "id": "japan",
-      "name": "Japanese Grand Prix",
-      "country": "Japan",
-      "circuit": "Suzuka International Racing Course",
-      "flag_emoji": "🇯🇵",
-      "events": [
-        {
-          "id": "japan-fp1",
-          "type": "fp1",
-          "date_time": "2026-03-27T02:30:00Z",
-          "race_name": "Japanese Grand Prix"
-        },
-        {
-          "id": "japan-fp2",
-          "type": "fp2",
-          "date_time": "2026-03-27T06:00:00Z",
-          "race_name": "Japanese Grand Prix"
-        },
-        {
-          "id": "japan-fp3",
-          "type": "fp3",
-          "date_time": "2026-03-28T02:30:00Z",
-          "race_name": "Japanese Grand Prix"
-        },
-        {
-          "id": "japan-quali",
-          "type": "qualifying",
-          "date_time": "2026-03-28T06:00:00Z",
-          "race_name": "Japanese Grand Prix"
-        },
-        {
-          "id": "japan-gp",
-          "type": "grand_prix",
-          "date_time": "2026-03-29T05:00:00Z",
-          "race_name": "Japanese Grand Prix"
+          "date_time": "2027-03-14T15:00:00Z",
+          "race_name": "Bahrain Grand Prix"
         }
       ]
     },
@@ -178,37 +83,161 @@
       "country": "Saudi Arabia",
       "circuit": "Jeddah Corniche Circuit",
       "flag_emoji": "🇸🇦",
-      "cancelled": true,
+      "round": 2,
+      "sprint": false,
       "events": [
         {
           "id": "saudi-fp1",
           "type": "fp1",
-          "date_time": "2026-04-17T15:30:00+02:00",
+          "date_time": "2027-03-19T13:30:00Z",
           "race_name": "Saudi Arabian Grand Prix"
         },
         {
           "id": "saudi-fp2",
           "type": "fp2",
-          "date_time": "2026-04-17T19:00:00+02:00",
+          "date_time": "2027-03-19T17:00:00Z",
           "race_name": "Saudi Arabian Grand Prix"
         },
         {
           "id": "saudi-fp3",
           "type": "fp3",
-          "date_time": "2026-04-18T15:30:00+02:00",
+          "date_time": "2027-03-20T13:30:00Z",
           "race_name": "Saudi Arabian Grand Prix"
         },
         {
           "id": "saudi-quali",
           "type": "qualifying",
-          "date_time": "2026-04-18T19:00:00+02:00",
+          "date_time": "2027-03-20T17:00:00Z",
           "race_name": "Saudi Arabian Grand Prix"
         },
         {
           "id": "saudi-gp",
           "type": "grand_prix",
-          "date_time": "2026-04-19T19:00:00+02:00",
+          "date_time": "2027-03-21T17:00:00Z",
           "race_name": "Saudi Arabian Grand Prix"
+        }
+      ]
+    },
+    {
+      "id": "australia",
+      "name": "Australian Grand Prix",
+      "country": "Australia",
+      "circuit": "Albert Park Circuit",
+      "flag_emoji": "🇦🇺",
+      "round": 3,
+      "sprint": true,
+      "events": [
+        {
+          "id": "australia-fp1",
+          "type": "fp1",
+          "date_time": "2027-04-02T01:30:00Z",
+          "race_name": "Australian Grand Prix"
+        },
+        {
+          "id": "australia-sq",
+          "type": "sprint_qualifying",
+          "date_time": "2027-04-02T05:30:00Z",
+          "race_name": "Australian Grand Prix"
+        },
+        {
+          "id": "australia-sprint",
+          "type": "sprint",
+          "date_time": "2027-04-03T01:00:00Z",
+          "race_name": "Australian Grand Prix"
+        },
+        {
+          "id": "australia-quali",
+          "type": "qualifying",
+          "date_time": "2027-04-03T05:00:00Z",
+          "race_name": "Australian Grand Prix"
+        },
+        {
+          "id": "australia-gp",
+          "type": "grand_prix",
+          "date_time": "2027-04-04T05:00:00Z",
+          "race_name": "Australian Grand Prix"
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "name": "Japanese Grand Prix",
+      "country": "Japan",
+      "circuit": "Suzuka International Racing Course",
+      "flag_emoji": "🇯🇵",
+      "round": 4,
+      "sprint": true,
+      "events": [
+        {
+          "id": "japan-fp1",
+          "type": "fp1",
+          "date_time": "2027-04-09T02:30:00Z",
+          "race_name": "Japanese Grand Prix"
+        },
+        {
+          "id": "japan-sq",
+          "type": "sprint_qualifying",
+          "date_time": "2027-04-09T06:30:00Z",
+          "race_name": "Japanese Grand Prix"
+        },
+        {
+          "id": "japan-sprint",
+          "type": "sprint",
+          "date_time": "2027-04-10T02:00:00Z",
+          "race_name": "Japanese Grand Prix"
+        },
+        {
+          "id": "japan-quali",
+          "type": "qualifying",
+          "date_time": "2027-04-10T06:00:00Z",
+          "race_name": "Japanese Grand Prix"
+        },
+        {
+          "id": "japan-gp",
+          "type": "grand_prix",
+          "date_time": "2027-04-11T05:00:00Z",
+          "race_name": "Japanese Grand Prix"
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "Chinese Grand Prix",
+      "country": "China",
+      "circuit": "Shanghai International Circuit",
+      "flag_emoji": "🇨🇳",
+      "round": 5,
+      "sprint": false,
+      "events": [
+        {
+          "id": "china-fp1",
+          "type": "fp1",
+          "date_time": "2027-04-16T03:30:00Z",
+          "race_name": "Chinese Grand Prix"
+        },
+        {
+          "id": "china-fp2",
+          "type": "fp2",
+          "date_time": "2027-04-16T07:00:00Z",
+          "race_name": "Chinese Grand Prix"
+        },
+        {
+          "id": "china-fp3",
+          "type": "fp3",
+          "date_time": "2027-04-17T03:30:00Z",
+          "race_name": "Chinese Grand Prix"
+        },
+        {
+          "id": "china-quali",
+          "type": "qualifying",
+          "date_time": "2027-04-17T07:00:00Z",
+          "race_name": "Chinese Grand Prix"
+        },
+        {
+          "id": "china-gp",
+          "type": "grand_prix",
+          "date_time": "2027-04-18T07:00:00Z",
+          "race_name": "Chinese Grand Prix"
         }
       ]
     },
@@ -218,35 +247,37 @@
       "country": "United States",
       "circuit": "Miami International Autodrome",
       "flag_emoji": "🇺🇸",
+      "round": 6,
+      "sprint": false,
       "events": [
         {
           "id": "miami-fp1",
           "type": "fp1",
-          "date_time": "2026-05-01T16:00:00Z",
+          "date_time": "2027-04-30T16:00:00Z",
           "race_name": "Miami Grand Prix"
         },
         {
-          "id": "miami-sq",
-          "type": "sprint_qualifying",
-          "date_time": "2026-05-01T20:30:00Z",
+          "id": "miami-fp2",
+          "type": "fp2",
+          "date_time": "2027-04-30T20:00:00Z",
           "race_name": "Miami Grand Prix"
         },
         {
-          "id": "miami-sprint",
-          "type": "sprint",
-          "date_time": "2026-05-02T16:00:00Z",
+          "id": "miami-fp3",
+          "type": "fp3",
+          "date_time": "2027-05-01T16:30:00Z",
           "race_name": "Miami Grand Prix"
         },
         {
           "id": "miami-quali",
           "type": "qualifying",
-          "date_time": "2026-05-02T20:00:00Z",
+          "date_time": "2027-05-01T20:00:00Z",
           "race_name": "Miami Grand Prix"
         },
         {
           "id": "miami-gp",
           "type": "grand_prix",
-          "date_time": "2026-05-03T20:00:00Z",
+          "date_time": "2027-05-02T20:00:00Z",
           "race_name": "Miami Grand Prix"
         }
       ]
@@ -257,35 +288,37 @@
       "country": "Canada",
       "circuit": "Circuit Gilles-Villeneuve",
       "flag_emoji": "🇨🇦",
+      "round": 7,
+      "sprint": true,
       "events": [
         {
           "id": "canada-fp1",
           "type": "fp1",
-          "date_time": "2026-05-22T16:30:00Z",
+          "date_time": "2027-05-21T16:30:00Z",
           "race_name": "Canadian Grand Prix"
         },
         {
           "id": "canada-sq",
           "type": "sprint_qualifying",
-          "date_time": "2026-05-22T20:30:00Z",
+          "date_time": "2027-05-21T20:30:00Z",
           "race_name": "Canadian Grand Prix"
         },
         {
           "id": "canada-sprint",
           "type": "sprint",
-          "date_time": "2026-05-23T16:00:00Z",
+          "date_time": "2027-05-22T16:00:00Z",
           "race_name": "Canadian Grand Prix"
         },
         {
           "id": "canada-quali",
           "type": "qualifying",
-          "date_time": "2026-05-23T20:00:00Z",
+          "date_time": "2027-05-22T20:00:00Z",
           "race_name": "Canadian Grand Prix"
         },
         {
           "id": "canada-gp",
           "type": "grand_prix",
-          "date_time": "2026-05-24T20:00:00Z",
+          "date_time": "2027-05-23T20:00:00Z",
           "race_name": "Canadian Grand Prix"
         }
       ]
@@ -296,114 +329,79 @@
       "country": "Monaco",
       "circuit": "Circuit de Monaco",
       "flag_emoji": "🇲🇨",
+      "round": 8,
+      "sprint": true,
       "events": [
         {
           "id": "monaco-fp1",
           "type": "fp1",
-          "date_time": "2026-06-05T11:30:00Z",
+          "date_time": "2027-06-04T11:30:00Z",
           "race_name": "Monaco Grand Prix"
         },
         {
-          "id": "monaco-fp2",
-          "type": "fp2",
-          "date_time": "2026-06-05T15:00:00Z",
+          "id": "monaco-sq",
+          "type": "sprint_qualifying",
+          "date_time": "2027-06-04T15:30:00Z",
           "race_name": "Monaco Grand Prix"
         },
         {
-          "id": "monaco-fp3",
-          "type": "fp3",
-          "date_time": "2026-06-06T10:30:00Z",
+          "id": "monaco-sprint",
+          "type": "sprint",
+          "date_time": "2027-06-05T10:00:00Z",
           "race_name": "Monaco Grand Prix"
         },
         {
           "id": "monaco-quali",
           "type": "qualifying",
-          "date_time": "2026-06-06T14:00:00Z",
+          "date_time": "2027-06-05T14:00:00Z",
           "race_name": "Monaco Grand Prix"
         },
         {
           "id": "monaco-gp",
           "type": "grand_prix",
-          "date_time": "2026-06-07T13:00:00Z",
+          "date_time": "2027-06-06T13:00:00Z",
           "race_name": "Monaco Grand Prix"
         }
       ]
     },
     {
-      "id": "spain-barcelona",
-      "name": "Barcelona-Catalonia Grand Prix",
-      "country": "Spain",
-      "circuit": "Circuit de Barcelona-Catalunya",
-      "flag_emoji": "🇪🇸",
+      "id": "portugal",
+      "name": "Portuguese Grand Prix",
+      "country": "Portugal",
+      "circuit": "Autódromo Internacional do Algarve",
+      "flag_emoji": "🇵🇹",
+      "round": 9,
+      "sprint": false,
       "events": [
         {
-          "id": "barcelona-fp1",
+          "id": "portugal-fp1",
           "type": "fp1",
-          "date_time": "2026-06-12T11:30:00Z",
-          "race_name": "Barcelona-Catalonia Grand Prix"
+          "date_time": "2027-06-18T12:30:00Z",
+          "race_name": "Portuguese Grand Prix"
         },
         {
-          "id": "barcelona-fp2",
+          "id": "portugal-fp2",
           "type": "fp2",
-          "date_time": "2026-06-12T15:00:00Z",
-          "race_name": "Barcelona-Catalonia Grand Prix"
+          "date_time": "2027-06-18T16:00:00Z",
+          "race_name": "Portuguese Grand Prix"
         },
         {
-          "id": "barcelona-fp3",
+          "id": "portugal-fp3",
           "type": "fp3",
-          "date_time": "2026-06-13T10:30:00Z",
-          "race_name": "Barcelona-Catalonia Grand Prix"
+          "date_time": "2027-06-19T11:30:00Z",
+          "race_name": "Portuguese Grand Prix"
         },
         {
-          "id": "barcelona-quali",
+          "id": "portugal-quali",
           "type": "qualifying",
-          "date_time": "2026-06-13T14:00:00Z",
-          "race_name": "Barcelona-Catalonia Grand Prix"
+          "date_time": "2027-06-19T15:00:00Z",
+          "race_name": "Portuguese Grand Prix"
         },
         {
-          "id": "barcelona-gp",
+          "id": "portugal-gp",
           "type": "grand_prix",
-          "date_time": "2026-06-14T13:00:00Z",
-          "race_name": "Barcelona-Catalonia Grand Prix"
-        }
-      ]
-    },
-    {
-      "id": "austria",
-      "name": "Austrian Grand Prix",
-      "country": "Austria",
-      "circuit": "Red Bull Ring",
-      "flag_emoji": "🇦🇹",
-      "events": [
-        {
-          "id": "austria-fp1",
-          "type": "fp1",
-          "date_time": "2026-06-26T11:30:00Z",
-          "race_name": "Austrian Grand Prix"
-        },
-        {
-          "id": "austria-fp2",
-          "type": "fp2",
-          "date_time": "2026-06-26T15:00:00Z",
-          "race_name": "Austrian Grand Prix"
-        },
-        {
-          "id": "austria-fp3",
-          "type": "fp3",
-          "date_time": "2026-06-27T10:30:00Z",
-          "race_name": "Austrian Grand Prix"
-        },
-        {
-          "id": "austria-quali",
-          "type": "qualifying",
-          "date_time": "2026-06-27T14:00:00Z",
-          "race_name": "Austrian Grand Prix"
-        },
-        {
-          "id": "austria-gp",
-          "type": "grand_prix",
-          "date_time": "2026-06-28T13:00:00Z",
-          "race_name": "Austrian Grand Prix"
+          "date_time": "2027-06-20T14:00:00Z",
+          "race_name": "Portuguese Grand Prix"
         }
       ]
     },
@@ -413,36 +411,79 @@
       "country": "United Kingdom",
       "circuit": "Silverstone Circuit",
       "flag_emoji": "🇬🇧",
+      "round": 10,
+      "sprint": true,
       "events": [
         {
           "id": "uk-fp1",
           "type": "fp1",
-          "date_time": "2026-07-03T11:30:00Z",
+          "date_time": "2027-07-02T11:30:00Z",
           "race_name": "British Grand Prix"
         },
         {
           "id": "uk-sq",
           "type": "sprint_qualifying",
-          "date_time": "2026-07-03T15:30:00Z",
+          "date_time": "2027-07-02T15:30:00Z",
           "race_name": "British Grand Prix"
         },
         {
           "id": "uk-sprint",
           "type": "sprint",
-          "date_time": "2026-07-04T11:00:00Z",
+          "date_time": "2027-07-03T11:00:00Z",
           "race_name": "British Grand Prix"
         },
         {
           "id": "uk-quali",
           "type": "qualifying",
-          "date_time": "2026-07-04T15:00:00Z",
+          "date_time": "2027-07-03T15:00:00Z",
           "race_name": "British Grand Prix"
         },
         {
           "id": "uk-gp",
           "type": "grand_prix",
-          "date_time": "2026-07-05T14:00:00Z",
+          "date_time": "2027-07-04T14:00:00Z",
           "race_name": "British Grand Prix"
+        }
+      ]
+    },
+    {
+      "id": "austria",
+      "name": "Austrian Grand Prix",
+      "country": "Austria",
+      "circuit": "Red Bull Ring",
+      "flag_emoji": "🇦🇹",
+      "round": 11,
+      "sprint": false,
+      "events": [
+        {
+          "id": "austria-fp1",
+          "type": "fp1",
+          "date_time": "2027-07-09T11:30:00Z",
+          "race_name": "Austrian Grand Prix"
+        },
+        {
+          "id": "austria-fp2",
+          "type": "fp2",
+          "date_time": "2027-07-09T15:00:00Z",
+          "race_name": "Austrian Grand Prix"
+        },
+        {
+          "id": "austria-fp3",
+          "type": "fp3",
+          "date_time": "2027-07-10T10:30:00Z",
+          "race_name": "Austrian Grand Prix"
+        },
+        {
+          "id": "austria-quali",
+          "type": "qualifying",
+          "date_time": "2027-07-10T14:00:00Z",
+          "race_name": "Austrian Grand Prix"
+        },
+        {
+          "id": "austria-gp",
+          "type": "grand_prix",
+          "date_time": "2027-07-11T13:00:00Z",
+          "race_name": "Austrian Grand Prix"
         }
       ]
     },
@@ -452,35 +493,37 @@
       "country": "Belgium",
       "circuit": "Circuit de Spa-Francorchamps",
       "flag_emoji": "🇧🇪",
+      "round": 12,
+      "sprint": false,
       "events": [
         {
           "id": "belgium-fp1",
           "type": "fp1",
-          "date_time": "2026-07-17T11:30:00Z",
+          "date_time": "2027-07-23T11:30:00Z",
           "race_name": "Belgian Grand Prix"
         },
         {
           "id": "belgium-fp2",
           "type": "fp2",
-          "date_time": "2026-07-17T15:00:00Z",
+          "date_time": "2027-07-23T15:00:00Z",
           "race_name": "Belgian Grand Prix"
         },
         {
           "id": "belgium-fp3",
           "type": "fp3",
-          "date_time": "2026-07-18T10:30:00Z",
+          "date_time": "2027-07-24T10:30:00Z",
           "race_name": "Belgian Grand Prix"
         },
         {
           "id": "belgium-quali",
           "type": "qualifying",
-          "date_time": "2026-07-18T14:00:00Z",
+          "date_time": "2027-07-24T14:00:00Z",
           "race_name": "Belgian Grand Prix"
         },
         {
           "id": "belgium-gp",
           "type": "grand_prix",
-          "date_time": "2026-07-19T13:00:00Z",
+          "date_time": "2027-07-25T13:00:00Z",
           "race_name": "Belgian Grand Prix"
         }
       ]
@@ -491,75 +534,38 @@
       "country": "Hungary",
       "circuit": "Hungaroring",
       "flag_emoji": "🇭🇺",
+      "round": 13,
+      "sprint": false,
       "events": [
         {
           "id": "hungary-fp1",
           "type": "fp1",
-          "date_time": "2026-07-24T11:30:00Z",
+          "date_time": "2027-07-30T11:30:00Z",
           "race_name": "Hungarian Grand Prix"
         },
         {
           "id": "hungary-fp2",
           "type": "fp2",
-          "date_time": "2026-07-24T15:00:00Z",
+          "date_time": "2027-07-30T15:00:00Z",
           "race_name": "Hungarian Grand Prix"
         },
         {
           "id": "hungary-fp3",
           "type": "fp3",
-          "date_time": "2026-07-25T10:30:00Z",
+          "date_time": "2027-07-31T10:30:00Z",
           "race_name": "Hungarian Grand Prix"
         },
         {
           "id": "hungary-quali",
           "type": "qualifying",
-          "date_time": "2026-07-25T14:00:00Z",
+          "date_time": "2027-07-31T14:00:00Z",
           "race_name": "Hungarian Grand Prix"
         },
         {
           "id": "hungary-gp",
           "type": "grand_prix",
-          "date_time": "2026-07-26T13:00:00Z",
+          "date_time": "2027-08-01T13:00:00Z",
           "race_name": "Hungarian Grand Prix"
-        }
-      ]
-    },
-    {
-      "id": "netherlands",
-      "name": "Dutch Grand Prix",
-      "country": "Netherlands",
-      "circuit": "Circuit Zandvoort",
-      "flag_emoji": "🇳🇱",
-      "events": [
-        {
-          "id": "netherlands-fp1",
-          "type": "fp1",
-          "date_time": "2026-08-21T10:30:00Z",
-          "race_name": "Dutch Grand Prix"
-        },
-        {
-          "id": "netherlands-sq",
-          "type": "sprint_qualifying",
-          "date_time": "2026-08-21T14:30:00Z",
-          "race_name": "Dutch Grand Prix"
-        },
-        {
-          "id": "netherlands-sprint",
-          "type": "sprint",
-          "date_time": "2026-08-22T10:00:00Z",
-          "race_name": "Dutch Grand Prix"
-        },
-        {
-          "id": "netherlands-quali",
-          "type": "qualifying",
-          "date_time": "2026-08-22T14:00:00Z",
-          "race_name": "Dutch Grand Prix"
-        },
-        {
-          "id": "netherlands-gp",
-          "type": "grand_prix",
-          "date_time": "2026-08-23T13:00:00Z",
-          "race_name": "Dutch Grand Prix"
         }
       ]
     },
@@ -569,35 +575,37 @@
       "country": "Italy",
       "circuit": "Autodromo Nazionale di Monza",
       "flag_emoji": "🇮🇹",
+      "round": 14,
+      "sprint": true,
       "events": [
         {
           "id": "italy-fp1",
           "type": "fp1",
-          "date_time": "2026-09-04T10:30:00Z",
+          "date_time": "2027-09-03T10:30:00Z",
           "race_name": "Italian Grand Prix"
         },
         {
-          "id": "italy-fp2",
-          "type": "fp2",
-          "date_time": "2026-09-04T14:00:00Z",
+          "id": "italy-sq",
+          "type": "sprint_qualifying",
+          "date_time": "2027-09-03T14:30:00Z",
           "race_name": "Italian Grand Prix"
         },
         {
-          "id": "italy-fp3",
-          "type": "fp3",
-          "date_time": "2026-09-05T10:30:00Z",
+          "id": "italy-sprint",
+          "type": "sprint",
+          "date_time": "2027-09-04T10:00:00Z",
           "race_name": "Italian Grand Prix"
         },
         {
           "id": "italy-quali",
           "type": "qualifying",
-          "date_time": "2026-09-05T14:00:00Z",
+          "date_time": "2027-09-04T14:00:00Z",
           "race_name": "Italian Grand Prix"
         },
         {
           "id": "italy-gp",
           "type": "grand_prix",
-          "date_time": "2026-09-06T13:00:00Z",
+          "date_time": "2027-09-05T13:00:00Z",
           "race_name": "Italian Grand Prix"
         }
       ]
@@ -608,35 +616,37 @@
       "country": "Spain",
       "circuit": "Circuito de Madrid",
       "flag_emoji": "🇪🇸",
+      "round": 15,
+      "sprint": false,
       "events": [
         {
           "id": "madrid-fp1",
           "type": "fp1",
-          "date_time": "2026-09-11T11:30:00Z",
+          "date_time": "2027-09-10T11:30:00Z",
           "race_name": "Spanish Grand Prix"
         },
         {
           "id": "madrid-fp2",
           "type": "fp2",
-          "date_time": "2026-09-11T15:00:00Z",
+          "date_time": "2027-09-10T15:00:00Z",
           "race_name": "Spanish Grand Prix"
         },
         {
           "id": "madrid-fp3",
           "type": "fp3",
-          "date_time": "2026-09-12T10:30:00Z",
+          "date_time": "2027-09-11T10:30:00Z",
           "race_name": "Spanish Grand Prix"
         },
         {
           "id": "madrid-quali",
           "type": "qualifying",
-          "date_time": "2026-09-12T14:00:00Z",
+          "date_time": "2027-09-11T14:00:00Z",
           "race_name": "Spanish Grand Prix"
         },
         {
           "id": "madrid-gp",
           "type": "grand_prix",
-          "date_time": "2026-09-13T13:00:00Z",
+          "date_time": "2027-09-12T13:00:00Z",
           "race_name": "Spanish Grand Prix"
         }
       ]
@@ -647,75 +657,79 @@
       "country": "Azerbaijan",
       "circuit": "Baku City Circuit",
       "flag_emoji": "🇦🇿",
+      "round": 16,
+      "sprint": false,
       "events": [
         {
           "id": "azerbaijan-fp1",
           "type": "fp1",
-          "date_time": "2026-09-24T08:30:00Z",
+          "date_time": "2027-09-24T08:30:00Z",
           "race_name": "Azerbaijan Grand Prix"
         },
         {
           "id": "azerbaijan-fp2",
           "type": "fp2",
-          "date_time": "2026-09-24T12:00:00Z",
+          "date_time": "2027-09-24T12:00:00Z",
           "race_name": "Azerbaijan Grand Prix"
         },
         {
           "id": "azerbaijan-fp3",
           "type": "fp3",
-          "date_time": "2026-09-25T08:30:00Z",
+          "date_time": "2027-09-25T08:30:00Z",
           "race_name": "Azerbaijan Grand Prix"
         },
         {
           "id": "azerbaijan-quali",
           "type": "qualifying",
-          "date_time": "2026-09-25T12:00:00Z",
+          "date_time": "2027-09-25T12:00:00Z",
           "race_name": "Azerbaijan Grand Prix"
         },
         {
           "id": "azerbaijan-gp",
           "type": "grand_prix",
-          "date_time": "2026-09-26T11:00:00Z",
+          "date_time": "2027-09-26T11:00:00Z",
           "race_name": "Azerbaijan Grand Prix"
         }
       ]
     },
     {
-      "id": "bahrain",
-      "name": "Bahrain Grand Prix in Malaysia",
-      "country": "Malaysia",
-      "circuit": "Sepang International Circuit",
-      "flag_emoji": "🇲🇾",
+      "id": "turkey",
+      "name": "Turkish Grand Prix",
+      "country": "Turkey",
+      "circuit": "Istanbul Park",
+      "flag_emoji": "🇹🇷",
+      "round": 17,
+      "sprint": false,
       "events": [
         {
-          "id": "bahrain-fp1",
+          "id": "turkey-fp1",
           "type": "fp1",
-          "date_time": "2026-10-02T04:30:00Z",
-          "race_name": "Bahrain Grand Prix"
+          "date_time": "2027-10-01T10:30:00Z",
+          "race_name": "Turkish Grand Prix"
         },
         {
-          "id": "bahrain-fp2",
+          "id": "turkey-fp2",
           "type": "fp2",
-          "date_time": "2026-10-02T08:00:00Z",
-          "race_name": "Bahrain Grand Prix"
+          "date_time": "2027-10-01T14:00:00Z",
+          "race_name": "Turkish Grand Prix"
         },
         {
-          "id": "bahrain-fp3",
+          "id": "turkey-fp3",
           "type": "fp3",
-          "date_time": "2026-10-03T04:30:00Z",
-          "race_name": "Bahrain Grand Prix"
+          "date_time": "2027-10-02T09:30:00Z",
+          "race_name": "Turkish Grand Prix"
         },
         {
-          "id": "bahrain-quali",
+          "id": "turkey-quali",
           "type": "qualifying",
-          "date_time": "2026-10-03T08:00:00Z",
-          "race_name": "Bahrain Grand Prix"
+          "date_time": "2027-10-02T13:00:00Z",
+          "race_name": "Turkish Grand Prix"
         },
         {
-          "id": "bahrain-gp",
+          "id": "turkey-gp",
           "type": "grand_prix",
-          "date_time": "2026-10-04T07:00:00Z",
-          "race_name": "Bahrain Grand Prix"
+          "date_time": "2027-10-03T12:00:00Z",
+          "race_name": "Turkish Grand Prix"
         }
       ]
     },
@@ -725,35 +739,37 @@
       "country": "Singapore",
       "circuit": "Marina Bay Street Circuit",
       "flag_emoji": "🇸🇬",
+      "round": 18,
+      "sprint": false,
       "events": [
         {
           "id": "singapore-fp1",
           "type": "fp1",
-          "date_time": "2026-10-09T08:30:00Z",
+          "date_time": "2027-10-08T08:30:00Z",
           "race_name": "Singapore Grand Prix"
         },
         {
-          "id": "singapore-sq",
-          "type": "sprint_qualifying",
-          "date_time": "2026-10-09T12:30:00Z",
+          "id": "singapore-fp2",
+          "type": "fp2",
+          "date_time": "2027-10-08T12:00:00Z",
           "race_name": "Singapore Grand Prix"
         },
         {
-          "id": "singapore-sprint",
-          "type": "sprint",
-          "date_time": "2026-10-10T09:00:00Z",
+          "id": "singapore-fp3",
+          "type": "fp3",
+          "date_time": "2027-10-09T09:30:00Z",
           "race_name": "Singapore Grand Prix"
         },
         {
           "id": "singapore-quali",
           "type": "qualifying",
-          "date_time": "2026-10-10T13:00:00Z",
+          "date_time": "2027-10-09T13:00:00Z",
           "race_name": "Singapore Grand Prix"
         },
         {
           "id": "singapore-gp",
           "type": "grand_prix",
-          "date_time": "2026-10-11T12:00:00Z",
+          "date_time": "2027-10-10T12:00:00Z",
           "race_name": "Singapore Grand Prix"
         }
       ]
@@ -764,35 +780,37 @@
       "country": "United States",
       "circuit": "Circuit of the Americas",
       "flag_emoji": "🇺🇸",
+      "round": 19,
+      "sprint": false,
       "events": [
         {
           "id": "usa-fp1",
           "type": "fp1",
-          "date_time": "2026-10-23T17:30:00Z",
+          "date_time": "2027-10-22T17:30:00Z",
           "race_name": "United States Grand Prix"
         },
         {
           "id": "usa-fp2",
           "type": "fp2",
-          "date_time": "2026-10-23T21:00:00Z",
+          "date_time": "2027-10-22T21:00:00Z",
           "race_name": "United States Grand Prix"
         },
         {
           "id": "usa-fp3",
           "type": "fp3",
-          "date_time": "2026-10-24T17:30:00Z",
+          "date_time": "2027-10-23T17:30:00Z",
           "race_name": "United States Grand Prix"
         },
         {
           "id": "usa-quali",
           "type": "qualifying",
-          "date_time": "2026-10-24T21:00:00Z",
+          "date_time": "2027-10-23T21:00:00Z",
           "race_name": "United States Grand Prix"
         },
         {
           "id": "usa-gp",
           "type": "grand_prix",
-          "date_time": "2026-10-25T20:00:00Z",
+          "date_time": "2027-10-24T20:00:00Z",
           "race_name": "United States Grand Prix"
         }
       ]
@@ -803,35 +821,37 @@
       "country": "Mexico",
       "circuit": "Autódromo Hermanos Rodríguez",
       "flag_emoji": "🇲🇽",
+      "round": 20,
+      "sprint": false,
       "events": [
         {
           "id": "mexico-fp1",
           "type": "fp1",
-          "date_time": "2026-10-30T18:30:00Z",
+          "date_time": "2027-10-29T18:30:00Z",
           "race_name": "Mexican Grand Prix"
         },
         {
           "id": "mexico-fp2",
           "type": "fp2",
-          "date_time": "2026-10-30T22:00:00Z",
+          "date_time": "2027-10-29T22:00:00Z",
           "race_name": "Mexican Grand Prix"
         },
         {
           "id": "mexico-fp3",
           "type": "fp3",
-          "date_time": "2026-10-31T17:30:00Z",
+          "date_time": "2027-10-30T17:30:00Z",
           "race_name": "Mexican Grand Prix"
         },
         {
           "id": "mexico-quali",
           "type": "qualifying",
-          "date_time": "2026-10-31T21:00:00Z",
+          "date_time": "2027-10-30T21:00:00Z",
           "race_name": "Mexican Grand Prix"
         },
         {
           "id": "mexico-gp",
           "type": "grand_prix",
-          "date_time": "2026-11-01T20:00:00Z",
+          "date_time": "2027-10-31T20:00:00Z",
           "race_name": "Mexican Grand Prix"
         }
       ]
@@ -842,35 +862,37 @@
       "country": "Brazil",
       "circuit": "Autódromo José Carlos Pace",
       "flag_emoji": "🇧🇷",
+      "round": 21,
+      "sprint": true,
       "events": [
         {
           "id": "brazil-fp1",
           "type": "fp1",
-          "date_time": "2026-11-06T15:30:00Z",
+          "date_time": "2027-11-05T15:30:00Z",
           "race_name": "Brazilian Grand Prix"
         },
         {
-          "id": "brazil-fp2",
-          "type": "fp2",
-          "date_time": "2026-11-06T19:00:00Z",
+          "id": "brazil-sq",
+          "type": "sprint_qualifying",
+          "date_time": "2027-11-05T19:30:00Z",
           "race_name": "Brazilian Grand Prix"
         },
         {
-          "id": "brazil-fp3",
-          "type": "fp3",
-          "date_time": "2026-11-07T14:30:00Z",
+          "id": "brazil-sprint",
+          "type": "sprint",
+          "date_time": "2027-11-06T14:00:00Z",
           "race_name": "Brazilian Grand Prix"
         },
         {
           "id": "brazil-quali",
           "type": "qualifying",
-          "date_time": "2026-11-07T18:00:00Z",
+          "date_time": "2027-11-06T18:00:00Z",
           "race_name": "Brazilian Grand Prix"
         },
         {
           "id": "brazil-gp",
           "type": "grand_prix",
-          "date_time": "2026-11-08T17:00:00Z",
+          "date_time": "2027-11-07T17:00:00Z",
           "race_name": "Brazilian Grand Prix"
         }
       ]
@@ -881,35 +903,37 @@
       "country": "United States",
       "circuit": "Las Vegas Strip Circuit",
       "flag_emoji": "🇺🇸",
+      "round": 22,
+      "sprint": false,
       "events": [
         {
           "id": "lasvegas-fp1",
           "type": "fp1",
-          "date_time": "2026-11-20T00:30:00Z",
+          "date_time": "2027-11-19T00:30:00Z",
           "race_name": "Las Vegas Grand Prix"
         },
         {
           "id": "lasvegas-fp2",
           "type": "fp2",
-          "date_time": "2026-11-20T04:00:00Z",
+          "date_time": "2027-11-19T04:00:00Z",
           "race_name": "Las Vegas Grand Prix"
         },
         {
           "id": "lasvegas-fp3",
           "type": "fp3",
-          "date_time": "2026-11-21T00:30:00Z",
+          "date_time": "2027-11-20T00:30:00Z",
           "race_name": "Las Vegas Grand Prix"
         },
         {
           "id": "lasvegas-quali",
           "type": "qualifying",
-          "date_time": "2026-11-21T04:00:00Z",
+          "date_time": "2027-11-20T04:00:00Z",
           "race_name": "Las Vegas Grand Prix"
         },
         {
           "id": "lasvegas-gp",
           "type": "grand_prix",
-          "date_time": "2026-11-22T04:00:00Z",
+          "date_time": "2027-11-21T04:00:00Z",
           "race_name": "Las Vegas Grand Prix"
         }
       ]
@@ -920,35 +944,37 @@
       "country": "Qatar",
       "circuit": "Lusail International Circuit",
       "flag_emoji": "🇶🇦",
+      "round": 23,
+      "sprint": true,
       "events": [
         {
           "id": "qatar-fp1",
           "type": "fp1",
-          "date_time": "2026-11-27T13:30:00Z",
+          "date_time": "2027-12-03T13:30:00Z",
           "race_name": "Qatar Grand Prix"
         },
         {
-          "id": "qatar-fp2",
-          "type": "fp2",
-          "date_time": "2026-11-27T17:00:00Z",
+          "id": "qatar-sq",
+          "type": "sprint_qualifying",
+          "date_time": "2027-12-03T17:30:00Z",
           "race_name": "Qatar Grand Prix"
         },
         {
-          "id": "qatar-fp3",
-          "type": "fp3",
-          "date_time": "2026-11-28T14:30:00Z",
+          "id": "qatar-sprint",
+          "type": "sprint",
+          "date_time": "2027-12-04T14:00:00Z",
           "race_name": "Qatar Grand Prix"
         },
         {
           "id": "qatar-quali",
           "type": "qualifying",
-          "date_time": "2026-11-28T18:00:00Z",
+          "date_time": "2027-12-04T18:00:00Z",
           "race_name": "Qatar Grand Prix"
         },
         {
           "id": "qatar-gp",
           "type": "grand_prix",
-          "date_time": "2026-11-29T16:00:00Z",
+          "date_time": "2027-12-05T16:00:00Z",
           "race_name": "Qatar Grand Prix"
         }
       ]
@@ -959,35 +985,37 @@
       "country": "United Arab Emirates",
       "circuit": "Yas Marina Circuit",
       "flag_emoji": "🇦🇪",
+      "round": 24,
+      "sprint": true,
       "events": [
         {
           "id": "abudhabi-fp1",
           "type": "fp1",
-          "date_time": "2026-12-04T09:30:00Z",
+          "date_time": "2027-12-10T09:30:00Z",
           "race_name": "Abu Dhabi Grand Prix"
         },
         {
-          "id": "abudhabi-fp2",
-          "type": "fp2",
-          "date_time": "2026-12-04T13:00:00Z",
+          "id": "abudhabi-sq",
+          "type": "sprint_qualifying",
+          "date_time": "2027-12-10T13:30:00Z",
           "race_name": "Abu Dhabi Grand Prix"
         },
         {
-          "id": "abudhabi-fp3",
-          "type": "fp3",
-          "date_time": "2026-12-05T10:30:00Z",
+          "id": "abudhabi-sprint",
+          "type": "sprint",
+          "date_time": "2027-12-11T10:00:00Z",
           "race_name": "Abu Dhabi Grand Prix"
         },
         {
           "id": "abudhabi-quali",
           "type": "qualifying",
-          "date_time": "2026-12-05T14:00:00Z",
+          "date_time": "2027-12-11T14:00:00Z",
           "race_name": "Abu Dhabi Grand Prix"
         },
         {
           "id": "abudhabi-gp",
           "type": "grand_prix",
-          "date_time": "2026-12-06T13:00:00Z",
+          "date_time": "2027-12-12T13:00:00Z",
           "race_name": "Abu Dhabi Grand Prix"
         }
       ]

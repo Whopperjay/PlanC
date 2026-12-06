@@ -1,21 +1,22 @@
 {
   "confirmed": [
+    "bahrain",
+    "saudi",
     "australia",
-    "china",
     "japan",
+    "china",
     "miami",
     "canada",
     "monaco",
-    "barcelona",
-    "austria",
+    "portugal",
     "uk",
+    "austria",
     "belgium",
     "hungary",
-    "netherlands",
     "italy",
     "madrid",
     "azerbaijan",
-    "bahrain",
+    "turkey",
     "singapore",
     "usa",
     "mexico",
@@ -24,7 +25,5 @@
     "qatar",
     "abudhabi"
   ],
-  "cancelled": [
-    "saudi"
-  ]
+  "cancelled": []
 }
