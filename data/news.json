@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T17:02:58Z",
+  "last_updated": "2026-12-06T17:14:14Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
     {
@@ -20,6 +20,25 @@
       "is_breaking": false,
       "summary_fr": "Isack Hadjar a décroché le pole à Abu Dhabi, mais a perdu la tête dès le départ et a été dépassé par Max Verstappen, faute d'un problème technique chez Red Bull.",
       "summary_en": "Isack Hadjar secured pole at Abu Dhabi but lost the lead at the start and was overtaken by Max Verstappen after a Red Bull technical issue."
+    },
+    {
+      "id": "f3c04e6cfa33",
+      "title": "2026 Abu Dhabi Grand Prix interactive data: lap charts, times and tyres | 2026 Abu Dhabi Grand Prix interactive data",
+      "title_fr": "McLaren en tête grâce à une stratégie à un arrêt",
+      "title_en": "McLaren's one-stop strategy keeps them in contention",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-interactive-data-lap-charts-times-and-tyres/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/ABU-LAP-CHART.jpg",
+      "published_at": "2026-12-06T16:44:31+00:00",
+      "race_id": "abudhabi",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "La stratégie à un arrêt de McLaren les a placés en tête du Abu Dhabi Grand Prix, tandis que leurs rivaux les plus proches ont effectué deux arrêts chacun.",
+      "summary_en": "McLaren's one-stop strategy keeps them in contention for the Abu Dhabi Grand Prix, while their nearest rivals made two pit stops each."
     },
     {
       "id": "b026090bc2f5",
@@ -58,6 +77,25 @@
       "is_breaking": false,
       "summary_fr": "Sergio Perez a reçu les louanges des fans après avoir vérifié l'état de George Russell, qui semblait étourdi, à l'Abu Dhabi. Le geste a été salué sur les réseaux.",
       "summary_en": "Sergio Perez was praised by fans after footage showed him checking on a dizzy George Russell at the Abu Dhabi Grand Prix. The gesture was widely applauded online."
+    },
+    {
+      "id": "568072ced1a8",
+      "title": "Hadjar “felt I was slowing down the team today” after falling from pole to eighth | Formula 1",
+      "title_fr": "Hadjar se sent freiner l'équipe après être passé de première place à huitième",
+      "title_en": "Hadjar felt he slowed the team after falling from pole",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/06/hadjar-felt-i-was-slowing-down-the-team-today-after-falling-from-pole-to-eighth/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-16-04-59-1-SI202612060383.jpg",
+      "published_at": "2026-12-06T16:14:49+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar, pilote de Red Bull, a déclaré qu'il avait freiné l'équipe après être passé de première place à huitième place lors du Grand Prix d'Abu Dhabi.",
+      "summary_en": "Red Bull driver Isack Hadjar said he had slowed the team after falling from pole to eighth in the Abu Dhabi Grand Prix."
     },
     {
       "id": "4d61b5127a41",
@@ -155,6 +193,44 @@
       "summary_en": "McLaren has asked stewards to protect the racing room after the clash between Lando Norris and George Russell at Abu Dhabi. The team highlighted the need for better regulation to prevent incidents."
     },
     {
+      "id": "d98582e7c0e2",
+      "title": "Norris says he did not allow Russell to overtake him after going off-track | Formula 1",
+      "title_fr": "Norris nie avoir laissé Russell l'emporter après sa sortie de piste",
+      "title_en": "Norris denies letting Russell overtake after going off-track",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/06/norris-says-he-did-not-allow-russell-to-overtake-him-after-going-off-track/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-17-04-19-3-2308523676.jpg",
+      "published_at": "2026-12-06T15:34:58+00:00",
+      "race_id": null,
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris a déclaré qu'il n'avait pas laissé George Russell l'emporter après une sortie de piste, une affirmation qui pourrait influencer la décision des commissaires sur une pénalité potentielle qui coûterait des millions à McLaren",
+      "summary_en": "Lando Norris said he did not allow George Russell to overtake him after a track excursion, a claim that could sway stewards on a penalty that might cost McLaren millions"
+    },
+    {
+      "id": "71fd7b9b0beb",
+      "title": "Yas Marina win is “emotional” for Verstappen after uncle’s death | Formula 1",
+      "title_fr": "Verstappen remporte le Grand Prix de Yas Marina dans un moment d'émotion",
+      "title_en": "Verstappen wins Yas Marina GP in emotional moment",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/06/yas-marina-win-is-emotional-for-verstappen-after-uncles-death/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-15-18-14-1-SI202612060392.jpg",
+      "published_at": "2026-12-06T15:18:50+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a remporté le dernier Grand Prix de la saison à Yas Marina, un résultat qui a pris une dimension émotionnelle après le décès de son oncle la semaine précédente.",
+      "summary_en": "Max Verstappen won the season‑ending Yas Marina GP, a victory that felt especially emotional after his uncle's death earlier this week."
+    },
+    {
       "id": "d6828ed1f8a1",
       "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
       "title_fr": "Norris en tête, McLaren menacé par enquête",
@@ -191,6 +267,25 @@
       "is_breaking": false,
       "summary_fr": "Lando Norris, après son dépassement de George Russell, a permis à McLaren de rester provisoirement troisième du championnat des constructeurs. Une enquête en cours pourrait toutefois remettre en cause cette position.",
       "summary_en": "After overtaking George Russell, Lando Norris helped McLaren stay provisionally third in the constructors' standings. A pending investigation could however jeopardise that position."
+    },
+    {
+      "id": "349fa7885a30",
+      "title": "Vote for your 2026 Abu Dhabi Grand Prix Driver of the Weekend | Formula 1",
+      "title_fr": "Votez pour le pilote du week-end à Abu Dhabi 2026",
+      "title_en": "Vote for the Driver of the Weekend at Abu Dhabi 2026",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/06/vote-for-your-2026-abu-dhabi-grand-prix-driver-of-the-weekend/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-17-04-53-2-2308523640.jpg",
+      "published_at": "2026-12-06T15:00:48+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Les fans sont invités à choisir le pilote qui a brillé lors du Grand Prix d'Abu Dhabi 2026. Comparez performances et votez pour votre favori.",
+      "summary_en": "Fans are invited to pick the driver who shone during the 2026 Abu Dhabi Grand Prix. Compare performances and vote for your favorite."
     },
     {
       "id": "4a947a1905a4",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Oscar Piastri a déclaré que les remorquages de McLaren n'ont pas porté leurs fruits après une qualification décevante. Il estime qu'il y a encore des marges d'amélioration, mais doute de pouvoir rivaliser avec Red Bull en course.",
       "summary_en": "Oscar Piastri said McLaren's towing tactics didn't pay off after a disappointing qualifying session. He believes there is room for improvement but doubts the team can challenge Red Bull in the race."
-    },
-    {
-      "id": "90687023099b",
-      "title": "Gabriel Bortoleto furious after Audi mechanical failure in Abu Dhabi GP qualifying as tension in Haas battle intensifies",
-      "title_fr": "Bortoleto en colère après panne mécanique à Abu Dhabi",
-      "title_en": "Bortoleto furious after mechanical failure in Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-furious-after-audi-mechanical-in-abu-dhabi-gp-qualifying-as-tension-in-haas-battl/10880802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NoX9X0/s6/gabriel-bortoleto-audi-f1-team.jpg",
-      "published_at": "2026-12-05T17:11:35+00:00",
-      "race_id": "brazil",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le pilote brésilien Gabriel Bortoleto a quitté la séance de qualification d'Abu Dhabi après une défaillance hydraulique de son Audi, provoquant son arrêt immédiat sur la piste.",
-      "summary_en": "Brazilian driver Gabriel Bortoleto was forced out of Abu Dhabi qualifying after a hydraulic leak in his Audi, ending his session on the track."
-    },
-    {
-      "id": "a72fabea6bcf",
-      "title": "Lewis Hamilton: Ferrari's simulations are \"miles off\" every F1 weekend",
-      "title_fr": "Ferrari loin de ses simulations, Hamilton critique la Scuderia",
-      "title_en": "Ferrari's simulations far off, Hamilton criticises Scuderia",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-simulations-miles-off-every-f1-weekend/10880792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL5Dk0/s6/lewis-hamilton-ferrari-2.jpg",
-      "published_at": "2026-12-05T17:03:08+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a dénoncé les simulations de la Ferrari, qui restent loin de la piste. La Scuderia, à la deuxième place du championnat des constructeurs, n'a pas montré de prétentions sérieuses lors de la séance libre à Yas Marina.",
-      "summary_en": "Lewis Hamilton slammed Ferrari's simulations, saying they are far from reality on track. The Scuderia, already second in the constructors' standings, showed no serious pace during free practice at Yas Marina."
-    },
-    {
-      "id": "ef74dd53900f",
-      "title": "Charles Leclerc admits little will make him \"smile\" at Abu Dhabi Grand Prix",
-      "title_fr": "Leclerc reste pessimiste après une qualification en huitième à Abu Dhabi",
-      "title_en": "Leclerc remains pessimistic after eighth-place qualifying in Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/charles-leclerc-i-dont-have-much-optimism-that-something-will-make-me-smile-tomorrow/10880763/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJoy0/s6/charles-leclerc-ferrari-a10880763-b704-2.jpg",
-      "published_at": "2026-12-05T16:45:04+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Charles Leclerc, pilote Ferrari, a admis qu'il ne verra pas de raisons de sourire après une qualification en huitième place à Abu Dhabi, 0,434 seconde derrière le pole de Red Bull. Il reste réaliste pour la finale 2026.",
-      "summary_en": "Charles Leclerc admitted he has little optimism after qualifying eighth in Abu Dhabi, 0.434 seconds off pole set by Red Bull. He remains realistic heading into the 2026 season finale."
-    },
-    {
-      "id": "e60480ff88de",
-      "title": "Verstappen feels “limited” by car’s balance after qualifying behind Hadjar again | Formula 1",
-      "title_fr": "Verstappen limité par l’équilibre de sa voiture après avoir terminé derrière Hadjar",
-      "title_en": "Verstappen feels limited by car balance after finishing behind Hadjar again",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/05/verstappen-feels-limited-by-cars-balance-after-qualifying-behind-hadjar-again/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-16-03-20-3-SI202612050146.jpg",
-      "published_at": "2026-12-05T16:39:36+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a déclaré que l’équilibre de sa voiture ne lui convenait pas ces deux derniers week-ends, après avoir terminé derrière son coéquipier Hadjar. Le pilote redoute une performance réduite.",
-      "summary_en": "Max Verstappen said his car's balance has been unsatisfactory for the last two weekends, after finishing behind teammate Hadjar again. The driver fears a dip in performance."
-    },
-    {
-      "id": "40897a3e7b4f",
-      "title": "Lewis Hamilton shares touching message to Isack Hadjar after maiden F1 pole in Abu Dhabi",
-      "title_fr": "Hamilton félicite Hadjar après son premier pole à Abu Dhabi",
-      "title_en": "Hamilton congratulates Hadjar after his first pole in Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-really-elated-for-isack-hadjar-after-first-pole-i-remember-watching-him-in-formula-2/10880747/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPa4O0/s6/lewis-hamilton-ferrari-a10880747-b704-2.jpg",
-      "published_at": "2026-12-05T16:33:04+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a envoyé un message touchant à Isack Hadjar, qui a décroché son premier pole en Formule 1 à Abu Dhabi, après avoir dominé les trois sessions de qualification.",
-      "summary_en": "Lewis Hamilton sent a heartfelt message to Isack Hadjar, who secured his first Formula 1 pole in Abu Dhabi after sweeping all three qualifying sessions."
     }
   ]
 }
