@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-06T20:16:07Z",
+  "last_updated": "2026-12-06T22:31:02Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "73941667b89c",
+      "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+      "title_fr": "McLaren envisage recours après pénalité de Norris",
+      "title_en": "McLaren considers appeal after Norris penalty",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw1AB2/s6/lando-norris-mclaren-2.jpg",
+      "published_at": "2026-12-06T20:36:44+00:00",
+      "race_id": "abudhabi",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "Après la victoire de Max Verstappen à Abu Dhabi, McLaren a franchi la barre des trois places grâce à Lando Norris et Oscar Piastri. Le constructeur envisage un recours suite à la pénalité de Norris",
+      "summary_en": "Following Max Verstappen's win in Abu Dhabi, McLaren secured third in the constructors' standings thanks to Lando Norris and Oscar Piastri. The team is considering a right‑of‑review after Norris's penalty"
+    },
+    {
+      "id": "570c063bcac8",
+      "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+      "title_fr": "McLaren envisage un recours après la pénalité de Lando Norris",
+      "title_en": "McLaren considers appeal after Lando Norris penalty",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren.jpg",
+      "published_at": "2026-12-06T20:23:19+00:00",
+      "race_id": "abudhabi",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "Après la pénalité de Lando Norris, McLaren envisage de demander un recours. Le pilote a terminé quatrième, assurant la troisième place du championnat des constructeurs.",
+      "summary_en": "After Lando Norris's penalty, McLaren is considering a right-of-review request. The driver finished fourth, securing the team's third place in the constructors' championship."
+    },
+    {
+      "id": "359e40eedb7e",
+      "title": "Charles Leclerc relieved to end 2026 cleanly with Lewis Hamilton: \"Would have been a pain\"",
+      "title_fr": "Leclerc et Hamilton terminent la saison en toute sérénité à Abu Dhabi",
+      "title_en": "Leclerc and Hamilton finish season calmly in Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881078-b704-2.jpg",
+      "published_at": "2026-12-06T20:15:32+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Leclerc et Hamilton ont terminé sixième et septième à Abu Dhabi, clôturant la saison en toute sérénité après une saison tendue.",
+      "summary_en": "Leclerc and Hamilton finished sixth and seventh in Abu Dhabi, ending the season calmly after a tense year."
+    },
     {
       "id": "147796eab7d4",
       "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
@@ -96,6 +153,25 @@
       "is_breaking": false,
       "summary_fr": "Lando Norris a reçu une pénalité de cinq secondes après l'Abu Dhabi, faisant perdre à McLaren la troisième place du championnat des constructeurs au profit de Red Bull.",
       "summary_en": "Lando Norris received a five-second penalty after Abu Dhabi, causing McLaren to lose third place in the constructors' championship to Red Bull."
+    },
+    {
+      "id": "6979ed396d6c",
+      "title": "Red Bull using Hadjar to delay Antonelli in pits was “fair play” – Mercedes | Formula 1",
+      "title_fr": "Mercedes félicite Red Bull pour retarder Antonelli",
+      "title_en": "Mercedes praises Red Bull for using Hadjar to delay Antonelli",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/06/red-bull-using-hadjar-to-delay-antonelli-in-pits-was-fair-play-mercedes/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-17-13-18-3-M662680_F1_Grand_Prix_of_Abu_Dhabi.jpg",
+      "published_at": "2026-12-06T17:14:40+00:00",
+      "race_id": "abudhabi",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Mercedes a salué la tactique de Red Bull, utilisant Hadjar pour retarder le pilote Antonelli en pit, qualifiant l'action de fair play. Le pilote Max Verstappen a ainsi bénéficié d'un avantage stratégique à Abu Dhabi.",
+      "summary_en": "Mercedes praised Red Bull's tactic of using Hadjar to delay Antonelli in the pits, calling it fair play. Max Verstappen gained a strategic advantage at the Abu Dhabi Grand Prix."
     },
     {
       "id": "5925de46ce4a",
@@ -305,6 +381,25 @@
       "is_breaking": false,
       "summary_fr": "Lando Norris a déclaré qu'il n'avait pas laissé George Russell l'emporter après une sortie de piste, une affirmation qui pourrait influencer la décision des commissaires sur une pénalité potentielle qui coûterait des millions à McLaren",
       "summary_en": "Lando Norris said he did not allow George Russell to overtake him after a track excursion, a claim that could sway stewards on a penalty that might cost McLaren millions"
+    },
+    {
+      "id": "7e6c43ef778d",
+      "title": "McLaren considering review request as Norris penalty costs team third in championship | Formula 1",
+      "title_fr": "McLaren envisage recours après pénalité de Norris",
+      "title_en": "McLaren considers appeal after Norris penalty costs third place",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/06/mclaren-considering-request-for-review-after-norris-penalty-costs-them-third-in-championship/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-17-39-48-4-2308544532.jpg",
+      "published_at": "2026-12-06T15:34:58+00:00",
+      "race_id": null,
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "McLaren a perdu la troisième place du championnat des constructeurs à cause d'une pénalité infligée à Lando Norris. L'équipe envisage de contester la décision.",
+      "summary_en": "McLaren lost third place in the constructors' championship after stewards penalised Lando Norris. The team is considering an appeal."
     },
     {
       "id": "71fd7b9b0beb",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Zak Brown a lancé une critique virulente contre les propriétaires de la Cadillac F1, affirmant que TWG n'apporte rien de concret au sport.",
       "summary_en": "Zak Brown launched a harsh critique of the Cadillac F1 owners, saying TWG brings nothing substantial to the sport."
-    },
-    {
-      "id": "0cfc83d2134d",
-      "title": "How Isack Hadjar raised his game in F1: 'Watching the other guys drive made me hungry'",
-      "title_fr": "Hadjar nourrit sa faim de victoire",
-      "title_en": "Hadjar fuels his hunger for victory",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/how-isack-hadjar-raised-his-game-in-f1-watching-the-other-guys-drive-made-me-hungry/10880849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJOq0/s6/isack-hadjar-red-bull-racing-2.jpg",
-      "published_at": "2026-12-06T08:42:56+00:00",
-      "race_id": "lasvegas",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar, pilote de Red Bull, explique que son ambition reste la première victoire en Formule 1, malgré une saison couronnée de succès. Il considère Las Vegas comme la prochaine opportunité.",
-      "summary_en": "Isack Hadjar, Red Bull driver, says his goal remains his first Formula 1 win, even after a successful first season. He sees Las Vegas as the next chance to achieve it."
-    },
-    {
-      "id": "4067a26d7ac1",
-      "title": "Will Max Verstappen help Isack Hadjar to his first F1 victory?",
-      "title_fr": "Verstappen pourrait soutenir Hadjar pour sa première victoire",
-      "title_en": "Verstappen could back Hadjar for his first F1 win",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/will-max-verstappen-help-isack-hadjar-to-his-first-f1-win-beating-mclaren-is-the-main-target/10880846/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing.jpg",
-      "published_at": "2026-12-06T08:19:26+00:00",
-      "race_id": "miami",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen, pilote de Red Bull, pourrait soutenir Isack Hadjar de McLaren pour qu'il remporte sa première victoire en Formule 1. La spéculation circule après la performance de Hadjar à Abu Dhabi.",
-      "summary_en": "Max Verstappen, Red Bull driver, could back Isack Hadjar of McLaren for his first Formula 1 win. Rumours spread after Hadjar's performance in Abu Dhabi."
-    },
-    {
-      "id": "50d1b6cd5fd4",
-      "title": "Will Verstappen help Hadjar to his maiden F1 win? 'Beating McLaren is the main target'",
-      "title_fr": "Verstappen propulse Hadjar vers son premier titre F1",
-      "title_en": "Verstappen propels Hadjar to his first F1 win",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9E8VpY/s6/isack-hadjar-red-bull-racing-2.jpg",
-      "published_at": "2026-12-06T08:19:21+00:00",
-      "race_id": "miami",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Red Bull, Max Verstappen, a soutenu le coéquipier de McLaren, Lando Hadjar, pour l’aider à franchir la ligne d’arrivée en première place à Abu Dhabi, marquant ainsi son premier succès en Formule 1.",
-      "summary_en": "Red Bull's Max Verstappen helped teammate Lando Hadjar secure his first Formula 1 victory at Abu Dhabi, finishing ahead of McLaren."
-    },
-    {
-      "id": "c6991e6a6d5e",
-      "title": "Mad Mike reveals rotary-powered F1 drift car livery to Liam Lawson's approval",
-      "title_fr": "Mad Mike révèle livery de sa voiture de drift F1 à moteur rotatif",
-      "title_en": "Mad Mike reveals livery of his rotary-powered F1 drift car",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mad-mike-reveals-rotary-powered-f1-drift-car-livery-to-liam-lawsons-approval/10880707/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QEVe6/s6/si202612040437-a10880707-b708-2.jpg",
-      "published_at": "2026-12-05T18:35:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Mad Mike Whiddett a dévoilé livery de sa voiture de drift F1 à moteur rotatif, FORM1DABUL, construite sur un châssis March 87P. Le pilote de Racing Bulls, Liam Lawson, l'a approuvée.",
-      "summary_en": "Mad Mike Whiddett has unveiled the livery of his rotary-powered F1 drift car, FORM1DABUL, built on a March 87P chassis. Racing Bulls driver Liam Lawson has given it his approval."
-    },
-    {
-      "id": "84a42cbb3229",
-      "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
-      "title_fr": "Hamilton extatique pour le pole d'Hadjar à Abu Dhabi",
-      "title_en": "Hamilton ecstatic for Hadjar's pole at Abu Dhabi",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd37/live/84eb4460-f0d4-11f1-9e7a-2f3e6e7f1688.jpg",
-      "published_at": "2026-12-05T18:09:12+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton exprime son extase après qu'Isack Hadjar ait décroché son premier pole en Formule 1 à Abu Dhabi. Le pilote Aston Martin a salué la performance de son coéquipier.",
-      "summary_en": "Lewis Hamilton is ecstatic after Isack Hadjar secured his first Formula 1 pole at Abu Dhabi. The Aston Martin driver praised his teammate's performance."
     }
   ]
 }
