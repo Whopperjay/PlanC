@@ -1,7 +1,178 @@
 {
-  "last_updated": "2026-12-06T12:46:54Z",
+  "last_updated": "2026-12-06T15:49:05Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "027c9474822f",
+      "title": "McLaren urges stewards to protect racing room after Lando Norris-George Russell Abu Dhabi battle",
+      "title_fr": "McLaren réclame protection de la course après l'affrontement Norris-Russell",
+      "title_en": "McLaren urges stewards to protect racing room after Norris-Russell clash",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/stella-urges-stewards-to-protect-racing-room-after-norris-russell-flashpoint/10881022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeRrm0/s6/lando-norris-mclaren-a10881022-b706-2.jpg",
+      "published_at": "2026-12-06T15:37:13+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "McLaren a demandé aux commissaires de protéger la zone de course après l'affrontement entre Lando Norris et George Russell à Abu Dhabi. Le pilote a mis en avant la nécessité d'une meilleure régulation pour éviter les incidents.",
+      "summary_en": "McLaren has asked stewards to protect the racing room after the clash between Lando Norris and George Russell at Abu Dhabi. The team highlighted the need for better regulation to prevent incidents."
+    },
+    {
+      "id": "d6828ed1f8a1",
+      "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
+      "title_fr": "Norris en tête, McLaren menacé par enquête",
+      "title_en": "Norris' last‑lap pass keeps McLaren in third, but investigation looms",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
+      "published_at": "2026-12-06T15:07:39+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris a permis à McLaren de conserver provisoirement la troisième place grâce à son dépassement de George Russell à la dernière ligne du Grand Prix d'Abu Dhabi, mais une enquête menace ce résultat.",
+      "summary_en": "Lando Norris’s last‑lap overtake of George Russell secured McLaren’s provisional third place, but a regulatory investigation could overturn the result."
+    },
+    {
+      "id": "b782c9eec476",
+      "title": "Lando Norris investigation threatens McLaren's P3 in F1 constructors' championship",
+      "title_fr": "Norris en cause : l’enquête menace la troisième place de McLaren",
+      "title_en": "Norris investigation threatens McLaren's third place",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lando-norris-investigation-threatens-mclarens-p3-in-f1-constructors-championship/10881008/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDZ370/s6/lando-norris-mclaren.jpg",
+      "published_at": "2026-12-06T15:03:52+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris, après son dépassement de George Russell, a permis à McLaren de rester provisoirement troisième du championnat des constructeurs. Une enquête en cours pourrait toutefois remettre en cause cette position.",
+      "summary_en": "After overtaking George Russell, Lando Norris helped McLaren stay provisionally third in the constructors' standings. A pending investigation could however jeopardise that position."
+    },
+    {
+      "id": "4a947a1905a4",
+      "title": "Max Verstappen dedicates emotional Abu Dhabi win to late uncle: \"I promised my family\"",
+      "title_fr": "Verstappen dédie sa victoire à Abu Dhabi à son oncle",
+      "title_en": "Verstappen dedicates Abu Dhabi win to late uncle",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-dedicates-emotional-abu-dhabi-win-to-late-uncle-i-promised-my-family/10881005/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGjO5Y/s6/max-verstappen-red-bull-racing-a10881005-b707-2.jpg",
+      "published_at": "2026-12-06T14:59:24+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a dédié sa victoire à Abu Dhabi à son oncle décédé, affirmant avoir promis à sa famille de remporter la course en son honneur.",
+      "summary_en": "Max Verstappen dedicated his Abu Dhabi win to his late uncle, saying he had promised his family he would win in his honor."
+    },
+    {
+      "id": "996fad3b3c59",
+      "title": "Five quick takeaways from spectacular Abu Dhabi GP",
+      "title_fr": "Verstappen domine Abu Dhabi, McLaren surprend par stratégie",
+      "title_en": "Verstappen dominates Abu Dhabi, McLaren surprises with strategy",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-abu-dhabi-gp/10880964/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdb8Y/s6/valtteri-bottas-cadillac-racin.jpg",
+      "published_at": "2026-12-06T14:49:01+00:00",
+      "race_id": "netherlands",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a mené la finale d'Abu Dhabi, mais la stratégie de McLaren a donné l'avantage à ses pilotes. Le Néerlandais a toutefois critiqué la performance de sa voiture.",
+      "summary_en": "Max Verstappen led the Abu Dhabi finale, but McLaren's strategy gave its drivers the edge. The Dutchman still complained about his car's performance."
+    },
+    {
+      "id": "471ebf430246",
+      "title": "F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller",
+      "title_fr": "Verstappen triomphe à Abu Dhabi après dépassement de Piastri",
+      "title_en": "Verstappen wins Abu Dhabi GP after penultimate‑lap pass of Piastri",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyJDq6/s6/lando-norris-mclaren-max-verst-2.jpg",
+      "published_at": "2026-12-06T14:46:02+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a remporté le Grand Prix d'Abu Dhabi en dépassant Oscar Piastri sur le 57e tour, son cinquième victoire de la saison. McLaren s'est classé troisième du championnat des constructeurs, Red Bull derrière.",
+      "summary_en": "Max Verstappen won the Abu Dhabi Grand Prix after passing Oscar Piastri on the penultimate lap, securing his fifth victory of the season. McLaren finished third in the constructors' standings, with Red Bull behind."
+    },
+    {
+      "id": "982cf9c575b1",
+      "title": "F1 Abu Dhabi GP: Max Verstappen beats Oscar Piastri to sensational victory",
+      "title_fr": "Verstappen passe Piastri à l'avant-dernière ligne pour gagner Abu Dhabi",
+      "title_en": "Verstappen beats Piastri in Abu Dhabi with penultimate-lap pass",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGjO5Y/s6/max-verstappen-red-bull-racing-2.jpg",
+      "published_at": "2026-12-06T14:45:01+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a battu Oscar Piastri en franchissant la ligne d'arrivée à l'avant-dernière tour, remportant ainsi la finale de la saison 2026 à Abu Dhabi. McLaren a terminé troisième du championnat des constructeurs.",
+      "summary_en": "Max Verstappen beat Oscar Piastri with a penultimate-lap pass to win the 2026 season finale in Abu Dhabi. McLaren finished third in the constructors' championship."
+    },
+    {
+      "id": "78ce3236dc8e",
+      "title": "Oliver Bearman asked to sign $1.2million Richard Mille on a yacht at Abu Dhabi GP",
+      "title_fr": "Bearman signe une montre Richard Mille de 1,2 million de dollars",
+      "title_en": "Bearman signs a $1.2 million Richard Mille on a yacht at Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/oliver-bearman-asked-to-sign-12million-richard-mille-on-a-yacht-at-abu-dhabi-gp/10880981/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qed1mP2/s6/oliver-bearman-haas-f1-team-a10880981-b708-2.jpg",
+      "published_at": "2026-12-06T14:09:14+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Haas Oliver Bearman a signé une montre Richard Mille d’une valeur de 1,2 million de dollars sur un yacht pendant le week-end du Grand Prix d’Abu Dhabi. L’incident a fait le buzz sur les réseaux sociaux.",
+      "summary_en": "Haas driver Oliver Bearman signed a $1.2 million Richard Mille watch on a yacht during the Abu Dhabi Grand Prix weekend, sparking a social media buzz."
+    },
+    {
+      "id": "21d73a7f98ea",
+      "title": "Lewis Hamilton reads out his Spotify Wrapped – but Ferrari keeps his top artist secret",
+      "title_fr": "Hamilton révèle son Spotify Wrapped, Ferrari garde le secret",
+      "title_en": "Hamilton unveils his Spotify Wrapped, Ferrari keeps his top artist secret",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reads-out-his-spotify-wrapped-but-ferrari-keeps-his-top-artist-secret/10880978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJJW0/s6/lewis-hamilton-ferrari-a10880978-b708-2.jpg",
+      "published_at": "2026-12-06T13:49:38+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a partagé son Spotify Wrapped 2026 sur Instagram, mais la Scuderia Ferrari a interrompu la vidéo avant de dévoiler ses deux artistes les plus écoutés.",
+      "summary_en": "Lewis Hamilton shared his 2026 Spotify Wrapped on Instagram, but Ferrari cut the clip before revealing his two most-played artists."
+    },
     {
       "id": "9083889160b3",
       "title": "McLaren details Gianpiero Lambiase's future F1 role and agreement with Red Bull",
@@ -590,177 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Isack Hadjar, pilote de Red Bull, a obtenu son premier pole de la saison lors du Grand Prix d'Abu Dhabi, ouvrant la voie à une finale de championnat pleine de suspense.",
       "summary_en": "Isack Hadjar, Red Bull's driver, secured his first Formula 1 pole at the Abu Dhabi Grand Prix, setting the stage for a thrilling season finale."
-    },
-    {
-      "id": "53ccb373f96e",
-      "title": "Max Verstappen admits “weird” balance struggle as Isack Hadjar takes Abu Dhabi pole",
-      "title_fr": "Verstappen en difficulté de balance, Hadjar décroche le pole à Abu Dhabi",
-      "title_en": "Verstappen admits balance issue as Hadjar takes Abu Dhabi pole",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-admits-weird-balance-struggle-as-isack-hadjar-takes-abu-dhabi-pole/10880740/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNOEx2/s6/max-verstappen-red-bull-racing-a10880740-b707-2.jpg",
-      "published_at": "2026-12-05T16:06:27+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a quitté la séance de qualification à Yas Marina après avoir terminé quatrième, 0,208 s derrière le pole d'Isack Hadjar. Le pilote Red Bull a dû se contenter d'une place en deuxième rang.",
-      "summary_en": "Max Verstappen admitted a balance issue after finishing fourth in Yas Marina qualifying, 0.208 seconds behind Isack Hadjar's pole. The Red Bull driver will start from the second row."
-    },
-    {
-      "id": "f87d19374a71",
-      "title": "Laurent Mekies explains why Isack Hadjar found grip that Max Verstappen couldn’t in Abu Dhabi",
-      "title_fr": "Hadjar décroche pole à Abu Dhabi, Verstappen à la 4e place",
-      "title_en": "Hadjar claims pole in Abu Dhabi, Verstappen fourth",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/laurent-mekies-explains-why-isack-hadjar-found-grip-that-max-verstappen-couldnt-in-abu-dhabi-qualif/10880732/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8MeY/s6/isack-hadjar-red-bull-racing-a10880732-b707-5.jpg",
-      "published_at": "2026-12-05T15:53:26+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar a remporté la pole position à Yas Marina, battant Max Verstappen qui n’a pu atteindre que la quatrième place. Le pilote français a mis en évidence une meilleure adhérence que la Red Bull.",
-      "summary_en": "Isack Hadjar secured pole at Yas Marina, while Max Verstappen finished fourth. The Frenchman highlighted superior grip compared to the Red Bull."
-    },
-    {
-      "id": "26658a852df9",
-      "title": "2026 Abu Dhabi Grand Prix grid | Formula 1",
-      "title_fr": "Hadjar en pole provisoire pour Abu Dhabi",
-      "title_en": "Hadjar secures provisional pole for Abu Dhabi",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/05/2026-abu-dhabi-grand-prix-grid/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-15-01-44-3-SI202612050093.jpg",
-      "published_at": "2026-12-05T15:51:39+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar a obtenu la pole provisoire pour le Grand Prix d'Abu Dhabi, devant Andrea Kimi Antonelli et George Russell.",
-      "summary_en": "Isack Hadjar secured provisional pole for the Abu Dhabi Grand Prix, ahead of Andrea Kimi Antonelli and George Russell."
-    },
-    {
-      "id": "ca8a14f4db08",
-      "title": "Hadjar says calming his emotions “definitely helped” after taking first pole | Formula 1",
-      "title_fr": "Hadjar obtient son premier pole grâce à une approche plus calme",
-      "title_en": "Hadjar secures first pole with calmer approach",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/05/hadjar-says-calming-his-emotions-definitely-helped-after-taking-first-pole/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-16-03-27-2-SI202612050166.jpg",
-      "published_at": "2026-12-05T15:41:12+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar explique que garder ses émotions sous contrôle lui a permis de gagner les temps nécessaires pour décrocher son premier pole aujourd'hui.",
-      "summary_en": "Isack Hadjar says that keeping his emotions in check helped him gain the time needed to secure his first pole position today."
-    },
-    {
-      "id": "1d29bad414e7",
-      "title": "2026 F1 Abu Dhabi Grand Prix starting grid",
-      "title_fr": "Hadjar décroche le pole à Abu Dhabi",
-      "title_en": "Hadjar claims pole at Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/2026-f1-abu-dhabi-grand-prix-starting-grid/10880724/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdpnY/s6/isack-hadjar-red-bull-racing.jpg",
-      "published_at": "2026-12-05T15:26:57+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar de Red Bull a pris le pole position à Abu Dhabi, battant Kimi Antonelli. Le pilote est désormais en tête du grid du Grand Prix 2026.",
-      "summary_en": "Isack Hadjar of Red Bull secured pole at Abu Dhabi, beating Kimi Antonelli. He now leads the 2026 Grand Prix grid."
-    },
-    {
-      "id": "33938e7b83bb",
-      "title": "F1 2026 qualifying head-to-head: Final stats after Abu Dhabi GP",
-      "title_fr": "Statistiques de qualification 2026 : bilan final après Abu Dhabi",
-      "title_en": "2026 Qualifying Head-to-Head: Final Stats After Abu Dhabi GP",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-2026-qualifying-head-to-head-final-stats-after-abu-dhabi-gp/10880451/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6n7ba7l0/s6/charles-leclerc-ferrari-george.jpg",
-      "published_at": "2026-12-05T15:17:53+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Motorsport.com a publié les résultats de qualification 2026, détaillant les confrontations entre coéquipiers. Les statistiques excluent les pénalités de grille, offrant un aperçu clair des performances de chaque équipe.",
-      "summary_en": "Motorsport.com released the 2026 qualifying stats, detailing teammate battles. The figures exclude grid penalties, giving a clear view of each team's performance."
-    },
-    {
-      "id": "c7b38adfc9dd",
-      "title": "F1 Abu Dhabi GP: Isack Hadjar beats Kimi Antonelli to maiden pole",
-      "title_fr": "Hadjar décroche le pole à Abu Dhabi",
-      "title_en": "Hadjar claims pole at Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-qualifying-report-10880687/10880687/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjEK2/s6/isack-hadjar-red-bull-racing.jpg",
-      "published_at": "2026-12-05T15:15:45+00:00",
-      "race_id": "miami",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar a décroché le pole à Abu Dhabi, battant le champion du monde Kimi Antonelli d'un dixième de seconde. Il devient le premier coéquipier de Max Verstappen à prendre le pole depuis Sergio Perez en 2023.",
-      "summary_en": "Isack Hadjar secured pole at Abu Dhabi, beating world champion Kimi Antonelli by a tenth of a second. He becomes the first Red Bull teammate of Max Verstappen to take pole since Sergio Perez in 2023."
-    },
-    {
-      "id": "99a0cf4a4a0e",
-      "title": "F1 Abu Dhabi GP: Hadjar stuns with maiden pole ahead of Antonelli",
-      "title_fr": "Hadjar prend la pole à Abu Dhabi, surprenant Antonelli",
-      "title_en": "Hadjar shocks with maiden pole ahead of Antonelli",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-qualifying-report/10880692/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNOr82/s6/isack-hadjar-red-bull-racing.jpg",
-      "published_at": "2026-12-05T15:15:00+00:00",
-      "race_id": "miami",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar a décroché la pole position à Abu Dhabi, battant le champion du monde 2026 Kimi Antonelli d'un dixième de seconde. Il devient le premier coéquipier de Max Verstappen à prendre la pole depuis Sergio Perez en 2023.",
-      "summary_en": "Isack Hadjar secured his first pole at Abu Dhabi, beating 2026 world champion Kimi Antonelli by a tenth of a second. He becomes Max Verstappen's first teammate to take pole since Sergio Perez in 2023."
-    },
-    {
-      "id": "1f3376cf679c",
-      "title": "Hadjar claims first pole position for Abu Dhabi Grand Prix | 2026 Abu Dhabi GP qualifying report",
-      "title_fr": "Hadjar décroche son premier place de tête à Abu Dhabi",
-      "title_en": "Hadjar claims first pole at Abu Dhabi",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/05/hadjar-claims-first-pole-position-for-abu-dhabi-grand-prix/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-15-01-54-2-SI202612050082.jpg",
-      "published_at": "2026-12-05T15:10:45+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar a obtenu son premier place de tête lors de la qualification du Grand Prix d'Abu Dhabi",
-      "summary_en": "Isack Hadjar secured his first career pole position in Abu Dhabi qualifying, beating the two Mercedes"
     }
   ]
 }
