@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T00:34:48Z",
+  "last_updated": "2026-12-06T03:38:48Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
     {
@@ -20,6 +20,25 @@
       "is_breaking": false,
       "summary_fr": "Mad Mike Whiddett a dévoilé livery de sa voiture de drift F1 à moteur rotatif, FORM1DABUL, construite sur un châssis March 87P. Le pilote de Racing Bulls, Liam Lawson, l'a approuvée.",
       "summary_en": "Mad Mike Whiddett has unveiled the livery of his rotary-powered F1 drift car, FORM1DABUL, built on a March 87P chassis. Racing Bulls driver Liam Lawson has given it his approval."
+    },
+    {
+      "id": "84a42cbb3229",
+      "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+      "title_fr": "Hamilton extatique pour le pole d'Hadjar à Abu Dhabi",
+      "title_en": "Hamilton ecstatic for Hadjar's pole at Abu Dhabi",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd37/live/84eb4460-f0d4-11f1-9e7a-2f3e6e7f1688.jpg",
+      "published_at": "2026-12-05T18:09:12+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton exprime son extase après qu'Isack Hadjar ait décroché son premier pole en Formule 1 à Abu Dhabi. Le pilote Aston Martin a salué la performance de son coéquipier.",
+      "summary_en": "Lewis Hamilton is ecstatic after Isack Hadjar secured his first Formula 1 pole at Abu Dhabi. The Aston Martin driver praised his teammate's performance."
     },
     {
       "id": "94118acfb065",
@@ -250,6 +269,25 @@
       "summary_en": "Max Verstappen remains perplexed as his balance issues persist, despite the team's efforts to fix them. The driver is working hard to regain optimal performance."
     },
     {
+      "id": "5424dbeaa9dd",
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "title_fr": "BBC couvre le Grand Prix d'Abu Dhabi",
+      "title_en": "BBC covers Abu Dhabi Grand Prix",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70e9/live/11532ad0-f0c6-11f1-9105-71ad8febac3b.jpg",
+      "published_at": "2026-12-05T16:26:08+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le Grand Prix d'Abu Dhabi se déroule du 4 au 6 décembre. La BBC propose une couverture complète, incluant les diffusions en direct, les commentaires et les analyses.",
+      "summary_en": "The Abu Dhabi Grand Prix runs from December 4 to 6. BBC offers full coverage, including live broadcasts, commentary and analysis."
+    },
+    {
       "id": "deae74b84efb",
       "title": "Hamilton on Hadjar's Abu Dhabi GP pole: Red Bull no longer 'destroying' young drivers without Marko",
       "title_fr": "Hamilton félicite Hadjar pour son pole à Abu Dhabi",
@@ -286,6 +324,25 @@
       "is_breaking": false,
       "summary_fr": "Lewis Hamilton a félicité Isack Hadjar pour sa première pole en Formule 1, tout en critiquant l'ancien conseiller Helmut Marko, affirmant que des changements positifs ont eu lieu depuis son départ.",
       "summary_en": "Lewis Hamilton praised Isack Hadjar for his maiden F1 pole, then took a dig at former Red Bull adviser Helmut Marko, saying positive changes have come since the team got rid of the old guy."
+    },
+    {
+      "id": "45219fe287ae",
+      "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
+      "title_fr": "Hadjar décroche son premier pole en Formule 1 à Abu Dhabi",
+      "title_en": "Hadjar takes maiden F1 pole in Abu Dhabi",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7344/live/6950fef0-f0c7-11f1-9105-71ad8febac3b.jpg",
+      "published_at": "2026-12-05T16:13:09+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar, pilote de Red Bull, a obtenu son premier pole de la saison lors du Grand Prix d'Abu Dhabi, ouvrant la voie à une finale de championnat pleine de suspense.",
+      "summary_en": "Isack Hadjar, Red Bull's driver, secured his first Formula 1 pole at the Abu Dhabi Grand Prix, setting the stage for a thrilling season finale."
     },
     {
       "id": "53ccb373f96e",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Pirelli a annoncé l'introduction du composé C6, le plus doux, dans sa gamme 2027, afin d'augmenter le nombre de changements de pneus et de diversifier les stratégies de course.",
       "summary_en": "Pirelli announced the addition of the softest C6 compound to its 2027 tyre range, aiming to increase pit stops and offer more strategic options."
-    },
-    {
-      "id": "dab039da60aa",
-      "title": "‘They’re little traumatised kids’: Wolff’s take on why F1 drivers find it hard to put the team first | Formula 1",
-      "title_fr": "Wolff explique pourquoi les pilotes F1 peinent à privilégier l’équipe",
-      "title_en": "Wolff explains why F1 drivers struggle to put the team first",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/05/theyre-little-traumatised-kids-wolffs-take-on-why-f1-drivers-find-it-hard-to-put-the-team-first/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-04-16-49-16-5-M660436_F1_Grand_Prix_of_Abu_Dhabi_Practice.jpg",
-      "published_at": "2026-12-05T07:15:54+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff, directeur de Mercedes, affirme que les pilotes de Formule 1 ont du mal à mettre l’équipe en priorité, car ils ont grandi en se battant pour eux-mêmes durant leur carrière junior.",
-      "summary_en": "Mercedes team principal Toto Wolff says F1 drivers find it hard to put the team first because they spent their junior careers fighting for themselves."
-    },
-    {
-      "id": "c2e2ede2cee0",
-      "title": "On This Day: Hamilton draws level with Verstappen in controversial Saudi Arabian GP | Brief",
-      "title_fr": "Hamilton égalise Verstappen après une course controversée à Jeddah",
-      "title_en": "Hamilton ties Verstappen after controversial Jeddah race",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/05/on-this-day-2021-saudi-arabian-grand-prix/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2021/12/racefansdotnet-21-12-05-19-N-11-3.jpg",
-      "published_at": "2026-12-05T00:01:00+00:00",
-      "race_id": "saudi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Lors de la course de Jeddah, Hamilton a égalisé Verstappen en points, malgré une journée marquée par des tensions et des incidents. Les deux pilotes restent à égalité dans le championnat.",
-      "summary_en": "During the Jeddah race, Hamilton tied Verstappen on points amid a tense, incident‑laden event. Both drivers remain level in the championship standings."
-    },
-    {
-      "id": "1da948a68ddb",
-      "title": "Bradley Lord flags Mercedes Abu Dhabi mystery after Qatar success",
-      "title_fr": "Mercedes subit un choc à Yas Marina après victoire au Qatar",
-      "title_en": "Mercedes suffers crash at Yas Marina after Qatar win",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/bradley-lord-flags-mercedes-urgent-abu-dhabi-mystery-after-qatar-rout-half-a-second-off/10880478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPaaO0/s6/andrea-kimi-antonelli-mercedes-a10880478-b705-2.jpg",
-      "published_at": "2026-12-04T22:53:16+00:00",
-      "race_id": "qatar",
-      "category": "accident",
-      "tags": [
-        "accident"
-      ],
-      "importance": 90,
-      "is_breaking": false,
-      "summary_fr": "Après avoir dominé à Losail, Mercedes a percuté un mur à Yas Marina lors de la séance d’essai du Grand Prix d’Abu Dhabi 2026. L’incident soulève des questions sur la sécurité du véhicule.",
-      "summary_en": "After dominating at Losail, Mercedes crashed into a wall during the second practice for the 2026 Abu Dhabi Grand Prix. The incident raises concerns about the car’s safety."
     }
   ]
 }
