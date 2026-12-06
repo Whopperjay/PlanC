@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T13:00:23Z",
-  "model": "claude",
+  "generated_at": "2026-12-06T03:38:57Z",
+  "model": "openai/gpt-oss-120b",
   "predictions": [
     {
       "event_id": "barcelona_grand_prix",
@@ -247,15 +247,15 @@
       "race_id": "abu_dhabi",
       "session_type": "grand_prix",
       "session_date": "2026-12-06T13:00:00+00:00",
-      "p1": "norris",
-      "p2": "antonelli",
-      "p3": "russell",
-      "reasoning_fr": "Norris a dominé les EL3 à Yas Marina devant Russell, signe que McLaren a trouvé un bon rythme sur ce tracé. Mercedes reste la référence de la saison : Antonelli, leader avec 427 points, est le plus régulier, et Russell s'est montré rapide ce week-end. Verstappen reste une menace, mais Red Bull paraît en retrait ici.",
-      "reasoning_en": "Norris topped FP3 at Yas Marina ahead of Russell, a sign that McLaren has found good pace on this layout. Mercedes remains the benchmark this season: Antonelli, the leader on 427 points, is the most consistent, and Russell has looked quick all weekend. Verstappen is still a threat, but Red Bull seems a step behind here.",
+      "p1": "antonelli",
+      "p2": "russell",
+      "p3": "max_verstappen",
+      "reasoning_fr": "Antonelli part en pole position grâce à son rythme exceptionnel en qualification et à son leadership dans le championnat. Russell, deuxième sur la grille, bénéficie d'une grande expérience de course et d'une gestion de pneus fiable, ce qui le place en bonne position pour contester le podium. Verstappen, malgré une 4e place en qualif, possède la meilleure performance en course de la saison et pourr",
+      "reasoning_en": "Antonelli starts from pole after showing outstanding one‑lap speed and leading the championship, giving him a clear track advantage. Russell, second on the grid, brings extensive race experience and consistent tyre management, positioning him well for a podium fight. Verstappen, despite qualifying fourth, has the strongest race pace of the year and can use optimal pit‑stop strategy to climb the fi",
       "confidence": "medium",
-      "key_factor_fr": "Rythme de McLaren en EL3 face à la régularité Mercedes",
+      "key_factor_fr": "Position de grille + gestion des pneus",
       "news_used_ids": [],
-      "generated_at": "2026-12-05T13:00:14Z"
+      "generated_at": "2026-12-06T03:38:56Z"
     }
   ]
 }
