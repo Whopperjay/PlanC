@@ -1,7 +1,140 @@
 {
-  "last_updated": "2026-12-06T09:43:32Z",
+  "last_updated": "2026-12-06T12:46:54Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "9083889160b3",
+      "title": "McLaren details Gianpiero Lambiase's future F1 role and agreement with Red Bull",
+      "title_fr": "McLaren annonce le futur rôle de Gianpiero Lambiase et son accord avec Red Bull",
+      "title_en": "McLaren outlines Gianpiero Lambiase's future F1 role and agreement with Red Bull",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880922/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6gplLMm0/s6/oracle-red-bull-racing-team-ra.jpg",
+      "published_at": "2026-12-06T11:13:59+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "McLaren a révélé que Gianpiero Lambiase assumera un rôle clé en Formule 1 et a conclu un accord avec Red Bull. Le pilote et l'ingénieur resteront proches malgré la fin de leur partenariat.",
+      "summary_en": "McLaren revealed that Gianpiero Lambiase will take on a key role in Formula 1 and has signed an agreement with Red Bull. The driver and engineer will remain close despite the end of their partnership."
+    },
+    {
+      "id": "aca9571731d0",
+      "title": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
+      "title_fr": "McLaren précise le futur rôle de Lambiase et son accord avec Red Bull",
+      "title_en": "McLaren outlines Lambiase’s future role and agreement with Red Bull",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880940/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
+      "published_at": "2026-12-06T10:53:20+00:00",
+      "race_id": "abudhabi",
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "McLaren a détaillé le futur rôle de Gianpiero Lambiase en Formule 1 et son accord avec Red Bull, après son départ de l’équipe. Le pilote et l’ingénieur resteront amis, selon Verstappen.",
+      "summary_en": "McLaren has outlined Gianpiero Lambiase’s future role in Formula 1 and his agreement with Red Bull following his departure from the team. The driver and engineer will remain friends, says Verstappen."
+    },
+    {
+      "id": "30b867f78a78",
+      "title": "McLaren on Abu Dhabi fight with Red Bull: 'Max Verstappen will want to win, not play tactical games'",
+      "title_fr": "McLaren prédit que Verstappen cherchera la victoire à Abu Dhabi",
+      "title_en": "McLaren predicts Verstappen will chase victory in Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclaren-on-abu-dhabi-fight-with-red-bull-max-verstappen-will-want-to-win-not-play-tactical-games/10880926/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0JXRy5yY/s6/isack-hadjar-red-bull-racing-m.jpg",
+      "published_at": "2026-12-06T10:38:57+00:00",
+      "race_id": "abudhabi",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Le directeur de McLaren, Andrea Stella, estime que Max Verstappen ne jouera pas de jeux tactiques à Abu Dhabi, mais cherchera la victoire pour sécuriser la troisième place du championnat.",
+      "summary_en": "McLaren boss Andrea Stella says Max Verstappen will not play tactical games at Abu Dhabi, but will aim for the win to secure third place in the championship."
+    },
+    {
+      "id": "a98732cc7e27",
+      "title": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
+      "title_fr": "Mercedes prépare 2027 après Abu Dhabi",
+      "title_en": "Mercedes gears up for 2027 after Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880896/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0JXRyvpY/s6/george-russell-mercedes-2.jpg",
+      "published_at": "2026-12-06T10:28:50+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Mercedes a sacrifié la performance pour tester à Abu Dhabi, laissant ses pilotes dépasser en pole par Red Bull. Le constructeur analyse ces résultats pour affiner sa stratégie 2027.",
+      "summary_en": "Mercedes sacrificed performance for testing at Abu Dhabi, letting its drivers fall to pole by Red Bull. The team is reviewing the results to fine‑tune its 2027 strategy."
+    },
+    {
+      "id": "5c5640b382c4",
+      "title": "Abu Dhabi GP lands 10-year contract extension with F1 until 2040",
+      "title_fr": "Abu Dhabi prolonge son contrat de 10 ans jusqu'en 2040",
+      "title_en": "Abu Dhabi extends contract to 2040",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL5rQ0/s6/charles-leclerc-ferrari-2.jpg",
+      "published_at": "2026-12-06T10:17:37+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le Grand Prix d'Abu Dhabi a signé une extension de contrat de 10 ans, garantissant la présence du circuit Yas Marina comme finale de la saison jusqu'en 2040.",
+      "summary_en": "Abu Dhabi Grand Prix has secured a 10‑year extension, ensuring the Yas Marina Circuit hosts the season finale through 2040."
+    },
+    {
+      "id": "0d542ecb3004",
+      "title": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
+      "title_fr": "Mercedes se prépare pour 2027 après Abu Dhabi",
+      "title_en": "Mercedes gears up for 2027 after Abu Dhabi",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJkq0/s6/george-russell-mercedes-andrea-2.jpg",
+      "published_at": "2026-12-06T10:13:45+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Mercedes a sacrifié la performance pour tester plus tôt à Abu Dhabi, laissant ses pilotes dépasser par Red Bull. Cette décision pourrait influencer la saison 2027.",
+      "summary_en": "Mercedes sacrificed performance for early testing in Abu Dhabi, letting its drivers be beaten to pole by Red Bull. The move could shape the 2027 season."
+    },
+    {
+      "id": "e82a1df2fb93",
+      "title": "Abu Dhabi GP lands 10-year contract extension with F1 until 2040",
+      "title_fr": "Abu Dhabi prolonge son contrat avec la F1 jusqu'en 2040",
+      "title_en": "Abu Dhabi extends F1 contract until 2040",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880902/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qe8m832/s6/f1-cars-lined-up-at-the-start-.jpg",
+      "published_at": "2026-12-06T10:12:19+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le Grand Prix d'Abu Dhabi a signé une extension de 10 ans, garantissant la présence de la F1 au circuit Yas Marina jusqu'en 2040. Le dernier contrat expirait en 2024.",
+      "summary_en": "Abu Dhabi has secured a 10‑year extension, keeping the F1 season finale at Yas Marina until 2040. The previous contract was set to expire in 2024."
+    },
     {
       "id": "6a0e3224b1ed",
       "title": "Zak Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
@@ -628,139 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Isack Hadjar a obtenu son premier place de tête lors de la qualification du Grand Prix d'Abu Dhabi",
       "summary_en": "Isack Hadjar secured his first career pole position in Abu Dhabi qualifying, beating the two Mercedes"
-    },
-    {
-      "id": "82f441555120",
-      "title": "Social Media: Albon wears special helmet for final grand prix with race engineer Urwin | Brief",
-      "title_fr": "Albon porte casque spécial pour son dernier Grand Prix, hommage à son ingénieur de course",
-      "title_en": "Albon dons special helmet for final Grand Prix, pays tribute to race engineer",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/05/social-media-albon-wears-special-helmet-for-final-grand-prix-with-race-engineer-urwin/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/albon-urwin.jpg",
-      "published_at": "2026-12-05T14:05:14+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Albon a arboré un casque unique lors de son dernier Grand Prix à Yas Marina, en hommage à son ingénieur de course, Urwin. Ce geste symbolise leur collaboration étroite",
-      "summary_en": "Albon wore a custom helmet during his final Grand Prix at Yas Marina, paying tribute to his race engineer Urwin. The gesture highlighted their close partnership"
-    },
-    {
-      "id": "8bde5433bf63",
-      "title": "Inside Lewis Hamilton's sold-out $19,500 suite at the F1 Abu Dhabi GP",
-      "title_fr": "Suite de Lewis Hamilton à Abu Dhabi : 19 500 $ pour un siège exclusif",
-      "title_en": "Lewis Hamilton's $19,500 Abu Dhabi suite",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/inside-lewis-hamiltons-sold-out-19500-suite-at-the-f1-abu-dhabi-gp/10880695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXb1yK2/s6/lewis-hamilton-ferrari-a10880695-b708-2.jpg",
-      "published_at": "2026-12-05T14:02:56+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Lewis Hamilton a vendu son suite exclusive, la House 44, pour 19 500 $ lors du Grand Prix d'Abu Dhabi. Le siège, situé au-dessus de la pitlane, a été complet en un instant.",
-      "summary_en": "Lewis Hamilton sold his exclusive House 44 suite for $19,500 at the Abu Dhabi Grand Prix. The seat, located above the pitlane, sold out instantly."
-    },
-    {
-      "id": "9c0c164c6af8",
-      "title": "Featured Comment: Stroll got “lenient” penalty for Piastri incident | Formula 1",
-      "title_fr": "Stroll pénalisé de façon indulgente après l'incident Piastri",
-      "title_en": "Stroll receives lenient penalty after Piastri incident",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/05/featured-comment-stroll-got-lenient-penalty-for-piastri-incident/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-13-35-57-1-2308361734.jpg",
-      "published_at": "2026-12-05T13:14:50+00:00",
-      "race_id": null,
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Aston Martin, Lance Stroll, a reçu une pénalité jugée trop clémente pour son action potentiellement dangereuse lors de l'incident avec Oscar Piastri. La sanction a suscité des réactions mitigées.",
-      "summary_en": "Aston Martin driver Lance Stroll received a lenient penalty for his potentially dangerous move in the incident with Oscar Piastri. The sanction sparked mixed reactions."
-    },
-    {
-      "id": "3d9b9600b79e",
-      "title": "Norris leads Russell in uneventful final practice session at Yas Marina | Formula 1",
-      "title_fr": "Norris mène Russell en séance de pratique finale sans incident à Yas Marina",
-      "title_en": "Norris leads Russell in uneventful final practice session at Yas Marina",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/05/norris-leads-russell-in-uneventful-final-practice-session-at-yas-marina/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-05-14-49-32-1.jpg",
-      "published_at": "2026-12-05T11:42:13+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris a mené la séance de pratique finale de 2027 pour McLaren, tandis que les voitures à moteur Mercedes ont occupé les trois premières places. Russell a suivi de près, mais sans incident notable.",
-      "summary_en": "Lando Norris topped the final practice session of 2027 for McLaren, with Mercedes-powered cars claiming the top three spots. Russell followed closely, but the session remained uneventful."
-    },
-    {
-      "id": "d90ac200ce2b",
-      "title": "F1 Abu Dhabi GP: Lando Norris leads spinning George Russell in FP3",
-      "title_fr": "Norris dépasse Russell en FP3 à Abu Dhabi",
-      "title_en": "Norris beats Russell in FP3 at Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-fp3-report/10880637/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YXyK74j6/s6/lando-norris-mclaren-2.jpg",
-      "published_at": "2026-12-05T11:41:59+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris a établi un temps plus d'un dixième de seconde de plus que George Russell en FP3 sur le circuit de Yas Marina. Max Verstappen a eu du mal à gérer le manque de sous-virage, terminant quatrième.",
-      "summary_en": "Lando Norris set a lap more than a tenth of a second faster than George Russell in FP3 at Yas Marina. Max Verstappen struggled with understeer, finishing fourth."
-    },
-    {
-      "id": "7e8c58648bcb",
-      "title": "F1 Abu Dhabi GP: Norris gives McLaren advantage by topping final practice",
-      "title_fr": "Norris donne l'avantage à McLaren en fin de test",
-      "title_en": "Norris gives McLaren advantage by topping final practice",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-norris-gives-mclaren-advantage-by-topping-final-practice/10880639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZJRE2/s6/lando-norris-mclaren.jpg",
-      "published_at": "2026-12-05T11:39:23+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris a franchi la barre du dernier test d'entraînement à Abu Dhabi, dépassant George Russell de plus d'un dixième de seconde. Max Verstappen a été ralenti par un sous-virage, se classant quatrième.",
-      "summary_en": "Lando Norris topped the final practice session at Abu Dhabi, beating George Russell by more than a tenth of a second. Max Verstappen struggled with understeer, finishing fourth."
-    },
-    {
-      "id": "63b7af510d93",
-      "title": "Spotlight: Red Bull adds rotary engine to turn 1987 F1 chassis into drift car | Brief",
-      "title_fr": "Red Bull transforme un monocoque 1987 en voiture de drift",
-      "title_en": "Red Bull turns 1987 F1 chassis into drift car",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/05/spotlight-red-bull-adds-rotary-engine-to-turn-1987-f1-chassis-into-drift-car/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-05-11-15-01-11.jpg",
-      "published_at": "2026-12-05T11:30:15+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a équipé un monocoque de 1987 d'un moteur rotatif pour le convertir en voiture de drift, démontrant l'ingéniosité de la marque dans la réinvention de pièces historiques.",
-      "summary_en": "Red Bull fitted a 1987 F1 chassis with a rotary engine to turn it into a drift car, showcasing the team's ingenuity in repurposing historic components."
     }
   ]
 }
