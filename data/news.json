@@ -1,7 +1,121 @@
 {
-  "last_updated": "2026-12-07T10:41:58Z",
+  "last_updated": "2026-12-07T13:44:07Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "82c00f5488f9",
+      "title": "Zak Brown releases statement after late Lando Norris penalty cost McLaren P3 in championship",
+      "title_fr": "Zak Brown dénonce la pénalité de Norris qui a coûté le P3 à McLaren",
+      "title_en": "Zak Brown condemns Norris penalty that cost McLaren P3",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/zak-brown-releases-statement-after-late-lando-norris-penalty-cost-mclaren-p3-in-championship/10881279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881279-b706-2.jpg",
+      "published_at": "2026-12-07T12:25:34+00:00",
+      "race_id": "abudhabi",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "Le directeur général de McLaren, Zak Brown, a publié un communiqué après la pénalité de Lando Norris à Abu Dhabi, qui a fait chuter l'équipe de quatrième à troisième place du championnat des constructeurs.",
+      "summary_en": "McLaren CEO Zak Brown released a statement after Lando Norris's Abu Dhabi penalty, which dropped the team from fourth to third in the constructors' championship."
+    },
+    {
+      "id": "9328f38f6f8f",
+      "title": "Max Verstappen: \"I'm not touching this car ever again, maybe only to clean it\"",
+      "title_fr": "Verstappen refuse de toucher son bolide après Abu Dhabi",
+      "title_en": "Verstappen vows never to touch his car again after Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-07T12:22:00+00:00",
+      "race_id": "bahrain",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a déclaré qu'il ne toucherait plus son bolide après la fin de la saison à Abu Dhabi, se limitant à le nettoyer. Il a critiqué les nouvelles règles techniques et l'« engine formula ».",
+      "summary_en": "Max Verstappen said he would never touch his car again after Abu Dhabi, only cleaning it. He criticized the new technical regulations and called the engine formula 'Formula E on steroids'."
+    },
+    {
+      "id": "2d4e6ff2f25b",
+      "title": "Mike Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
+      "title_fr": "Mike Krack quitte Aston Martin après la saison 2026",
+      "title_en": "Mike Krack departs Aston Martin after 2026 season",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mike-krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881237/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7v44b6/s6/mike-krack-aston-martin-chief-.jpg",
+      "published_at": "2026-12-07T11:31:35+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Le directeur général Mike Krack quitte Aston Martin à la fin de la saison 2026, après avoir dirigé l’équipe depuis 2022. La décision intervient après la dernière course du championnat.",
+      "summary_en": "Mike Krack, Aston Martin's team principal since 2022, has announced his departure at the end of the 2026 season following the final race. The move comes after a successful tenure."
+    },
+    {
+      "id": "3bf58d4d313a",
+      "title": "Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
+      "title_fr": "Krack quitte Aston Martin après la saison 2026",
+      "title_en": "Krack leaves Aston Martin after 2026 season",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881245/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyK4XGY/s6/mike-krack-aston-martin-chief--2.jpg",
+      "published_at": "2026-12-07T11:31:18+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Mike Krack, le directeur technique d'Aston Martin, quitte l'équipe à la fin de la saison 2026. Son départ ouvre la voie à un nouveau leadership.",
+      "summary_en": "Mike Krack, Aston Martin's team principal, departs after the 2026 season, paving the way for new leadership."
+    },
+    {
+      "id": "f9495633fee4",
+      "title": "Why Carlos Sainz can't believe rivals are skipping Abu Dhabi F1 tyre test",
+      "title_fr": "Sainz étonné que les rivaux évitent le test de pneus à Abu Dhabi",
+      "title_en": "Sainz shocked as rivals skip Abu Dhabi tyre test",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-carlos-sainz-cant-believe-rivals-are-skipping-abu-dhabi-f1-tyre-test/10881183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoJ4wY/s6/carlos-sainz-williams-sergio-p.jpg",
+      "published_at": "2026-12-07T11:01:06+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Williams, Carlos Sainz, a exprimé son étonnement face à l'absence de nombreux concurrents de la catégorie intermédiaire lors du test de pneus de Pirelli à Abu Dhabi. Il s'interroge sur les raisons de cette décision.",
+      "summary_en": "Williams driver Carlos Sainz expressed surprise at the absence of many midfield rivals during Pirelli's tyre test in Abu Dhabi, questioning why they chose to skip the session."
+    },
+    {
+      "id": "761c0be931f2",
+      "title": "Max Verstappen hailed after \"very emotional\" Abu Dhabi win: \"Lump in my throat\"",
+      "title_fr": "Verstappen salué après une victoire très émotive à Abu Dhabi",
+      "title_en": "Verstappen hailed after emotional Abu Dhabi win",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-hailed-after-very-emotional-abu-dhabi-win-lump-in-my-throat/10881224/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvNmwY/s6/max-verstappen-red-bull-racing-a10881224-b707-2.jpg",
+      "published_at": "2026-12-07T10:53:02+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a remporté le Grand Prix d'Abu Dhabi en passant Oscar Piastri, déclenchant une réaction très émotive. Le pilote, en dernière course avec son ingénieur Gianpiero Lambiase, a également perdu son oncle Johan",
+      "summary_en": "Max Verstappen won the Abu Dhabi Grand Prix after overtaking Oscar Piastri, sparking a very emotional reaction. The driver, in his last race with engineer Gianpiero Lambiase, also lost his uncle Johan"
+    },
     {
       "id": "09eb04c0019f",
       "title": "Red Bull and McLaren \"have a plan\" for Gianpiero Lambiase switch",
@@ -647,120 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a remporté le Grand Prix d'Abu Dhabi, tandis que McLaren se classe troisième du championnat des constructeurs, sujet d'une enquête.",
       "summary_en": "Max Verstappen won the Abu Dhabi Grand Prix, while McLaren finished third in the constructors' championship, a result under investigation."
-    },
-    {
-      "id": "996fad3b3c59",
-      "title": "Five quick takeaways from spectacular Abu Dhabi GP",
-      "title_fr": "Verstappen domine Abu Dhabi, McLaren surprend par stratégie",
-      "title_en": "Verstappen dominates Abu Dhabi, McLaren surprises with strategy",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-abu-dhabi-gp/10880964/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdb8Y/s6/valtteri-bottas-cadillac-racin.jpg",
-      "published_at": "2026-12-06T14:49:01+00:00",
-      "race_id": "netherlands",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a mené la finale d'Abu Dhabi, mais la stratégie de McLaren a donné l'avantage à ses pilotes. Le Néerlandais a toutefois critiqué la performance de sa voiture.",
-      "summary_en": "Max Verstappen led the Abu Dhabi finale, but McLaren's strategy gave its drivers the edge. The Dutchman still complained about his car's performance."
-    },
-    {
-      "id": "471ebf430246",
-      "title": "F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller",
-      "title_fr": "Verstappen triomphe à Abu Dhabi après dépassement de Piastri",
-      "title_en": "Verstappen wins Abu Dhabi GP after penultimate‑lap pass of Piastri",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyJDq6/s6/lando-norris-mclaren-max-verst-2.jpg",
-      "published_at": "2026-12-06T14:46:02+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a remporté le Grand Prix d'Abu Dhabi en dépassant Oscar Piastri sur le 57e tour, son cinquième victoire de la saison. McLaren s'est classé troisième du championnat des constructeurs, Red Bull derrière.",
-      "summary_en": "Max Verstappen won the Abu Dhabi Grand Prix after passing Oscar Piastri on the penultimate lap, securing his fifth victory of the season. McLaren finished third in the constructors' standings, with Red Bull behind."
-    },
-    {
-      "id": "982cf9c575b1",
-      "title": "F1 Abu Dhabi GP: Max Verstappen beats Oscar Piastri to sensational victory",
-      "title_fr": "Verstappen passe Piastri à l'avant-dernière ligne pour gagner Abu Dhabi",
-      "title_en": "Verstappen beats Piastri in Abu Dhabi with penultimate-lap pass",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-race-report-10880975/10880975/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGjO5Y/s6/max-verstappen-red-bull-racing-2.jpg",
-      "published_at": "2026-12-06T14:45:01+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a battu Oscar Piastri en franchissant la ligne d'arrivée à l'avant-dernière tour, remportant ainsi la finale de la saison 2026 à Abu Dhabi. McLaren a terminé troisième du championnat des constructeurs.",
-      "summary_en": "Max Verstappen beat Oscar Piastri with a penultimate-lap pass to win the 2026 season finale in Abu Dhabi. McLaren finished third in the constructors' championship."
-    },
-    {
-      "id": "33e787e6880f",
-      "title": "Rate the race: 2026 Abu Dhabi Grand Prix | Formula 1",
-      "title_fr": "Abu Dhabi 2026 : votre verdict sur la course",
-      "title_en": "Abu Dhabi 2026: Share Your Verdict on the Race",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/06/rate-the-race-2026-abu-dhabi-grand-prix/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-14-05-08-6-SI202612060217.jpg",
-      "published_at": "2026-12-06T14:31:21+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Le Grand Prix d'Abu Dhabi 2026 a été jugé par les fans. Partagez votre avis sur la performance des pilotes et la stratégie des équipes.",
-      "summary_en": "The 2026 Abu Dhabi Grand Prix was evaluated by fans. Share your thoughts on driver performances and team strategies."
-    },
-    {
-      "id": "484ab92075d4",
-      "title": "2026 Abu Dhabi Grand Prix in pictures | F1 Pictures",
-      "title_fr": "Grand Prix d'Abu Dhabi 2026 : photos de Yas Marina",
-      "title_en": "2026 Abu Dhabi Grand Prix: Yas Marina photos",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-in-pictures/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-14-05-40-2-SI202612060194.jpg",
-      "published_at": "2026-12-06T14:19:04+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le Grand Prix d'Abu Dhabi 2026 à Yas Marina est présenté à travers une série de photos. Les images montrent le circuit et les préparatifs de la course.",
-      "summary_en": "The 2026 Abu Dhabi Grand Prix at Yas Marina is showcased through a series of photos. The images depict the circuit and the race preparations."
-    },
-    {
-      "id": "78ce3236dc8e",
-      "title": "Oliver Bearman asked to sign $1.2million Richard Mille on a yacht at Abu Dhabi GP",
-      "title_fr": "Bearman signe une montre Richard Mille de 1,2 million de dollars",
-      "title_en": "Bearman signs a $1.2 million Richard Mille on a yacht at Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/oliver-bearman-asked-to-sign-12million-richard-mille-on-a-yacht-at-abu-dhabi-gp/10880981/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qed1mP2/s6/oliver-bearman-haas-f1-team-a10880981-b708-2.jpg",
-      "published_at": "2026-12-06T14:09:14+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Haas Oliver Bearman a signé une montre Richard Mille d’une valeur de 1,2 million de dollars sur un yacht pendant le week-end du Grand Prix d’Abu Dhabi. L’incident a fait le buzz sur les réseaux sociaux.",
-      "summary_en": "Haas driver Oliver Bearman signed a $1.2 million Richard Mille watch on a yacht during the Abu Dhabi Grand Prix weekend, sparking a social media buzz."
     }
   ]
 }
