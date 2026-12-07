@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T19:48:34Z",
+  "last_updated": "2026-12-07T22:51:05Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
     {
@@ -96,6 +96,25 @@
       "is_breaking": false,
       "summary_fr": "Nico Rosberg a déclaré que les nouvelles règles de 2026 favorisent certains pilotes et pénalisent d’autres, tout en avertissant Mercedes de la vitesse de développement.",
       "summary_en": "Nico Rosberg said the 2026 rule changes benefit some drivers while disadvantaging others, and warned Mercedes about their development pace."
+    },
+    {
+      "id": "1901c0c7f988",
+      "title": "“Stay ahead”: McLaren’s instruction to Norris which led to costly post-race penalty | Formula 1",
+      "title_fr": "McLaren pénalisé après instruction à Norris",
+      "title_en": "McLaren penalised after instruction to Norris",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/07/stay-ahead-mclarens-instruction-to-norris-which-led-to-costly-post-race-penalty/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-18-04-15-1-2308388776.jpg",
+      "published_at": "2026-12-07T16:19:02+00:00",
+      "race_id": null,
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "McLaren a donné l'ordre à Lando Norris de laisser passer George Russell, erreur qui a entraîné une pénalité post‑course et la perte de la troisième place du championnat",
+      "summary_en": "McLaren instructed Lando Norris to let George Russell pass, a mistake that led to a post‑race penalty and the loss of third place in the championship"
     },
     {
       "id": "4c42daed6038",
@@ -212,6 +231,25 @@
       "summary_en": "Former champion Nico Rosberg says George Russell's 2026 slump cannot be blamed solely on bad luck, after Russell's Australian win and his third-place finish in the championship."
     },
     {
+      "id": "5233199fbeab",
+      "title": "“Stop telling me useless s*** and put me in front”: Piastri urged McLaren to swap places | Formula 1",
+      "title_fr": "Piastri exige un échange de places chez McLaren",
+      "title_en": "Piastri demands a position swap at McLaren",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/07/stop-telling-me-useless-s-and-put-me-in-front-piastri-urged-mclaren-to-swap-places/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-18-18-57-1-2308534879.jpg",
+      "published_at": "2026-12-07T14:23:00+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri a exprimé son mécontentement en demandant à McLaren de laisser Lando Norris le dépasser après qu'ils aient échangé de places dans les boxes.",
+      "summary_en": "Oscar Piastri voiced frustration, demanding McLaren let Lando Norris overtake after they swapped positions in the pits."
+    },
+    {
       "id": "4533cef628bf",
       "title": "Jolyon Palmer calls for faster F1 stewarding following Lando Norris investigation",
       "title_fr": "Palmer réclame une décision plus rapide après l'enquête sur Norris",
@@ -267,6 +305,25 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a déclaré qu'il ne toucherait plus son bolide après la fin de la saison à Abu Dhabi, se limitant à le nettoyer. Il a critiqué les nouvelles règles techniques et l'« engine formula ».",
       "summary_en": "Max Verstappen said he would never touch his car again after Abu Dhabi, only cleaning it. He criticized the new technical regulations and called the engine formula 'Formula E on steroids'."
+    },
+    {
+      "id": "9b549db9ca6a",
+      "title": "Social Media: Aston Martin’s chief trackside officer Krack leaves team | Brief",
+      "title_fr": "Krack quitte Aston Martin après cinq ans",
+      "title_en": "Krack departs Aston Martin after five years",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/07/social-media-aston-martins-chief-trackside-officer-krack-leaves-team/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-06-25-11-17-27-1-2283242871.jpg",
+      "published_at": "2026-12-07T11:49:50+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le chef de piste de l'Aston Martin, Krack, annonce son départ après cinq années passées dans l'équipe, évoquant de nouveaux défis. L'équipe se prépare à un remplaçant.",
+      "summary_en": "Aston Martin's chief trackside officer Krack leaves the team after five years, citing new challenges. The team is looking for a replacement."
     },
     {
       "id": "2d4e6ff2f25b",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Sergio Perez a reçu les louanges des fans après avoir vérifié l'état de George Russell, qui semblait étourdi, à l'Abu Dhabi. Le geste a été salué sur les réseaux.",
       "summary_en": "Sergio Perez was praised by fans after footage showed him checking on a dizzy George Russell at the Abu Dhabi Grand Prix. The gesture was widely applauded online."
-    },
-    {
-      "id": "568072ced1a8",
-      "title": "Hadjar “felt I was slowing down the team today” after falling from pole to eighth | Formula 1",
-      "title_fr": "Hadjar se sent freiner l'équipe après être passé de première place à huitième",
-      "title_en": "Hadjar felt he slowed the team after falling from pole",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/06/hadjar-felt-i-was-slowing-down-the-team-today-after-falling-from-pole-to-eighth/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-16-04-59-1-SI202612060383.jpg",
-      "published_at": "2026-12-06T16:14:49+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar, pilote de Red Bull, a déclaré qu'il avait freiné l'équipe après être passé de première place à huitième place lors du Grand Prix d'Abu Dhabi.",
-      "summary_en": "Red Bull driver Isack Hadjar said he had slowed the team after falling from pole to eighth in the Abu Dhabi Grand Prix."
-    },
-    {
-      "id": "4d61b5127a41",
-      "title": "George Russell defends Lando Norris pass as Abu Dhabi stewards investigation continues",
-      "title_fr": "Russell défend le passage de Norris alors que l'enquête d'Abu Dhabi se poursuit",
-      "title_en": "Russell defends Norris pass as Abu Dhabi stewards probe continues",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/russell-defends-norris-pass-and-says-abu-dhabi-track-limits-line-should-not-decide-title-fight/10881040/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjddJY/s6/george-russell-mercedes-a10881040-b705-2.jpg",
-      "published_at": "2026-12-06T16:12:39+00:00",
-      "race_id": "abudhabi",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "George Russell a défendu le passage de Lando Norris, alors que les commissaires d'Abu Dhabi poursuivent leur enquête. Norris a terminé quatrième, assurant la troisième place du championnat des constructeurs pour McLaren.",
-      "summary_en": "George Russell defended Lando Norris's pass as Abu Dhabi stewards continue their investigation. Norris finished fourth, securing third place in the constructors' championship for McLaren."
-    },
-    {
-      "id": "3fe8d94259e3",
-      "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
-      "title_fr": "Verstappen se remémore sa victoire émotionnelle à Abu Dhabi",
-      "title_en": "Verstappen reflects on emotional Abu Dhabi win",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-06T16:09:32+00:00",
-      "race_id": "netherlands",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a remporté son sixième Grand Prix d'Abu Dhabi, une victoire qui l'a profondément touché. Le pilote a déclaré que le GP semblait sarcastique, révélant une émotion rare.",
-      "summary_en": "Max Verstappen won his sixth Abu Dhabi Grand Prix, a win that moved him deeply. He said the race felt sarcastic, showing an unusual emotional side."
     }
   ]
 }
