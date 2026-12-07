@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-12-07T16:46:14Z",
+  "last_updated": "2026-12-07T19:48:34Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "c442db0ffa29",
+      "title": "What was behind McLaren's late pitstop – and did it really cost Oscar Piastri the win?",
+      "title_fr": "McLaren en retard : la stratégie qui a coûté la victoire à Piastri",
+      "title_en": "McLaren's Late Pitstop: Did It Cost Piastri the Win?",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/what-was-behind-mclarens-late-pitstop-and-did-it-really-cost-oscar-piastri-the-win/10881327/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoJN3Y/s6/oscar-piastri-mclaren-3.jpg",
+      "published_at": "2026-12-07T17:49:53+00:00",
+      "race_id": "abudhabi",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri a terminé la saison 2026 sur un podium, mais un arrêt aux boxes tardif de McLaren à Abu Dhabi a remis en question son potentiel de victoire. L'analyse révèle que la décision stratégique a été décisive.",
+      "summary_en": "Oscar Piastri finished the 2026 season on a podium, but McLaren's late pitstop in Abu Dhabi raised doubts about his win potential. The analysis shows the strategic decision proved decisive."
+    },
+    {
+      "id": "59d3d79a19ed",
+      "title": "McLaren’s strategy cost Oscar Piastri Abu Dhabi victory, says Jolyon Palmer",
+      "title_fr": "Stratégie McLaren empêche Piastri de remporter Abu Dhabi",
+      "title_en": "McLaren's strategy denies Piastri Abu Dhabi win",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclarens-strategy-cost-oscar-piastri-abu-dhabi-victory-says-jolyon-palmer/10881355/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QE8g6/s6/oscar-piastri-mclaren-a10881355-b706-2.jpg",
+      "published_at": "2026-12-07T17:30:14+00:00",
+      "race_id": "australia",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Jolyon Palmer affirme que la stratégie de McLaren a privé Oscar Piastri de la victoire à Abu Dhabi, où il a terminé deuxième, 1,672 seconde derrière Max Verstappen.",
+      "summary_en": "Former F1 driver Jolyon Palmer says McLaren's handling of its drivers cost Oscar Piastri the Abu Dhabi win, as the Australian finished second, 1.672 seconds behind Max Verstappen."
+    },
+    {
+      "id": "18eea586f7d0",
+      "title": "Charles Leclerc plans Maranello winter move with family to help Ferrari prepare for 2027",
+      "title_fr": "Leclerc prévoit un séjour hivernal à Maranello avec sa famille",
+      "title_en": "Leclerc plans winter stay in Maranello with family",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/charles-leclerc-plans-maranello-winter-move-with-family-to-help-ferrari-prepare-for-2027/10881352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881352-b704-2.jpg",
+      "published_at": "2026-12-07T17:12:17+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Charles Leclerc a annoncé qu’il emmènerait sa famille à Maranello pendant la pause hivernale pour préparer la saison 2027 de la Formule 1. Le pilote Ferrari a déjà terminé sixième en 2026.",
+      "summary_en": "Charles Leclerc said he will bring his family to Maranello during the winter break to prepare for the 2027 Formula 1 season. The Ferrari driver finished sixth in 2026."
+    },
+    {
+      "id": "3d1fdd563d20",
+      "title": "Who is driving in F1's post-season Abu Dhabi test?",
+      "title_fr": "Pilotes en action lors du test d'Abu Dhabi",
+      "title_en": "Drivers line up for Abu Dhabi post-season test",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/who-is-driving-in-f1s-post-season-abu-dhabi-test-10881325/10881325/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25d3aAN0/s6/pierre-gasly-alpine.jpg",
+      "published_at": "2026-12-07T17:00:19+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Les équipes de Formule 1 se réunissent à Yas Marina pour le test post-saison d'Abu Dhabi. Chaque équipe soumet deux voitures, dont une mule, afin de peaufiner leurs stratégies pour 2026.",
+      "summary_en": "Teams gather at Yas Marina for Abu Dhabi's post-season test, each sending two cars, including a mule, to fine-tune their 2026 strategies."
+    },
     {
       "id": "b76e64b7a0ff",
       "title": "Nico Rosberg names F1’s biggest 2026 regulation winners and losers",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a remporté son sixième Grand Prix d'Abu Dhabi, une victoire qui l'a profondément touché. Le pilote a déclaré que le GP semblait sarcastique, révélant une émotion rare.",
       "summary_en": "Max Verstappen won his sixth Abu Dhabi Grand Prix, a win that moved him deeply. He said the race felt sarcastic, showing an unusual emotional side."
-    },
-    {
-      "id": "8c34d5d442c2",
-      "title": "Max Verstappen reflects on emotional Abu Dhabi win: \"I thought GP was being sarcastic!\"",
-      "title_fr": "Verstappen remporte son sixième Abu Dhabi",
-      "title_en": "Verstappen wins sixth Abu Dhabi GP",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881042/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw1PQ2/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-06T16:02:04+00:00",
-      "race_id": "netherlands",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a remporté son sixième Grand Prix d'Abu Dhabi, après une remontée spectaculaire en fin de course. Le pilote néerlandais a franchi Oscar Piastri à l'avant-dernier tour pour prendre la victoire.",
-      "summary_en": "Max Verstappen secured his sixth Abu Dhabi Grand Prix after a dramatic late-stage comeback. The Dutchman passed Oscar Piastri on the penultimate lap to claim the win."
-    },
-    {
-      "id": "25421c62d546",
-      "title": "Andrea Stella defends McLaren's Oscar Piastri pit timing in Abu Dhabi: \"Nailed it\"",
-      "title_fr": "Piastri presque champion, McLaren défend son timing",
-      "title_en": "Piastri nearly champion, McLaren defends pit strategy",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/no-regrets-over-piastri-call-stella-says-mclaren-nailed-pit-timing-despite-near-miss/10881029/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNO172/s6/oscar-piastri-mclaren-a10881029-b706-2.jpg",
-      "published_at": "2026-12-06T15:52:14+00:00",
-      "race_id": "abudhabi",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Oscar Piastri a failli terminer la saison 2026 sans victoire en arrivant sur le podium à Yas Marina. McLaren a justifié son arrêt unique, mais Verstappen l'a battu de 1,672 s.",
-      "summary_en": "Oscar Piastri nearly ended a winless 2026 season by finishing on the podium in Abu Dhabi. McLaren defended its one‑stop strategy, yet Verstappen beat him by 1.672 seconds."
-    },
-    {
-      "id": "027c9474822f",
-      "title": "McLaren urges stewards to protect racing room after Lando Norris-George Russell Abu Dhabi battle",
-      "title_fr": "McLaren réclame protection de la course après l'affrontement Norris-Russell",
-      "title_en": "McLaren urges stewards to protect racing room after Norris-Russell clash",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/stella-urges-stewards-to-protect-racing-room-after-norris-russell-flashpoint/10881022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeRrm0/s6/lando-norris-mclaren-a10881022-b706-2.jpg",
-      "published_at": "2026-12-06T15:37:13+00:00",
-      "race_id": "abudhabi",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "McLaren a demandé aux commissaires de protéger la zone de course après l'affrontement entre Lando Norris et George Russell à Abu Dhabi. Le pilote a mis en avant la nécessité d'une meilleure régulation pour éviter les incidents.",
-      "summary_en": "McLaren has asked stewards to protect the racing room after the clash between Lando Norris and George Russell at Abu Dhabi. The team highlighted the need for better regulation to prevent incidents."
-    },
-    {
-      "id": "d98582e7c0e2",
-      "title": "Norris says he did not allow Russell to overtake him after going off-track | Formula 1",
-      "title_fr": "Norris nie avoir laissé Russell l'emporter après sa sortie de piste",
-      "title_en": "Norris denies letting Russell overtake after going off-track",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/06/norris-says-he-did-not-allow-russell-to-overtake-him-after-going-off-track/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-17-04-19-3-2308523676.jpg",
-      "published_at": "2026-12-06T15:34:58+00:00",
-      "race_id": null,
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris a déclaré qu'il n'avait pas laissé George Russell l'emporter après une sortie de piste, une affirmation qui pourrait influencer la décision des commissaires sur une pénalité potentielle qui coûterait des millions à McLaren",
-      "summary_en": "Lando Norris said he did not allow George Russell to overtake him after a track excursion, a claim that could sway stewards on a penalty that might cost McLaren millions"
     }
   ]
 }
