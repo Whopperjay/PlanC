@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-12-07T07:39:24Z",
+  "last_updated": "2026-12-07T10:41:58Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "09eb04c0019f",
+      "title": "Red Bull and McLaren \"have a plan\" for Gianpiero Lambiase switch",
+      "title_fr": "McLaren et Red Bull s’accordent sur le transfert de Lambiase",
+      "title_en": "McLaren and Red Bull agree on Lambiase transfer",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YW781gKY/s6/max-verstappen-and-gianpiero-l.jpg",
+      "published_at": "2026-12-07T10:05:45+00:00",
+      "race_id": "uk",
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "McLaren et Red Bull ont convenu un plan provisoire pour le transfert de Gianpiero Lambiase, ancien ingénieur de course de Max Verstappen, qui rejoindra McLaren en tant que directeur de course.",
+      "summary_en": "McLaren and Red Bull have agreed on a provisional plan for the transfer of Gianpiero Lambiase, Max Verstappen’s former race engineer, who will join McLaren as chief racing officer."
+    },
+    {
+      "id": "0b318d815fee",
+      "title": "Who slept worst last night: Lawrence Stroll",
+      "title_fr": "Aston Martin, la pire saison de 2026",
+      "title_en": "Aston Martin's worst season of 2026",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/who-slept-worst-last-night-lawrence-stroll/10881206/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdWBY/s6/lawrence-stroll.jpg",
+      "published_at": "2026-12-07T09:45:08+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "La saison 2026 a été la plus faible de l'Aston Martin moderne, avec seulement sept points, tous attribués à Fernando Alonso. Le constructeur, autrefois Force India, a terminé à la fin du championnat des constructeurs.",
+      "summary_en": "The 2026 season proved to be Aston Martin's weakest yet, with only seven points all earned by Fernando Alonso. The team, formerly Force India, finished at the bottom of the constructors' championship."
+    },
+    {
+      "id": "9f0687415e48",
+      "title": "Who slept best last night: Gianpiero Lambiase",
+      "title_fr": "GP s'extasie après la victoire de Verstappen à Abu Dhabi",
+      "title_en": "GP praises Verstappen after Abu Dhabi win",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/who-slept-best-last-night-gianpiero-lambiase/10881144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6VRQ35l6/s6/gianpiero-lambiase-red-bull-ra.jpg",
+      "published_at": "2026-12-07T09:36:54+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Le pilote GP a exprimé son admiration après la victoire de Max Verstappen à Abu Dhabi, le comparant à un conte de fées. Il a salué les 11 dernières années de Red Bull.",
+      "summary_en": "GP praised Verstappen after his Abu Dhabi win, calling it a fairy tale and thanking him for summarizing the last 11 years. He also mentioned a possible glitch in Red Bull's radio system."
+    },
+    {
+      "id": "aa9001af262f",
+      "title": "Red Bull and McLaren \"have a plan\" for Lambiase switch",
+      "title_fr": "Red Bull et McLaren prévoient le transfert de Lambiase",
+      "title_en": "Red Bull and McLaren plan Lambiase switch",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
+      "published_at": "2026-12-07T09:26:12+00:00",
+      "race_id": "uk",
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Le directeur de McLaren, Zak Brown, a confirmé qu'un accord provisoire a été conclu avec Red Bull pour que Gianpiero Lambiase, ancien ingénieur de course de Verstappen, rejoigne l'équipe en tant que directeur de la course.",
+      "summary_en": "McLaren CEO Zak Brown confirmed a provisional agreement with Red Bull for Gianpiero Lambiase, Verstappen’s former race engineer, to join McLaren as chief racing officer."
+    },
     {
       "id": "b873960fb5af",
       "title": "Leclerc says he never ‘noticed so much fuss around Ferrari’ before 2026 | Formula 1",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le pilote Haas Oliver Bearman a signé une montre Richard Mille d’une valeur de 1,2 million de dollars sur un yacht pendant le week-end du Grand Prix d’Abu Dhabi. L’incident a fait le buzz sur les réseaux sociaux.",
       "summary_en": "Haas driver Oliver Bearman signed a $1.2 million Richard Mille watch on a yacht during the Abu Dhabi Grand Prix weekend, sparking a social media buzz."
-    },
-    {
-      "id": "21d73a7f98ea",
-      "title": "Lewis Hamilton reads out his Spotify Wrapped – but Ferrari keeps his top artist secret",
-      "title_fr": "Hamilton révèle son Spotify Wrapped, Ferrari garde le secret",
-      "title_en": "Hamilton unveils his Spotify Wrapped, Ferrari keeps his top artist secret",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reads-out-his-spotify-wrapped-but-ferrari-keeps-his-top-artist-secret/10880978/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJJW0/s6/lewis-hamilton-ferrari-a10880978-b708-2.jpg",
-      "published_at": "2026-12-06T13:49:38+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a partagé son Spotify Wrapped 2026 sur Instagram, mais la Scuderia Ferrari a interrompu la vidéo avant de dévoiler ses deux artistes les plus écoutés.",
-      "summary_en": "Lewis Hamilton shared his 2026 Spotify Wrapped on Instagram, but Ferrari cut the clip before revealing his two most-played artists."
-    },
-    {
-      "id": "9083889160b3",
-      "title": "McLaren details Gianpiero Lambiase's future F1 role and agreement with Red Bull",
-      "title_fr": "McLaren annonce le futur rôle de Gianpiero Lambiase et son accord avec Red Bull",
-      "title_en": "McLaren outlines Gianpiero Lambiase's future F1 role and agreement with Red Bull",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880922/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6gplLMm0/s6/oracle-red-bull-racing-team-ra.jpg",
-      "published_at": "2026-12-06T11:13:59+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "McLaren a révélé que Gianpiero Lambiase assumera un rôle clé en Formule 1 et a conclu un accord avec Red Bull. Le pilote et l'ingénieur resteront proches malgré la fin de leur partenariat.",
-      "summary_en": "McLaren revealed that Gianpiero Lambiase will take on a key role in Formula 1 and has signed an agreement with Red Bull. The driver and engineer will remain close despite the end of their partnership."
-    },
-    {
-      "id": "aca9571731d0",
-      "title": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
-      "title_fr": "McLaren précise le futur rôle de Lambiase et son accord avec Red Bull",
-      "title_en": "McLaren outlines Lambiase’s future role and agreement with Red Bull",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880940/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
-      "published_at": "2026-12-06T10:53:20+00:00",
-      "race_id": "abudhabi",
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "McLaren a détaillé le futur rôle de Gianpiero Lambiase en Formule 1 et son accord avec Red Bull, après son départ de l’équipe. Le pilote et l’ingénieur resteront amis, selon Verstappen.",
-      "summary_en": "McLaren has outlined Gianpiero Lambiase’s future role in Formula 1 and his agreement with Red Bull following his departure from the team. The driver and engineer will remain friends, says Verstappen."
-    },
-    {
-      "id": "30b867f78a78",
-      "title": "McLaren on Abu Dhabi fight with Red Bull: 'Max Verstappen will want to win, not play tactical games'",
-      "title_fr": "McLaren prédit que Verstappen cherchera la victoire à Abu Dhabi",
-      "title_en": "McLaren predicts Verstappen will chase victory in Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclaren-on-abu-dhabi-fight-with-red-bull-max-verstappen-will-want-to-win-not-play-tactical-games/10880926/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0JXRy5yY/s6/isack-hadjar-red-bull-racing-m.jpg",
-      "published_at": "2026-12-06T10:38:57+00:00",
-      "race_id": "abudhabi",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Le directeur de McLaren, Andrea Stella, estime que Max Verstappen ne jouera pas de jeux tactiques à Abu Dhabi, mais cherchera la victoire pour sécuriser la troisième place du championnat.",
-      "summary_en": "McLaren boss Andrea Stella says Max Verstappen will not play tactical games at Abu Dhabi, but will aim for the win to secure third place in the championship."
     }
   ]
 }
