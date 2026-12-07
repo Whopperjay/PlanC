@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-06T22:31:02Z",
+  "last_updated": "2026-12-07T01:33:45Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "69b1d0111e65",
+      "title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
+      "title_fr": "Zak Brown dénonce les rumeurs Cadillac et propose de revoir les règles d'entrée",
+      "title_en": "Zak Brown blasts Cadillac stake rumors and calls for entry rule changes",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881061-b706-2.jpg",
+      "published_at": "2026-12-06T23:53:18+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le directeur général de McLaren, Zak Brown, a dénoncé les rumeurs de prise de participation de Cadillac dans la F1 et a proposé de revoir les règles d'entrée du championnat.",
+      "summary_en": "McLaren CEO Zak Brown slammed rumors of a Cadillac stake flip and floated proposals to tighten Formula One entry rules."
+    },
     {
       "id": "73941667b89c",
       "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
@@ -497,6 +516,44 @@
       "summary_en": "Max Verstappen dedicated his Abu Dhabi win to his late uncle, saying he had promised his family he would win in his honor."
     },
     {
+      "id": "20b559281fd9",
+      "title": "Verstappen passes Piastri to win his final race with Lambiase | 2026 Abu Dhabi Grand Prix report",
+      "title_fr": "Verstappen dépasse Piastri pour remporter le dernier Grand Prix d'Abu Dhabi",
+      "title_en": "Verstappen passes Piastri to win Abu Dhabi Grand Prix",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/06/verstappen-passes-piastri-to-win-his-final-race-with-lambiase/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-15-42-15-3-SI202612060431.jpg",
+      "published_at": "2026-12-06T14:53:33+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a remporté le dernier Grand Prix de la saison à Abu Dhabi en dépassant Oscar Piastri de McLaren à l'avant-dernier tour. Le pilote Red Bull a ainsi clôturé la saison en beauté.",
+      "summary_en": "Max Verstappen won the season's final race in Abu Dhabi by overtaking McLaren's Oscar Piastri on the penultimate lap, sealing a triumphant end to the championship."
+    },
+    {
+      "id": "2484308d1050",
+      "title": "2026 Abu Dhabi Grand Prix race result and final championship points | Formula 1",
+      "title_fr": "Verstappen remporte le Grand Prix d'Abu Dhabi",
+      "title_en": "Verstappen wins Abu Dhabi Grand Prix",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-14-05-16-5-SI202612060208.jpg",
+      "published_at": "2026-12-06T14:49:04+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a remporté le Grand Prix d'Abu Dhabi, tandis que McLaren se classe troisième du championnat des constructeurs, sujet d'une enquête.",
+      "summary_en": "Max Verstappen won the Abu Dhabi Grand Prix, while McLaren finished third in the constructors' championship, a result under investigation."
+    },
+    {
       "id": "996fad3b3c59",
       "title": "Five quick takeaways from spectacular Abu Dhabi GP",
       "title_fr": "Verstappen domine Abu Dhabi, McLaren surprend par stratégie",
@@ -552,6 +609,25 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a battu Oscar Piastri en franchissant la ligne d'arrivée à l'avant-dernière tour, remportant ainsi la finale de la saison 2026 à Abu Dhabi. McLaren a terminé troisième du championnat des constructeurs.",
       "summary_en": "Max Verstappen beat Oscar Piastri with a penultimate-lap pass to win the 2026 season finale in Abu Dhabi. McLaren finished third in the constructors' championship."
+    },
+    {
+      "id": "33e787e6880f",
+      "title": "Rate the race: 2026 Abu Dhabi Grand Prix | Formula 1",
+      "title_fr": "Abu Dhabi 2026 : votre verdict sur la course",
+      "title_en": "Abu Dhabi 2026: Share Your Verdict on the Race",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/06/rate-the-race-2026-abu-dhabi-grand-prix/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-14-05-08-6-SI202612060217.jpg",
+      "published_at": "2026-12-06T14:31:21+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Le Grand Prix d'Abu Dhabi 2026 a été jugé par les fans. Partagez votre avis sur la performance des pilotes et la stratégie des équipes.",
+      "summary_en": "The 2026 Abu Dhabi Grand Prix was evaluated by fans. Share your thoughts on driver performances and team strategies."
     },
     {
       "id": "78ce3236dc8e",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le Grand Prix d'Abu Dhabi a signé une extension de contrat de 10 ans, garantissant la présence du circuit Yas Marina comme finale de la saison jusqu'en 2040.",
       "summary_en": "Abu Dhabi Grand Prix has secured a 10‑year extension, ensuring the Yas Marina Circuit hosts the season finale through 2040."
-    },
-    {
-      "id": "0d542ecb3004",
-      "title": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
-      "title_fr": "Mercedes se prépare pour 2027 après Abu Dhabi",
-      "title_en": "Mercedes gears up for 2027 after Abu Dhabi",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJkq0/s6/george-russell-mercedes-andrea-2.jpg",
-      "published_at": "2026-12-06T10:13:45+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Mercedes a sacrifié la performance pour tester plus tôt à Abu Dhabi, laissant ses pilotes dépasser par Red Bull. Cette décision pourrait influencer la saison 2027.",
-      "summary_en": "Mercedes sacrificed performance for early testing in Abu Dhabi, letting its drivers be beaten to pole by Red Bull. The move could shape the 2027 season."
-    },
-    {
-      "id": "e82a1df2fb93",
-      "title": "Abu Dhabi GP lands 10-year contract extension with F1 until 2040",
-      "title_fr": "Abu Dhabi prolonge son contrat avec la F1 jusqu'en 2040",
-      "title_en": "Abu Dhabi extends F1 contract until 2040",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880902/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qe8m832/s6/f1-cars-lined-up-at-the-start-.jpg",
-      "published_at": "2026-12-06T10:12:19+00:00",
-      "race_id": "abudhabi",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le Grand Prix d'Abu Dhabi a signé une extension de 10 ans, garantissant la présence de la F1 au circuit Yas Marina jusqu'en 2040. Le dernier contrat expirait en 2024.",
-      "summary_en": "Abu Dhabi has secured a 10‑year extension, keeping the F1 season finale at Yas Marina until 2040. The previous contract was set to expire in 2024."
-    },
-    {
-      "id": "6a0e3224b1ed",
-      "title": "Zak Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
-      "title_fr": "Zak Brown critique sévèrement les propriétaires de Cadillac F1",
-      "title_en": "Zak Brown slams Cadillac F1 owners",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/zak-brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880882/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren.jpg",
-      "published_at": "2026-12-06T08:58:12+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Zak Brown, directeur de McLaren, a lancé une critique virulente contre les propriétaires de l’équipe Cadillac lors du Grand Prix d’Abu Dhabi, dénonçant un manque de substance dans leur engagement.",
-      "summary_en": "McLaren chief Zak Brown launched a harsh critique of Cadillac F1 owners at the Abu Dhabi Grand Prix, accusing them of being all show, no substance."
-    },
-    {
-      "id": "235a72d3cff0",
-      "title": "Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
-      "title_fr": "Brown critique le propriétaire de Cadillac F1",
-      "title_en": "Brown slams Cadillac F1 owner",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880887/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QeoZXY/s6/lando-norris-mclaren-valtteri--2.jpg",
-      "published_at": "2026-12-06T08:58:08+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Zak Brown a lancé une critique virulente contre les propriétaires de la Cadillac F1, affirmant que TWG n'apporte rien de concret au sport.",
-      "summary_en": "Zak Brown launched a harsh critique of the Cadillac F1 owners, saying TWG brings nothing substantial to the sport."
     }
   ]
 }
