@@ -138,46 +138,10 @@
               }
             },
             {
-              "number": "1",
+              "number": "63",
               "position": "4",
               "positionText": "4",
               "points": "12",
-              "Driver": {
-                "driverId": "norris",
-                "permanentNumber": "1",
-                "code": "NOR",
-                "url": "http://en.wikipedia.org/wiki/Lando_Norris",
-                "givenName": "Lando",
-                "familyName": "Norris",
-                "dateOfBirth": "1999-11-13",
-                "nationality": "British"
-              },
-              "Constructor": {
-                "constructorId": "mclaren",
-                "url": "https://en.wikipedia.org/wiki/McLaren",
-                "name": "McLaren",
-                "nationality": "British"
-              },
-              "grid": "7",
-              "laps": "58",
-              "status": "Finished",
-              "Time": {
-                "millis": "5265425",
-                "time": "+8.790"
-              },
-              "FastestLap": {
-                "rank": "4",
-                "lap": "33",
-                "Time": {
-                  "time": "1:27.949"
-                }
-              }
-            },
-            {
-              "number": "63",
-              "position": "5",
-              "positionText": "5",
-              "points": "10",
               "Driver": {
                 "driverId": "russell",
                 "permanentNumber": "63",
@@ -206,6 +170,42 @@
                 "lap": "40",
                 "Time": {
                   "time": "1:27.850"
+                }
+              }
+            },
+            {
+              "number": "1",
+              "position": "5",
+              "positionText": "5",
+              "points": "10",
+              "Driver": {
+                "driverId": "norris",
+                "permanentNumber": "1",
+                "code": "NOR",
+                "url": "http://en.wikipedia.org/wiki/Lando_Norris",
+                "givenName": "Lando",
+                "familyName": "Norris",
+                "dateOfBirth": "1999-11-13",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "mclaren",
+                "url": "https://en.wikipedia.org/wiki/McLaren",
+                "name": "McLaren",
+                "nationality": "British"
+              },
+              "grid": "7",
+              "laps": "58",
+              "status": "Finished",
+              "Time": {
+                "millis": "5270425",
+                "time": "+13.790"
+              },
+              "FastestLap": {
+                "rank": "4",
+                "lap": "33",
+                "Time": {
+                  "time": "1:27.949"
                 }
               }
             },

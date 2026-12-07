@@ -31677,35 +31677,10 @@
               }
             },
             {
-              "number": "1",
+              "number": "63",
               "position": "4",
               "positionText": "4",
               "points": "12",
-              "grid": "7",
-              "laps": "58",
-              "status": "Finished",
-              "Driver": {
-                "driverId": "norris",
-                "permanentNumber": "1",
-                "code": "NOR",
-                "url": "http://en.wikipedia.org/wiki/Lando_Norris",
-                "givenName": "Lando",
-                "familyName": "Norris",
-                "dateOfBirth": "1999-11-13",
-                "nationality": "British"
-              },
-              "Constructor": {
-                "constructorId": "mclaren",
-                "url": "https://en.wikipedia.org/wiki/McLaren",
-                "name": "McLaren",
-                "nationality": "British"
-              }
-            },
-            {
-              "number": "63",
-              "position": "5",
-              "positionText": "5",
-              "points": "10",
               "grid": "3",
               "laps": "58",
               "status": "Finished",
@@ -31724,6 +31699,31 @@
                 "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One",
                 "name": "Mercedes",
                 "nationality": "German"
+              }
+            },
+            {
+              "number": "1",
+              "position": "5",
+              "positionText": "5",
+              "points": "10",
+              "grid": "7",
+              "laps": "58",
+              "status": "Finished",
+              "Driver": {
+                "driverId": "norris",
+                "permanentNumber": "1",
+                "code": "NOR",
+                "url": "http://en.wikipedia.org/wiki/Lando_Norris",
+                "givenName": "Lando",
+                "familyName": "Norris",
+                "dateOfBirth": "1999-11-13",
+                "nationality": "British"
+              },
+              "Constructor": {
+                "constructorId": "mclaren",
+                "url": "https://en.wikipedia.org/wiki/McLaren",
+                "name": "McLaren",
+                "nationality": "British"
               }
             },
             {
