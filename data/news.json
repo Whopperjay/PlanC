@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-07T04:37:07Z",
+  "last_updated": "2026-12-07T07:39:24Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "b873960fb5af",
+      "title": "Leclerc says he never ‘noticed so much fuss around Ferrari’ before 2026 | Formula 1",
+      "title_fr": "Leclerc déclare qu'il n'a jamais vu autant de bruit autour de Ferrari",
+      "title_en": "Leclerc says he never saw so much fuss around Ferrari",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/07/leclerc-says-he-never-noticed-so-much-fuss-around-ferrari-before-2026/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-06-14-22-18-4.jpg",
+      "published_at": "2026-12-07T07:15:56+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Charles Leclerc explique que l'attention médiatique portée à Ferrari est exceptionnellement forte cette saison, après ses affrontements avec Lewis Hamilton.",
+      "summary_en": "Charles Leclerc says the media focus on Ferrari has been unusually intense this season, following his clashes with Lewis Hamilton."
+    },
     {
       "id": "69b1d0111e65",
       "title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le directeur de McLaren, Andrea Stella, estime que Max Verstappen ne jouera pas de jeux tactiques à Abu Dhabi, mais cherchera la victoire pour sécuriser la troisième place du championnat.",
       "summary_en": "McLaren boss Andrea Stella says Max Verstappen will not play tactical games at Abu Dhabi, but will aim for the win to secure third place in the championship."
-    },
-    {
-      "id": "a98732cc7e27",
-      "title": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
-      "title_fr": "Mercedes prépare 2027 après Abu Dhabi",
-      "title_en": "Mercedes gears up for 2027 after Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880896/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0JXRyvpY/s6/george-russell-mercedes-2.jpg",
-      "published_at": "2026-12-06T10:28:50+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Mercedes a sacrifié la performance pour tester à Abu Dhabi, laissant ses pilotes dépasser en pole par Red Bull. Le constructeur analyse ces résultats pour affiner sa stratégie 2027.",
-      "summary_en": "Mercedes sacrificed performance for testing at Abu Dhabi, letting its drivers fall to pole by Red Bull. The team is reviewing the results to fine‑tune its 2027 strategy."
     }
   ]
 }
