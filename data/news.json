@@ -1,7 +1,159 @@
 {
-  "last_updated": "2026-12-07T13:44:07Z",
+  "last_updated": "2026-12-07T16:46:14Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "b76e64b7a0ff",
+      "title": "Nico Rosberg names F1’s biggest 2026 regulation winners and losers",
+      "title_fr": "Rosberg identifie les gagnants et perdants de la réforme 2026",
+      "title_en": "Rosberg names 2026 regulation winners and losers",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea-a10879857-b708-3.jpg",
+      "published_at": "2026-12-07T16:25:54+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Nico Rosberg a déclaré que les nouvelles règles de 2026 favorisent certains pilotes et pénalisent d’autres, tout en avertissant Mercedes de la vitesse de développement.",
+      "summary_en": "Nico Rosberg said the 2026 rule changes benefit some drivers while disadvantaging others, and warned Mercedes about their development pace."
+    },
+    {
+      "id": "4c42daed6038",
+      "title": "Lewis Hamilton and Charles Leclerc praised for 'serene end to tumultuous' run of F1 races",
+      "title_fr": "Hamilton et Leclerc terminent la saison en beauté après tensions à Ferrari",
+      "title_en": "Hamilton and Leclerc finish season on a high after Ferrari tensions",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-praised-for-serene-end-to-tumultuous-run-of-f1-races/10881336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedx9O2/s6/charles-leclerc-ferrari-lewis-a10881336-b704-2.jpg",
+      "published_at": "2026-12-07T16:14:30+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton et Charles Leclerc ont terminé sixième et septième à Abu Dhabi, clôturant la saison 2026 sur une note sereine malgré les tensions internes à Ferrari, saluées par James Hinchcliffe.",
+      "summary_en": "Lewis Hamilton and Charles Leclerc finished sixth and seventh at Abu Dhabi, ending the 2026 season on a calm note after internal Ferrari tensions, praised by James Hinchcliffe."
+    },
+    {
+      "id": "9a2a0c33ffa3",
+      "title": "Fernando Alonso: Aston Martin's F1 car was \"borderline unsafe\" in 2026",
+      "title_fr": "Alonso qualifie la voiture Aston Martin de quasi dangereuse en 2026",
+      "title_en": "Alonso calls Aston Martin's 2026 car borderline unsafe",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/fernando-alonso-aston-martins-f1-car-was-borderline-unsafe-in-2026/10881276/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyJe46/s6/fernando-alonso-aston-martin-r.jpg",
+      "published_at": "2026-12-07T15:54:26+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Fernando Alonso a déclaré que la voiture Aston Martin de 2026 était quasi dangereuse, après une saison la plus mauvaise depuis 2001, avec seulement sept points sur 23 courses.",
+      "summary_en": "Fernando Alonso said Aston Martin's 2026 car was borderline unsafe after his worst season since 2001, scoring only seven points in 23 races."
+    },
+    {
+      "id": "84617203b5ef",
+      "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
+      "title_fr": "Audi prépare un nouveau moteur pour 2028, vise le titre en 2030",
+      "title_en": "Audi builds new engine for 2028, targets 2030 title",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6O7zVXX6/s6/nico-hulkenberg-audi-f1-team-2.jpg",
+      "published_at": "2026-12-07T15:00:47+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Audi travaille sur un nouveau moteur pour la saison 2028 afin de devenir prétendant au titre en 2030, après une première saison en 8e position.",
+      "summary_en": "Audi is developing a new engine for the 2028 season to become a title contender by 2030, following an eighth-place finish in its debut year."
+    },
+    {
+      "id": "23bb0f96203b",
+      "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
+      "title_fr": "Audi prépare un nouveau moteur pour 2028, vise le titre en 2030",
+      "title_en": "Audi builds new engine for 2028, targets 2030 title",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881234/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw13x2/s6/gabriel-bortoleto-audi-f1-team.jpg",
+      "published_at": "2026-12-07T15:00:34+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Mattia Binotto a annoncé que Audi travaille sur un moteur pour la saison 2028 afin de devenir un prétendant au championnat en 2030. Le constructeur a terminé huitième en 2023 avec 29 points.",
+      "summary_en": "Mattia Binotto revealed that Audi is developing a new engine for the 2028 Formula 1 season, aiming to become a championship contender by 2030. The German marque finished eighth in 2023 with 29 points."
+    },
+    {
+      "id": "12167d82e441",
+      "title": "\"I'll disconnect the radio\" - What was behind Charles Leclerc's Ferrari team order frustration",
+      "title_fr": "Leclerc mécontent de l'ordre de Ferrari à Abu Dhabi",
+      "title_en": "Leclerc upset over Ferrari team order at Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/ill-disconnect-the-radio-what-was-behind-charles-leclercs-team-order-frustration/10881239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaROg2/s6/charles-leclerc-ferrari.jpg",
+      "published_at": "2026-12-07T14:31:19+00:00",
+      "race_id": "abudhabi",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Charles Leclerc a exprimé son mécontentement après que Ferrari ait imposé un ordre de course à Abu Dhabi, le laissant sixième alors que Lewis Hamilton l'a dépassé de 1,2 seconde. La radio de l'équipe a révélé une réalité différente.",
+      "summary_en": "Charles Leclerc voiced frustration after Ferrari imposed a team order at Abu Dhabi, leaving him sixth while Lewis Hamilton finished 1.2 seconds ahead. The team radio revealed a different reality."
+    },
+    {
+      "id": "a55aa304a4e6",
+      "title": "Nico Rosberg on George Russell’s “rock bottom” 2026 and what he needs to bounce back",
+      "title_fr": "Rosberg critique la chute de Russell en 2026",
+      "title_en": "Rosberg blames more than luck for Russell's 2026 slump",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/not-just-bad-luck-rosberg-gives-blunt-verdict-on-george-russells-rock-bottom-2026-behind-kimi-anton/10879849/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKZbEY/s6/george-russell-mercedes-andrea-a10879849-b705-2.jpg",
+      "published_at": "2026-12-07T14:30:57+00:00",
+      "race_id": "australia",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Nico Rosberg, ancien champion, dénonce que la chute de George Russell en 2026 ne soit pas seulement due à la malchance, après la victoire de Russell en Australie et son classement final à la fin du championnat.",
+      "summary_en": "Former champion Nico Rosberg says George Russell's 2026 slump cannot be blamed solely on bad luck, after Russell's Australian win and his third-place finish in the championship."
+    },
+    {
+      "id": "4533cef628bf",
+      "title": "Jolyon Palmer calls for faster F1 stewarding following Lando Norris investigation",
+      "title_fr": "Palmer réclame une décision plus rapide après l'enquête sur Norris",
+      "title_en": "Palmer calls for faster stewarding after Norris investigation",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/jolyon-palmer-calls-for-change-to-f1-stewarding-following-lando-norris-investigation/10881303/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZJww2/s6/lando-norris-mclaren-a10881303-b706-2.jpg",
+      "published_at": "2026-12-07T14:17:10+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Jolyon Palmer, ancien pilote et commentateur F1, demande aux commissaires de conclure plus vite après l'enquête sur Lando Norris qui a laissé l'ordre final du Grand Prix d'Abu Dhabi en suspens.",
+      "summary_en": "Former F1 driver and TV pundit Jolyon Palmer urges stewards to reach verdicts faster after the investigation into Lando Norris left the Abu Dhabi Grand Prix order unsettled."
+    },
     {
       "id": "82c00f5488f9",
       "title": "Zak Brown releases statement after late Lando Norris penalty cost McLaren P3 in championship",
@@ -609,158 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Lando Norris a déclaré qu'il n'avait pas laissé George Russell l'emporter après une sortie de piste, une affirmation qui pourrait influencer la décision des commissaires sur une pénalité potentielle qui coûterait des millions à McLaren",
       "summary_en": "Lando Norris said he did not allow George Russell to overtake him after a track excursion, a claim that could sway stewards on a penalty that might cost McLaren millions"
-    },
-    {
-      "id": "7e6c43ef778d",
-      "title": "McLaren considering review request as Norris penalty costs team third in championship | Formula 1",
-      "title_fr": "McLaren envisage recours après pénalité de Norris",
-      "title_en": "McLaren considers appeal after Norris penalty costs third place",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/06/mclaren-considering-request-for-review-after-norris-penalty-costs-them-third-in-championship/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-17-39-48-4-2308544532.jpg",
-      "published_at": "2026-12-06T15:34:58+00:00",
-      "race_id": null,
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "McLaren a perdu la troisième place du championnat des constructeurs à cause d'une pénalité infligée à Lando Norris. L'équipe envisage de contester la décision.",
-      "summary_en": "McLaren lost third place in the constructors' championship after stewards penalised Lando Norris. The team is considering an appeal."
-    },
-    {
-      "id": "71fd7b9b0beb",
-      "title": "Yas Marina win is “emotional” for Verstappen after uncle’s death | Formula 1",
-      "title_fr": "Verstappen remporte le Grand Prix de Yas Marina dans un moment d'émotion",
-      "title_en": "Verstappen wins Yas Marina GP in emotional moment",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/06/yas-marina-win-is-emotional-for-verstappen-after-uncles-death/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-15-18-14-1-SI202612060392.jpg",
-      "published_at": "2026-12-06T15:18:50+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a remporté le dernier Grand Prix de la saison à Yas Marina, un résultat qui a pris une dimension émotionnelle après le décès de son oncle la semaine précédente.",
-      "summary_en": "Max Verstappen won the season‑ending Yas Marina GP, a victory that felt especially emotional after his uncle's death earlier this week."
-    },
-    {
-      "id": "d6828ed1f8a1",
-      "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
-      "title_fr": "Norris en tête, McLaren menacé par enquête",
-      "title_en": "Norris' last‑lap pass keeps McLaren in third, but investigation looms",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEJDy2/s6/lando-norris-mclaren-2.jpg",
-      "published_at": "2026-12-06T15:07:39+00:00",
-      "race_id": "abudhabi",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris a permis à McLaren de conserver provisoirement la troisième place grâce à son dépassement de George Russell à la dernière ligne du Grand Prix d'Abu Dhabi, mais une enquête menace ce résultat.",
-      "summary_en": "Lando Norris’s last‑lap overtake of George Russell secured McLaren’s provisional third place, but a regulatory investigation could overturn the result."
-    },
-    {
-      "id": "b782c9eec476",
-      "title": "Lando Norris investigation threatens McLaren's P3 in F1 constructors' championship",
-      "title_fr": "Norris en cause : l’enquête menace la troisième place de McLaren",
-      "title_en": "Norris investigation threatens McLaren's third place",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lando-norris-investigation-threatens-mclarens-p3-in-f1-constructors-championship/10881008/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDZ370/s6/lando-norris-mclaren.jpg",
-      "published_at": "2026-12-06T15:03:52+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris, après son dépassement de George Russell, a permis à McLaren de rester provisoirement troisième du championnat des constructeurs. Une enquête en cours pourrait toutefois remettre en cause cette position.",
-      "summary_en": "After overtaking George Russell, Lando Norris helped McLaren stay provisionally third in the constructors' standings. A pending investigation could however jeopardise that position."
-    },
-    {
-      "id": "349fa7885a30",
-      "title": "Vote for your 2026 Abu Dhabi Grand Prix Driver of the Weekend | Formula 1",
-      "title_fr": "Votez pour le pilote du week-end à Abu Dhabi 2026",
-      "title_en": "Vote for the Driver of the Weekend at Abu Dhabi 2026",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/06/vote-for-your-2026-abu-dhabi-grand-prix-driver-of-the-weekend/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-17-04-53-2-2308523640.jpg",
-      "published_at": "2026-12-06T15:00:48+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Les fans sont invités à choisir le pilote qui a brillé lors du Grand Prix d'Abu Dhabi 2026. Comparez performances et votez pour votre favori.",
-      "summary_en": "Fans are invited to pick the driver who shone during the 2026 Abu Dhabi Grand Prix. Compare performances and vote for your favorite."
-    },
-    {
-      "id": "4a947a1905a4",
-      "title": "Max Verstappen dedicates emotional Abu Dhabi win to late uncle: \"I promised my family\"",
-      "title_fr": "Verstappen dédie sa victoire à Abu Dhabi à son oncle",
-      "title_en": "Verstappen dedicates Abu Dhabi win to late uncle",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-dedicates-emotional-abu-dhabi-win-to-late-uncle-i-promised-my-family/10881005/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGjO5Y/s6/max-verstappen-red-bull-racing-a10881005-b707-2.jpg",
-      "published_at": "2026-12-06T14:59:24+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a dédié sa victoire à Abu Dhabi à son oncle décédé, affirmant avoir promis à sa famille de remporter la course en son honneur.",
-      "summary_en": "Max Verstappen dedicated his Abu Dhabi win to his late uncle, saying he had promised his family he would win in his honor."
-    },
-    {
-      "id": "20b559281fd9",
-      "title": "Verstappen passes Piastri to win his final race with Lambiase | 2026 Abu Dhabi Grand Prix report",
-      "title_fr": "Verstappen dépasse Piastri pour remporter le dernier Grand Prix d'Abu Dhabi",
-      "title_en": "Verstappen passes Piastri to win Abu Dhabi Grand Prix",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/06/verstappen-passes-piastri-to-win-his-final-race-with-lambiase/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-15-42-15-3-SI202612060431.jpg",
-      "published_at": "2026-12-06T14:53:33+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a remporté le dernier Grand Prix de la saison à Abu Dhabi en dépassant Oscar Piastri de McLaren à l'avant-dernier tour. Le pilote Red Bull a ainsi clôturé la saison en beauté.",
-      "summary_en": "Max Verstappen won the season's final race in Abu Dhabi by overtaking McLaren's Oscar Piastri on the penultimate lap, sealing a triumphant end to the championship."
-    },
-    {
-      "id": "2484308d1050",
-      "title": "2026 Abu Dhabi Grand Prix race result and final championship points | Formula 1",
-      "title_fr": "Verstappen remporte le Grand Prix d'Abu Dhabi",
-      "title_en": "Verstappen wins Abu Dhabi Grand Prix",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-14-05-16-5-SI202612060208.jpg",
-      "published_at": "2026-12-06T14:49:04+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a remporté le Grand Prix d'Abu Dhabi, tandis que McLaren se classe troisième du championnat des constructeurs, sujet d'une enquête.",
-      "summary_en": "Max Verstappen won the Abu Dhabi Grand Prix, while McLaren finished third in the constructors' championship, a result under investigation."
     }
   ]
 }
