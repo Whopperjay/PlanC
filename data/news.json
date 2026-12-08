@@ -1,7 +1,121 @@
 {
-  "last_updated": "2026-12-08T11:02:40Z",
+  "last_updated": "2026-12-08T14:05:00Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "8a5068820710",
+      "title": "Lando Norris' F1 Abu Dhabi GP penalty was \"straightforward\" - Red Bull",
+      "title_fr": "Mekies qualifie la pénalité de Norris de 'simple'",
+      "title_en": "Mekies calls Norris penalty 'straightforward'",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NoXxK0/s6/lando-norris-mclaren-max-verst.jpg",
+      "published_at": "2026-12-08T13:42:18+00:00",
+      "race_id": "abudhabi",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "Laurent Mekies, directeur de Red Bull, estime que la pénalité de cinq secondes infligée à Lando Norris à l'Abu Dhabi était une décision simple. Le pilote McLaren a coupé le chicane 6-7 pour éviter George Russell.",
+      "summary_en": "Laurent Mekies, Red Bull's chief, says the five‑second penalty handed to Lando Norris at Abu Dhabi was a straightforward decision. The McLaren driver cut the 6‑7 chicane to avoid George Russell."
+    },
+    {
+      "id": "a89f672723d7",
+      "title": "F1 75 to be replicated with Milan season launch event for 2027",
+      "title_fr": "F1 75 se réplique à Milan pour le lancement de la saison 2027",
+      "title_en": "F1 75 to be replicated in Milan for 2027 season launch",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0k7WEPA0/s6/f1-75-show-2.jpg",
+      "published_at": "2026-12-08T13:05:22+00:00",
+      "race_id": "italy",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "La Formule 1 ouvrira la saison 2027 par une cérémonie à Milan le 18 février, dans le cadre d’un programme d’activités dédiées aux fans, suivant l’événement de Londres en 2025.",
+      "summary_en": "Formula 1 will kick off the 2027 season with a launch ceremony in Milan on February 18, as part of a fan‑focused programme following the 2025 London event."
+    },
+    {
+      "id": "d10d83ccc3c3",
+      "title": "F1 to hold 2027 season launch event in Milan",
+      "title_fr": "F1 lance la saison 2027 à Milan",
+      "title_en": "F1 launches 2027 season in Milan",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-to-hold-2027-season-launch-event-in-milan/10881527/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2eAoQrK2/s6/cars-and-drivers-line-up.jpg",
+      "published_at": "2026-12-08T12:57:32+00:00",
+      "race_id": "italy",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "La Formule 1 organisera le lancement de la saison 2027 à Milan le 18 février, dans le cadre d'un programme d'activités dédiées aux fans. C'est la deuxième cérémonie organisée par Liberty Media après Londres en 2025.",
+      "summary_en": "Formula 1 will launch its 2027 season in Milan on February 18 as part of a fan‑focused program. It’s the second ceremony organised by Liberty Media, following the 2025 event at London’s O2 Arena."
+    },
+    {
+      "id": "8cc4bf19e112",
+      "title": "Ferrari \"paid the price\" for prioritising chassis development in F1 2026",
+      "title_fr": "Ferrari paie le prix de son focus sur le châssis en 2026",
+      "title_en": "Ferrari pays the price for prioritising chassis development in 2026",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAJXq0/s6/lewis-hamilton-ferrari-2.jpg",
+      "published_at": "2026-12-08T12:11:55+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Ferrari a choisi de privilégier le développement du châssis pour 2026, au prix d’un déficit de puissance. Fred Vasseur explique que cette décision a freiné la compétitivité de l’équipe.",
+      "summary_en": "Ferrari chose to prioritise chassis development for 2026, paying the price with a power deficit. Fred Vasseur explains the decision slowed the team's competitiveness."
+    },
+    {
+      "id": "27ad56ed3e87",
+      "title": "McLaren pivots away from F2 in junior programme overhaul for 2027",
+      "title_fr": "McLaren réoriente son programme junior pour 2027",
+      "title_en": "McLaren revamps junior programme for 2027",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/mclaren-overhauls-f1-junior-programme/10881498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGeR4Y/s6/dries-van-langendonck-rodin-mo-2.jpg",
+      "published_at": "2026-12-08T11:26:51+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "McLaren a annoncé une refonte de son programme junior pour 2027, concentrant ses efforts sur les pilotes plus bas de l’échelle FIA. Avec Lando Norris et Oscar Piastri déjà en F1, l’équipe redéfinit son approche de la formation.",
+      "summary_en": "McLaren has announced a revamp of its junior programme for 2027, focusing on drivers lower down the FIA ladder. With Lando Norris and Oscar Piastri already in F1, the team is redefining its development approach."
+    },
+    {
+      "id": "0ad63aabd4e5",
+      "title": "McLaren overhauls F1 junior programme for 2027, pivots away from F2",
+      "title_fr": "McLaren refond son programme junior pour 2027",
+      "title_en": "McLaren revamps junior programme for 2027",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclaren-overhauls-f1-junior-programme-for-2027-pivots-away-from-f2/10881495/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Lde5kP0/s6/dries-van-langendonck-rodin-mo.jpg",
+      "published_at": "2026-12-08T11:21:08+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "McLaren a annoncé une refonte de son programme junior, se concentrant sur les pilotes plus bas de l’échelle FIA. L’équipe, déjà performante, souhaite soutenir de jeunes talents en dehors de la F2.",
+      "summary_en": "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers lower down the FIA single‑seater ladder. The team, already successful in nurturing talent, aims to support young drivers beyond F2."
+    },
     {
       "id": "7b981cfcbae9",
       "title": "Social Media: Ella Hakkinen steps up to F1 Academy with McLaren | Brief",
@@ -647,120 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le directeur général de McLaren, Zak Brown, a dénoncé les rumeurs de prise de participation de Cadillac dans la F1 et a proposé de revoir les règles d'entrée du championnat.",
       "summary_en": "McLaren CEO Zak Brown slammed rumors of a Cadillac stake flip and floated proposals to tighten Formula One entry rules."
-    },
-    {
-      "id": "73941667b89c",
-      "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
-      "title_fr": "McLaren envisage recours après pénalité de Norris",
-      "title_en": "McLaren considers appeal after Norris penalty",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw1AB2/s6/lando-norris-mclaren-2.jpg",
-      "published_at": "2026-12-06T20:36:44+00:00",
-      "race_id": "abudhabi",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "Après la victoire de Max Verstappen à Abu Dhabi, McLaren a franchi la barre des trois places grâce à Lando Norris et Oscar Piastri. Le constructeur envisage un recours suite à la pénalité de Norris",
-      "summary_en": "Following Max Verstappen's win in Abu Dhabi, McLaren secured third in the constructors' standings thanks to Lando Norris and Oscar Piastri. The team is considering a right‑of‑review after Norris's penalty"
-    },
-    {
-      "id": "570c063bcac8",
-      "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
-      "title_fr": "McLaren envisage un recours après la pénalité de Lando Norris",
-      "title_en": "McLaren considers appeal after Lando Norris penalty",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren.jpg",
-      "published_at": "2026-12-06T20:23:19+00:00",
-      "race_id": "abudhabi",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "Après la pénalité de Lando Norris, McLaren envisage de demander un recours. Le pilote a terminé quatrième, assurant la troisième place du championnat des constructeurs.",
-      "summary_en": "After Lando Norris's penalty, McLaren is considering a right-of-review request. The driver finished fourth, securing the team's third place in the constructors' championship."
-    },
-    {
-      "id": "359e40eedb7e",
-      "title": "Charles Leclerc relieved to end 2026 cleanly with Lewis Hamilton: \"Would have been a pain\"",
-      "title_fr": "Leclerc et Hamilton terminent la saison en toute sérénité à Abu Dhabi",
-      "title_en": "Leclerc and Hamilton finish season calmly in Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/leclerc-relieved-to-end-2026-cleanly-with-hamilton-otherwise-it-would-have-been-a-pain-to-go-into-t/10881078/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881078-b704-2.jpg",
-      "published_at": "2026-12-06T20:15:32+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Leclerc et Hamilton ont terminé sixième et septième à Abu Dhabi, clôturant la saison en toute sérénité après une saison tendue.",
-      "summary_en": "Leclerc and Hamilton finished sixth and seventh in Abu Dhabi, ending the season calmly after a tense year."
-    },
-    {
-      "id": "147796eab7d4",
-      "title": "Winners and losers from F1's absorbing Abu Dhabi GP season finale",
-      "title_fr": "Abu Dhabi : les vainqueurs et les perdants du dernier Grand Prix",
-      "title_en": "Abu Dhabi: Winners and Losers of the Final Grand Prix",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/winners-and-losers-from-f1s-absorbing-abu-dhabi-season-finale/10881123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8n8Y/s6/max-verstappen-red-bull-racing-2.jpg",
-      "published_at": "2026-12-06T19:04:46+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Le Grand Prix d'Abu Dhabi a clôturé la saison 2026 avec des résultats inattendus. Les pilotes ont dû faire face à un circuit peu stratégique, mais la finale a offert un spectacle mémorable.",
-      "summary_en": "The Abu Dhabi Grand Prix wrapped up the 2026 season with surprising results. Drivers faced a circuit with limited strategy, yet the finale delivered a memorable spectacle."
-    },
-    {
-      "id": "efa4f82e4307",
-      "title": "Piastri suspects late pit stop cost him best chance to win | Formula 1",
-      "title_fr": "Piastri déplore un arrêt tardif qui l'a privé de la victoire",
-      "title_en": "Piastri blames late pit stop for missing victory",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/06/piastri-suspects-late-pit-stop-cost-him-best-chance-to-win/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-18-17-30-1-2308535055.jpg",
-      "published_at": "2026-12-06T18:32:49+00:00",
-      "race_id": null,
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Oscar Piastri a déclaré qu'un arrêt de ravitaillement un tour plus tôt aurait été très utile pour maintenir Max Verstappen derrière. Il estime que cette décision a coûté sa meilleure chance de victoire.",
-      "summary_en": "Oscar Piastri said a pit stop a lap earlier would have been \"quite helpful\" in keeping Max Verstappen behind, and he believes the late stop cost him his best chance at victory."
-    },
-    {
-      "id": "9e0228e09b24",
-      "title": "Verstappen is “very happy that I never have to drive this car again” | Formula 1",
-      "title_fr": "Verstappen refuse de toucher à son Red Bull",
-      "title_en": "Verstappen says he will never touch his Red Bull again",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/06/verstappen-is-very-happy-that-i-never-have-to-drive-this-car-again/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-18-03-22-1-SI202612060455.jpg",
-      "published_at": "2026-12-06T18:05:26+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a déclaré qu'il ne toucherait plus jamais à son Red Bull et qu'il ne participerait pas aux essais post-saison.",
-      "summary_en": "Max Verstappen said he will never touch his Red Bull again and will skip post-season testing."
     }
   ]
 }
