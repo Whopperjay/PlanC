@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-12-08T19:56:15Z",
+  "last_updated": "2026-12-08T22:58:39Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "6896d15e600e",
+      "title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
+      "title_fr": "McLaren tente d'annuler la pénalité de Norris",
+      "title_en": "McLaren seeks to overturn Norris penalty",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31d/live/65cd4380-f345-11f1-85b3-b3e77eab7443.jpg",
+      "published_at": "2026-12-08T20:53:55+00:00",
+      "race_id": "abudhabi",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "McLaren a lancé une procédure officielle pour annuler la pénalité infligée à Lando Norris lors du Grand Prix d'Abu Dhabi. L'action vise à récupérer les 7,7 milliards de livres sterling perdus par l'équipe.",
+      "summary_en": "McLaren has launched an official appeal to overturn the penalty imposed on Lando Norris at the Abu Dhabi Grand Prix, aiming to recover the £7.7 million lost by the team."
+    },
+    {
+      "id": "c43b79c1e750",
+      "title": "McLaren requests review of Norris’s penalty which cost team third in championship | Formula 1",
+      "title_fr": "McLaren demande révision de la pénalité de Norris",
+      "title_en": "McLaren requests review of Norris’s penalty",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/08/mclaren-requests-review-of-norriss-penalty-which-cost-team-third-in-championship/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-17-11-25-4-2308526566.jpg",
+      "published_at": "2026-12-08T20:27:23+00:00",
+      "race_id": "abudhabi",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "McLaren a confirmé qu'il a sollicité les commissaires d'Abu Dhabi à réexaminer la pénalité infligée à Lando Norris, qui a coûté à l'équipe la troisième place du championnat",
+      "summary_en": "McLaren confirmed it has requested the Abu Dhabi Grand Prix stewards to review the penalty imposed on Lando Norris, which cost the team third place in the championship"
+    },
+    {
+      "id": "5bd9d02d6823",
+      "title": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
+      "title_fr": "McLaren conteste la pénalité de Norris à Abu Dhabi",
+      "title_en": "McLaren challenges Norris penalty at Abu Dhabi",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
+      "published_at": "2026-12-08T20:18:25+00:00",
+      "race_id": "abudhabi",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "McLaren a officiellement demandé un recours contre la décision de la commission qui a infligé à Lando Norris une pénalité de cinq secondes, coûtant au constructeur la troisième place du championnat des constructeurs.",
+      "summary_en": "McLaren has formally requested a review of the stewards' decision to give Lando Norris a five-second penalty at the Abu Dhabi Grand Prix, a ruling that cost the team third place in the constructors' championship."
+    },
+    {
+      "id": "dfe15c589b5b",
+      "title": "McLaren launches bid to overturn Abu Dhabi GP result and reclaim third in F1 standings",
+      "title_fr": "McLaren conteste la pénalité de Norris à Abu Dhabi",
+      "title_en": "McLaren challenges Norris penalty at Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881648/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNyMD0/s6/lando-norris-mclaren.jpg",
+      "published_at": "2026-12-08T20:15:35+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "McLaren a officiellement demandé à réexaminer la décision de pénalité de cinq secondes infligée à Lando Norris, décision qui a coûté au constructeur la troisième place du championnat des constructeurs.",
+      "summary_en": "McLaren has formally requested a review of the stewards' five‑second penalty on Lando Norris, a decision that cost the team third place in the constructors' championship."
+    },
     {
       "id": "cef7036fa6a2",
       "title": "Hamilton responds after Musk disputes his claim children are starving in Gaza | Formula 1",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Jolyon Palmer, ancien pilote et commentateur F1, demande aux commissaires de conclure plus vite après l'enquête sur Lando Norris qui a laissé l'ordre final du Grand Prix d'Abu Dhabi en suspens.",
       "summary_en": "Former F1 driver and TV pundit Jolyon Palmer urges stewards to reach verdicts faster after the investigation into Lando Norris left the Abu Dhabi Grand Prix order unsettled."
-    },
-    {
-      "id": "82c00f5488f9",
-      "title": "Zak Brown releases statement after late Lando Norris penalty cost McLaren P3 in championship",
-      "title_fr": "Zak Brown dénonce la pénalité de Norris qui a coûté le P3 à McLaren",
-      "title_en": "Zak Brown condemns Norris penalty that cost McLaren P3",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/zak-brown-releases-statement-after-late-lando-norris-penalty-cost-mclaren-p3-in-championship/10881279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881279-b706-2.jpg",
-      "published_at": "2026-12-07T12:25:34+00:00",
-      "race_id": "abudhabi",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "Le directeur général de McLaren, Zak Brown, a publié un communiqué après la pénalité de Lando Norris à Abu Dhabi, qui a fait chuter l'équipe de quatrième à troisième place du championnat des constructeurs.",
-      "summary_en": "McLaren CEO Zak Brown released a statement after Lando Norris's Abu Dhabi penalty, which dropped the team from fourth to third in the constructors' championship."
-    },
-    {
-      "id": "9328f38f6f8f",
-      "title": "Max Verstappen: \"I'm not touching this car ever again, maybe only to clean it\"",
-      "title_fr": "Verstappen refuse de toucher son bolide après Abu Dhabi",
-      "title_en": "Verstappen vows never to touch his car again after Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-im-not-touching-this-car-ever-again-maybe-only-to-clean-it/10881211/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-07T12:22:00+00:00",
-      "race_id": "bahrain",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a déclaré qu'il ne toucherait plus son bolide après la fin de la saison à Abu Dhabi, se limitant à le nettoyer. Il a critiqué les nouvelles règles techniques et l'« engine formula ».",
-      "summary_en": "Max Verstappen said he would never touch his car again after Abu Dhabi, only cleaning it. He criticized the new technical regulations and called the engine formula 'Formula E on steroids'."
-    },
-    {
-      "id": "ec1d17d169dc",
-      "title": "Ex-team principal Krack to leave Aston Martin",
-      "title_fr": "Krack quitte Aston Martin après cinq ans de direction",
-      "title_en": "Krack leaves Aston Martin after five years in leadership",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e681/live/145462f0-f231-11f1-a094-5fdc692f3e33.jpg",
-      "published_at": "2026-12-07T11:54:05+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Mike Krack, directeur de piste d'Aston Martin, annonce son départ après près de cinq ans à la tête de l'équipe. La société prépare son successeur.",
-      "summary_en": "Mike Krack, Aston Martin's trackside chief, announces his departure after nearly five years at the helm. The team is preparing a successor."
-    },
-    {
-      "id": "9b549db9ca6a",
-      "title": "Social Media: Aston Martin’s chief trackside officer Krack leaves team | Brief",
-      "title_fr": "Krack quitte Aston Martin après cinq ans",
-      "title_en": "Krack departs Aston Martin after five years",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/07/social-media-aston-martins-chief-trackside-officer-krack-leaves-team/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-06-25-11-17-27-1-2283242871.jpg",
-      "published_at": "2026-12-07T11:49:50+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le chef de piste de l'Aston Martin, Krack, annonce son départ après cinq années passées dans l'équipe, évoquant de nouveaux défis. L'équipe se prépare à un remplaçant.",
-      "summary_en": "Aston Martin's chief trackside officer Krack leaves the team after five years, citing new challenges. The team is looking for a replacement."
     }
   ]
 }
