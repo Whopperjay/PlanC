@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-08T08:00:21Z",
+  "last_updated": "2026-12-08T11:02:40Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "7b981cfcbae9",
+      "title": "Social Media: Ella Hakkinen steps up to F1 Academy with McLaren | Brief",
+      "title_fr": "Ella Hakkinen rejoint l'Académie McLaren",
+      "title_en": "Ella Hakkinen steps up to F1 Academy with McLaren",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/08/social-media-ella-hakkinen-steps-up-to-f1-academy-with-mclaren/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-01-07-11-06-59-1-Ella-Hakkinen-02.jpg",
+      "published_at": "2026-12-08T10:36:47+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "La fille de Mika Hakkinen, Ella, s'engage chez McLaren pour la F1 Académie. Elle débutera la saison prochaine en tant que pilote.",
+      "summary_en": "Ella Hakkinen, daughter of Mika Hakkinen, joins McLaren for the F1 Academy. She will start the next season as a driver."
+    },
+    {
+      "id": "70eb548413eb",
+      "title": "Why Gianpiero Lambiase apologised to Max Verstappen before last F1 race together",
+      "title_fr": "Lambiase s'excuse auprès de Verstappen avant la dernière course",
+      "title_en": "Lambiase apologises to Verstappen before their final F1 race",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-gianpiero-lambiase-apologised-to-max-verstappen-before-last-f1-race-together/10881445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjgBJY/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-08T10:31:17+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Gianpiero Lambiase s'est excusé auprès de Max Verstappen avant le dernier Grand Prix d'Abu Dhabi, marquant la fin d'une collaboration fructueuse. Le pilote a souligné que la victoire partagée était parfaite.",
+      "summary_en": "Gianpiero Lambiase apologized to Max Verstappen before the final Abu Dhabi Grand Prix, marking the end of a successful partnership. Verstappen praised their shared victory as perfect."
+    },
+    {
+      "id": "c07cf5c055ab",
+      "title": "Formula 2’s newest driver is older than most Formula 1 racers | Formula 1",
+      "title_fr": "Sho Tsuboi, nouveau pilote de F2, dépasse l'âge de la majorité des pilotes de F1",
+      "title_en": "Sho Tsuboi, F2 newcomer, older than most F1 drivers",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/08/formula-2s-newest-driver-is-older-than-most-formula-1-racers/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-07-19-16-35-02-1-SF_2025_Rd.6_198.jpg",
+      "published_at": "2026-12-08T09:49:32+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Sho Tsuboi, nouveau pilote de la Formule 2, a 24 ans, ce qui le rend plus âgé que 16 des 22 pilotes de Formule 1 qui concourront en 2027.",
+      "summary_en": "Sho Tsuboi, the newest Formula 2 driver, is 24 years old, making him older than 16 of the 22 Formula 1 drivers who will race in 2027."
+    },
+    {
+      "id": "4d436d650e63",
+      "title": "Ferrari didn’t focus on its 2026 F1 engine enough, Fred Vasseur admits",
+      "title_fr": "Vasseur confie que Ferrari a négligé son moteur 2026",
+      "title_en": "Vasseur admits Ferrari didn’t focus enough on its 2026 engine",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/ferrari-didnt-focus-on-its-2026-f1-engine-enough-fred-vasseur-admits/10881447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZXJlV6/s6/lewis-hamilton-ferrari-2.jpg",
+      "published_at": "2026-12-08T09:42:35+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le directeur technique de Ferrari, Fred Vasseur, a reconnu que l’équipe n’a pas accordé suffisamment d’attention à son moteur 2026. Il explique que cette négligence a contribué à un déficit de puissance par rapport à la concurrence.",
+      "summary_en": "Ferrari team principal Fred Vasseur admitted the team did not focus enough on its 2026 engine, citing a power deficit against rivals. He said this oversight contributed to the car’s lack of competitiveness."
+    },
+    {
+      "id": "bf2bf7ca83f3",
+      "title": "Could McLaren have resisted the 'Max factor'? - F1 Q&A",
+      "title_fr": "McLaren face au 'Max factor'",
+      "title_en": "McLaren faces the 'Max factor'",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c63dglvg12e5o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bb2/live/fb99d790-f1a4-11f1-b840-d5fc1d3f36fd.jpg",
+      "published_at": "2026-12-08T07:37:54+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Andrew Benson répond aux questions sur la performance de McLaren après le Grand Prix d'Abu Dhabi, se demandant s'ils auraient pu résister à la domination de Max Verstappen.",
+      "summary_en": "Andrew Benson answers questions about McLaren's performance after the Abu Dhabi Grand Prix, asking whether they could have resisted Max Verstappen's dominance."
+    },
     {
       "id": "c442db0ffa29",
       "title": "What was behind McLaren's late pitstop – and did it really cost Oscar Piastri the win?",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a déclaré qu'il ne toucherait plus jamais à son Red Bull et qu'il ne participerait pas aux essais post-saison.",
       "summary_en": "Max Verstappen said he will never touch his Red Bull again and will skip post-season testing."
-    },
-    {
-      "id": "378a5a673b85",
-      "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
-      "title_fr": "Norris pénalisé, McLaren perd la troisième place du championnat des constructeurs",
-      "title_en": "Norris penalised, McLaren loses third place in constructors' championship",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNybD0/s6/lando-norris-mclaren-2.jpg",
-      "published_at": "2026-12-06T17:51:59+00:00",
-      "race_id": "abudhabi",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris a reçu une pénalité de cinq secondes à Abu Dhabi, faisant perdre à McLaren la troisième place du championnat des constructeurs au profit de Red Bull.",
-      "summary_en": "Lando Norris received a five‑second penalty at Abu Dhabi, causing McLaren to lose third place in the constructors' championship to Red Bull."
-    },
-    {
-      "id": "56fd52add784",
-      "title": "McLaren loses third place in F1 constructors' championship after Lando Norris penalty",
-      "title_fr": "Norris pénalise McLaren, qui perd la troisième place du championnat",
-      "title_en": "Norris penalises McLaren, who loses third place in constructors' championship",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-lando-norris-time-penalty/10881105/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QE4e6/s6/lando-norris-mclaren.jpg",
-      "published_at": "2026-12-06T17:50:53+00:00",
-      "race_id": "abudhabi",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris a reçu une pénalité de cinq secondes après l'Abu Dhabi, faisant perdre à McLaren la troisième place du championnat des constructeurs au profit de Red Bull.",
-      "summary_en": "Lando Norris received a five-second penalty after Abu Dhabi, causing McLaren to lose third place in the constructors' championship to Red Bull."
-    },
-    {
-      "id": "6979ed396d6c",
-      "title": "Red Bull using Hadjar to delay Antonelli in pits was “fair play” – Mercedes | Formula 1",
-      "title_fr": "Mercedes félicite Red Bull pour retarder Antonelli",
-      "title_en": "Mercedes praises Red Bull for using Hadjar to delay Antonelli",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/06/red-bull-using-hadjar-to-delay-antonelli-in-pits-was-fair-play-mercedes/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-17-13-18-3-M662680_F1_Grand_Prix_of_Abu_Dhabi.jpg",
-      "published_at": "2026-12-06T17:14:40+00:00",
-      "race_id": "abudhabi",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Mercedes a salué la tactique de Red Bull, utilisant Hadjar pour retarder le pilote Antonelli en pit, qualifiant l'action de fair play. Le pilote Max Verstappen a ainsi bénéficié d'un avantage stratégique à Abu Dhabi.",
-      "summary_en": "Mercedes praised Red Bull's tactic of using Hadjar to delay Antonelli in the pits, calling it fair play. Max Verstappen gained a strategic advantage at the Abu Dhabi Grand Prix."
-    },
-    {
-      "id": "5925de46ce4a",
-      "title": "\"From good to terrible\" and an \"embarrassing\" end – Isack Hadjar collapses from pole due to Red Bull issue",
-      "title_fr": "Hadjar passe de pole à défaite après problème Red Bull",
-      "title_en": "Hadjar falls from pole to defeat after Red Bull issue",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/from-good-to-terrible-and-an-embarrassing-end-isack-hadjar-bemoans-red-bull-issue/10881080/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjyn2/s6/isack-hadjar-red-bull-racing.jpg",
-      "published_at": "2026-12-06T16:56:34+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar a décroché le pole à Abu Dhabi, mais a perdu la tête dès le départ et a été dépassé par Max Verstappen, faute d'un problème technique chez Red Bull.",
-      "summary_en": "Isack Hadjar secured pole at Abu Dhabi but lost the lead at the start and was overtaken by Max Verstappen after a Red Bull technical issue."
-    },
-    {
-      "id": "f3c04e6cfa33",
-      "title": "2026 Abu Dhabi Grand Prix interactive data: lap charts, times and tyres | 2026 Abu Dhabi Grand Prix interactive data",
-      "title_fr": "McLaren en tête grâce à une stratégie à un arrêt",
-      "title_en": "McLaren's one-stop strategy keeps them in contention",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-interactive-data-lap-charts-times-and-tyres/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/ABU-LAP-CHART.jpg",
-      "published_at": "2026-12-06T16:44:31+00:00",
-      "race_id": "abudhabi",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "La stratégie à un arrêt de McLaren les a placés en tête du Abu Dhabi Grand Prix, tandis que leurs rivaux les plus proches ont effectué deux arrêts chacun.",
-      "summary_en": "McLaren's one-stop strategy keeps them in contention for the Abu Dhabi Grand Prix, while their nearest rivals made two pit stops each."
     }
   ]
 }
