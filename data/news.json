@@ -1,7 +1,140 @@
 {
-  "last_updated": "2026-12-08T14:05:00Z",
+  "last_updated": "2026-12-08T17:07:56Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "2cdcf89b37d0",
+      "title": "Lewis Hamilton vows to \"keep speaking up\" after Elon Musk's \"hypocrite\" jibe",
+      "title_fr": "Hamilton défend son engagement après l'insulte de Musk",
+      "title_en": "Hamilton vows to keep speaking up after Musk's jibe",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10881614-b708-2.jpg",
+      "published_at": "2026-12-08T16:54:32+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a déclaré qu'il continuerait à parler de la faim infantile après qu'Elon Musk l'ait qualifié d'hypocrite. Le champion sept fois champion du monde a réagi sur Instagram.",
+      "summary_en": "Lewis Hamilton said he will keep speaking out about child hunger after Elon Musk called him a hypocrite. The seven‑time world champion responded on Instagram."
+    },
+    {
+      "id": "77cf75fffb7c",
+      "title": "\"Got rid of the old guy\" – Helmut Marko responds to Lewis Hamilton's criticism",
+      "title_fr": "Marko riposte à Hamilton après la pole d'Hadjar",
+      "title_en": "Marko fires back at Hamilton after Hadjar's pole",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GzXnrK0/s6/helmut-marko-red-bull-racing.jpg",
+      "published_at": "2026-12-08T16:45:57+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Helmut Marko a réagi à la critique de Lewis Hamilton suite à la pole d'Isack Hadjar, affirmant que Red Bull a changé depuis l'élimination de l'ancien dirigeant.",
+      "summary_en": "Helmut Marko responded to Lewis Hamilton's criticism after Isack Hadjar's pole, saying Red Bull has changed since the old boss was removed."
+    },
+    {
+      "id": "ae9ebdd53325",
+      "title": "Pictures: Hadjar leads final test of 2026 at Yas Marina | Formula 1",
+      "title_fr": "Hadjar mène le dernier test de 2026 à Yas Marina",
+      "title_en": "Hadjar leads final 2026 test at Yas Marina",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/08/pictures-hadjar-leads-final-test-of-2026-at-yas-marina/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-08-10-09-02-3-3-postseasontests-2026.jpg",
+      "published_at": "2026-12-08T16:42:41+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Red Bull conclut la saison 2026 en tête après que Isack Hadjar ait dirigé le dernier jour de test à Yas Marina.",
+      "summary_en": "Red Bull tops the 2026 season after Isack Hadjar leads the final test day at Yas Marina."
+    },
+    {
+      "id": "1a15c92561ac",
+      "title": "Max Verstappen shares heartwarming farewell post to Gianpiero Lambiase",
+      "title_fr": "Verstappen salue son ingénieur de course",
+      "title_en": "Verstappen bids farewell to his race engineer",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10881462-b707-2.jpg",
+      "published_at": "2026-12-08T15:53:12+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le champion Max Verstappen a publié un message émouvant pour son ingénieur de course Gianpiero Lambiase, marquant la fin d’une collaboration de 11 saisons.",
+      "summary_en": "Max Verstappen posted a heartfelt tribute to his race engineer Gianpiero Lambiase, marking the end of an 11-season partnership."
+    },
+    {
+      "id": "b7b3868429d0",
+      "title": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
+      "title_fr": "Red Bull domine le test d'Abu Dhabi, Ferrari en difficulté moteur",
+      "title_en": "Red Bull dominates Abu Dhabi post-season test, Ferrari faces engine trouble",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw1Ax2/s6/isack-hadjar-red-bull-racing-2.jpg",
+      "published_at": "2026-12-08T14:36:48+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar a établi le meilleur chrono du test, suivi de Lando Norris et Frederik Vesti. Ferrari a subi un problème moteur, Dino Beganovic étant le pilote le plus productif de la journée.",
+      "summary_en": "Isack Hadjar set the fastest lap, followed by Lando Norris and Frederik Vesti. Ferrari suffered an engine issue, with Dino Beganovic proving the most productive driver of the day."
+    },
+    {
+      "id": "a703289a1a63",
+      "title": "Red Bull fastest in Abu Dhabi F1 tyre test, Ferrari hit by power unit problems",
+      "title_fr": "Red Bull mène le test de pneus à Abu Dhabi, Ferrari en difficulté technique",
+      "title_en": "Red Bull tops Abu Dhabi tyre test, Ferrari hit by power unit issues",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881558/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDZxl0/s6/isack-hadjar-red-bull-racing.jpg",
+      "published_at": "2026-12-08T14:31:00+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a dominé le test de pneus à Abu Dhabi, Isack Hadjar battant les autres pilotes. Ferrari a subi des problèmes de puissance, Dino Beganovic restant le plus productif.",
+      "summary_en": "Red Bull dominated the Abu Dhabi tyre test, with Isack Hadjar setting the fastest lap. Ferrari faced power unit issues, leaving Dino Beganovic as the most productive driver."
+    },
+    {
+      "id": "a7752efe1068",
+      "title": "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
+      "title_fr": "Miami GP renforce son identité avec le Hard Rock Beach Club",
+      "title_en": "Miami GP leans into its identity with expanded Hard Rock Beach Club",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEJZG2/s6/hard-rock-beach-club-aerial-vi.jpg",
+      "published_at": "2026-12-08T14:15:28+00:00",
+      "race_id": "miami",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Le Grand Prix de Miami a élargi son Hard Rock Beach Club pour renforcer son identité et se démarquer des autres courses américaines. Cette expansion vise à offrir une expérience unique aux fans et consolider la course comme destination incontournable.",
+      "summary_en": "Miami GP has expanded its Hard Rock Beach Club to strengthen its identity and stand out among other US races. The expansion aims to deliver a unique fan experience and cement the event as a must-visit destination."
+    },
     {
       "id": "8a5068820710",
       "title": "Lando Norris' F1 Abu Dhabi GP penalty was \"straightforward\" - Red Bull",
@@ -115,6 +248,25 @@
       "is_breaking": false,
       "summary_fr": "McLaren a annoncé une refonte de son programme junior, se concentrant sur les pilotes plus bas de l’échelle FIA. L’équipe, déjà performante, souhaite soutenir de jeunes talents en dehors de la F2.",
       "summary_en": "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers lower down the FIA single‑seater ladder. The team, already successful in nurturing talent, aims to support young drivers beyond F2."
+    },
+    {
+      "id": "e37e106eafe7",
+      "title": "“How am I so unlucky?” Why Hamilton was so frustrated by his final race of 2026 | Formula 1",
+      "title_fr": "Hamilton déplore stratégie et échange de places à Abu Dhabi",
+      "title_en": "Hamilton laments strategy and teammate swap at Abu Dhabi",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/08/how-am-i-so-unlucky-why-hamilton-was-so-frustrated-by-his-final-race-of-2026/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-hamilton-radi.jpg",
+      "published_at": "2026-12-08T11:07:27+00:00",
+      "race_id": "abudhabi",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a blâmé la stratégie et l’échange de places avec son coéquipier à Abu Dhabi, ce qui l’a fait perdre la course finale de 2026.",
+      "summary_en": "Lewis Hamilton blamed the strategy and the teammate swap at Abu Dhabi, which cost him the final race of 2026."
     },
     {
       "id": "7b981cfcbae9",
@@ -609,158 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le pilote Williams, Carlos Sainz, a exprimé son étonnement face à l'absence de nombreux concurrents de la catégorie intermédiaire lors du test de pneus de Pirelli à Abu Dhabi. Il s'interroge sur les raisons de cette décision.",
       "summary_en": "Williams driver Carlos Sainz expressed surprise at the absence of many midfield rivals during Pirelli's tyre test in Abu Dhabi, questioning why they chose to skip the session."
-    },
-    {
-      "id": "761c0be931f2",
-      "title": "Max Verstappen hailed after \"very emotional\" Abu Dhabi win: \"Lump in my throat\"",
-      "title_fr": "Verstappen salué après une victoire très émotive à Abu Dhabi",
-      "title_en": "Verstappen hailed after emotional Abu Dhabi win",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-hailed-after-very-emotional-abu-dhabi-win-lump-in-my-throat/10881224/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvNmwY/s6/max-verstappen-red-bull-racing-a10881224-b707-2.jpg",
-      "published_at": "2026-12-07T10:53:02+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a remporté le Grand Prix d'Abu Dhabi en passant Oscar Piastri, déclenchant une réaction très émotive. Le pilote, en dernière course avec son ingénieur Gianpiero Lambiase, a également perdu son oncle Johan",
-      "summary_en": "Max Verstappen won the Abu Dhabi Grand Prix after overtaking Oscar Piastri, sparking a very emotional reaction. The driver, in his last race with engineer Gianpiero Lambiase, also lost his uncle Johan"
-    },
-    {
-      "id": "09eb04c0019f",
-      "title": "Red Bull and McLaren \"have a plan\" for Gianpiero Lambiase switch",
-      "title_fr": "McLaren et Red Bull s’accordent sur le transfert de Lambiase",
-      "title_en": "McLaren and Red Bull agree on Lambiase transfer",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YW781gKY/s6/max-verstappen-and-gianpiero-l.jpg",
-      "published_at": "2026-12-07T10:05:45+00:00",
-      "race_id": "uk",
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "McLaren et Red Bull ont convenu un plan provisoire pour le transfert de Gianpiero Lambiase, ancien ingénieur de course de Max Verstappen, qui rejoindra McLaren en tant que directeur de course.",
-      "summary_en": "McLaren and Red Bull have agreed on a provisional plan for the transfer of Gianpiero Lambiase, Max Verstappen’s former race engineer, who will join McLaren as chief racing officer."
-    },
-    {
-      "id": "38bfe0238e95",
-      "title": "Hamilton is “talking nonsense” by saying people are starving, Musk responds | Formula 1",
-      "title_fr": "Musk critique les propos de Hamilton sur la faim",
-      "title_en": "Musk calls Hamilton's remarks on hunger 'nonsense'",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/07/hamilton-talking-nonsense-people-are-starving-musk/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2023/05/racefansdotnet-6641512_HiRes.jpg",
-      "published_at": "2026-12-07T09:50:16+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a évoqué la faim dans le monde, ce qui a suscité la réaction d'Elon Musk, qui a qualifié ses propos de nonsens. Le pilote n'a pas précisé de mesures concrètes.",
-      "summary_en": "Lewis Hamilton mentioned global hunger, prompting Elon Musk to label his comments as \"nonsense\". The driver did not outline any concrete actions."
-    },
-    {
-      "id": "0b318d815fee",
-      "title": "Who slept worst last night: Lawrence Stroll",
-      "title_fr": "Aston Martin, la pire saison de 2026",
-      "title_en": "Aston Martin's worst season of 2026",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/who-slept-worst-last-night-lawrence-stroll/10881206/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdWBY/s6/lawrence-stroll.jpg",
-      "published_at": "2026-12-07T09:45:08+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "La saison 2026 a été la plus faible de l'Aston Martin moderne, avec seulement sept points, tous attribués à Fernando Alonso. Le constructeur, autrefois Force India, a terminé à la fin du championnat des constructeurs.",
-      "summary_en": "The 2026 season proved to be Aston Martin's weakest yet, with only seven points all earned by Fernando Alonso. The team, formerly Force India, finished at the bottom of the constructors' championship."
-    },
-    {
-      "id": "9f0687415e48",
-      "title": "Who slept best last night: Gianpiero Lambiase",
-      "title_fr": "GP s'extasie après la victoire de Verstappen à Abu Dhabi",
-      "title_en": "GP praises Verstappen after Abu Dhabi win",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/who-slept-best-last-night-gianpiero-lambiase/10881144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6VRQ35l6/s6/gianpiero-lambiase-red-bull-ra.jpg",
-      "published_at": "2026-12-07T09:36:54+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Le pilote GP a exprimé son admiration après la victoire de Max Verstappen à Abu Dhabi, le comparant à un conte de fées. Il a salué les 11 dernières années de Red Bull.",
-      "summary_en": "GP praised Verstappen after his Abu Dhabi win, calling it a fairy tale and thanking him for summarizing the last 11 years. He also mentioned a possible glitch in Red Bull's radio system."
-    },
-    {
-      "id": "aa9001af262f",
-      "title": "Red Bull and McLaren \"have a plan\" for Lambiase switch",
-      "title_fr": "Red Bull et McLaren prévoient le transfert de Lambiase",
-      "title_en": "Red Bull and McLaren plan Lambiase switch",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
-      "published_at": "2026-12-07T09:26:12+00:00",
-      "race_id": "uk",
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Le directeur de McLaren, Zak Brown, a confirmé qu'un accord provisoire a été conclu avec Red Bull pour que Gianpiero Lambiase, ancien ingénieur de course de Verstappen, rejoigne l'équipe en tant que directeur de la course.",
-      "summary_en": "McLaren CEO Zak Brown confirmed a provisional agreement with Red Bull for Gianpiero Lambiase, Verstappen’s former race engineer, to join McLaren as chief racing officer."
-    },
-    {
-      "id": "b873960fb5af",
-      "title": "Leclerc says he never ‘noticed so much fuss around Ferrari’ before 2026 | Formula 1",
-      "title_fr": "Leclerc déclare qu'il n'a jamais vu autant de bruit autour de Ferrari",
-      "title_en": "Leclerc says he never saw so much fuss around Ferrari",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/07/leclerc-says-he-never-noticed-so-much-fuss-around-ferrari-before-2026/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-06-14-22-18-4.jpg",
-      "published_at": "2026-12-07T07:15:56+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Charles Leclerc explique que l'attention médiatique portée à Ferrari est exceptionnellement forte cette saison, après ses affrontements avec Lewis Hamilton.",
-      "summary_en": "Charles Leclerc says the media focus on Ferrari has been unusually intense this season, following his clashes with Lewis Hamilton."
-    },
-    {
-      "id": "69b1d0111e65",
-      "title": "Zak Brown slams rumoured Cadillac stake flip and floats F1 entry rule changes",
-      "title_fr": "Zak Brown dénonce les rumeurs Cadillac et propose de revoir les règles d'entrée",
-      "title_en": "Zak Brown blasts Cadillac stake rumors and calls for entry rule changes",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/zak-brown-slams-rumored-cadillac-stake-flip-and-floats-f1-entry-rule-changes/10881061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LrQ8Y/s6/zak-brown-mclaren-a10881061-b706-2.jpg",
-      "published_at": "2026-12-06T23:53:18+00:00",
-      "race_id": "abudhabi",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le directeur général de McLaren, Zak Brown, a dénoncé les rumeurs de prise de participation de Cadillac dans la F1 et a proposé de revoir les règles d'entrée du championnat.",
-      "summary_en": "McLaren CEO Zak Brown slammed rumors of a Cadillac stake flip and floated proposals to tighten Formula One entry rules."
     }
   ]
 }
