@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-08T17:07:56Z",
+  "last_updated": "2026-12-08T19:56:15Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "cef7036fa6a2",
+      "title": "Hamilton responds after Musk disputes his claim children are starving in Gaza | Formula 1",
+      "title_fr": "Hamilton riposte après que Musk nie ses avertissements sur Gaza",
+      "title_en": "Hamilton responds after Musk denies his warnings about Gaza children",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/08/hamilton-responds-after-musk-disputes-his-claim-children-are-starving-in-gaza/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/hamgaza.jpg",
+      "published_at": "2026-12-08T18:58:00+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a riposté après qu'Elon Musk ait nié ses avertissements concernant la famine des enfants à Gaza. Le pilote a réaffirmé ses inquiétudes sur la situation humanitaire.",
+      "summary_en": "Lewis Hamilton fired back after Elon Musk denied his warnings about children starving in Gaza. The driver reiterated his concerns over the humanitarian crisis."
+    },
+    {
+      "id": "4b14d1f6c5c8",
+      "title": "Liam Lawson to drive in 2027 Race of Champions",
+      "title_fr": "Liam Lawson s'engage pour la Course des Champions 2027",
+      "title_en": "Liam Lawson signs up for 2027 Race of Champions",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7B3bV2/s6/liam-lawson-racing-bulls.jpg",
+      "published_at": "2026-12-08T18:06:16+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Le pilote néo-zélandais Liam Lawson a signé pour participer à la Course des Champions 2027 à Wellington. Il rejoindra Valtteri Bottas, Sebastian Vettel et David Coulthard.",
+      "summary_en": "New Zealand driver Liam Lawson has signed to compete in the 2027 Race of Champions in Wellington. He will join Valtteri Bottas, Sebastian Vettel and David Coulthard."
+    },
     {
       "id": "2cdcf89b37d0",
       "title": "Lewis Hamilton vows to \"keep speaking up\" after Elon Musk's \"hypocrite\" jibe",
@@ -191,6 +229,25 @@
       "is_breaking": false,
       "summary_fr": "La Formule 1 organisera le lancement de la saison 2027 à Milan le 18 février, dans le cadre d'un programme d'activités dédiées aux fans. C'est la deuxième cérémonie organisée par Liberty Media après Londres en 2025.",
       "summary_en": "Formula 1 will launch its 2027 season in Milan on February 18 as part of a fan‑focused program. It’s the second ceremony organised by Liberty Media, following the 2025 event at London’s O2 Arena."
+    },
+    {
+      "id": "672ee22570e3",
+      "title": "F1 prospect, 16, signals change in McLaren focus",
+      "title_fr": "McLaren cible un pilote de 16 ans",
+      "title_en": "McLaren targets 16-year-old prospect",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7476/live/c25656a0-f2fa-11f1-b2f5-7586a7efd2e4.jpg",
+      "published_at": "2026-12-08T12:23:10+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "McLaren met l’accent sur les jeunes talents et considère Dries van Langendonck, 16 ans, comme son prochain candidat potentiel pour un siège en Formule 1.",
+      "summary_en": "McLaren is focusing on young talent and sees 16-year-old Dries van Langendonck as its next likely Formula 1 seat candidate."
     },
     {
       "id": "8cc4bf19e112",
@@ -668,6 +725,25 @@
       "summary_en": "Max Verstappen said he would never touch his car again after Abu Dhabi, only cleaning it. He criticized the new technical regulations and called the engine formula 'Formula E on steroids'."
     },
     {
+      "id": "ec1d17d169dc",
+      "title": "Ex-team principal Krack to leave Aston Martin",
+      "title_fr": "Krack quitte Aston Martin après cinq ans de direction",
+      "title_en": "Krack leaves Aston Martin after five years in leadership",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e681/live/145462f0-f231-11f1-a094-5fdc692f3e33.jpg",
+      "published_at": "2026-12-07T11:54:05+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Mike Krack, directeur de piste d'Aston Martin, annonce son départ après près de cinq ans à la tête de l'équipe. La société prépare son successeur.",
+      "summary_en": "Mike Krack, Aston Martin's trackside chief, announces his departure after nearly five years at the helm. The team is preparing a successor."
+    },
+    {
       "id": "9b549db9ca6a",
       "title": "Social Media: Aston Martin’s chief trackside officer Krack leaves team | Brief",
       "title_fr": "Krack quitte Aston Martin après cinq ans",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le chef de piste de l'Aston Martin, Krack, annonce son départ après cinq années passées dans l'équipe, évoquant de nouveaux défis. L'équipe se prépare à un remplaçant.",
       "summary_en": "Aston Martin's chief trackside officer Krack leaves the team after five years, citing new challenges. The team is looking for a replacement."
-    },
-    {
-      "id": "2e8755adfdce",
-      "title": "Who’s driving what in F1’s post-season test at Yas Marina | Formula 1",
-      "title_fr": "Verstappen et Alonso ne participeront pas au test final de la saison",
-      "title_en": "Verstappen and Alonso skip final F1 post‑season test",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/07/whos-driving-what-in-f1s-post-season-test-at-yas-marina/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-04-14-18-08-7-261204_R23_ABUDHABI_DP_FGOO6738847.jpg",
-      "published_at": "2026-12-07T11:37:00+00:00",
-      "race_id": null,
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen et Fernando Alonso, pilotes de course, ne seront pas présents lors du dernier test de la saison à Yas Marina.",
-      "summary_en": "Max Verstappen and Fernando Alonso, race drivers, will not take part in the final post‑season test at Yas Marina."
-    },
-    {
-      "id": "2d4e6ff2f25b",
-      "title": "Mike Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
-      "title_fr": "Mike Krack quitte Aston Martin après la saison 2026",
-      "title_en": "Mike Krack departs Aston Martin after 2026 season",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mike-krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881237/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7v44b6/s6/mike-krack-aston-martin-chief-.jpg",
-      "published_at": "2026-12-07T11:31:35+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Le directeur général Mike Krack quitte Aston Martin à la fin de la saison 2026, après avoir dirigé l’équipe depuis 2022. La décision intervient après la dernière course du championnat.",
-      "summary_en": "Mike Krack, Aston Martin's team principal since 2022, has announced his departure at the end of the 2026 season following the final race. The move comes after a successful tenure."
-    },
-    {
-      "id": "3bf58d4d313a",
-      "title": "Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
-      "title_fr": "Krack quitte Aston Martin après la saison 2026",
-      "title_en": "Krack leaves Aston Martin after 2026 season",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881245/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyK4XGY/s6/mike-krack-aston-martin-chief--2.jpg",
-      "published_at": "2026-12-07T11:31:18+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Mike Krack, le directeur technique d'Aston Martin, quitte l'équipe à la fin de la saison 2026. Son départ ouvre la voie à un nouveau leadership.",
-      "summary_en": "Mike Krack, Aston Martin's team principal, departs after the 2026 season, paving the way for new leadership."
-    },
-    {
-      "id": "f9495633fee4",
-      "title": "Why Carlos Sainz can't believe rivals are skipping Abu Dhabi F1 tyre test",
-      "title_fr": "Sainz étonné que les rivaux évitent le test de pneus à Abu Dhabi",
-      "title_en": "Sainz shocked as rivals skip Abu Dhabi tyre test",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-carlos-sainz-cant-believe-rivals-are-skipping-abu-dhabi-f1-tyre-test/10881183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoJ4wY/s6/carlos-sainz-williams-sergio-p.jpg",
-      "published_at": "2026-12-07T11:01:06+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Williams, Carlos Sainz, a exprimé son étonnement face à l'absence de nombreux concurrents de la catégorie intermédiaire lors du test de pneus de Pirelli à Abu Dhabi. Il s'interroge sur les raisons de cette décision.",
-      "summary_en": "Williams driver Carlos Sainz expressed surprise at the absence of many midfield rivals during Pirelli's tyre test in Abu Dhabi, questioning why they chose to skip the session."
     }
   ]
 }
