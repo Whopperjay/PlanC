@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T22:51:05Z",
+  "last_updated": "2026-12-08T01:54:14Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
     {
@@ -326,6 +326,25 @@
       "summary_en": "Aston Martin's chief trackside officer Krack leaves the team after five years, citing new challenges. The team is looking for a replacement."
     },
     {
+      "id": "2e8755adfdce",
+      "title": "Who’s driving what in F1’s post-season test at Yas Marina | Formula 1",
+      "title_fr": "Verstappen et Alonso ne participeront pas au test final de la saison",
+      "title_en": "Verstappen and Alonso skip final F1 post‑season test",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/07/whos-driving-what-in-f1s-post-season-test-at-yas-marina/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-04-14-18-08-7-261204_R23_ABUDHABI_DP_FGOO6738847.jpg",
+      "published_at": "2026-12-07T11:37:00+00:00",
+      "race_id": null,
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen et Fernando Alonso, pilotes de course, ne seront pas présents lors du dernier test de la saison à Yas Marina.",
+      "summary_en": "Max Verstappen and Fernando Alonso, race drivers, will not take part in the final post‑season test at Yas Marina."
+    },
+    {
       "id": "2d4e6ff2f25b",
       "title": "Mike Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
       "title_fr": "Mike Krack quitte Aston Martin après la saison 2026",
@@ -419,6 +438,25 @@
       "is_breaking": false,
       "summary_fr": "McLaren et Red Bull ont convenu un plan provisoire pour le transfert de Gianpiero Lambiase, ancien ingénieur de course de Max Verstappen, qui rejoindra McLaren en tant que directeur de course.",
       "summary_en": "McLaren and Red Bull have agreed on a provisional plan for the transfer of Gianpiero Lambiase, Max Verstappen’s former race engineer, who will join McLaren as chief racing officer."
+    },
+    {
+      "id": "38bfe0238e95",
+      "title": "Hamilton is “talking nonsense” by saying people are starving, Musk responds | Formula 1",
+      "title_fr": "Musk critique les propos de Hamilton sur la faim",
+      "title_en": "Musk calls Hamilton's remarks on hunger 'nonsense'",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/07/hamilton-talking-nonsense-people-are-starving-musk/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2023/05/racefansdotnet-6641512_HiRes.jpg",
+      "published_at": "2026-12-07T09:50:16+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a évoqué la faim dans le monde, ce qui a suscité la réaction d'Elon Musk, qui a qualifié ses propos de nonsens. Le pilote n'a pas précisé de mesures concrètes.",
+      "summary_en": "Lewis Hamilton mentioned global hunger, prompting Elon Musk to label his comments as \"nonsense\". The driver did not outline any concrete actions."
     },
     {
       "id": "0b318d815fee",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "La stratégie à un arrêt de McLaren les a placés en tête du Abu Dhabi Grand Prix, tandis que leurs rivaux les plus proches ont effectué deux arrêts chacun.",
       "summary_en": "McLaren's one-stop strategy keeps them in contention for the Abu Dhabi Grand Prix, while their nearest rivals made two pit stops each."
-    },
-    {
-      "id": "b026090bc2f5",
-      "title": "Kim Kardashian gets behind wheel of Lewis Hamilton's Ferrari ahead of Abu Dhabi GP",
-      "title_fr": "Kim Kardashian prend le volant de la Ferrari de Lewis Hamilton avant Abu Dhabi",
-      "title_en": "Kim Kardashian takes the wheel of Lewis Hamilton's Ferrari before Abu Dhabi GP",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/kim-kardashian-gets-behind-wheel-of-lewis-hamiltons-ferrari-ahead-of-abu-dhabi-gp/10880983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMX3L1L2/s6/kim-kardashian-at-the-podium-c-a10880983-b708-2.jpg",
-      "published_at": "2026-12-06T16:30:04+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Kim Kardashian, partenaire de Lewis Hamilton, a monté dans la SF-26 de la Ferrari avant le Grand Prix d'Abu Dhabi, accompagnée de trois de ses enfants.",
-      "summary_en": "Kim Kardashian, Lewis Hamilton's partner, sat in the Ferrari SF-26 before the Abu Dhabi Grand Prix, accompanied by three of her children."
-    },
-    {
-      "id": "7df4ae593602",
-      "title": "Sergio Perez praised by F1 fans for checking on struggling George Russell after Abu Dhabi GP",
-      "title_fr": "Perez félicité pour son geste envers Russell après Abu Dhabi",
-      "title_en": "Perez praised for checking on Russell after Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/sergio-perez-praised-by-f1-fans-for-checking-on-struggling-george-russell-after-abu-dhabi-gp/10881067/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjddJY/s6/george-russell-mercedes-a10881067-b705-2.jpg",
-      "published_at": "2026-12-06T16:21:37+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Sergio Perez a reçu les louanges des fans après avoir vérifié l'état de George Russell, qui semblait étourdi, à l'Abu Dhabi. Le geste a été salué sur les réseaux.",
-      "summary_en": "Sergio Perez was praised by fans after footage showed him checking on a dizzy George Russell at the Abu Dhabi Grand Prix. The gesture was widely applauded online."
     }
   ]
 }
