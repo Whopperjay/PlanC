@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-09T08:04:49Z",
+  "last_updated": "2026-12-09T11:07:07Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "d9bc14640714",
+      "title": "Did Verstappen try to “benefit Antonelli” when he fought the Mercedes drivers? | Formula 1",
+      "title_fr": "Verstappen aurait aidé Antonelli face aux Mercedes, selon Marko",
+      "title_en": "Verstappen allegedly helped Antonelli against Mercedes, Marko claims",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/09/did-verstappen-try-to-benefit-antonelli-when-he-fought-the-mercedes-drivers/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/09/racefansdotnet-24-09-06-15-54-38-3-SI202609060682_hires_jpeg_24bit_rgb.jpg",
+      "published_at": "2026-12-09T10:25:06+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Helmut Marko accuse Max Verstappen d'avoir tenté de favoriser Antonelli lors de son affrontement avec les pilotes Mercedes. L'affaire soulève des questions sur la stratégie de l'Aston Martin.",
+      "summary_en": "Helmut Marko claims Max Verstappen tried to help Antonelli during his clash with Mercedes drivers. The allegation raises questions about Aston Martin's strategy."
+    },
+    {
+      "id": "8949b36bd49e",
+      "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
+      "title_fr": "Hamilton : Abu Dhabi a prouvé qu'il peut rivaliser avec Leclerc",
+      "title_en": "Hamilton: Abu Dhabi proved he can race cleanly with Leclerc",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": "2026-12-09T10:06:58+00:00",
+      "race_id": "abudhabi",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a déclaré que le Grand Prix d'Abu Dhabi a montré qu'il peut concourir équitablement avec son coéquipier Ferrari, Charles Leclerc, après avoir terminé sixième, un poste devant Leclerc, grâce aux ordres d'équipe.",
+      "summary_en": "Lewis Hamilton said the Abu Dhabi Grand Prix proved he can race cleanly with his Ferrari teammate Charles Leclerc, finishing sixth just ahead of Leclerc thanks to team orders from lap 47."
+    },
+    {
+      "id": "6e20cedd9591",
+      "title": "Lewis Hamilton: Abu Dhabi GP \"a good showing\" that I and Charles Leclerc can race cleanly",
+      "title_fr": "Hamilton prouve sa fair play à Abu Dhabi face à Leclerc",
+      "title_en": "Hamilton proves fair play in Abu Dhabi against Leclerc",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": "2026-12-09T09:55:07+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a terminé sixième à Yas Marina, un poste au-dessus de Charles Leclerc, après avoir respecté les ordres d'équipe depuis le 47e tour. Le pilote Aston Martin affirme que la course a montré une concurrence propre.",
+      "summary_en": "Lewis Hamilton finished sixth at Yas Marina, one spot ahead of Charles Leclerc, after obeying team orders from lap 47 to the finish. The Aston Martin driver says the race proved clean competition."
+    },
     {
       "id": "5c211b8acb32",
       "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
@@ -191,6 +248,25 @@
       "is_breaking": false,
       "summary_fr": "Lewis Hamilton a riposté après qu'Elon Musk ait nié ses avertissements concernant la famine des enfants à Gaza. Le pilote a réaffirmé ses inquiétudes sur la situation humanitaire.",
       "summary_en": "Lewis Hamilton fired back after Elon Musk denied his warnings about children starving in Gaza. The driver reiterated his concerns over the humanitarian crisis."
+    },
+    {
+      "id": "e6ae0b6739da",
+      "title": "Hamilton responds after Musk disputes his warning children are starving in Gaza | Formula 1",
+      "title_fr": "Hamilton riposte à Musk après son défi sur la faim des enfants à Gaza",
+      "title_en": "Hamilton fires back at Musk after dispute over Gaza child starvation",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/08/hamilton-responds-musk-disputes-warning-children-starving-gaza/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/hamgaza.jpg",
+      "published_at": "2026-12-08T18:58:00+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a rétorqué à Elon Musk après que ce dernier ait contesté ses avertissements concernant la famine des enfants à Gaza. Le pilote a souligné la gravité de la situation.",
+      "summary_en": "Lewis Hamilton fired back at Elon Musk after the tech billionaire disputed his warnings about children starving in Gaza. The driver underscored the seriousness of the situation."
     },
     {
       "id": "4b14d1f6c5c8",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Nico Rosberg a déclaré que les nouvelles règles de 2026 favorisent certains pilotes et pénalisent d’autres, tout en avertissant Mercedes de la vitesse de développement.",
       "summary_en": "Nico Rosberg said the 2026 rule changes benefit some drivers while disadvantaging others, and warned Mercedes about their development pace."
-    },
-    {
-      "id": "1901c0c7f988",
-      "title": "“Stay ahead”: McLaren’s instruction to Norris which led to costly post-race penalty | Formula 1",
-      "title_fr": "McLaren pénalisé après instruction à Norris",
-      "title_en": "McLaren penalised after instruction to Norris",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/07/stay-ahead-mclarens-instruction-to-norris-which-led-to-costly-post-race-penalty/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-18-04-15-1-2308388776.jpg",
-      "published_at": "2026-12-07T16:19:02+00:00",
-      "race_id": null,
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "McLaren a donné l'ordre à Lando Norris de laisser passer George Russell, erreur qui a entraîné une pénalité post‑course et la perte de la troisième place du championnat",
-      "summary_en": "McLaren instructed Lando Norris to let George Russell pass, a mistake that led to a post‑race penalty and the loss of third place in the championship"
-    },
-    {
-      "id": "4c42daed6038",
-      "title": "Lewis Hamilton and Charles Leclerc praised for 'serene end to tumultuous' run of F1 races",
-      "title_fr": "Hamilton et Leclerc terminent la saison en beauté après tensions à Ferrari",
-      "title_en": "Hamilton and Leclerc finish season on a high after Ferrari tensions",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-praised-for-serene-end-to-tumultuous-run-of-f1-races/10881336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedx9O2/s6/charles-leclerc-ferrari-lewis-a10881336-b704-2.jpg",
-      "published_at": "2026-12-07T16:14:30+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton et Charles Leclerc ont terminé sixième et septième à Abu Dhabi, clôturant la saison 2026 sur une note sereine malgré les tensions internes à Ferrari, saluées par James Hinchcliffe.",
-      "summary_en": "Lewis Hamilton and Charles Leclerc finished sixth and seventh at Abu Dhabi, ending the 2026 season on a calm note after internal Ferrari tensions, praised by James Hinchcliffe."
-    },
-    {
-      "id": "9a2a0c33ffa3",
-      "title": "Fernando Alonso: Aston Martin's F1 car was \"borderline unsafe\" in 2026",
-      "title_fr": "Alonso qualifie la voiture Aston Martin de quasi dangereuse en 2026",
-      "title_en": "Alonso calls Aston Martin's 2026 car borderline unsafe",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fernando-alonso-aston-martins-f1-car-was-borderline-unsafe-in-2026/10881276/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyJe46/s6/fernando-alonso-aston-martin-r.jpg",
-      "published_at": "2026-12-07T15:54:26+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Fernando Alonso a déclaré que la voiture Aston Martin de 2026 était quasi dangereuse, après une saison la plus mauvaise depuis 2001, avec seulement sept points sur 23 courses.",
-      "summary_en": "Fernando Alonso said Aston Martin's 2026 car was borderline unsafe after his worst season since 2001, scoring only seven points in 23 races."
-    },
-    {
-      "id": "84617203b5ef",
-      "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
-      "title_fr": "Audi prépare un nouveau moteur pour 2028, vise le titre en 2030",
-      "title_en": "Audi builds new engine for 2028, targets 2030 title",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6O7zVXX6/s6/nico-hulkenberg-audi-f1-team-2.jpg",
-      "published_at": "2026-12-07T15:00:47+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Audi travaille sur un nouveau moteur pour la saison 2028 afin de devenir prétendant au titre en 2030, après une première saison en 8e position.",
-      "summary_en": "Audi is developing a new engine for the 2028 season to become a title contender by 2030, following an eighth-place finish in its debut year."
     }
   ]
 }
