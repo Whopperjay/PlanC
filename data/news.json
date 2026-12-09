@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-12-09T11:07:07Z",
+  "last_updated": "2026-12-09T14:09:06Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "d6b75f171385",
+      "title": "George Russell buoyed by late form in F1 2026 – even if results don't show",
+      "title_fr": "Russell se redresse en fin de saison 2026",
+      "title_en": "Russell bounces back in late 2026 season",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/george-russell-buoyed-by-late-form-in-f1-2026-even-if-results-dont-show/10881756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qed1X32/s6/george-russell-mercedes.jpg",
+      "published_at": "2026-12-09T13:36:52+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "George Russell a montré une amélioration dans les cinq dernières courses de la saison 2026, mais son classement reste à 148 points derrière Kimi Antonelli, champion du monde.",
+      "summary_en": "George Russell has shown improvement in the final five races of the 2026 season, yet he remains 148 points behind champion Kimi Antonelli."
+    },
+    {
+      "id": "b09ac3d4effb",
+      "title": "All F1 2027 race start times in full",
+      "title_fr": "Horaires 2027 : toutes les sessions révélées",
+      "title_en": "2027 race start times revealed",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-2027-race-start-times-in-full/10881745/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6n7b4bO0/s6/pitlane-atmosphere-2.jpg",
+      "published_at": "2026-12-09T12:22:49+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "La saison 2027 de Formule 1 a publié les horaires de chaque session, incluant 10 courses sprint. Le calendrier, déjà annoncé, voit le retour du Portugal et de la Turquie, tandis que Barcelone et les Pays-Bas disparaissent.",
+      "summary_en": "The 2027 Formula 1 season has released all race start times, featuring 10 sprint races. The calendar, already announced, brings back Portugal and Turkey while dropping Barcelona and the Netherlands."
+    },
+    {
+      "id": "ece439f5eea6",
+      "title": "Gianpiero Lambiase reveals private apology to Max Verstappen before Abu Dhabi GP",
+      "title_fr": "Lambiase s'excuse en privé avant le dernier Grand Prix d'Abu Dhabi",
+      "title_en": "Lambiase privately apologizes before Abu Dhabi GP",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-reveals-private-apology-to-max-verstappen-before-their-final-f1-race-together/10881487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6D1P9QG0/s6/max-verstappen-red-bull-racing-a10881487-b707-2.jpg",
+      "published_at": "2026-12-09T11:49:42+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Après une victoire historique à Abu Dhabi, le directeur de pitwall de Red Bull, Gianpiero Lambiase, a avoué avoir présenté une excuse privée à Max Verstappen juste avant le départ.",
+      "summary_en": "After a historic win in Abu Dhabi, Red Bull pitwall chief Gianpiero Lambiase admitted giving Max Verstappen a private apology just before the start."
+    },
+    {
+      "id": "e89fd0ad11bd",
+      "title": "Spotlight: Starting times for every F1 session in 2027 confirmed – add to your calendar | Brief",
+      "title_fr": "Horaires 2027 : chaque session F1 confirmée",
+      "title_en": "2027 F1 session times confirmed",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/09/spotlight-fia-confirms-starting-times-for-every-f1-session-in-2027/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2025/12/racefansdotnet-algarve-2020-start.jpg",
+      "published_at": "2026-12-09T11:46:46+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Les horaires de chaque session de la saison 2027 sont désormais publiés. Ajoutez-les à votre agenda pour ne rien manquer.",
+      "summary_en": "The start times for every session of the 2027 season are now published. Add them to your calendar so you don't miss a moment."
+    },
     {
       "id": "d9bc14640714",
       "title": "Did Verstappen try to “benefit Antonelli” when he fought the Mercedes drivers? | Formula 1",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Oscar Piastri a terminé la saison 2026 sur un podium, mais un arrêt aux boxes tardif de McLaren à Abu Dhabi a remis en question son potentiel de victoire. L'analyse révèle que la décision stratégique a été décisive.",
       "summary_en": "Oscar Piastri finished the 2026 season on a podium, but McLaren's late pitstop in Abu Dhabi raised doubts about his win potential. The analysis shows the strategic decision proved decisive."
-    },
-    {
-      "id": "59d3d79a19ed",
-      "title": "McLaren’s strategy cost Oscar Piastri Abu Dhabi victory, says Jolyon Palmer",
-      "title_fr": "Stratégie McLaren empêche Piastri de remporter Abu Dhabi",
-      "title_en": "McLaren's strategy denies Piastri Abu Dhabi win",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclarens-strategy-cost-oscar-piastri-abu-dhabi-victory-says-jolyon-palmer/10881355/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QE8g6/s6/oscar-piastri-mclaren-a10881355-b706-2.jpg",
-      "published_at": "2026-12-07T17:30:14+00:00",
-      "race_id": "australia",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Jolyon Palmer affirme que la stratégie de McLaren a privé Oscar Piastri de la victoire à Abu Dhabi, où il a terminé deuxième, 1,672 seconde derrière Max Verstappen.",
-      "summary_en": "Former F1 driver Jolyon Palmer says McLaren's handling of its drivers cost Oscar Piastri the Abu Dhabi win, as the Australian finished second, 1.672 seconds behind Max Verstappen."
-    },
-    {
-      "id": "18eea586f7d0",
-      "title": "Charles Leclerc plans Maranello winter move with family to help Ferrari prepare for 2027",
-      "title_fr": "Leclerc prévoit un séjour hivernal à Maranello avec sa famille",
-      "title_en": "Leclerc plans winter stay in Maranello with family",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/charles-leclerc-plans-maranello-winter-move-with-family-to-help-ferrari-prepare-for-2027/10881352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881352-b704-2.jpg",
-      "published_at": "2026-12-07T17:12:17+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Charles Leclerc a annoncé qu’il emmènerait sa famille à Maranello pendant la pause hivernale pour préparer la saison 2027 de la Formule 1. Le pilote Ferrari a déjà terminé sixième en 2026.",
-      "summary_en": "Charles Leclerc said he will bring his family to Maranello during the winter break to prepare for the 2027 Formula 1 season. The Ferrari driver finished sixth in 2026."
-    },
-    {
-      "id": "3d1fdd563d20",
-      "title": "Who is driving in F1's post-season Abu Dhabi test?",
-      "title_fr": "Pilotes en action lors du test d'Abu Dhabi",
-      "title_en": "Drivers line up for Abu Dhabi post-season test",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/who-is-driving-in-f1s-post-season-abu-dhabi-test-10881325/10881325/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/25d3aAN0/s6/pierre-gasly-alpine.jpg",
-      "published_at": "2026-12-07T17:00:19+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Les équipes de Formule 1 se réunissent à Yas Marina pour le test post-saison d'Abu Dhabi. Chaque équipe soumet deux voitures, dont une mule, afin de peaufiner leurs stratégies pour 2026.",
-      "summary_en": "Teams gather at Yas Marina for Abu Dhabi's post-season test, each sending two cars, including a mule, to fine-tune their 2026 strategies."
-    },
-    {
-      "id": "b76e64b7a0ff",
-      "title": "Nico Rosberg names F1’s biggest 2026 regulation winners and losers",
-      "title_fr": "Rosberg identifie les gagnants et perdants de la réforme 2026",
-      "title_en": "Rosberg names 2026 regulation winners and losers",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea-a10879857-b708-3.jpg",
-      "published_at": "2026-12-07T16:25:54+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Nico Rosberg a déclaré que les nouvelles règles de 2026 favorisent certains pilotes et pénalisent d’autres, tout en avertissant Mercedes de la vitesse de développement.",
-      "summary_en": "Nico Rosberg said the 2026 rule changes benefit some drivers while disadvantaging others, and warned Mercedes about their development pace."
     }
   ]
 }
