@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-09T05:02:54Z",
+  "last_updated": "2026-12-09T08:04:49Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "5c211b8acb32",
+      "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
+      "title_fr": "Plus de sprints et retours de Portugal et Istanbul en 2027",
+      "title_en": "More sprints and engine tweaks – what's new in F1 in 2027",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f52/live/933213b0-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
+      "published_at": "2026-12-09T07:27:48+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "La saison 2027 verra davantage de courses sprint, ainsi que le retour de Portugal et d'Istanbul. BBC Sport detaille les ajustements moteurs et les changements reglementaires attendus.",
+      "summary_en": "The 2027 season will feature more sprint races, with Portugal and Istanbul returning. BBC Sport outlines engine tweaks and regulatory changes expected."
+    },
+    {
+      "id": "f308f13eacf8",
+      "title": "Spotlight: Ben Sulayem lobbied F1 drivers directly over Middle East races | Brief",
+      "title_fr": "Ben Sulayem sollicite les pilotes pour les courses du Moyen-Orient",
+      "title_en": "Ben Sulayem lobbied F1 drivers over Middle East races",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/09/spotlight-ben-sulayem-lobbied-f1-drivers-directly-over-middle-east-races/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2024/12/racefansdotnet-7720345_HiRes.jpg",
+      "published_at": "2026-12-09T07:15:45+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Ben Sulayem a écrit à chaque pilote pour influencer les courses du Moyen-Orient. La démarche vise à faire pression sur les équipes et les organisateurs.",
+      "summary_en": "Ben Sulayem wrote to every driver to influence the Middle East races. The move aims to pressure teams and organizers."
+    },
     {
       "id": "c206b6995ec6",
       "title": "Jolyon Palmer: Charles Leclerc must reclaim Ferrari momentum after Lewis Hamilton resurgence",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Audi travaille sur un nouveau moteur pour la saison 2028 afin de devenir prétendant au titre en 2030, après une première saison en 8e position.",
       "summary_en": "Audi is developing a new engine for the 2028 season to become a title contender by 2030, following an eighth-place finish in its debut year."
-    },
-    {
-      "id": "23bb0f96203b",
-      "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
-      "title_fr": "Audi prépare un nouveau moteur pour 2028, vise le titre en 2030",
-      "title_en": "Audi builds new engine for 2028, targets 2030 title",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881234/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw13x2/s6/gabriel-bortoleto-audi-f1-team.jpg",
-      "published_at": "2026-12-07T15:00:34+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Mattia Binotto a annoncé que Audi travaille sur un moteur pour la saison 2028 afin de devenir un prétendant au championnat en 2030. Le constructeur a terminé huitième en 2023 avec 29 points.",
-      "summary_en": "Mattia Binotto revealed that Audi is developing a new engine for the 2028 Formula 1 season, aiming to become a championship contender by 2030. The German marque finished eighth in 2023 with 29 points."
-    },
-    {
-      "id": "12167d82e441",
-      "title": "\"I'll disconnect the radio\" - What was behind Charles Leclerc's Ferrari team order frustration",
-      "title_fr": "Leclerc mécontent de l'ordre de Ferrari à Abu Dhabi",
-      "title_en": "Leclerc upset over Ferrari team order at Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/ill-disconnect-the-radio-what-was-behind-charles-leclercs-team-order-frustration/10881239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaROg2/s6/charles-leclerc-ferrari.jpg",
-      "published_at": "2026-12-07T14:31:19+00:00",
-      "race_id": "abudhabi",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Charles Leclerc a exprimé son mécontentement après que Ferrari ait imposé un ordre de course à Abu Dhabi, le laissant sixième alors que Lewis Hamilton l'a dépassé de 1,2 seconde. La radio de l'équipe a révélé une réalité différente.",
-      "summary_en": "Charles Leclerc voiced frustration after Ferrari imposed a team order at Abu Dhabi, leaving him sixth while Lewis Hamilton finished 1.2 seconds ahead. The team radio revealed a different reality."
     }
   ]
 }
