@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-09T23:11:33Z",
+  "last_updated": "2026-12-10T02:13:34Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "b2e550222f8f",
+      "title": "Oscar Piastri to McLaren engineer in untelevised radio: “Get me in front”",
+      "title_fr": "Piastri demande à son équipe de le placer devant",
+      "title_en": "Piastri asks team to put him in front",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/oscar-piastri-to-mclaren-engineer-in-untelevised-radio-get-me-in-front/10881792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNO172/s6/oscar-piastri-mclaren-a10881792-b706-2.jpg",
+      "published_at": "2026-12-10T00:36:29+00:00",
+      "race_id": "abudhabi",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri a gardé son calme devant les microphones après le Grand Prix d'Abu Dhabi, mais la radio interne révèle une tension accrue. Il a demandé à son équipe de le placer devant pour consolider son avance.",
+      "summary_en": "Oscar Piastri kept his composure after Abu Dhabi GP, but the team radio shows heightened tension. He asked the crew to put him in front to secure his lead."
+    },
+    {
+      "id": "5eac3fa8ef0f",
+      "title": "Mika Hakkinen’s daughter Ella joins McLaren for 2027 F1 Academy season",
+      "title_fr": "Ella Häkkinen rejoint McLaren pour la saison 2027 de l'Académie F1",
+      "title_en": "Ella Häkkinen joins McLaren for 2027 F1 Academy season",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mika-hakkinens-daughter-ella-joins-mclaren-for-2027-f1-academy-season/10881794/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68VWPy82/s6/mika-hakkinen-a10881794-b708-2.jpg",
+      "published_at": "2026-12-10T00:31:08+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "La fille de Mika Häkkinen, Ella, s'engage chez McLaren pour la saison 2027 de l'Académie F1, avec un programme de sept courses de soutien et une préparation en Série d'hiver de Formule",
+      "summary_en": "Ella Häkkinen, daughter of former champion Mika, has signed with McLaren for the 2027 F1 Academy season, pairing a seven‑round support schedule with a Formula Winter Series prep campaign"
+    },
+    {
+      "id": "b036edd2ddf7",
+      "title": "Lewis Hamilton’s untelevised Abu Dhabi radio messages revealed as VSC cost him 14 seconds",
+      "title_fr": "Hamilton subit 14 secondes de pénalité VSC à Abu Dhabi",
+      "title_en": "Hamilton loses 14 seconds to VSC penalty at Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgZX7Y/s6/lewis-hamilton-ferrari-a10881796-b704-2.jpg",
+      "published_at": "2026-12-10T00:26:42+00:00",
+      "race_id": "abudhabi",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a perdu 14 secondes à Abu Dhabi à cause d’une pénalité VSC liée à la stratégie de Ferrari. Les messages radio non diffusés révèlent l’impact de la décision de l’équipe sur son résultat.",
+      "summary_en": "Lewis Hamilton lost 14 seconds at Abu Dhabi due to a VSC penalty tied to Ferrari’s strategy. Unseen radio messages show how the team’s decision impacted his finish."
+    },
+    {
+      "id": "330d72303be1",
+      "title": "Elon Musk doubles down on Lewis Hamilton row: “Where are they starving, bro?”",
+      "title_fr": "Musk riposte à Hamilton sur X",
+      "title_en": "Musk fires back at Hamilton on X",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/elon-musk-doubles-down-on-lewis-hamilton-row-where-are-they-starving-bro/10881805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6n7ba1g0/s6/lewis-hamilton-ferrari-a10881805-b704-2.jpg",
+      "published_at": "2026-12-09T23:20:56+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Elon Musk a repris ses attaques contre Lewis Hamilton sur X, le qualifiant d'hypocrite et critiquant ses biens de luxe.",
+      "summary_en": "Elon Musk fired back at Lewis Hamilton on X, calling him a hypocrite and criticizing his luxury assets."
+    },
+    {
+      "id": "65b8fa4ff34d",
+      "title": "\"Stop telling me useless shit\": Oscar Piastri's Abu Dhabi radio exchanges revealed",
+      "title_fr": "Piastri révèle ses frustrations en radio à Abu Dhabi",
+      "title_en": "Piastri vents frustrations in Abu Dhabi radio",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/oscar-piastri-abu-dhabi-radio-exchanges-revealed/10881728/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AJ9wY/s6/oscar-piastri-mclaren.jpg",
+      "published_at": "2026-12-09T23:00:04+00:00",
+      "race_id": "australia",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri a égalé son meilleur résultat de la saison en terminant deuxième à Abu Dhabi, mais ses échanges radio avec l'ingénieur Tom Stallard ont révélé des tensions. Le pilote McLaren a exprimé son mécontentement face aux instructions.",
+      "summary_en": "Oscar Piastri matched his best finish of the season with a second place in Abu Dhabi, but his radio exchanges with engineer Tom Stallard revealed nerves and frustration. The McLaren driver voiced displeasure over the team's instructions."
+    },
     {
       "id": "68a827865e70",
       "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "McLaren met l’accent sur les jeunes talents et considère Dries van Langendonck, 16 ans, comme son prochain candidat potentiel pour un siège en Formule 1.",
       "summary_en": "McLaren is focusing on young talent and sees 16-year-old Dries van Langendonck as its next likely Formula 1 seat candidate."
-    },
-    {
-      "id": "8cc4bf19e112",
-      "title": "Ferrari \"paid the price\" for prioritising chassis development in F1 2026",
-      "title_fr": "Ferrari paie le prix de son focus sur le châssis en 2026",
-      "title_en": "Ferrari pays the price for prioritising chassis development in 2026",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAJXq0/s6/lewis-hamilton-ferrari-2.jpg",
-      "published_at": "2026-12-08T12:11:55+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Ferrari a choisi de privilégier le développement du châssis pour 2026, au prix d’un déficit de puissance. Fred Vasseur explique que cette décision a freiné la compétitivité de l’équipe.",
-      "summary_en": "Ferrari chose to prioritise chassis development for 2026, paying the price with a power deficit. Fred Vasseur explains the decision slowed the team's competitiveness."
-    },
-    {
-      "id": "27ad56ed3e87",
-      "title": "McLaren pivots away from F2 in junior programme overhaul for 2027",
-      "title_fr": "McLaren réoriente son programme junior pour 2027",
-      "title_en": "McLaren revamps junior programme for 2027",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/mclaren-overhauls-f1-junior-programme/10881498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGeR4Y/s6/dries-van-langendonck-rodin-mo-2.jpg",
-      "published_at": "2026-12-08T11:26:51+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "McLaren a annoncé une refonte de son programme junior pour 2027, concentrant ses efforts sur les pilotes plus bas de l’échelle FIA. Avec Lando Norris et Oscar Piastri déjà en F1, l’équipe redéfinit son approche de la formation.",
-      "summary_en": "McLaren has announced a revamp of its junior programme for 2027, focusing on drivers lower down the FIA ladder. With Lando Norris and Oscar Piastri already in F1, the team is redefining its development approach."
-    },
-    {
-      "id": "0ad63aabd4e5",
-      "title": "McLaren overhauls F1 junior programme for 2027, pivots away from F2",
-      "title_fr": "McLaren refond son programme junior pour 2027",
-      "title_en": "McLaren revamps junior programme for 2027",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclaren-overhauls-f1-junior-programme-for-2027-pivots-away-from-f2/10881495/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0Lde5kP0/s6/dries-van-langendonck-rodin-mo.jpg",
-      "published_at": "2026-12-08T11:21:08+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "McLaren a annoncé une refonte de son programme junior, se concentrant sur les pilotes plus bas de l’échelle FIA. L’équipe, déjà performante, souhaite soutenir de jeunes talents en dehors de la F2.",
-      "summary_en": "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers lower down the FIA single‑seater ladder. The team, already successful in nurturing talent, aims to support young drivers beyond F2."
-    },
-    {
-      "id": "e37e106eafe7",
-      "title": "“How am I so unlucky?” Why Hamilton was so frustrated by his final race of 2026 | Formula 1",
-      "title_fr": "Hamilton déplore stratégie et échange de places à Abu Dhabi",
-      "title_en": "Hamilton laments strategy and teammate swap at Abu Dhabi",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/08/how-am-i-so-unlucky-why-hamilton-was-so-frustrated-by-his-final-race-of-2026/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-hamilton-radi.jpg",
-      "published_at": "2026-12-08T11:07:27+00:00",
-      "race_id": "abudhabi",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a blâmé la stratégie et l’échange de places avec son coéquipier à Abu Dhabi, ce qui l’a fait perdre la course finale de 2026.",
-      "summary_en": "Lewis Hamilton blamed the strategy and the teammate swap at Abu Dhabi, which cost him the final race of 2026."
-    },
-    {
-      "id": "7b981cfcbae9",
-      "title": "Social Media: Ella Hakkinen steps up to F1 Academy with McLaren | Brief",
-      "title_fr": "Ella Hakkinen rejoint l'Académie McLaren",
-      "title_en": "Ella Hakkinen steps up to F1 Academy with McLaren",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/08/social-media-ella-hakkinen-steps-up-to-f1-academy-with-mclaren/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-01-07-11-06-59-1-Ella-Hakkinen-02.jpg",
-      "published_at": "2026-12-08T10:36:47+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "La fille de Mika Hakkinen, Ella, s'engage chez McLaren pour la F1 Académie. Elle débutera la saison prochaine en tant que pilote.",
-      "summary_en": "Ella Hakkinen, daughter of Mika Hakkinen, joins McLaren for the F1 Academy. She will start the next season as a driver."
     }
   ]
 }
