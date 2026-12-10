@@ -1,7 +1,178 @@
 {
-  "last_updated": "2026-12-10T11:18:58Z",
+  "last_updated": "2026-12-10T14:22:02Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "9b748f2c91bb",
+      "title": "Inside Mercedes' new 15,000sq ft Abu Dhabi F1 club designed by Restoration Hardware",
+      "title_fr": "Mercedes inaugure son nouveau club de 15 000 pieds carrés à Abu Dhabi",
+      "title_en": "Mercedes unveils new 15,000-sq-ft Abu Dhabi club",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vObP6/s6/andrea-kimi-antonelli-mercedes-a10882018-b708-2.jpg",
+      "published_at": "2026-12-10T13:42:30+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Mercedes a ouvert un club de 15 000 pieds carrés à Yas Marina, conçu par Restoration Hardware, offrant une terrasse avec vue sur la ligne droite et le virage 1",
+      "summary_en": "Mercedes opened a 15,000-sq-ft club at Yas Marina, redesigned by Restoration Hardware, featuring a terrace overlooking the main straight and Turn 1"
+    },
+    {
+      "id": "b5fc1dd83a3e",
+      "title": "Featured Comment: Hamilton focused attention where it belongs in row with Musk | Brief",
+      "title_fr": "Hamilton ne se laisse pas piéger par Musk",
+      "title_en": "Hamilton stays focused, avoids Musk's bait",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/10/featured-comment-hamilton-focused-attention-where-it-belongs-in-row-with-musk/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-03-14-44-32-1-23080359821.jpg",
+      "published_at": "2026-12-10T13:27:41+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Lewis Hamilton a refusé de se laisser entraîner dans un échange avec Elon Musk, gardant son attention sur la course. Son choix de ne pas prendre le « bait » a été salué par les experts.",
+      "summary_en": "Lewis Hamilton chose not to engage in a back-and-forth with Elon Musk, keeping his focus on the race. The decision to avoid the bait was praised by analysts."
+    },
+    {
+      "id": "91c760d844c5",
+      "title": "Abu Dhabi Grand Prix sets new attendance record for second consecutive year",
+      "title_fr": "Abu Dhabi : record d'affluence battu",
+      "title_en": "Abu Dhabi GP sets new attendance record for second consecutive year",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/abu-dhabi-grand-prix-sets-new-attendance-record-for-second-consecutive-year/10882011/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6O7zV1P6/s6/oscar-piastri-mclaren-a10882011-b708-2.jpg",
+      "published_at": "2026-12-10T13:12:29+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Le Grand Prix d'Abu Dhabi a établi un nouveau record d'affluence, atteignant 205 000 spectateurs sur quatre jours, surpassant les 203 000 du précédent événement. L'organisateur Ethara a ainsi confirmé la popularité croissante de la course.",
+      "summary_en": "The Abu Dhabi Grand Prix set a new attendance record, drawing 205,000 spectators over four days, beating last year's 203,000. Organiser Ethara confirmed the growing popularity of the event."
+    },
+    {
+      "id": "dcbb6df87cb0",
+      "title": "\"This is my last contract\" – Why Sergio Perez will end his F1 career in 2029",
+      "title_fr": "Perez annonce la fin de sa carrière en 2029",
+      "title_en": "Perez announces end of career in 2029",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6Alvv7oY/s6/sergio-perez-cadillac-racing.jpg",
+      "published_at": "2026-12-10T13:00:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Sergio Perez, pilote de Cadillacs, a déclaré qu'il ne poursuivrait pas la Formule 1 après la saison 2029, concluant ainsi son contrat actuel.",
+      "summary_en": "Sergio Perez, the Cadillacs driver, said he will not stay in Formula 1 beyond the 2029 season, ending his current contract."
+    },
+    {
+      "id": "2d6c5c31dce0",
+      "title": "Perez to end F1 career in 2029: \"This is my last chapter\"",
+      "title_fr": "Perez annonce la fin de sa carrière en 2029",
+      "title_en": "Perez announces end of career in 2029",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZXkdy6/s6/sergio-perez-cadillac-racing-2.jpg",
+      "published_at": "2026-12-10T13:00:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Sergio Perez, pilote de Cadillac, a déclaré qu'il ne poursuivra pas la Formule 1 après la saison 2029, clôturant ainsi son parcours de pilote.",
+      "summary_en": "Sergio Perez, the Cadillacs driver, announced he will not race in Formula 1 beyond the 2029 season, ending his career. He signed an extension through 2029."
+    },
+    {
+      "id": "842153a8f917",
+      "title": "Lewis Hamilton reveals the health fix that made him \"two and a half years younger\"",
+      "title_fr": "Hamilton : la solution santé qui le fait paraître deux ans et demi plus jeune",
+      "title_en": "Hamilton Reveals Health Fix That Makes Him Feel Two and a Half Years Younger",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-the-health-fix-that-made-him-two-and-a-half-years-younger/10882006/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9E8nMY/s6/lewis-hamilton-ferrari-a10882006-b704-2.jpg",
+      "published_at": "2026-12-10T12:54:14+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton affirme que son nouveau rituel de sommeil le fait paraître deux ans et demi plus jeune. Le champion sept fois du monde, âgé de 42 ans, explique que la qualité du repos est la clé.",
+      "summary_en": "Lewis Hamilton says his new sleep routine makes him feel two and a half years younger. The seven-time world champion, 42, credits quality rest as the key to his rejuvenation."
+    },
+    {
+      "id": "ea8d54605873",
+      "title": "FIA WMSC approves F1's return to V8s in 2030",
+      "title_fr": "FIA valide le retour des moteurs V8 en 2030",
+      "title_en": "FIA approves F1's return to V8s in 2030",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GzGaxE0/s6/a-huge-fia-flag-flies-on-the-g-2.jpg",
+      "published_at": "2026-12-10T12:09:56+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le Conseil mondial du sport automobile a ratifié la reprise des moteurs V8 en 2030, mettant fin à la dernière barrière théorique. La décision ouvre la voie à un nouveau chapitre réglementaire.",
+      "summary_en": "The World Motor Sport Council has approved the return of V8 engines in 2030, clearing the final theoretical hurdle. The decision paves the way for a new regulatory chapter in Formula 1."
+    },
+    {
+      "id": "684facc4a3ac",
+      "title": "F1’s return to V8 engines in 2030 confirmed",
+      "title_fr": "Retour des moteurs V8 en F1 confirmé pour 2030",
+      "title_en": "F1 confirms return of V8 engines in 2030",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10881988/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6Al7yvNY/s6/lewis-hamilton-mercedes-f1-2.jpg",
+      "published_at": "2026-12-10T12:07:43+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "La FIA a ratifié les propositions qui ouvrent la voie au retour des moteurs V8 en Formule 1 à partir de 2030, après la fin de l’accord Concorde.",
+      "summary_en": "The FIA has approved proposals that pave the way for V8 engines to return to Formula 1 from 2030, following the end of the Concorde Agreement."
+    },
+    {
+      "id": "7ded9e093d77",
+      "title": "FIA confirms new power units for 2030 will feature 100kW Overtake Mode | Formula 1",
+      "title_fr": "FIA approuve la formule moteur 2030 avec mode dépassement de 100 kW",
+      "title_en": "FIA approves 2030 power unit formula with 100 kW Overtake Mode",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/10/fia-confirms-new-power-units-for-2030-will-feature-100kw-overtake-mode/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-22-09-04-27-2-SI202611220087.jpg",
+      "published_at": "2026-12-10T11:39:20+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le Conseil mondial du sport automobile a validé la nouvelle formule moteur pour 2030, incluant un mode dépassement de 100 kW et une réduction de 35 kg.",
+      "summary_en": "The FIA World Motor Sport Council has approved Formula 1's new engine formula for 2030, featuring a 100 kW Overtake Mode and a 35 kg weight reduction."
+    },
     {
       "id": "66fd1d4908a9",
       "title": "Red Bull’s Laurent Mekies calls McLaren’s Abu Dhabi one-stop “very ballsy”",
@@ -590,177 +761,6 @@
       "is_breaking": false,
       "summary_fr": "McLaren a officiellement demandé un recours contre la décision de la commission qui a infligé à Lando Norris une pénalité de cinq secondes, coûtant au constructeur la troisième place du championnat des constructeurs.",
       "summary_en": "McLaren has formally requested a review of the stewards' decision to give Lando Norris a five-second penalty at the Abu Dhabi Grand Prix, a ruling that cost the team third place in the constructors' championship."
-    },
-    {
-      "id": "dfe15c589b5b",
-      "title": "McLaren launches bid to overturn Abu Dhabi GP result and reclaim third in F1 standings",
-      "title_fr": "McLaren conteste la pénalité de Norris à Abu Dhabi",
-      "title_en": "McLaren challenges Norris penalty at Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881648/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNyMD0/s6/lando-norris-mclaren.jpg",
-      "published_at": "2026-12-08T20:15:35+00:00",
-      "race_id": "abudhabi",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "McLaren a officiellement demandé à réexaminer la décision de pénalité de cinq secondes infligée à Lando Norris, décision qui a coûté au constructeur la troisième place du championnat des constructeurs.",
-      "summary_en": "McLaren has formally requested a review of the stewards' five‑second penalty on Lando Norris, a decision that cost the team third place in the constructors' championship."
-    },
-    {
-      "id": "cef7036fa6a2",
-      "title": "Hamilton responds after Musk disputes his claim children are starving in Gaza | Formula 1",
-      "title_fr": "Hamilton riposte après que Musk nie ses avertissements sur Gaza",
-      "title_en": "Hamilton responds after Musk denies his warnings about Gaza children",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/08/hamilton-responds-after-musk-disputes-his-claim-children-are-starving-in-gaza/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/hamgaza.jpg",
-      "published_at": "2026-12-08T18:58:00+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a riposté après qu'Elon Musk ait nié ses avertissements concernant la famine des enfants à Gaza. Le pilote a réaffirmé ses inquiétudes sur la situation humanitaire.",
-      "summary_en": "Lewis Hamilton fired back after Elon Musk denied his warnings about children starving in Gaza. The driver reiterated his concerns over the humanitarian crisis."
-    },
-    {
-      "id": "e6ae0b6739da",
-      "title": "Hamilton responds after Musk disputes his warning children are starving in Gaza | Formula 1",
-      "title_fr": "Hamilton riposte à Musk après son défi sur la faim des enfants à Gaza",
-      "title_en": "Hamilton fires back at Musk after dispute over Gaza child starvation",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/08/hamilton-responds-musk-disputes-warning-children-starving-gaza/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/hamgaza.jpg",
-      "published_at": "2026-12-08T18:58:00+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a rétorqué à Elon Musk après que ce dernier ait contesté ses avertissements concernant la famine des enfants à Gaza. Le pilote a souligné la gravité de la situation.",
-      "summary_en": "Lewis Hamilton fired back at Elon Musk after the tech billionaire disputed his warnings about children starving in Gaza. The driver underscored the seriousness of the situation."
-    },
-    {
-      "id": "4b14d1f6c5c8",
-      "title": "Liam Lawson to drive in 2027 Race of Champions",
-      "title_fr": "Liam Lawson s'engage pour la Course des Champions 2027",
-      "title_en": "Liam Lawson signs up for 2027 Race of Champions",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/liam-lawson-to-drive-in-2027-race-of-champions/10881628/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7B3bV2/s6/liam-lawson-racing-bulls.jpg",
-      "published_at": "2026-12-08T18:06:16+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Le pilote néo-zélandais Liam Lawson a signé pour participer à la Course des Champions 2027 à Wellington. Il rejoindra Valtteri Bottas, Sebastian Vettel et David Coulthard.",
-      "summary_en": "New Zealand driver Liam Lawson has signed to compete in the 2027 Race of Champions in Wellington. He will join Valtteri Bottas, Sebastian Vettel and David Coulthard."
-    },
-    {
-      "id": "2cdcf89b37d0",
-      "title": "Lewis Hamilton vows to \"keep speaking up\" after Elon Musk's \"hypocrite\" jibe",
-      "title_fr": "Hamilton défend son engagement après l'insulte de Musk",
-      "title_en": "Hamilton vows to keep speaking up after Musk's jibe",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musks-hypocrite-jibe/10881614/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10881614-b708-2.jpg",
-      "published_at": "2026-12-08T16:54:32+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a déclaré qu'il continuerait à parler de la faim infantile après qu'Elon Musk l'ait qualifié d'hypocrite. Le champion sept fois champion du monde a réagi sur Instagram.",
-      "summary_en": "Lewis Hamilton said he will keep speaking out about child hunger after Elon Musk called him a hypocrite. The seven‑time world champion responded on Instagram."
-    },
-    {
-      "id": "77cf75fffb7c",
-      "title": "\"Got rid of the old guy\" – Helmut Marko responds to Lewis Hamilton's criticism",
-      "title_fr": "Marko riposte à Hamilton après la pole d'Hadjar",
-      "title_en": "Marko fires back at Hamilton after Hadjar's pole",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/got-rid-of-the-old-guy-helmut-marko-responds-to-lewis-hamiltons-criticism/10881581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GzXnrK0/s6/helmut-marko-red-bull-racing.jpg",
-      "published_at": "2026-12-08T16:45:57+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Helmut Marko a réagi à la critique de Lewis Hamilton suite à la pole d'Isack Hadjar, affirmant que Red Bull a changé depuis l'élimination de l'ancien dirigeant.",
-      "summary_en": "Helmut Marko responded to Lewis Hamilton's criticism after Isack Hadjar's pole, saying Red Bull has changed since the old boss was removed."
-    },
-    {
-      "id": "ae9ebdd53325",
-      "title": "Pictures: Hadjar leads final test of 2026 at Yas Marina | Formula 1",
-      "title_fr": "Hadjar mène le dernier test de 2026 à Yas Marina",
-      "title_en": "Hadjar leads final 2026 test at Yas Marina",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/08/pictures-hadjar-leads-final-test-of-2026-at-yas-marina/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-08-10-09-02-3-3-postseasontests-2026.jpg",
-      "published_at": "2026-12-08T16:42:41+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Red Bull conclut la saison 2026 en tête après que Isack Hadjar ait dirigé le dernier jour de test à Yas Marina.",
-      "summary_en": "Red Bull tops the 2026 season after Isack Hadjar leads the final test day at Yas Marina."
-    },
-    {
-      "id": "1a15c92561ac",
-      "title": "Max Verstappen shares heartwarming farewell post to Gianpiero Lambiase",
-      "title_fr": "Verstappen salue son ingénieur de course",
-      "title_en": "Verstappen bids farewell to his race engineer",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-shares-heartwarming-farewell-post-to-gianpiero-lambiase-a-friend-for-life/10881462/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10881462-b707-2.jpg",
-      "published_at": "2026-12-08T15:53:12+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le champion Max Verstappen a publié un message émouvant pour son ingénieur de course Gianpiero Lambiase, marquant la fin d’une collaboration de 11 saisons.",
-      "summary_en": "Max Verstappen posted a heartfelt tribute to his race engineer Gianpiero Lambiase, marking the end of an 11-season partnership."
-    },
-    {
-      "id": "b7b3868429d0",
-      "title": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
-      "title_fr": "Red Bull domine le test d'Abu Dhabi, Ferrari en difficulté moteur",
-      "title_en": "Red Bull dominates Abu Dhabi post-season test, Ferrari faces engine trouble",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68Vw1Ax2/s6/isack-hadjar-red-bull-racing-2.jpg",
-      "published_at": "2026-12-08T14:36:48+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar a établi le meilleur chrono du test, suivi de Lando Norris et Frederik Vesti. Ferrari a subi un problème moteur, Dino Beganovic étant le pilote le plus productif de la journée.",
-      "summary_en": "Isack Hadjar set the fastest lap, followed by Lando Norris and Frederik Vesti. Ferrari suffered an engine issue, with Dino Beganovic proving the most productive driver of the day."
     }
   ]
 }
