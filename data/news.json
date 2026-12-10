@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-12-10T08:16:45Z",
+  "last_updated": "2026-12-10T11:18:58Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "66fd1d4908a9",
+      "title": "Red Bull’s Laurent Mekies calls McLaren’s Abu Dhabi one-stop “very ballsy”",
+      "title_fr": "Mekies félicite la stratégie McLaren à Abu Dhabi",
+      "title_en": "Mekies praises McLaren's Abu Dhabi strategy",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bulls-laurent-mekies-calls-mclarens-abu-dhabi-one-stop-very-ballsy/10881909/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL5g90/s6/oscar-piastri-mclaren-max-vers-a10881909-b707-2.jpg",
+      "published_at": "2026-12-10T10:51:40+00:00",
+      "race_id": "abudhabi",
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Laurent Mekies, directeur de Red Bull, a salué la décision de McLaren de faire un arrêt unique à Yas Marina, le qualifiant de « très audacieux ». La course a vu les deux équipes à égalité de points.",
+      "summary_en": "Laurent Mekies, Red Bull's team principal, praised McLaren's one-stop strategy at Yas Marina, calling it “very ballsy.” The race left both teams tied on points."
+    },
+    {
+      "id": "37136a98ce90",
+      "title": "Why Max Verstappen is skipping Daytona test before Rolex 24 debut",
+      "title_fr": "Verstappen saute le test de Daytona avant Rolex 24",
+      "title_en": "Verstappen skips Daytona test before Rolex 24 debut",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-max-verstappen-is-skipping-daytona-test-before-rolex-24-debut/10881960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNOEx2/s6/max-verstappen-red-bull-racing-a10881960-b708-2.jpg",
+      "published_at": "2026-12-10T10:42:42+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen, pilote de la Formule 1, a décidé de ne pas participer au test de Daytona avant son premier départ à la Rolex 24. Il se prépare à la course sans avoir effectué de séance d’essai.",
+      "summary_en": "Max Verstappen, Formula 1 driver, has opted out of the Daytona test before his debut at the Rolex 24. He will race without having run any practice sessions."
+    },
+    {
+      "id": "6daa4901937c",
+      "title": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
+      "title_fr": "Ferrari doit se retrousser pour 2027, déclare Vasseur",
+      "title_en": "Ferrari must tighten up for 2027, says Vasseur",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8VVY/s6/charles-leclerc-ferrari-2.jpg",
+      "published_at": "2026-12-10T09:13:34+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le directeur technique de Ferrari, Fred Vasseur, estime que les faiblesses de l’équipe seront plus faciles à corriger pour la saison 2027 grâce aux nouvelles règles introduites en 2026. Il souligne que la transition sera plus fluide.",
+      "summary_en": "Ferrari technical director Fred Vasseur says the team's weaknesses will be easier to fix for the 2027 season thanks to the 2026 regulation overhaul. He notes the transition should be smoother."
+    },
+    {
+      "id": "36feb329397a",
+      "title": "Fred Vasseur: \"Quite obvious\" where Ferrari must improve for F1 2027",
+      "title_fr": "Vasseur : Ferrari doit s'améliorer pour 2027, c’est évident",
+      "title_en": "Vasseur: Ferrari must improve for 2027, it’s obvious",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10881808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YP74krG2/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": "2026-12-10T09:05:23+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Fred Vasseur estime que les faiblesses de Ferrari en 2027 sont claires, notamment après la réforme réglementaire de 2026 qui a rendu le développement plus difficile. La transition vers 2027 devrait être plus fluide.",
+      "summary_en": "Fred Vasseur says Ferrari’s weaknesses for 2027 are obvious, especially after the 2026 regulation overhaul that made development harder. The shift to 2027 should be smoother."
+    },
     {
       "id": "5ce5411f3006",
       "title": "Verstappen has now won as many grands prix as the first seven world champions combined | 2026 Abu Dhabi Grand Prix stats and facts",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Isack Hadjar a établi le meilleur chrono du test, suivi de Lando Norris et Frederik Vesti. Ferrari a subi un problème moteur, Dino Beganovic étant le pilote le plus productif de la journée.",
       "summary_en": "Isack Hadjar set the fastest lap, followed by Lando Norris and Frederik Vesti. Ferrari suffered an engine issue, with Dino Beganovic proving the most productive driver of the day."
-    },
-    {
-      "id": "a703289a1a63",
-      "title": "Red Bull fastest in Abu Dhabi F1 tyre test, Ferrari hit by power unit problems",
-      "title_fr": "Red Bull mène le test de pneus à Abu Dhabi, Ferrari en difficulté technique",
-      "title_en": "Red Bull tops Abu Dhabi tyre test, Ferrari hit by power unit issues",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bull-fastest-in-abu-dhabi-f1-tyre-test-ferrari-hit-by-power-unit-problems/10881558/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDZxl0/s6/isack-hadjar-red-bull-racing.jpg",
-      "published_at": "2026-12-08T14:31:00+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a dominé le test de pneus à Abu Dhabi, Isack Hadjar battant les autres pilotes. Ferrari a subi des problèmes de puissance, Dino Beganovic restant le plus productif.",
-      "summary_en": "Red Bull dominated the Abu Dhabi tyre test, with Isack Hadjar setting the fastest lap. Ferrari faced power unit issues, leaving Dino Beganovic as the most productive driver."
-    },
-    {
-      "id": "a7752efe1068",
-      "title": "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
-      "title_fr": "Miami GP renforce son identité avec le Hard Rock Beach Club",
-      "title_en": "Miami GP leans into its identity with expanded Hard Rock Beach Club",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEJZG2/s6/hard-rock-beach-club-aerial-vi.jpg",
-      "published_at": "2026-12-08T14:15:28+00:00",
-      "race_id": "miami",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Le Grand Prix de Miami a élargi son Hard Rock Beach Club pour renforcer son identité et se démarquer des autres courses américaines. Cette expansion vise à offrir une expérience unique aux fans et consolider la course comme destination incontournable.",
-      "summary_en": "Miami GP has expanded its Hard Rock Beach Club to strengthen its identity and stand out among other US races. The expansion aims to deliver a unique fan experience and cement the event as a must-visit destination."
-    },
-    {
-      "id": "8a5068820710",
-      "title": "Lando Norris' F1 Abu Dhabi GP penalty was \"straightforward\" - Red Bull",
-      "title_fr": "Mekies qualifie la pénalité de Norris de 'simple'",
-      "title_en": "Mekies calls Norris penalty 'straightforward'",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lando-norris-f1-abu-dhabi-gp-penalty-was-straightforward-red-bull/10881504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NoXxK0/s6/lando-norris-mclaren-max-verst.jpg",
-      "published_at": "2026-12-08T13:42:18+00:00",
-      "race_id": "abudhabi",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "Laurent Mekies, directeur de Red Bull, estime que la pénalité de cinq secondes infligée à Lando Norris à l'Abu Dhabi était une décision simple. Le pilote McLaren a coupé le chicane 6-7 pour éviter George Russell.",
-      "summary_en": "Laurent Mekies, Red Bull's chief, says the five‑second penalty handed to Lando Norris at Abu Dhabi was a straightforward decision. The McLaren driver cut the 6‑7 chicane to avoid George Russell."
-    },
-    {
-      "id": "a89f672723d7",
-      "title": "F1 75 to be replicated with Milan season launch event for 2027",
-      "title_fr": "F1 75 se réplique à Milan pour le lancement de la saison 2027",
-      "title_en": "F1 75 to be replicated in Milan for 2027 season launch",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0k7WEPA0/s6/f1-75-show-2.jpg",
-      "published_at": "2026-12-08T13:05:22+00:00",
-      "race_id": "italy",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "La Formule 1 ouvrira la saison 2027 par une cérémonie à Milan le 18 février, dans le cadre d’un programme d’activités dédiées aux fans, suivant l’événement de Londres en 2025.",
-      "summary_en": "Formula 1 will kick off the 2027 season with a launch ceremony in Milan on February 18, as part of a fan‑focused programme following the 2025 London event."
     }
   ]
 }
