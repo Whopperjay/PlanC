@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-10T05:15:24Z",
+  "last_updated": "2026-12-10T08:16:45Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "5ce5411f3006",
+      "title": "Verstappen has now won as many grands prix as the first seven world champions combined | 2026 Abu Dhabi Grand Prix stats and facts",
+      "title_fr": "Verstappen égalise les victoires des sept premiers champions",
+      "title_en": "Verstappen matches wins of the first seven champions",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/10/verstappen-has-now-won-as-many-grands-prix-as-the-first-seven-world-champions-combined/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-21-12-09-22-56-16-1.jpg",
+      "published_at": "2026-12-10T07:15:27+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a remporté autant de Grands Prix que les sept premiers champions du monde de Formule 1 réunis. Le pilote d'Aston Martin a franchi un nouveau cap lors du Grand Prix d'Abu Dhabi 2026.",
+      "summary_en": "Max Verstappen has won as many Grands Prix as the first seven Formula One world champions combined, setting a new milestone at the 2026 Abu Dhabi Grand Prix."
+    },
+    {
+      "id": "94a77ce80559",
+      "title": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
+      "title_fr": "Verstappen en titre ? Antonelli prouve-t-il sa grandeur ? Les leçons de 2026 pour 2027",
+      "title_en": "Verstappen's title? Antonelli proves greatness? What 2026 tells us about 2027",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e15/live/3b269be0-f3cc-11f1-b69c-7967aa6eaa8e.jpg",
+      "published_at": "2026-12-10T06:56:12+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Andrew Benson analyse comment la fin de la saison 2026 influence les perspectives de 2027, notamment la bataille pour le titre entre Verstappen et Antonelli. Il souligne les tendances techniques et stratégiques qui pourraient façonner la prochaine saison.",
+      "summary_en": "Andrew Benson examines how the 2026 season finale shapes 2027 outlooks, focusing on the title fight between Verstappen and Antonelli. He highlights technical and strategic trends likely to influence the next season."
+    },
     {
       "id": "b2e550222f8f",
       "title": "Oscar Piastri to McLaren engineer in untelevised radio: “Get me in front”",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "La Formule 1 ouvrira la saison 2027 par une cérémonie à Milan le 18 février, dans le cadre d’un programme d’activités dédiées aux fans, suivant l’événement de Londres en 2025.",
       "summary_en": "Formula 1 will kick off the 2027 season with a launch ceremony in Milan on February 18, as part of a fan‑focused programme following the 2025 London event."
-    },
-    {
-      "id": "d10d83ccc3c3",
-      "title": "F1 to hold 2027 season launch event in Milan",
-      "title_fr": "F1 lance la saison 2027 à Milan",
-      "title_en": "F1 launches 2027 season in Milan",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-to-hold-2027-season-launch-event-in-milan/10881527/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2eAoQrK2/s6/cars-and-drivers-line-up.jpg",
-      "published_at": "2026-12-08T12:57:32+00:00",
-      "race_id": "italy",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "La Formule 1 organisera le lancement de la saison 2027 à Milan le 18 février, dans le cadre d'un programme d'activités dédiées aux fans. C'est la deuxième cérémonie organisée par Liberty Media après Londres en 2025.",
-      "summary_en": "Formula 1 will launch its 2027 season in Milan on February 18 as part of a fan‑focused program. It’s the second ceremony organised by Liberty Media, following the 2025 event at London’s O2 Arena."
-    },
-    {
-      "id": "672ee22570e3",
-      "title": "F1 prospect, 16, signals change in McLaren focus",
-      "title_fr": "McLaren cible un pilote de 16 ans",
-      "title_en": "McLaren targets 16-year-old prospect",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7476/live/c25656a0-f2fa-11f1-b2f5-7586a7efd2e4.jpg",
-      "published_at": "2026-12-08T12:23:10+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "McLaren met l’accent sur les jeunes talents et considère Dries van Langendonck, 16 ans, comme son prochain candidat potentiel pour un siège en Formule 1.",
-      "summary_en": "McLaren is focusing on young talent and sees 16-year-old Dries van Langendonck as its next likely Formula 1 seat candidate."
     }
   ]
 }
