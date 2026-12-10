@@ -1,7 +1,140 @@
 {
-  "last_updated": "2026-12-10T14:22:02Z",
+  "last_updated": "2026-12-10T17:24:13Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "bda67f85258e",
+      "title": "Aston Martin confirms appointment of Wheatley as team principal | Formula 1",
+      "title_fr": "Wheatley nommé chef d'équipe d'Aston Martin",
+      "title_en": "Wheatley named Aston Martin team principal",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/10/aston-martin-confirms-appointment-of-wheatley-as-team-principal/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-07-13-38-00-1-2de0f9e2-92c3-38dc-1192-d1c0ab47b106.jpg",
+      "published_at": "2026-12-10T17:05:30+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Jonathan Wheatley sera le nouveau chef d'équipe d'Aston Martin à partir de l'année prochaine, a confirmé l'équipe. Cette décision marque un tournant pour la marque avant la prochaine saison.",
+      "summary_en": "Jonathan Wheatley will become Aston Martin's team principal next year, the team confirmed. This move signals a new direction ahead of the upcoming season."
+    },
+    {
+      "id": "15a26dda86ed",
+      "title": "Wheatley to become Aston Martin team principal",
+      "title_fr": "Wheatley nommé directeur d'Aston Martin",
+      "title_en": "Wheatley named Aston Martin team principal",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76a5/live/65bf1260-f4a8-11f1-8a37-6ddfb44ce7fc.jpg",
+      "published_at": "2026-12-10T17:02:49+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Jonathan Wheatley, ancien directeur d'Audi, prend les rênes de l'équipe Aston Martin en Formule 1.",
+      "summary_en": "Former Audi team principal Jonathan Wheatley has been appointed to lead Aston Martin's Formula 1 operations."
+    },
+    {
+      "id": "40563976316f",
+      "title": "Max Verstappen backed as 2027 F1 title favourite if Red Bull gives him \"half a chance\"",
+      "title_fr": "Verstappen favori 2027 si Red Bull lui donne la moitié de chances",
+      "title_en": "Verstappen Favored for 2027 Title if Red Bull Gives Him Half a Chance",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/jolyon-palmer-backs-max-verstappen-as-2027-f1-title-favourite-if-red-bull-gives-him-half-a-chance/10881519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaRX82/s6/max-verstappen-red-bull-racing-a10881519-b707-2.jpg",
+      "published_at": "2026-12-10T16:35:50+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Après sa victoire à Abu Dhabi, Jolyon Palmer a déclaré que Max Verstappen serait le favori du championnat 2027, à condition que Red Bull lui accorde la moitié des chances",
+      "summary_en": "After winning Abu Dhabi, Jolyon Palmer said Max Verstappen would be the 2027 title favourite, provided Red Bull gives him half a chance"
+    },
+    {
+      "id": "338071f1e927",
+      "title": "Aston Martin confirms Wheatley as new F1 team principal",
+      "title_fr": "Jonathan Wheatley nommé directeur d'Aston Martin",
+      "title_en": "Jonathan Wheatley named Aston Martin team principal",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-3.jpg",
+      "published_at": "2026-12-10T16:31:49+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Jonathan Wheatley a été nommé directeur d'Aston Martin, succédant à Adrian Newey qui se concentre désormais sur les aspects techniques. La décision confirme le départ de Newey.",
+      "summary_en": "Jonathan Wheatley has been appointed Aston Martin team principal, succeeding Adrian Newey who will focus on technical matters. The move confirms Newey's departure."
+    },
+    {
+      "id": "a98e0b7db3ec",
+      "title": "Official: Aston Martin announces Jonathan Wheatley as new F1 team principal",
+      "title_fr": "Jonathan Wheatley nommé nouveau directeur d'Aston Martin",
+      "title_en": "Jonathan Wheatley named new Aston Martin team principal",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-2.jpg",
+      "published_at": "2026-12-10T16:29:09+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Jonathan Wheatley a été nommé directeur d'Aston Martin, succédant à Adrian Newey qui se concentre désormais sur les aspects techniques. L'annonce officielle vient après des rumeurs depuis mars.",
+      "summary_en": "Jonathan Wheatley has been appointed Aston Martin's team principal, replacing Adrian Newey who will focus on technical matters. The official announcement follows rumors dating back to March."
+    },
+    {
+      "id": "15654b0add67",
+      "title": "McLaren to use new footage in £7.7m appeal",
+      "title_fr": "McLaren prépare de nouvelles images pour son appel",
+      "title_en": "McLaren to use fresh footage in £7.7m appeal",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b221/live/1556e860-f4ae-11f1-99bd-dd77511731ba.jpg",
+      "published_at": "2026-12-10T15:45:56+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "McLaren a obtenu de nouvelles images qu’il utilisera dans son appel contre la pénalité de cinq secondes infligée à Lando Norris. La BBC Sport détaille les preuves qui seront présentées.",
+      "summary_en": "McLaren has secured fresh footage to use in its appeal against the five‑second penalty imposed on Lando Norris. BBC Sport provides an inside look at the evidence that will be presented."
+    },
+    {
+      "id": "331ff4e407d8",
+      "title": "Max Verstappen team radio radio reveals retirement threat ahead of Abu Dhabi GP victory",
+      "title_fr": "Verstappen menace de quitter la course à Abu Dhabi",
+      "title_en": "Verstappen threatens retirement during Abu Dhabi GP",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaR182/s6/max-verstappen-red-bull-racing-a10881906-b707-2.jpg",
+      "published_at": "2026-12-10T14:30:02+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a menacé de quitter la course lors de la dernière étape du Grand Prix d'Abu Dhabi, après avoir signalé une usure sévère du moteur. Le pilote a déclaré qu'il pourrait devoir abandonner le véhicule.",
+      "summary_en": "Max Verstappen threatened to retire during the final lap of the Abu Dhabi Grand Prix after reporting severe front‑right wear. He said he might have to abandon the car."
+    },
     {
       "id": "9b748f2c91bb",
       "title": "Inside Mercedes' new 15,000sq ft Abu Dhabi F1 club designed by Restoration Hardware",
@@ -39,6 +172,25 @@
       "is_breaking": false,
       "summary_fr": "Le pilote Lewis Hamilton a refusé de se laisser entraîner dans un échange avec Elon Musk, gardant son attention sur la course. Son choix de ne pas prendre le « bait » a été salué par les experts.",
       "summary_en": "Lewis Hamilton chose not to engage in a back-and-forth with Elon Musk, keeping his focus on the race. The decision to avoid the bait was praised by analysts."
+    },
+    {
+      "id": "fc0932a8f6ef",
+      "title": "Rival F1 teams to run the 2027 London Marathon for charity",
+      "title_fr": "Équipes de F1 s'affrontent au marathon de Londres 2027 pour la charité",
+      "title_en": "F1 teams to race in 2027 London Marathon for charity",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/rival-f1-teams-to-run-the-2027-london-marathon-for-charity/10882014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKNlVY/s6/race-start-qatar-gp-a10882014-b708-2.jpg",
+      "published_at": "2026-12-10T13:27:41+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Les 11 équipes de Formule 1 participeront au marathon de Londres 2027 pour soutenir le Grand Prix Trust et Brain & Spine. Sous le slogan Racing Rivals Running Together, elles courront le Double TCS London Marathon.",
+      "summary_en": "F1's 11 teams will run the 2027 London Marathon to raise money for the Grand Prix Trust and Brain & Spine. Under the banner Racing Rivals Running Together, they will tackle the Double TCS London Marathon."
     },
     {
       "id": "91c760d844c5",
@@ -609,158 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Lewis Hamilton a terminé sixième à Yas Marina, un poste au-dessus de Charles Leclerc, après avoir respecté les ordres d'équipe depuis le 47e tour. Le pilote Aston Martin affirme que la course a montré une concurrence propre.",
       "summary_en": "Lewis Hamilton finished sixth at Yas Marina, one spot ahead of Charles Leclerc, after obeying team orders from lap 47 to the finish. The Aston Martin driver says the race proved clean competition."
-    },
-    {
-      "id": "5c211b8acb32",
-      "title": "More sprints and engine tweaks - what's new in F1 in 2027?",
-      "title_fr": "Plus de sprints et retours de Portugal et Istanbul en 2027",
-      "title_en": "More sprints and engine tweaks – what's new in F1 in 2027",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c574pje0p2v8o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f52/live/933213b0-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
-      "published_at": "2026-12-09T07:27:48+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "La saison 2027 verra davantage de courses sprint, ainsi que le retour de Portugal et d'Istanbul. BBC Sport detaille les ajustements moteurs et les changements reglementaires attendus.",
-      "summary_en": "The 2027 season will feature more sprint races, with Portugal and Istanbul returning. BBC Sport outlines engine tweaks and regulatory changes expected."
-    },
-    {
-      "id": "f308f13eacf8",
-      "title": "Spotlight: Ben Sulayem lobbied F1 drivers directly over Middle East races | Brief",
-      "title_fr": "Ben Sulayem sollicite les pilotes pour les courses du Moyen-Orient",
-      "title_en": "Ben Sulayem lobbied F1 drivers over Middle East races",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/09/spotlight-ben-sulayem-lobbied-f1-drivers-directly-over-middle-east-races/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2024/12/racefansdotnet-7720345_HiRes.jpg",
-      "published_at": "2026-12-09T07:15:45+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Ben Sulayem a écrit à chaque pilote pour influencer les courses du Moyen-Orient. La démarche vise à faire pression sur les équipes et les organisateurs.",
-      "summary_en": "Ben Sulayem wrote to every driver to influence the Middle East races. The move aims to pressure teams and organizers."
-    },
-    {
-      "id": "c206b6995ec6",
-      "title": "Jolyon Palmer: Charles Leclerc must reclaim Ferrari momentum after Lewis Hamilton resurgence",
-      "title_fr": "Palmer réclame un retour de Leclerc après la résurgence de Hamilton",
-      "title_en": "Palmer calls for Leclerc to regain Ferrari momentum after Hamilton's resurgence",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7BOyO2/s6/charles-leclerc-ferrari-a10881539-b704-2.jpg",
-      "published_at": "2026-12-09T00:47:29+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Jolyon Palmer a déclaré que Charles Leclerc doit retrouver l'élan de Ferrari après la résurgence de Lewis Hamilton. Le pilote de Maranello est sous pression pour regagner la supériorité de l'équipe.",
-      "summary_en": "Jolyon Palmer said Charles Leclerc must regain Ferrari's momentum after Lewis Hamilton's resurgence. The Maranello driver faces pressure to restore the team's dominance."
-    },
-    {
-      "id": "b01ead167c06",
-      "title": "F1 pundit doubts any other driver could have pulled off Max Verstappen’s Abu Dhabi win",
-      "title_fr": "Un expert d'analystes remet en cause la victoire de Verstappen à Abu Dhabi",
-      "title_en": "F1 pundit questions if any other driver could replicate Verstappen's Abu Dhabi win",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/james-hinchcliffe-doubts-any-other-f1-driver-could-have-replicated-max-verstappens-abu-dhabi-victory/10881537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBrV16/s6/max-verstappen-red-bull-racing-a10881537-b707-2.jpg",
-      "published_at": "2026-12-09T00:38:20+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Un expert de la F1 remet en question la possibilité pour un autre pilote de reproduire la victoire de Max Verstappen à Abu Dhabi.",
-      "summary_en": "A F1 pundit doubts whether any other driver could replicate Max Verstappen's win in Abu Dhabi."
-    },
-    {
-      "id": "97f2b63d7a8f",
-      "title": "Hamilton to keep speaking up despite Musk's 'hypocrite' comment",
-      "title_fr": "Hamilton continue d’exprimer ses revendications après l’insulte de Musk",
-      "title_en": "Hamilton vows to keep speaking out after Musk calls him hypocrite",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cxyvd2n44mjzo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/909c/live/a7692c90-f35a-11f1-87c6-37b8b8efec97.jpg",
-      "published_at": "2026-12-08T23:31:09+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a déclaré qu’il continuerait à dénoncer les inégalités de richesse et l’injustice, malgré l’insulte d’Elon Musk qui l’a qualifié d’hypocrite.",
-      "summary_en": "Lewis Hamilton said he will keep speaking out about wealth inequality and injustice after Elon Musk branded him a hypocrite."
-    },
-    {
-      "id": "6896d15e600e",
-      "title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
-      "title_fr": "McLaren tente d'annuler la pénalité de Norris",
-      "title_en": "McLaren seeks to overturn Norris penalty",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31d/live/65cd4380-f345-11f1-85b3-b3e77eab7443.jpg",
-      "published_at": "2026-12-08T20:53:55+00:00",
-      "race_id": "abudhabi",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "McLaren a lancé une procédure officielle pour annuler la pénalité infligée à Lando Norris lors du Grand Prix d'Abu Dhabi. L'action vise à récupérer les 7,7 milliards de livres sterling perdus par l'équipe.",
-      "summary_en": "McLaren has launched an official appeal to overturn the penalty imposed on Lando Norris at the Abu Dhabi Grand Prix, aiming to recover the £7.7 million lost by the team."
-    },
-    {
-      "id": "c43b79c1e750",
-      "title": "McLaren requests review of Norris’s penalty which cost team third in championship | Formula 1",
-      "title_fr": "McLaren demande révision de la pénalité de Norris",
-      "title_en": "McLaren requests review of Norris’s penalty",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/08/mclaren-requests-review-of-norriss-penalty-which-cost-team-third-in-championship/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-17-11-25-4-2308526566.jpg",
-      "published_at": "2026-12-08T20:27:23+00:00",
-      "race_id": "abudhabi",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "McLaren a confirmé qu'il a sollicité les commissaires d'Abu Dhabi à réexaminer la pénalité infligée à Lando Norris, qui a coûté à l'équipe la troisième place du championnat",
-      "summary_en": "McLaren confirmed it has requested the Abu Dhabi Grand Prix stewards to review the penalty imposed on Lando Norris, which cost the team third place in the championship"
-    },
-    {
-      "id": "5bd9d02d6823",
-      "title": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
-      "title_fr": "McLaren conteste la pénalité de Norris à Abu Dhabi",
-      "title_en": "McLaren challenges Norris penalty at Abu Dhabi",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
-      "published_at": "2026-12-08T20:18:25+00:00",
-      "race_id": "abudhabi",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "McLaren a officiellement demandé un recours contre la décision de la commission qui a infligé à Lando Norris une pénalité de cinq secondes, coûtant au constructeur la troisième place du championnat des constructeurs.",
-      "summary_en": "McLaren has formally requested a review of the stewards' decision to give Lando Norris a five-second penalty at the Abu Dhabi Grand Prix, a ruling that cost the team third place in the constructors' championship."
     }
   ]
 }
