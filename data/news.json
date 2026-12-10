@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-10T17:24:13Z",
+  "last_updated": "2026-12-10T20:25:39Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "d1d4e71eecce",
+      "title": "Gianpiero Lambiase on what he will miss most about “relentless” Max Verstappen",
+      "title_fr": "Lambiase révèle ce que Verstappen lui manquera le plus",
+      "title_en": "Lambiase says what he'll miss most about Verstappen",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjXm2/s6/max-verstappen-red-bull-racing-a10881491-b707-2.jpg",
+      "published_at": "2026-12-10T19:00:02+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Gianpiero Lambiase, directeur de la stratégie d'Aston Martin, a déclaré qu'il manquerait le rythme sans faille et la présence constante de Max Verstappen sur la radio après la victoire à Abu Dhabi.",
+      "summary_en": "Gianpiero Lambiase, Aston Martin's strategy director, said he will miss Verstappen's relentless pace and constant radio presence after the Abu Dhabi win."
+    },
     {
       "id": "bda67f85258e",
       "title": "Aston Martin confirms appointment of Wheatley as team principal | Formula 1",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Lewis Hamilton a déclaré que le Grand Prix d'Abu Dhabi a montré qu'il peut concourir équitablement avec son coéquipier Ferrari, Charles Leclerc, après avoir terminé sixième, un poste devant Leclerc, grâce aux ordres d'équipe.",
       "summary_en": "Lewis Hamilton said the Abu Dhabi Grand Prix proved he can race cleanly with his Ferrari teammate Charles Leclerc, finishing sixth just ahead of Leclerc thanks to team orders from lap 47."
-    },
-    {
-      "id": "6e20cedd9591",
-      "title": "Lewis Hamilton: Abu Dhabi GP \"a good showing\" that I and Charles Leclerc can race cleanly",
-      "title_fr": "Hamilton prouve sa fair play à Abu Dhabi face à Leclerc",
-      "title_en": "Hamilton proves fair play in Abu Dhabi against Leclerc",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": "2026-12-09T09:55:07+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a terminé sixième à Yas Marina, un poste au-dessus de Charles Leclerc, après avoir respecté les ordres d'équipe depuis le 47e tour. Le pilote Aston Martin affirme que la course a montré une concurrence propre.",
-      "summary_en": "Lewis Hamilton finished sixth at Yas Marina, one spot ahead of Charles Leclerc, after obeying team orders from lap 47 to the finish. The Aston Martin driver says the race proved clean competition."
     }
   ]
 }
