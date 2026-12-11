@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-11T14:29:38Z",
+  "last_updated": "2026-12-11T17:30:40Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "935418927a5e",
+      "title": "Guenther Steiner reveals key to Max Verstappen and Gianpiero Lambiase’s successful partnership",
+      "title_fr": "Steiner révèle le secret de la réussite de Verstappen et Lambiase",
+      "title_en": "Steiner reveals key to Verstappen and Lambiase's success",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y99ebaPY/s6/gianpiero-lambiase-race-engine-a10882278-b707-2.jpg",
+      "published_at": "2026-12-11T17:00:02+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Guenther Steiner explique que la longévité de Gianpiero Lambiase comme ingénieur de course de Max Verstappen s'explique par son habileté à le faire participer. Le duo a remporté Abu Dhabi après leur premier Grand Prix en 2016.",
+      "summary_en": "Guenther Steiner says Gianpiero Lambiase stayed as Max Verstappen's race engineer because he knows how to involve the four-time world champion. The pair finished Abu Dhabi after winning their first race together in 2016."
+    },
+    {
+      "id": "50c764f3b5f2",
+      "title": "Lewis Hamilton explains why his Ferrari F40 Monza arrival was a 200-metre drive",
+      "title_fr": "Hamilton arrive à Monza en Ferrari F40 en 200 mètres",
+      "title_en": "Hamilton arrives at Monza in Ferrari F40 in 200 metres",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDAqe0/s6/lewis-hamilton-ferrari-a10882287-b708-2.jpg",
+      "published_at": "2026-12-11T16:00:02+00:00",
+      "race_id": "italy",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a expliqué que son arrivée à Monza en Ferrari F40 n’a nécessité qu’un trajet de 200 mètres. Le champion sept fois champion du monde a fait sensation en se présentant en supercar rouge.",
+      "summary_en": "Lewis Hamilton explained that his arrival at Monza in a Ferrari F40 required only a 200‑metre drive. The seven‑time world champion made a splash in the red supercar."
+    },
+    {
+      "id": "d6b4579a6dc4",
+      "title": "FIA orders Russia to close offices in occupied Ukraine",
+      "title_fr": "FIA ordonne la fermeture des bureaux russes en Ukraine occupée",
+      "title_en": "FIA orders Russia to shut offices in occupied Ukraine",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c849/live/126cfde0-f569-11f1-a177-cdd300155b36.jpg",
+      "published_at": "2026-12-11T15:31:48+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "La FIA a ordonné à la Fédération automobile russe de fermer ses bureaux établis dans les zones occupées de l'Ukraine. Cette décision vise à limiter l'influence russe sur le territoire ukrainien.",
+      "summary_en": "The FIA has ordered the Russian Automobile Federation to shut its offices in occupied parts of Ukraine, aiming to curb Russian influence on Ukrainian territory."
+    },
+    {
+      "id": "a19b776c030a",
+      "title": "Red Bull: 'Performance degradation' a serious issue to fix in F1's off-season",
+      "title_fr": "Red Bull : la dégradation de performance, un problème majeur hors saison",
+      "title_en": "Red Bull: Performance Degradation a Major Off‑Season Issue",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJjG0/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-11T15:09:19+00:00",
+      "race_id": "italy",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a déclaré que la voiture de Red Bull semblait « faite de papier » après la qualification du Grand Prix d’Italie, soulignant une dégradation de performance qui persiste depuis des mois.",
+      "summary_en": "Max Verstappen said Red Bull's car felt like it was 'made of paper' after qualifying for the Italian Grand Prix, highlighting a performance degradation that has plagued the team for months."
+    },
+    {
+      "id": "fcfeba11fbab",
+      "title": "Why Isack Hadjar regrets harsh radio exchanges with former Racing Bulls engineer",
+      "title_fr": "Hadjar regrette ses échanges radio avec l'ancien ingénieur de Racing Bulls",
+      "title_en": "Hadjar regrets harsh radio exchanges with former Racing Bulls engineer",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/isack-hadjar-admits-he-regrets-being-mean-to-former-f1-race-engineer-over-team-radio/10882108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyvp56/s6/isack-hadjar-red-bull-racing-a10882108-b707-2.jpg",
+      "published_at": "2026-12-11T15:00:04+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar, pilote de Red Bull, a admis regretter ses propos durs envers l'ancien ingénieur de Racing Bulls après la saison 2023. Il a expliqué que son tempérament l'avait emporté.",
+      "summary_en": "Isack Hadjar, Red Bull driver, admitted regretting his harsh radio remarks toward former Racing Bulls engineer after the 2023 season. He said his temper had gotten the better of him."
+    },
     {
       "id": "3df140eb6c55",
       "title": "Guenther Steiner urges Oscar Piastri to put himself on the F1 driver market",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Oscar Piastri a gardé son calme devant les microphones après le Grand Prix d'Abu Dhabi, mais la radio interne révèle une tension accrue. Il a demandé à son équipe de le placer devant pour consolider son avance.",
       "summary_en": "Oscar Piastri kept his composure after Abu Dhabi GP, but the team radio shows heightened tension. He asked the crew to put him in front to secure his lead."
-    },
-    {
-      "id": "5eac3fa8ef0f",
-      "title": "Mika Hakkinen’s daughter Ella joins McLaren for 2027 F1 Academy season",
-      "title_fr": "Ella Häkkinen rejoint McLaren pour la saison 2027 de l'Académie F1",
-      "title_en": "Ella Häkkinen joins McLaren for 2027 F1 Academy season",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mika-hakkinens-daughter-ella-joins-mclaren-for-2027-f1-academy-season/10881794/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68VWPy82/s6/mika-hakkinen-a10881794-b708-2.jpg",
-      "published_at": "2026-12-10T00:31:08+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "La fille de Mika Häkkinen, Ella, s'engage chez McLaren pour la saison 2027 de l'Académie F1, avec un programme de sept courses de soutien et une préparation en Série d'hiver de Formule",
-      "summary_en": "Ella Häkkinen, daughter of former champion Mika, has signed with McLaren for the 2027 F1 Academy season, pairing a seven‑round support schedule with a Formula Winter Series prep campaign"
-    },
-    {
-      "id": "b036edd2ddf7",
-      "title": "Lewis Hamilton’s untelevised Abu Dhabi radio messages revealed as VSC cost him 14 seconds",
-      "title_fr": "Hamilton subit 14 secondes de pénalité VSC à Abu Dhabi",
-      "title_en": "Hamilton loses 14 seconds to VSC penalty at Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgZX7Y/s6/lewis-hamilton-ferrari-a10881796-b704-2.jpg",
-      "published_at": "2026-12-10T00:26:42+00:00",
-      "race_id": "abudhabi",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a perdu 14 secondes à Abu Dhabi à cause d’une pénalité VSC liée à la stratégie de Ferrari. Les messages radio non diffusés révèlent l’impact de la décision de l’équipe sur son résultat.",
-      "summary_en": "Lewis Hamilton lost 14 seconds at Abu Dhabi due to a VSC penalty tied to Ferrari’s strategy. Unseen radio messages show how the team’s decision impacted his finish."
-    },
-    {
-      "id": "330d72303be1",
-      "title": "Elon Musk doubles down on Lewis Hamilton row: “Where are they starving, bro?”",
-      "title_fr": "Musk riposte à Hamilton sur X",
-      "title_en": "Musk fires back at Hamilton on X",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/elon-musk-doubles-down-on-lewis-hamilton-row-where-are-they-starving-bro/10881805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6n7ba1g0/s6/lewis-hamilton-ferrari-a10881805-b704-2.jpg",
-      "published_at": "2026-12-09T23:20:56+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Elon Musk a repris ses attaques contre Lewis Hamilton sur X, le qualifiant d'hypocrite et critiquant ses biens de luxe.",
-      "summary_en": "Elon Musk fired back at Lewis Hamilton on X, calling him a hypocrite and criticizing his luxury assets."
-    },
-    {
-      "id": "65b8fa4ff34d",
-      "title": "\"Stop telling me useless shit\": Oscar Piastri's Abu Dhabi radio exchanges revealed",
-      "title_fr": "Piastri révèle ses frustrations en radio à Abu Dhabi",
-      "title_en": "Piastri vents frustrations in Abu Dhabi radio",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/oscar-piastri-abu-dhabi-radio-exchanges-revealed/10881728/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AJ9wY/s6/oscar-piastri-mclaren.jpg",
-      "published_at": "2026-12-09T23:00:04+00:00",
-      "race_id": "australia",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Oscar Piastri a égalé son meilleur résultat de la saison en terminant deuxième à Abu Dhabi, mais ses échanges radio avec l'ingénieur Tom Stallard ont révélé des tensions. Le pilote McLaren a exprimé son mécontentement face aux instructions.",
-      "summary_en": "Oscar Piastri matched his best finish of the season with a second place in Abu Dhabi, but his radio exchanges with engineer Tom Stallard revealed nerves and frustration. The McLaren driver voiced displeasure over the team's instructions."
-    },
-    {
-      "id": "68a827865e70",
-      "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
-      "title_fr": "FIA fixe date d'examen du recours de McLaren sur la pénalité de Norris",
-      "title_en": "FIA sets date for McLaren's review of Norris penalty",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7v5Qm6/s6/lando-norris-mclaren-2.jpg",
-      "published_at": "2026-12-09T17:25:41+00:00",
-      "race_id": "abudhabi",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "La FIA a confirmé la réception de la demande de recours de McLaren concernant la pénalité de cinq secondes infligée à Lando Norris à Abu Dhabi et a fixé la date de l'audience au 11 décembre",
-      "summary_en": "The FIA confirmed it received McLaren's right‑of‑review petition over Lando Norris's five‑second penalty at Abu Dhabi and set the hearing for Friday, 11 December"
     }
   ]
 }
