@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-11T05:26:55Z",
+  "last_updated": "2026-12-11T08:27:24Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "00d5f6aee219",
+      "title": "McLaren is first racing team to exceed a billion dollars in revenue – Brown | Formula 1",
+      "title_fr": "McLaren franchit le milliard de dollars de revenus",
+      "title_en": "McLaren hits $1 billion in revenue",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/11/mclaren-is-first-racing-team-to-exceed-a-billion-dollars-in-revenue-brown/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-10-15-37-59-1-2265352023.jpg",
+      "published_at": "2026-12-11T07:15:18+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "McLaren est devenue la première équipe de Formule 1 à dépasser le milliard de dollars de chiffre d’affaires, selon le PDG Zak Brown.",
+      "summary_en": "McLaren has become the first F1 team to surpass $1 billion in revenue, says CEO Zak Brown."
+    },
     {
       "id": "d1d4e71eecce",
       "title": "Gianpiero Lambiase on what he will miss most about “relentless” Max Verstappen",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Helmut Marko accuse Max Verstappen d'avoir tenté de favoriser Antonelli lors de son affrontement avec les pilotes Mercedes. L'affaire soulève des questions sur la stratégie de l'Aston Martin.",
       "summary_en": "Helmut Marko claims Max Verstappen tried to help Antonelli during his clash with Mercedes drivers. The allegation raises questions about Aston Martin's strategy."
-    },
-    {
-      "id": "8949b36bd49e",
-      "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
-      "title_fr": "Hamilton : Abu Dhabi a prouvé qu'il peut rivaliser avec Leclerc",
-      "title_en": "Hamilton: Abu Dhabi proved he can race cleanly with Leclerc",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAJZq0/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": "2026-12-09T10:06:58+00:00",
-      "race_id": "abudhabi",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a déclaré que le Grand Prix d'Abu Dhabi a montré qu'il peut concourir équitablement avec son coéquipier Ferrari, Charles Leclerc, après avoir terminé sixième, un poste devant Leclerc, grâce aux ordres d'équipe.",
-      "summary_en": "Lewis Hamilton said the Abu Dhabi Grand Prix proved he can race cleanly with his Ferrari teammate Charles Leclerc, finishing sixth just ahead of Leclerc thanks to team orders from lap 47."
     }
   ]
 }
