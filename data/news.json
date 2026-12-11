@@ -1,7 +1,121 @@
 {
-  "last_updated": "2026-12-11T08:27:24Z",
+  "last_updated": "2026-12-11T11:28:48Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "2dc3ed8f37be",
+      "title": "Jolyon Palmer admits he doubted whether Lewis Hamilton would ever win another F1 race",
+      "title_fr": "Palmer doute de la victoire future de Hamilton",
+      "title_en": "Palmer doubts Hamilton will win another F1 race",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/jolyon-palmer-admits-he-doubted-whether-lewis-hamilton-would-ever-win-another-f1-race/10882192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0JXw1WOY/s6/lewis-hamilton-ferrari-a10882192-b704-2.jpg",
+      "published_at": "2026-12-11T11:19:08+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Jolyon Palmer a avoué qu'il doutait de la capacité de Lewis Hamilton à remporter un nouveau Grand Prix, après la difficile première saison de Hamilton chez Ferrari.",
+      "summary_en": "Jolyon Palmer admitted he doubted Lewis Hamilton would win another Grand Prix, following the British driver's tough first season with Ferrari."
+    },
+    {
+      "id": "e7f27be070e1",
+      "title": "Gianpiero Lambiase reveals the Max Verstappen lessons he will take to McLaren",
+      "title_fr": "Lambiase rejoint McLaren, emportant les leçons de Verstappen",
+      "title_en": "Lambiase joins McLaren, taking Verstappen lessons",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/the-little-tricks-he-uses-what-gianpiero-lambiase-is-taking-from-11-seasons-with-verstappen-to-mcla/10881513/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGjO5Y/s6/max-verstappen-red-bull-racing-a10881513-b707-2.jpg",
+      "published_at": "2026-12-11T10:40:16+00:00",
+      "race_id": "abudhabi",
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Gianpiero Lambiase, ancien stratège de Max Verstappen, arrive à McLaren pour apporter une décennie d’intelligence de course. Son expérience de 11 saisons avec le champion sera un atout majeur pour l’équipe britannique.",
+      "summary_en": "Gianpiero Lambiase, former Max Verstappen strategist, joins McLaren to bring a decade of race intelligence. His 11 seasons with the champion will be a major asset for the British team."
+    },
+    {
+      "id": "1594c3c31a19",
+      "title": "Lewis Hamilton: Ferrari would have won F1 title with better engine",
+      "title_fr": "Hamilton : Ferrari aurait gagné le titre avec un moteur meilleur",
+      "title_en": "Hamilton: Ferrari would have won the title with a better engine",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882038/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8Zo432/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": "2026-12-11T10:33:10+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a déclaré que Ferrari aurait pu remporter le championnat du monde en 2026 si son moteur était à la hauteur de Mercedes. Le pilote Mercedes a remporté le titre, tandis que Ferrari reste à la deuxième place.",
+      "summary_en": "Lewis Hamilton said Ferrari could have won the 2026 world title if its engine matched Mercedes'. Mercedes' driver won the championship, with Ferrari finishing second."
+    },
+    {
+      "id": "40c3ccfb417d",
+      "title": "Isack Hadjar reveals family sacrifice behind his F1 career: 'Didn't make them suffer to be average'",
+      "title_fr": "Hadjar révèle le sacrifice familial derrière sa carrière F1",
+      "title_en": "Hadjar reveals family sacrifice behind his F1 career",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/isack-hadjar-opens-up-on-his-mother-funding-his-f1-dream-i-didnt-make-my-family-suffer-just-to-be-a/10882106/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YWKAW1VY/s6/isack-hadjar-red-bull-racing-a10882106-b707-2.jpg",
+      "published_at": "2026-12-11T10:26:20+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar, pilote de Red Bull, explique comment sa famille parisienne a soutenu son rêve, sans le forcer à souffrir pour atteindre la moyenne.",
+      "summary_en": "Red Bull driver Isack Hadjar says his Parisian family supported his dream, avoiding forcing them to suffer for mediocrity."
+    },
+    {
+      "id": "240fd8d02498",
+      "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
+      "title_fr": "McLaren reste avec Mercedes pour 2030 malgré limite client",
+      "title_en": "McLaren stays with Mercedes for 2030 amid customer limit",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "published_at": "2026-12-11T09:31:08+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le directeur général de McLaren, Zak Brown, a confirmé que l’équipe conservera le moteur Mercedes en 2030, même si la FIA prévoit de limiter les équipes clientes. Le règlement de 2030 prévoit un retour aux moteurs V8.",
+      "summary_en": "McLaren CEO Zak Brown has confirmed the team will keep its Mercedes engine for 2030, even as the FIA plans to limit customer teams. The 2030 regulations will bring back V8 power units a year early."
+    },
+    {
+      "id": "e1508c799323",
+      "title": "McLaren \"all in\" on Mercedes V8 engines for F1 2030",
+      "title_fr": "McLaren reste fidèle aux moteurs Mercedes V8 pour 2030",
+      "title_en": "McLaren stays with Mercedes V8 engines for 2030",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclaren-all-in-on-mercedes-v8-engines-for-f1-2030/10882052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQ1z30/s6/george-russell-mercedes-oscar-.jpg",
+      "published_at": "2026-12-11T09:26:18+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "McLaren confirme son choix de moteurs Mercedes V8 pour 2030, malgré la reduction du nombre d'equipes clientes. Le conseil mondial du sport automobile a approuve le cadre reglementaire, precisant le retour anticipate aux V8.",
+      "summary_en": "McLaren confirms its decision to stick with Mercedes V8 engines for 2030, even as the German marque cuts customer teams. The FIA's World Motor Sport Council approved the 2030 power unit framework, confirming an early return to V8s."
+    },
     {
       "id": "00d5f6aee219",
       "title": "McLaren is first racing team to exceed a billion dollars in revenue – Brown | Formula 1",
@@ -647,120 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Fernando Alonso, après une fin 16e à Abu Dhabi, reste optimiste pour 2027. Malgré huit abandons cette saison, il voit des pistes d'amélioration pour l'Aston Martin.",
       "summary_en": "Fernando Alonso, after finishing 16th in Abu Dhabi, remains hopeful for 2027. Despite eight retirements this season, he sees potential improvements for Aston Martin."
-    },
-    {
-      "id": "d1ff4a440b17",
-      "title": "Max Verstappen unveils Rolex 24 at Daytona livery",
-      "title_fr": "Verstappen dévoile la carrosserie Rolex 24 pour Daytona",
-      "title_en": "Verstappen unveils Rolex 24 livery for Daytona",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/imsa/news/max-verstappen-unveils-daytona-24-hours-livery/10881827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgwV7Y/s6/si202612090012.jpg",
-      "published_at": "2026-12-09T16:18:21+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a dévoilé la carrosserie de son Mercedes‑AMG GT3 pour les 24 Heures de Daytona 2027. Le pilote, champion de Formule 1, participera en GTD Pro avec Jules Gounon et Daniel Juncadella.",
-      "summary_en": "Max Verstappen has unveiled the livery for his Mercedes‑AMG GT3 for the 2027 Rolex 24 at Daytona. The four‑time Formula One champion will compete in GTD Pro alongside Jules Gounon and Daniel Juncadella."
-    },
-    {
-      "id": "d6b75f171385",
-      "title": "George Russell buoyed by late form in F1 2026 – even if results don't show",
-      "title_fr": "Russell se redresse en fin de saison 2026",
-      "title_en": "Russell bounces back in late 2026 season",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/george-russell-buoyed-by-late-form-in-f1-2026-even-if-results-dont-show/10881756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qed1X32/s6/george-russell-mercedes.jpg",
-      "published_at": "2026-12-09T13:36:52+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "George Russell a montré une amélioration dans les cinq dernières courses de la saison 2026, mais son classement reste à 148 points derrière Kimi Antonelli, champion du monde.",
-      "summary_en": "George Russell has shown improvement in the final five races of the 2026 season, yet he remains 148 points behind champion Kimi Antonelli."
-    },
-    {
-      "id": "b09ac3d4effb",
-      "title": "All F1 2027 race start times in full",
-      "title_fr": "Horaires 2027 : toutes les sessions révélées",
-      "title_en": "2027 race start times revealed",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-2027-race-start-times-in-full/10881745/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6n7b4bO0/s6/pitlane-atmosphere-2.jpg",
-      "published_at": "2026-12-09T12:22:49+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "La saison 2027 de Formule 1 a publié les horaires de chaque session, incluant 10 courses sprint. Le calendrier, déjà annoncé, voit le retour du Portugal et de la Turquie, tandis que Barcelone et les Pays-Bas disparaissent.",
-      "summary_en": "The 2027 Formula 1 season has released all race start times, featuring 10 sprint races. The calendar, already announced, brings back Portugal and Turkey while dropping Barcelona and the Netherlands."
-    },
-    {
-      "id": "ece439f5eea6",
-      "title": "Gianpiero Lambiase reveals private apology to Max Verstappen before Abu Dhabi GP",
-      "title_fr": "Lambiase s'excuse en privé avant le dernier Grand Prix d'Abu Dhabi",
-      "title_en": "Lambiase privately apologizes before Abu Dhabi GP",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-reveals-private-apology-to-max-verstappen-before-their-final-f1-race-together/10881487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6D1P9QG0/s6/max-verstappen-red-bull-racing-a10881487-b707-2.jpg",
-      "published_at": "2026-12-09T11:49:42+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Après une victoire historique à Abu Dhabi, le directeur de pitwall de Red Bull, Gianpiero Lambiase, a avoué avoir présenté une excuse privée à Max Verstappen juste avant le départ.",
-      "summary_en": "After a historic win in Abu Dhabi, Red Bull pitwall chief Gianpiero Lambiase admitted giving Max Verstappen a private apology just before the start."
-    },
-    {
-      "id": "e89fd0ad11bd",
-      "title": "Spotlight: Starting times for every F1 session in 2027 confirmed – add to your calendar | Brief",
-      "title_fr": "Horaires 2027 : chaque session F1 confirmée",
-      "title_en": "2027 F1 session times confirmed",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/09/spotlight-fia-confirms-starting-times-for-every-f1-session-in-2027/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2025/12/racefansdotnet-algarve-2020-start.jpg",
-      "published_at": "2026-12-09T11:46:46+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Les horaires de chaque session de la saison 2027 sont désormais publiés. Ajoutez-les à votre agenda pour ne rien manquer.",
-      "summary_en": "The start times for every session of the 2027 season are now published. Add them to your calendar so you don't miss a moment."
-    },
-    {
-      "id": "d9bc14640714",
-      "title": "Did Verstappen try to “benefit Antonelli” when he fought the Mercedes drivers? | Formula 1",
-      "title_fr": "Verstappen aurait aidé Antonelli face aux Mercedes, selon Marko",
-      "title_en": "Verstappen allegedly helped Antonelli against Mercedes, Marko claims",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/09/did-verstappen-try-to-benefit-antonelli-when-he-fought-the-mercedes-drivers/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/09/racefansdotnet-24-09-06-15-54-38-3-SI202609060682_hires_jpeg_24bit_rgb.jpg",
-      "published_at": "2026-12-09T10:25:06+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Helmut Marko accuse Max Verstappen d'avoir tenté de favoriser Antonelli lors de son affrontement avec les pilotes Mercedes. L'affaire soulève des questions sur la stratégie de l'Aston Martin.",
-      "summary_en": "Helmut Marko claims Max Verstappen tried to help Antonelli during his clash with Mercedes drivers. The allegation raises questions about Aston Martin's strategy."
     }
   ]
 }
