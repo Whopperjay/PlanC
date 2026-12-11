@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-11T17:30:40Z",
+  "last_updated": "2026-12-11T20:31:00Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "c8ff25bad30e",
+      "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
+      "title_fr": "Herta met fin à ses espoirs de F1 pour un nouveau départ chez Penske",
+      "title_en": "Herta closes F1 door for fresh start with Penske",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9E8x1Y/s6/colton-herta-java-house-grand-.jpg",
+      "published_at": "2026-12-11T19:36:56+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Colton Herta abandonne la Formule 1 pour reprendre la course en IndyCar avec la Team Penske, visant une participation complète en 2028.",
+      "summary_en": "Colton Herta abandons Formula 1 to return to IndyCar with Team Penske, aiming for a full‑time seat in 2028."
+    },
     {
       "id": "935418927a5e",
       "title": "Guenther Steiner reveals key to Max Verstappen and Gianpiero Lambiase’s successful partnership",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Andrew Benson analyse comment la fin de la saison 2026 influence les perspectives de 2027, notamment la bataille pour le titre entre Verstappen et Antonelli. Il souligne les tendances techniques et stratégiques qui pourraient façonner la prochaine saison.",
       "summary_en": "Andrew Benson examines how the 2026 season finale shapes 2027 outlooks, focusing on the title fight between Verstappen and Antonelli. He highlights technical and strategic trends likely to influence the next season."
-    },
-    {
-      "id": "b2e550222f8f",
-      "title": "Oscar Piastri to McLaren engineer in untelevised radio: “Get me in front”",
-      "title_fr": "Piastri demande à son équipe de le placer devant",
-      "title_en": "Piastri asks team to put him in front",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/oscar-piastri-to-mclaren-engineer-in-untelevised-radio-get-me-in-front/10881792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNO172/s6/oscar-piastri-mclaren-a10881792-b706-2.jpg",
-      "published_at": "2026-12-10T00:36:29+00:00",
-      "race_id": "abudhabi",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Oscar Piastri a gardé son calme devant les microphones après le Grand Prix d'Abu Dhabi, mais la radio interne révèle une tension accrue. Il a demandé à son équipe de le placer devant pour consolider son avance.",
-      "summary_en": "Oscar Piastri kept his composure after Abu Dhabi GP, but the team radio shows heightened tension. He asked the crew to put him in front to secure his lead."
     }
   ]
 }
