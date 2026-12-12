@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-12T12:04:35Z",
+  "last_updated": "2026-12-12T15:05:51Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "60a6fb85801c",
+      "title": "Oscar Piastri takes scissors to McLaren team member's beard in \"end of season weight saving\"",
+      "title_fr": "Piastri coupe la barbe d'un coéquipier pour économiser du poids",
+      "title_en": "Piastri trims teammate's beard to save weight",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/oscar-piastri-takes-scissors-to-mclaren-team-members-beard-in-end-of-season-weight-saving/10882440/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDBPe0/s6/oscar-piastri-mclaren-a10882440-b708-2.jpg",
+      "published_at": "2026-12-12T14:05:02+00:00",
+      "race_id": "australia",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri a réduit le poids de l'équipe en coupant la barbe d'un coéquipier à Yas Marina, affichant son geste sur Instagram. Le geste, humoristique, souligne l'importance du poids en F1.",
+      "summary_en": "Oscar Piastri trimmed a teammate's beard at Yas Marina to shave weight, posting the clip on Instagram. The light‑hearted move underscores how even small cuts matter in F1."
+    },
+    {
+      "id": "c6cb84604e63",
+      "title": "Why Lewis Hamilton isn't following Max Verstappen and Fernando Alonso in racing outside F1",
+      "title_fr": "Hamilton ne suit pas Verstappen et Alonso hors F1",
+      "title_en": "Hamilton skips racing outside F1 like Verstappen and Alonso",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-lewis-hamilton-isnt-following-max-verstappen-and-fernando-alonso-in-racing-outside-f1/10882228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJJW0/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": "2026-12-12T14:00:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a choisi de rester concentré sur la Formule 1, alors que Fernando Alonso se prépare pour le Dakar et Max Verstappen pour le Rolex 24 à Daytona.",
+      "summary_en": "Lewis Hamilton has opted to stay focused on Formula 1, while Fernando Alonso prepares for the Dakar Rally and Max Verstappen competes in the Rolex 24 at Daytona."
+    },
+    {
+      "id": "8a4ebc25aea0",
+      "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
+      "title_fr": "Hamilton refuse de suivre Alonso et Verstappen hors F1",
+      "title_en": "Hamilton rules out joining Alonso and Verstappen in non‑F1 races",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMdpo5K2/s6/fernando-alonso-aston-martin-f-3.jpg",
+      "published_at": "2026-12-12T14:00:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a déclaré qu’il ne participerait pas aux rallyes hors F1, contrairement à Fernando Alonso qui se prépare pour le Dakar et Max Verstappen pour la Rolex 24 à Daytona",
+      "summary_en": "Lewis Hamilton said he would not join Fernando Alonso in the Dakar Rally or Max Verstappen in the Rolex 24 at Daytona"
+    },
+    {
+      "id": "bd0a3c90b2c4",
+      "title": "Isack Hadjar reflects on the “shame” of his 2025 F1 debut crash: “My world collapsed”",
+      "title_fr": "Hadjar se souvient de son accident de debut en 2025",
+      "title_en": "Hadjar reflects on his 2025 debut crash",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/my-world-collapsed-isack-hadjar-reflects-on-the-shame-of-his-2025-f1-debut-crash/10882098/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNyZr0/s6/isack-hadjar-red-bull-racing-a10882098-b707-2.jpg",
+      "published_at": "2026-12-12T13:35:02+00:00",
+      "race_id": "australia",
+      "category": "accident",
+      "tags": [
+        "accident"
+      ],
+      "importance": 90,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar, pilote de Red Bull, évoque la honte de son accident de debut en Australie 2025. Il décrit comment l'incident a fait s'effondrer son univers.",
+      "summary_en": "Isack Hadjar, Red Bull driver, reflects on the shame of his 2025 Australian debut crash, saying it collapsed his world."
+    },
+    {
+      "id": "963bb06ce770",
+      "title": "F1 champion Kimi Antonelli squeezes in \"GTA 6\" session on flight to FIA Awards",
+      "title_fr": "Champion 2026 Kimi Antonelli joue GTA 6 à bord d’un jet privé",
+      "title_en": "2026 Champion Kimi Antonelli Plays GTA 6 on Private Jet",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-champion-kimi-antonelli-squeezes-in-gta-6-session-on-flight-to-fia-awards/10882438/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEJor2/s6/andrea-kimi-antonelli-mercedes-a10882438-b708-2.jpg",
+      "published_at": "2026-12-12T12:57:19+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le champion du monde 2026, Kimi Antonelli, a été vu en train de jouer Grand Theft Auto VI à bord d’un jet privé en direction des FIA Awards. La photo a fait le tour des réseaux sociaux.",
+      "summary_en": "The 2026 world champion Kimi Antonelli was seen playing Grand Theft Auto VI on a private jet heading to the FIA Awards. The photo went viral on social media."
+    },
     {
       "id": "0f003bdadee6",
       "title": "McLaren questions consistency in response to rejected right of review",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Sergio Perez, pilote de Cadillacs, a déclaré qu'il ne poursuivrait pas la Formule 1 après la saison 2029, concluant ainsi son contrat actuel.",
       "summary_en": "Sergio Perez, the Cadillacs driver, said he will not stay in Formula 1 beyond the 2029 season, ending his current contract."
-    },
-    {
-      "id": "2d6c5c31dce0",
-      "title": "Perez to end F1 career in 2029: \"This is my last chapter\"",
-      "title_fr": "Perez annonce la fin de sa carrière en 2029",
-      "title_en": "Perez announces end of career in 2029",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZXkdy6/s6/sergio-perez-cadillac-racing-2.jpg",
-      "published_at": "2026-12-10T13:00:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Sergio Perez, pilote de Cadillac, a déclaré qu'il ne poursuivra pas la Formule 1 après la saison 2029, clôturant ainsi son parcours de pilote.",
-      "summary_en": "Sergio Perez, the Cadillacs driver, announced he will not race in Formula 1 beyond the 2029 season, ending his career. He signed an extension through 2029."
-    },
-    {
-      "id": "842153a8f917",
-      "title": "Lewis Hamilton reveals the health fix that made him \"two and a half years younger\"",
-      "title_fr": "Hamilton : la solution santé qui le fait paraître deux ans et demi plus jeune",
-      "title_en": "Hamilton Reveals Health Fix That Makes Him Feel Two and a Half Years Younger",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reveals-the-health-fix-that-made-him-two-and-a-half-years-younger/10882006/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9E8nMY/s6/lewis-hamilton-ferrari-a10882006-b704-2.jpg",
-      "published_at": "2026-12-10T12:54:14+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton affirme que son nouveau rituel de sommeil le fait paraître deux ans et demi plus jeune. Le champion sept fois du monde, âgé de 42 ans, explique que la qualité du repos est la clé.",
-      "summary_en": "Lewis Hamilton says his new sleep routine makes him feel two and a half years younger. The seven-time world champion, 42, credits quality rest as the key to his rejuvenation."
-    },
-    {
-      "id": "ea8d54605873",
-      "title": "FIA WMSC approves F1's return to V8s in 2030",
-      "title_fr": "FIA valide le retour des moteurs V8 en 2030",
-      "title_en": "FIA approves F1's return to V8s in 2030",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GzGaxE0/s6/a-huge-fia-flag-flies-on-the-g-2.jpg",
-      "published_at": "2026-12-10T12:09:56+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le Conseil mondial du sport automobile a ratifié la reprise des moteurs V8 en 2030, mettant fin à la dernière barrière théorique. La décision ouvre la voie à un nouveau chapitre réglementaire.",
-      "summary_en": "The World Motor Sport Council has approved the return of V8 engines in 2030, clearing the final theoretical hurdle. The decision paves the way for a new regulatory chapter in Formula 1."
-    },
-    {
-      "id": "684facc4a3ac",
-      "title": "F1’s return to V8 engines in 2030 confirmed",
-      "title_fr": "Retour des moteurs V8 en F1 confirmé pour 2030",
-      "title_en": "F1 confirms return of V8 engines in 2030",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1s-return-to-v8-engines-in-2030-confirmed/10881988/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6Al7yvNY/s6/lewis-hamilton-mercedes-f1-2.jpg",
-      "published_at": "2026-12-10T12:07:43+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "La FIA a ratifié les propositions qui ouvrent la voie au retour des moteurs V8 en Formule 1 à partir de 2030, après la fin de l’accord Concorde.",
-      "summary_en": "The FIA has approved proposals that pave the way for V8 engines to return to Formula 1 from 2030, following the end of the Concorde Agreement."
-    },
-    {
-      "id": "7ded9e093d77",
-      "title": "FIA confirms new power units for 2030 will feature 100kW Overtake Mode | Formula 1",
-      "title_fr": "FIA approuve la formule moteur 2030 avec mode dépassement de 100 kW",
-      "title_en": "FIA approves 2030 power unit formula with 100 kW Overtake Mode",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/10/fia-confirms-new-power-units-for-2030-will-feature-100kw-overtake-mode/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-22-09-04-27-2-SI202611220087.jpg",
-      "published_at": "2026-12-10T11:39:20+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le Conseil mondial du sport automobile a validé la nouvelle formule moteur pour 2030, incluant un mode dépassement de 100 kW et une réduction de 35 kg.",
-      "summary_en": "The FIA World Motor Sport Council has approved Formula 1's new engine formula for 2030, featuring a 100 kW Overtake Mode and a 35 kg weight reduction."
     }
   ]
 }
