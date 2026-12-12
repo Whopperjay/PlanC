@@ -1,7 +1,121 @@
 {
-  "last_updated": "2026-12-12T15:05:51Z",
+  "last_updated": "2026-12-12T18:07:18Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "627edf5f667f",
+      "title": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari",
+      "title_fr": "Hamilton prend le contrôle de Ferrari, déclare Villeneuve",
+      "title_en": "Hamilton takes control of Ferrari, says Villeneuve",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EmnMY/s6/charles-leclerc-ferrari-lewis-a10882481-b704-2.jpg",
+      "published_at": "2026-12-12T18:00:05+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Jacques Villeneuve affirme que Lewis Hamilton a pris le contrôle de Ferrari sur Charles Leclerc, après avoir terminé premier du championnat des pilotes en 2026.",
+      "summary_en": "Jacques Villeneuve claims Lewis Hamilton has taken control of Ferrari from Charles Leclerc, after finishing first in the 2026 drivers' championship."
+    },
+    {
+      "id": "9def3c556373",
+      "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
+      "title_fr": "Bearman 10e avec l'aile renversée prototype de Haas",
+      "title_en": "Bearman 10th with Haas' upside-down wing prototype",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
+      "published_at": "2026-12-12T17:04:09+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Oliver Bearman a terminé 10e à Abu Dhabi, donnant à Haas la septième place du championnat des constructeurs. Le pilote a utilisé un prototype d'aile arrière renversée, non prévu pour la course.",
+      "summary_en": "Oliver Bearman finished 10th in Abu Dhabi, securing Haas the seventh spot in the constructors' standings. He did so with a prototype upside-down rear wing that was not originally intended for race use."
+    },
+    {
+      "id": "f6eb9b225747",
+      "title": "Haas’s 2027 upside-down rear wing prototype worked so well it made an early race debut",
+      "title_fr": "Haas déploie son prototype d'aile inversée à Abu Dhabi",
+      "title_en": "Haas deploys upside‑down wing prototype in Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/haas-upside-down-rear-wing-in-abu-dhabi/10882486/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
+      "published_at": "2026-12-12T17:01:31+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Oliver Bearman a terminé dixième à Abu Dhabi, concluant la saison 2026 de Haas sur une note positive. Le pilote a utilisé un prototype d'aile arrière inversée, initialement non prévu pour la course, qui a prouvé son efficacité.",
+      "summary_en": "Oliver Bearman finished tenth in Abu Dhabi, ending Haas's 2026 season on a high note. The driver used an upside‑down rear‑wing prototype, originally not intended for racing, proving its effectiveness."
+    },
+    {
+      "id": "39867bae96ba",
+      "title": "Toto Wolff hands gift to FIA president at prize giving ceremony in China",
+      "title_fr": "Wolff offre un piston de Mercedes à Ben Sulayem à Shanghai",
+      "title_en": "Wolff presents Mercedes piston to Ben Sulayem in Shanghai",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6Al7KdGY/s6/toto-wolff-mercedes.jpg",
+      "published_at": "2026-12-12T16:00:47+00:00",
+      "race_id": "singapore",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff a remis à Mohammed Ben Sulayem, président de la FIA, un piston usagé du moteur Mercedes qui a propulsé George Russell à la victoire à Singapour. L’acte a eu lieu lors de la remise des prix à Shanghai.",
+      "summary_en": "Mercedes team principal Toto Wolff presented a used piston from the engine that powered George Russell to victory in Singapore to FIA president Mohammed Ben Sulayem during the awards ceremony in Shanghai."
+    },
+    {
+      "id": "081a56fedf80",
+      "title": "Max Verstappen's end-of-season surge has Jacques Villeneuve warning F1 rivals",
+      "title_fr": "Villeneuve alerte la F1 sur la montée de Verstappen",
+      "title_en": "Villeneuve warns F1 rivals about Verstappen's surge",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappens-end-of-season-surge-has-jacques-villeneuve-warning-f1-rivals/10882447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882447-b707-2.jpg",
+      "published_at": "2026-12-12T16:00:02+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Jacques Villeneuve, champion 1997, avertit les pilotes de la Formule 1 que la performance de Max Verstappen en fin de saison doit les inquiéter pour 2027.",
+      "summary_en": "Former champion Jacques Villeneuve warns F1 rivals that Max Verstappen’s late‑season form should alarm them heading into 2027."
+    },
+    {
+      "id": "a617aa2ff31b",
+      "title": "Max Verstappen's \"simply lovely\" catchphrase gets its own Topps trading card",
+      "title_fr": "Topps crée carte à collectionner avec la phrase \"Tout simplement magnifique\" de Verstappen",
+      "title_en": "Topps releases collectible card featuring Verstappen's 'Simply Lovely' phrase",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882445-b708-2.jpg",
+      "published_at": "2026-12-12T15:05:01+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Topps a dévoilé une carte à collectionner signée par Max Verstappen, portant la phrase \"Tout simplement magnifique\". La carte figurera dans la prochaine édition Topps Composite Formula 1.",
+      "summary_en": "Topps has released a signed collectible card featuring Max Verstappen's 'Simply Lovely' phrase, set to appear in the upcoming Topps Composite Formula 1 collection."
+    },
     {
       "id": "60a6fb85801c",
       "title": "Oscar Piastri takes scissors to McLaren team member's beard in \"end of season weight saving\"",
@@ -647,120 +761,6 @@
       "is_breaking": false,
       "summary_fr": "McLaren a obtenu de nouvelles images qu’il utilisera dans son appel contre la pénalité de cinq secondes infligée à Lando Norris. La BBC Sport détaille les preuves qui seront présentées.",
       "summary_en": "McLaren has secured fresh footage to use in its appeal against the five‑second penalty imposed on Lando Norris. BBC Sport provides an inside look at the evidence that will be presented."
-    },
-    {
-      "id": "331ff4e407d8",
-      "title": "Max Verstappen team radio radio reveals retirement threat ahead of Abu Dhabi GP victory",
-      "title_fr": "Verstappen menace de quitter la course à Abu Dhabi",
-      "title_en": "Verstappen threatens retirement during Abu Dhabi GP",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappens-abu-dhabi-radio-i-might-have-to-retire-the-car/10881906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaR182/s6/max-verstappen-red-bull-racing-a10881906-b707-2.jpg",
-      "published_at": "2026-12-10T14:30:02+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a menacé de quitter la course lors de la dernière étape du Grand Prix d'Abu Dhabi, après avoir signalé une usure sévère du moteur. Le pilote a déclaré qu'il pourrait devoir abandonner le véhicule.",
-      "summary_en": "Max Verstappen threatened to retire during the final lap of the Abu Dhabi Grand Prix after reporting severe front‑right wear. He said he might have to abandon the car."
-    },
-    {
-      "id": "9b748f2c91bb",
-      "title": "Inside Mercedes' new 15,000sq ft Abu Dhabi F1 club designed by Restoration Hardware",
-      "title_fr": "Mercedes inaugure son nouveau club de 15 000 pieds carrés à Abu Dhabi",
-      "title_en": "Mercedes unveils new 15,000-sq-ft Abu Dhabi club",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/inside-mercedes-new-15000sq-ft-abu-dhabi-f1-club-designed-by-restoration-hardware/10882018/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vObP6/s6/andrea-kimi-antonelli-mercedes-a10882018-b708-2.jpg",
-      "published_at": "2026-12-10T13:42:30+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Mercedes a ouvert un club de 15 000 pieds carrés à Yas Marina, conçu par Restoration Hardware, offrant une terrasse avec vue sur la ligne droite et le virage 1",
-      "summary_en": "Mercedes opened a 15,000-sq-ft club at Yas Marina, redesigned by Restoration Hardware, featuring a terrace overlooking the main straight and Turn 1"
-    },
-    {
-      "id": "b5fc1dd83a3e",
-      "title": "Featured Comment: Hamilton focused attention where it belongs in row with Musk | Brief",
-      "title_fr": "Hamilton ne se laisse pas piéger par Musk",
-      "title_en": "Hamilton stays focused, avoids Musk's bait",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/10/featured-comment-hamilton-focused-attention-where-it-belongs-in-row-with-musk/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-03-14-44-32-1-23080359821.jpg",
-      "published_at": "2026-12-10T13:27:41+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Lewis Hamilton a refusé de se laisser entraîner dans un échange avec Elon Musk, gardant son attention sur la course. Son choix de ne pas prendre le « bait » a été salué par les experts.",
-      "summary_en": "Lewis Hamilton chose not to engage in a back-and-forth with Elon Musk, keeping his focus on the race. The decision to avoid the bait was praised by analysts."
-    },
-    {
-      "id": "fc0932a8f6ef",
-      "title": "Rival F1 teams to run the 2027 London Marathon for charity",
-      "title_fr": "Équipes de F1 s'affrontent au marathon de Londres 2027 pour la charité",
-      "title_en": "F1 teams to race in 2027 London Marathon for charity",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/rival-f1-teams-to-run-the-2027-london-marathon-for-charity/10882014/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKNlVY/s6/race-start-qatar-gp-a10882014-b708-2.jpg",
-      "published_at": "2026-12-10T13:27:41+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Les 11 équipes de Formule 1 participeront au marathon de Londres 2027 pour soutenir le Grand Prix Trust et Brain & Spine. Sous le slogan Racing Rivals Running Together, elles courront le Double TCS London Marathon.",
-      "summary_en": "F1's 11 teams will run the 2027 London Marathon to raise money for the Grand Prix Trust and Brain & Spine. Under the banner Racing Rivals Running Together, they will tackle the Double TCS London Marathon."
-    },
-    {
-      "id": "91c760d844c5",
-      "title": "Abu Dhabi Grand Prix sets new attendance record for second consecutive year",
-      "title_fr": "Abu Dhabi : record d'affluence battu",
-      "title_en": "Abu Dhabi GP sets new attendance record for second consecutive year",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/abu-dhabi-grand-prix-sets-new-attendance-record-for-second-consecutive-year/10882011/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6O7zV1P6/s6/oscar-piastri-mclaren-a10882011-b708-2.jpg",
-      "published_at": "2026-12-10T13:12:29+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Le Grand Prix d'Abu Dhabi a établi un nouveau record d'affluence, atteignant 205 000 spectateurs sur quatre jours, surpassant les 203 000 du précédent événement. L'organisateur Ethara a ainsi confirmé la popularité croissante de la course.",
-      "summary_en": "The Abu Dhabi Grand Prix set a new attendance record, drawing 205,000 spectators over four days, beating last year's 203,000. Organiser Ethara confirmed the growing popularity of the event."
-    },
-    {
-      "id": "dcbb6df87cb0",
-      "title": "\"This is my last contract\" – Why Sergio Perez will end his F1 career in 2029",
-      "title_fr": "Perez annonce la fin de sa carrière en 2029",
-      "title_en": "Perez announces end of career in 2029",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-sergio-perez-will-end-his-f1-career-in-2029/10881936/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6Alvv7oY/s6/sergio-perez-cadillac-racing.jpg",
-      "published_at": "2026-12-10T13:00:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Sergio Perez, pilote de Cadillacs, a déclaré qu'il ne poursuivrait pas la Formule 1 après la saison 2029, concluant ainsi son contrat actuel.",
-      "summary_en": "Sergio Perez, the Cadillacs driver, said he will not stay in Formula 1 beyond the 2029 season, ending his current contract."
     }
   ]
 }
