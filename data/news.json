@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-12T18:07:18Z",
+  "last_updated": "2026-12-12T21:07:36Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "fce079de06cb",
+      "title": "Why Isack Hadjar says he didn’t enjoy racing before Formula 1: “Frustration, pain, tears”",
+      "title_fr": "Hadjar dénonce la dure route vers la F1",
+      "title_en": "Hadjar blames frustration, pain, tears for not enjoying racing before F1",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL59n0/s6/isack-hadjar-red-bull-racing-a10882104-b707-2.jpg",
+      "published_at": "2026-12-12T19:00:04+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar, pilote de Red Bull Racing, affirme qu’il n’a jamais apprécié la course avant d’atteindre la Formule 1, citant frustration, douleur et larmes comme obstacles majeurs durant ses années de karting et de séries de développement.",
+      "summary_en": "Isack Hadjar, Red Bull Racing driver, says he never enjoyed racing before reaching Formula 1, blaming frustration, pain and tears as major obstacles during his karting and feeder-series years."
+    },
     {
       "id": "627edf5f667f",
       "title": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Jonathan Wheatley a été nommé directeur d'Aston Martin, succédant à Adrian Newey qui se concentre désormais sur les aspects techniques. L'annonce officielle vient après des rumeurs depuis mars.",
       "summary_en": "Jonathan Wheatley has been appointed Aston Martin's team principal, replacing Adrian Newey who will focus on technical matters. The official announcement follows rumors dating back to March."
-    },
-    {
-      "id": "15654b0add67",
-      "title": "McLaren to use new footage in £7.7m appeal",
-      "title_fr": "McLaren prépare de nouvelles images pour son appel",
-      "title_en": "McLaren to use fresh footage in £7.7m appeal",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b221/live/1556e860-f4ae-11f1-99bd-dd77511731ba.jpg",
-      "published_at": "2026-12-10T15:45:56+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "McLaren a obtenu de nouvelles images qu’il utilisera dans son appel contre la pénalité de cinq secondes infligée à Lando Norris. La BBC Sport détaille les preuves qui seront présentées.",
-      "summary_en": "McLaren has secured fresh footage to use in its appeal against the five‑second penalty imposed on Lando Norris. BBC Sport provides an inside look at the evidence that will be presented."
     }
   ]
 }
