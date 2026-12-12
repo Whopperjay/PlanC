@@ -1,7 +1,121 @@
 {
-  "last_updated": "2026-12-12T09:02:57Z",
+  "last_updated": "2026-12-12T12:04:35Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "0f003bdadee6",
+      "title": "McLaren questions consistency in response to rejected right of review",
+      "title_fr": "McLaren conteste la cohérence après rejet de son droit de révision",
+      "title_en": "McLaren questions consistency after right of review rejection",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoJBnY/s6/lando-norris-mclaren-2.jpg",
+      "published_at": "2026-12-12T11:40:02+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "McLaren a reconnu le rejet par la FIA de son droit de révision concernant la pénalité de cinq secondes infligée à Lando Norris à Abu Dhabi. L'équipe soulève alors deux questions sur la cohérence de la régulation",
+      "summary_en": "McLaren acknowledged the FIA's rejection of its right of review over Lando Norris's five-second penalty at Abu Dhabi. The team raises two questions about the consistency of stewarding decisions"
+    },
+    {
+      "id": "a29270c67d1c",
+      "title": "McLaren raises two questions in response to right of review rejection",
+      "title_fr": "McLaren conteste la décision de la FIA sur la pénalité de Norris",
+      "title_en": "McLaren questions FIA decision on Norris penalty",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclaren-raises-two-questions-in-response-to-right-of-review-rejection/10882425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lN1LX2/s6/lando-norris-mclaren.jpg",
+      "published_at": "2026-12-12T11:37:02+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "McLaren a rejeté la demande de révision de la pénalité de cinq secondes infligée à Lando Norris, soulevant deux interrogations sur la cohérence des décisions de stewards.",
+      "summary_en": "McLaren rejected the FIA's refusal to review Lando Norris's five-second penalty, raising two questions about stewarding consistency."
+    },
+    {
+      "id": "a20be1730e3d",
+      "title": "FIA rejects McLaren bid to overturn Norris penalty",
+      "title_fr": "FIA rejette la demande de McLaren de contester la pénalité de Norris",
+      "title_en": "FIA rejects McLaren's bid to overturn Norris penalty",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d37f/live/21b02a30-f617-11f1-9520-2f0ea40690d1.jpg",
+      "published_at": "2026-12-12T11:27:56+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "La FIA a refusé la demande de McLaren visant à annuler la pénalité infligée à Lando Norris à Abu Dhabi, ce qui a coûté au constructeur la troisième place du championnat des constructeurs.",
+      "summary_en": "The FIA rejected McLaren's attempt to overturn the penalty given to Lando Norris in Abu Dhabi, costing the team third place in the constructors' championship."
+    },
+    {
+      "id": "652b64be2c20",
+      "title": "Red Bull takes blame for Isack Hadjar's form dip after he 'exceeded expectations'",
+      "title_fr": "Red Bull blâme la baisse de forme d'Isack Hadjar",
+      "title_en": "Red Bull Blames Isack Hadjar's Form Dip After Exceeding Expectations",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bull-takes-blame-for-isack-hadjars-dip-in-results-after-he-went-well-beyond-expectations/10882272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXb1Xn2/s6/isack-hadjar-red-bull-racing.jpg",
+      "published_at": "2026-12-12T10:39:55+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar a obtenu deux podiums et un seul top‑5 depuis la pause estivale, mais la Formule 1 attribue la baisse de résultats à sa blessure au poignet et à la fatigue. Red Bull en assume la responsabilité.",
+      "summary_en": "Isack Hadjar secured two podiums and one top‑five finish since the summer break, yet Formula 1 attributes his dip in results to a wrist injury and fatigue. Red Bull takes responsibility for the decline."
+    },
+    {
+      "id": "a4846a5fa2b2",
+      "title": "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
+      "title_fr": "Red Bull conserve la troisième place après rejet de la demande de révision de McLaren",
+      "title_en": "Red Bull retains third after McLaren's review rejected",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjd4nY/s6/lando-norris-mclaren-2.jpg",
+      "published_at": "2026-12-12T09:03:53+00:00",
+      "race_id": "abudhabi",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "McLaren a vu son appel contre la pénalité de cinq secondes infligée à Lando Norris à Abu Dhabi rejeté, laissant Red Bull maintenir la troisième place du championnat des constructeurs.",
+      "summary_en": "McLaren's appeal to overturn Lando Norris's five‑second penalty at Abu Dhabi was rejected, allowing Red Bull to keep third in the constructors' standings."
+    },
+    {
+      "id": "31e99e6332a5",
+      "title": "McLaren's Abu Dhabi right of review rejected",
+      "title_fr": "McLaren voit son appel rejeté à Abu Dhabi",
+      "title_en": "McLaren's appeal rejected in Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882387/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgrxwY/s6/lando-norris-mclaren.jpg",
+      "published_at": "2026-12-12T09:01:47+00:00",
+      "race_id": "abudhabi",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "McLaren n’a pas réussi à faire annuler la pénalité de cinq secondes infligée à Lando Norris pour avoir coupé la chicane 6-7 à Yas Marina. Red Bull conserve la troisième place du championnat des constructeurs.",
+      "summary_en": "McLaren failed to overturn the five‑second penalty given to Lando Norris for cutting the Turn 6‑7 chicane at Yas Marina, leaving Red Bull in third place in the 2026 constructors' championship."
+    },
     {
       "id": "c8ff25bad30e",
       "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
@@ -647,120 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le Conseil mondial du sport automobile a validé la nouvelle formule moteur pour 2030, incluant un mode dépassement de 100 kW et une réduction de 35 kg.",
       "summary_en": "The FIA World Motor Sport Council has approved Formula 1's new engine formula for 2030, featuring a 100 kW Overtake Mode and a 35 kg weight reduction."
-    },
-    {
-      "id": "66fd1d4908a9",
-      "title": "Red Bull’s Laurent Mekies calls McLaren’s Abu Dhabi one-stop “very ballsy”",
-      "title_fr": "Mekies félicite la stratégie McLaren à Abu Dhabi",
-      "title_en": "Mekies praises McLaren's Abu Dhabi strategy",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bulls-laurent-mekies-calls-mclarens-abu-dhabi-one-stop-very-ballsy/10881909/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL5g90/s6/oscar-piastri-mclaren-max-vers-a10881909-b707-2.jpg",
-      "published_at": "2026-12-10T10:51:40+00:00",
-      "race_id": "abudhabi",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Laurent Mekies, directeur de Red Bull, a salué la décision de McLaren de faire un arrêt unique à Yas Marina, le qualifiant de « très audacieux ». La course a vu les deux équipes à égalité de points.",
-      "summary_en": "Laurent Mekies, Red Bull's team principal, praised McLaren's one-stop strategy at Yas Marina, calling it “very ballsy.” The race left both teams tied on points."
-    },
-    {
-      "id": "37136a98ce90",
-      "title": "Why Max Verstappen is skipping Daytona test before Rolex 24 debut",
-      "title_fr": "Verstappen saute le test de Daytona avant Rolex 24",
-      "title_en": "Verstappen skips Daytona test before Rolex 24 debut",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-max-verstappen-is-skipping-daytona-test-before-rolex-24-debut/10881960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lNOEx2/s6/max-verstappen-red-bull-racing-a10881960-b708-2.jpg",
-      "published_at": "2026-12-10T10:42:42+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen, pilote de la Formule 1, a décidé de ne pas participer au test de Daytona avant son premier départ à la Rolex 24. Il se prépare à la course sans avoir effectué de séance d’essai.",
-      "summary_en": "Max Verstappen, Formula 1 driver, has opted out of the Daytona test before his debut at the Rolex 24. He will race without having run any practice sessions."
-    },
-    {
-      "id": "6daa4901937c",
-      "title": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
-      "title_fr": "Ferrari doit se retrousser pour 2027, déclare Vasseur",
-      "title_en": "Ferrari must tighten up for 2027, says Vasseur",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8VVY/s6/charles-leclerc-ferrari-2.jpg",
-      "published_at": "2026-12-10T09:13:34+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le directeur technique de Ferrari, Fred Vasseur, estime que les faiblesses de l’équipe seront plus faciles à corriger pour la saison 2027 grâce aux nouvelles règles introduites en 2026. Il souligne que la transition sera plus fluide.",
-      "summary_en": "Ferrari technical director Fred Vasseur says the team's weaknesses will be easier to fix for the 2027 season thanks to the 2026 regulation overhaul. He notes the transition should be smoother."
-    },
-    {
-      "id": "36feb329397a",
-      "title": "Fred Vasseur: \"Quite obvious\" where Ferrari must improve for F1 2027",
-      "title_fr": "Vasseur : Ferrari doit s'améliorer pour 2027, c’est évident",
-      "title_en": "Vasseur: Ferrari must improve for 2027, it’s obvious",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fred-vasseur-quite-obvious-where-ferrari-must-improve-for-f1-2027/10881808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YP74krG2/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": "2026-12-10T09:05:23+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Fred Vasseur estime que les faiblesses de Ferrari en 2027 sont claires, notamment après la réforme réglementaire de 2026 qui a rendu le développement plus difficile. La transition vers 2027 devrait être plus fluide.",
-      "summary_en": "Fred Vasseur says Ferrari’s weaknesses for 2027 are obvious, especially after the 2026 regulation overhaul that made development harder. The shift to 2027 should be smoother."
-    },
-    {
-      "id": "5ce5411f3006",
-      "title": "Verstappen has now won as many grands prix as the first seven world champions combined | 2026 Abu Dhabi Grand Prix stats and facts",
-      "title_fr": "Verstappen égalise les victoires des sept premiers champions",
-      "title_en": "Verstappen matches wins of the first seven champions",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/10/verstappen-has-now-won-as-many-grands-prix-as-the-first-seven-world-champions-combined/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-21-12-09-22-56-16-1.jpg",
-      "published_at": "2026-12-10T07:15:27+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a remporté autant de Grands Prix que les sept premiers champions du monde de Formule 1 réunis. Le pilote d'Aston Martin a franchi un nouveau cap lors du Grand Prix d'Abu Dhabi 2026.",
-      "summary_en": "Max Verstappen has won as many Grands Prix as the first seven Formula One world champions combined, setting a new milestone at the 2026 Abu Dhabi Grand Prix."
-    },
-    {
-      "id": "94a77ce80559",
-      "title": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
-      "title_fr": "Verstappen en titre ? Antonelli prouve-t-il sa grandeur ? Les leçons de 2026 pour 2027",
-      "title_en": "Verstappen's title? Antonelli proves greatness? What 2026 tells us about 2027",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e15/live/3b269be0-f3cc-11f1-b69c-7967aa6eaa8e.jpg",
-      "published_at": "2026-12-10T06:56:12+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Andrew Benson analyse comment la fin de la saison 2026 influence les perspectives de 2027, notamment la bataille pour le titre entre Verstappen et Antonelli. Il souligne les tendances techniques et stratégiques qui pourraient façonner la prochaine saison.",
-      "summary_en": "Andrew Benson examines how the 2026 season finale shapes 2027 outlooks, focusing on the title fight between Verstappen and Antonelli. He highlights technical and strategic trends likely to influence the next season."
     }
   ]
 }
