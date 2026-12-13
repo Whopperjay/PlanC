@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-13T18:12:07Z",
+  "last_updated": "2026-12-13T21:13:03Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "53ed20b973da",
+      "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
+      "title_fr": "Aston Martin rompt son partenariat controversé avec Ondas",
+      "title_en": "Aston Martin ends controversial Ondas partnership",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKJ8EY/s6/mari-boya-aston-martin-f1-team-2.jpg",
+      "published_at": "2026-12-13T19:33:21+00:00",
+      "race_id": "lasvegas",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "L’équipe Aston Martin a mis fin à son partenariat avec le contractant militaire américain Ondas, suite aux critiques concernant la livraison de drones militaires à Israël. Le contrat, signé le 18 novembre, apparaissait sur le nez de l’AMR26.",
+      "summary_en": "Aston Martin terminated its partnership with U.S. military contractor Ondas after backlash over the company's supply of military drones to Israel. The deal, announced on 18 November, was displayed on the nose of the AMR26."
+    },
+    {
+      "id": "e7df94e625a2",
+      "title": "Aston Martin terminates controversial F1 sponsorship deal with military contractor",
+      "title_fr": "Aston Martin rompt son partenariat controversé avec Ondas",
+      "title_en": "Aston Martin ends controversial partnership with Ondas",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LBRJY/s6/mari-boya-aston-martin-f1-team.jpg",
+      "published_at": "2026-12-13T19:28:59+00:00",
+      "race_id": "lasvegas",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "L’équipe Aston Martin a mis fin à son partenariat avec le contractant militaire Ondas, suite aux critiques concernant la fourniture de drones militaires à Israël.",
+      "summary_en": "Aston Martin has ended its partnership with military contractor Ondas amid backlash over the company's supply of military drones to Israel."
+    },
     {
       "id": "a186fbb95f1e",
       "title": "The story behind F1's world championship trophy",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Isack Hadjar, pilote de Red Bull, a admis regretter ses propos durs envers l'ancien ingénieur de Racing Bulls après la saison 2023. Il a expliqué que son tempérament l'avait emporté.",
       "summary_en": "Isack Hadjar, Red Bull driver, admitted regretting his harsh radio remarks toward former Racing Bulls engineer after the 2023 season. He said his temper had gotten the better of him."
-    },
-    {
-      "id": "3df140eb6c55",
-      "title": "Guenther Steiner urges Oscar Piastri to put himself on the F1 driver market",
-      "title_fr": "Steiner pousse Piastri à se mettre sur le marché des pilotes",
-      "title_en": "Steiner urges Piastri to go on the F1 driver market",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/guenther-steiner-urges-oscar-piastri-to-put-himself-on-the-f1-driver-market/10882263/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9E87MY/s6/oscar-piastri-mclaren-a10882263-b706-2.jpg",
-      "published_at": "2026-12-11T14:07:33+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le directeur général de Haas, Guenther Steiner, a exhorté Oscar Piastri à se mettre sur le marché des pilotes, reprochant à McLaren la stratégie d'Abu Dhabi qui l'a privé d'une victoire.",
-      "summary_en": "Former Haas chief Guenther Steiner urged Oscar Piastri to go on the F1 driver market, blaming McLaren's Abu Dhabi strategy for costing him a season-opening win."
-    },
-    {
-      "id": "564e72fdb35e",
-      "title": "The three factors that stopped Kimi Antonelli from winning the F1 Abu Dhabi GP",
-      "title_fr": "Antonelli échoue à Abu Dhabi, la stratégie Mercedes l'a coûté",
-      "title_en": "Antonelli fails to win in Abu Dhabi, Mercedes strategy costs him",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-kimi-antonelli-failed-to-win-in-abu-dhabi/10882200/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QEMy6/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": "2026-12-11T11:50:59+00:00",
-      "race_id": "abudhabi",
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli aurait pu remporter son onzième Grand Prix à Abu Dhabi, mais deux arrêts aux stands ont compromis sa position. Max Verstappen a profité d'une finale solide pour prendre la victoire.",
-      "summary_en": "Kimi Antonelli could have taken his eleventh win at Abu Dhabi, but two pit stops compromised his position. Max Verstappen capitalised on a strong final stint to secure the victory."
     }
   ]
 }
