@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-13T12:11:17Z",
+  "last_updated": "2026-12-13T15:11:36Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "4262190719fd",
+      "title": "How delayed growth and an inferiority complex forged Red Bull’s Isack Hadjar",
+      "title_fr": "Hadjar, la petite taille qui forge le futur pilote de Red Bull",
+      "title_en": "Hadjar, the small stature that forged Red Bull's future driver",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing-a10882100-b707-2.jpg",
+      "published_at": "2026-12-13T13:00:01+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar, 22 ans, a dû surmonter son manque de taille pour s'adapter aux monoplaces. Son parcours montre comment la persévérance et l'adaptation ont façonné son avenir chez Red Bull.",
+      "summary_en": "Isack Hadjar, 22, had to overcome his height disadvantage to fit into single-seaters. His journey shows how perseverance and adaptation have shaped his future with Red Bull."
+    },
     {
       "id": "e4c70a92a8dc",
       "title": "Charles Leclerc spotted driving rare Ferrari in Monaco after \"season to learn from\"",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Jolyon Palmer a avoué qu'il doutait de la capacité de Lewis Hamilton à remporter un nouveau Grand Prix, après la difficile première saison de Hamilton chez Ferrari.",
       "summary_en": "Jolyon Palmer admitted he doubted Lewis Hamilton would win another Grand Prix, following the British driver's tough first season with Ferrari."
-    },
-    {
-      "id": "e7f27be070e1",
-      "title": "Gianpiero Lambiase reveals the Max Verstappen lessons he will take to McLaren",
-      "title_fr": "Lambiase rejoint McLaren, emportant les leçons de Verstappen",
-      "title_en": "Lambiase joins McLaren, taking Verstappen lessons",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/the-little-tricks-he-uses-what-gianpiero-lambiase-is-taking-from-11-seasons-with-verstappen-to-mcla/10881513/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGjO5Y/s6/max-verstappen-red-bull-racing-a10881513-b707-2.jpg",
-      "published_at": "2026-12-11T10:40:16+00:00",
-      "race_id": "abudhabi",
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Gianpiero Lambiase, ancien stratège de Max Verstappen, arrive à McLaren pour apporter une décennie d’intelligence de course. Son expérience de 11 saisons avec le champion sera un atout majeur pour l’équipe britannique.",
-      "summary_en": "Gianpiero Lambiase, former Max Verstappen strategist, joins McLaren to bring a decade of race intelligence. His 11 seasons with the champion will be a major asset for the British team."
     }
   ]
 }
