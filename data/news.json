@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-13T15:11:36Z",
+  "last_updated": "2026-12-13T18:12:07Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "a186fbb95f1e",
+      "title": "The story behind F1's world championship trophy",
+      "title_fr": "Le trophée du championnat du monde de F1 : histoire et symbolique",
+      "title_en": "The F1 World Championship Trophy: History and Symbolism",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
+      "published_at": "2026-12-13T16:00:03+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le trophée du championnat du monde de Formule 1, gravé des noms des champions, symbolise la continuité entre les générations. Sa remise scelle l’entrée d’un pilote dans l’histoire de la F1.",
+      "summary_en": "The Formula 1 World Championship trophy, engraved with champions’ names, links generations and marks a driver’s entry into F1 history. Its presentation symbolizes the ultimate achievement in the sport."
+    },
+    {
+      "id": "8c3b8727999b",
+      "title": "The story behind F1's world championship trophy",
+      "title_fr": "Le trophée du champion du monde de F1, gravé des noms des légendes",
+      "title_en": "The F1 World Championship Trophy, Engraved with Legends",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
+      "published_at": "2026-12-13T16:00:03+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le trophée du champion du monde de Formule 1, gravé des noms des pilotes légendaires, symbolise l’histoire et la continuité du sport. Il relie les champions d’hier, d’aujourd’hui et de demain.",
+      "summary_en": "The Formula 1 World Championship trophy, engraved with the names of legendary drivers, symbolizes the sport’s history and continuity. It links champions of the past, present and future."
+    },
     {
       "id": "4262190719fd",
       "title": "How delayed growth and an inferiority complex forged Red Bull’s Isack Hadjar",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Kimi Antonelli aurait pu remporter son onzième Grand Prix à Abu Dhabi, mais deux arrêts aux stands ont compromis sa position. Max Verstappen a profité d'une finale solide pour prendre la victoire.",
       "summary_en": "Kimi Antonelli could have taken his eleventh win at Abu Dhabi, but two pit stops compromised his position. Max Verstappen capitalised on a strong final stint to secure the victory."
-    },
-    {
-      "id": "a8a3932a0277",
-      "title": "Charles Leclerc rejects old idea that fatherhood slows Formula 1 drivers",
-      "title_fr": "Leclerc nie l’idée que la paternité ralentit les pilotes de F1",
-      "title_en": "Leclerc rejects notion that fatherhood slows F1 drivers",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/charles-leclerc-rejects-old-idea-that-fatherhood-slows-formula-1-drivers/10882197/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgNgGY/s6/charles-leclerc-ferrari-a10882197-b704-2.jpg",
-      "published_at": "2026-12-11T11:31:14+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Charles Leclerc affirme que devenir père n’a eu aucun impact sur ses performances. Le pilote Ferrari, qui a accueilli sa fille Bianca le 3 novembre, estime que l’idée que la paternité ralentit les pilotes est dépassée.",
-      "summary_en": "Charles Leclerc says becoming a father has had no effect on his driving. The Ferrari driver, who welcomed daughter Bianca on 3 November, believes the notion that fatherhood slows F1 drivers is outdated."
-    },
-    {
-      "id": "2dc3ed8f37be",
-      "title": "Jolyon Palmer admits he doubted whether Lewis Hamilton would ever win another F1 race",
-      "title_fr": "Palmer doute de la victoire future de Hamilton",
-      "title_en": "Palmer doubts Hamilton will win another F1 race",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/jolyon-palmer-admits-he-doubted-whether-lewis-hamilton-would-ever-win-another-f1-race/10882192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0JXw1WOY/s6/lewis-hamilton-ferrari-a10882192-b704-2.jpg",
-      "published_at": "2026-12-11T11:19:08+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Jolyon Palmer a avoué qu'il doutait de la capacité de Lewis Hamilton à remporter un nouveau Grand Prix, après la difficile première saison de Hamilton chez Ferrari.",
-      "summary_en": "Jolyon Palmer admitted he doubted Lewis Hamilton would win another Grand Prix, following the British driver's tough first season with Ferrari."
     }
   ]
 }
