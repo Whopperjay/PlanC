@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T21:07:36Z",
+  "last_updated": "2026-12-13T00:08:39Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
     {
@@ -288,6 +288,25 @@
       "summary_en": "The FIA rejected McLaren's attempt to overturn the penalty given to Lando Norris in Abu Dhabi, costing the team third place in the constructors' championship."
     },
     {
+      "id": "367cf183facc",
+      "title": "McLaren questions stewards’ decision not to penalise Hadjar after Norris petition defeat | Formula 1",
+      "title_fr": "McLaren conteste la décision des commissaires sur Hadjar après la défaite de Norris",
+      "title_en": "McLaren challenges stewards' decision on Hadjar after Norris petition loss",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/12/mclaren-questions-stewards-decision-not-to-penalise-hadjar-after-norris-petition-defeat/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-16-04-59-1-SI202612060383.jpg",
+      "published_at": "2026-12-12T11:15:40+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "McLaren a exprimé son mécontentement face à la décision des commissaires de ne pas sanctionner Hadjar après la défaite de Norris à Abu Dhabi. Le constructeur soulève deux questions majeures sur la procédure.",
+      "summary_en": "McLaren has voiced its displeasure over the stewards' decision not to penalise Hadjar following Norris's loss in Abu Dhabi. The team raises two major questions about the procedure."
+    },
+    {
       "id": "652b64be2c20",
       "title": "Red Bull takes blame for Isack Hadjar's form dip after he 'exceeded expectations'",
       "title_fr": "Red Bull blâme la baisse de forme d'Isack Hadjar",
@@ -345,6 +364,63 @@
       "summary_en": "McLaren failed to overturn the five‑second penalty given to Lando Norris for cutting the Turn 6‑7 chicane at Yas Marina, leaving Red Bull in third place in the 2026 constructors' championship."
     },
     {
+      "id": "4bfddf3b8101",
+      "title": "McLaren fails in bid to overturn Norris’s Abu Dhabi Grand Prix penalty | Formula 1",
+      "title_fr": "McLaren échoue à faire annuler la pénalité de Norris à Abu Dhabi",
+      "title_en": "McLaren fails to overturn Norris's Abu Dhabi penalty",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/12/mclaren-fails-in-bid-to-overturn-norriss-abu-dhabi-grand-prix-penalty/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-18-04-15-1-2308388776.jpg",
+      "published_at": "2026-12-12T08:53:42+00:00",
+      "race_id": "abudhabi",
+      "category": "pénalité",
+      "tags": [
+        "pénalité"
+      ],
+      "importance": 72,
+      "is_breaking": false,
+      "summary_fr": "Les commissaires d'Abu Dhabi ont refusé la demande de McLaren de réexaminer la pénalité infligée à Lando Norris sur deux points. Le pilote reste pénalisé.",
+      "summary_en": "McLaren's request to review Lando Norris's two‑count penalty at Abu Dhabi was denied by the stewards. Norris remains penalised."
+    },
+    {
+      "id": "8aaf2e74831f",
+      "title": "“Enzo Ferrari – The Photographic Biography 1898-1988” by Doug Nye reviewed | Reviews",
+      "title_fr": "Enzo Ferrari : biographie photographique 1898-1988, critique du livre",
+      "title_en": "Enzo Ferrari – The Photographic Biography 1898-1988, review",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/12/enzo-ferrari-the-photographic-biography-by-doug-nye-reviewed/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/enzo-ferrari-photographic-biography.jpg",
+      "published_at": "2026-12-12T07:15:42+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le livre de Doug Nye, 'Enzo Ferrari – The Photographic Biography 1898-1988', est une production somptueuse qui retrace la vie du fondateur de l'équipe la plus historique de la F1. Les fans ne voudront pas le manquer.",
+      "summary_en": "Doug Nye's book 'Enzo Ferrari – The Photographic Biography 1898-1988' is a lavish production that chronicles the life of the founder of F1's most historic team. Fans won't want to miss it."
+    },
+    {
+      "id": "d40632437b50",
+      "title": "On This Day: Race director’s error swings outcome of 2021 F1 championship fight | Brief",
+      "title_fr": "Erreur du directeur de course scelle le titre de Verstappen",
+      "title_en": "Race director error seals Verstappen's 2021 title",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/12/on-this-day-2021-abu-dhabi-grand-prix/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2021/12/racefansdotnet-21-12-12-14-41-55-3.jpg",
+      "published_at": "2026-12-12T00:01:00+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le directeur de course a commis une erreur qui a fait perdre le titre à Hamilton et a confirmé la victoire de Verstappen en 2021. Cette décision controversée a marqué la finale du championnat.",
+      "summary_en": "The race director's mistake cost Hamilton an eighth title and confirmed Verstappen's 2021 championship. The controversial decision sealed the season finale."
+    },
+    {
       "id": "c8ff25bad30e",
       "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
       "title_fr": "Herta met fin à ses espoirs de F1 pour un nouveau départ chez Penske",
@@ -362,6 +438,25 @@
       "is_breaking": false,
       "summary_fr": "Colton Herta abandonne la Formule 1 pour reprendre la course en IndyCar avec la Team Penske, visant une participation complète en 2028.",
       "summary_en": "Colton Herta abandons Formula 1 to return to IndyCar with Team Penske, aiming for a full‑time seat in 2028."
+    },
+    {
+      "id": "88b57a9075b7",
+      "title": "Cadillac F1 reserve role “wasn’t super-appetising” to Herta | Formula 1",
+      "title_fr": "Herta décline le poste de réserve de Cadillac en F1",
+      "title_en": "Herta declines Cadillac's F1 reserve role",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/11/cadillac-f1-reserve-role-wasnt-super-appetising-herta/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-20-10-14-01-1-CadillacF1Team_18717_HiRes.jpg",
+      "published_at": "2026-12-11T17:41:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Colton Herta, ancien pilote de test de Cadillac, a expliqué pourquoi il a refusé l'offre de devenir le pilote de réserve officiel de l'équipe en Formule 1.",
+      "summary_en": "Former Cadillac test driver Colton Herta explained why he declined the offer to become the team's official Formula 1 reserve driver."
     },
     {
       "id": "935418927a5e",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Gianpiero Lambiase, directeur de la stratégie d'Aston Martin, a déclaré qu'il manquerait le rythme sans faille et la présence constante de Max Verstappen sur la radio après la victoire à Abu Dhabi.",
       "summary_en": "Gianpiero Lambiase, Aston Martin's strategy director, said he will miss Verstappen's relentless pace and constant radio presence after the Abu Dhabi win."
-    },
-    {
-      "id": "bda67f85258e",
-      "title": "Aston Martin confirms appointment of Wheatley as team principal | Formula 1",
-      "title_fr": "Wheatley nommé chef d'équipe d'Aston Martin",
-      "title_en": "Wheatley named Aston Martin team principal",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/10/aston-martin-confirms-appointment-of-wheatley-as-team-principal/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-07-13-38-00-1-2de0f9e2-92c3-38dc-1192-d1c0ab47b106.jpg",
-      "published_at": "2026-12-10T17:05:30+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Jonathan Wheatley sera le nouveau chef d'équipe d'Aston Martin à partir de l'année prochaine, a confirmé l'équipe. Cette décision marque un tournant pour la marque avant la prochaine saison.",
-      "summary_en": "Jonathan Wheatley will become Aston Martin's team principal next year, the team confirmed. This move signals a new direction ahead of the upcoming season."
-    },
-    {
-      "id": "15a26dda86ed",
-      "title": "Wheatley to become Aston Martin team principal",
-      "title_fr": "Wheatley nommé directeur d'Aston Martin",
-      "title_en": "Wheatley named Aston Martin team principal",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76a5/live/65bf1260-f4a8-11f1-8a37-6ddfb44ce7fc.jpg",
-      "published_at": "2026-12-10T17:02:49+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Jonathan Wheatley, ancien directeur d'Audi, prend les rênes de l'équipe Aston Martin en Formule 1.",
-      "summary_en": "Former Audi team principal Jonathan Wheatley has been appointed to lead Aston Martin's Formula 1 operations."
-    },
-    {
-      "id": "40563976316f",
-      "title": "Max Verstappen backed as 2027 F1 title favourite if Red Bull gives him \"half a chance\"",
-      "title_fr": "Verstappen favori 2027 si Red Bull lui donne la moitié de chances",
-      "title_en": "Verstappen Favored for 2027 Title if Red Bull Gives Him Half a Chance",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/jolyon-palmer-backs-max-verstappen-as-2027-f1-title-favourite-if-red-bull-gives-him-half-a-chance/10881519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaRX82/s6/max-verstappen-red-bull-racing-a10881519-b707-2.jpg",
-      "published_at": "2026-12-10T16:35:50+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Après sa victoire à Abu Dhabi, Jolyon Palmer a déclaré que Max Verstappen serait le favori du championnat 2027, à condition que Red Bull lui accorde la moitié des chances",
-      "summary_en": "After winning Abu Dhabi, Jolyon Palmer said Max Verstappen would be the 2027 title favourite, provided Red Bull gives him half a chance"
-    },
-    {
-      "id": "338071f1e927",
-      "title": "Aston Martin confirms Wheatley as new F1 team principal",
-      "title_fr": "Jonathan Wheatley nommé directeur d'Aston Martin",
-      "title_en": "Jonathan Wheatley named Aston Martin team principal",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-3.jpg",
-      "published_at": "2026-12-10T16:31:49+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Jonathan Wheatley a été nommé directeur d'Aston Martin, succédant à Adrian Newey qui se concentre désormais sur les aspects techniques. La décision confirme le départ de Newey.",
-      "summary_en": "Jonathan Wheatley has been appointed Aston Martin team principal, succeeding Adrian Newey who will focus on technical matters. The move confirms Newey's departure."
-    },
-    {
-      "id": "a98e0b7db3ec",
-      "title": "Official: Aston Martin announces Jonathan Wheatley as new F1 team principal",
-      "title_fr": "Jonathan Wheatley nommé nouveau directeur d'Aston Martin",
-      "title_en": "Jonathan Wheatley named new Aston Martin team principal",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-2.jpg",
-      "published_at": "2026-12-10T16:29:09+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Jonathan Wheatley a été nommé directeur d'Aston Martin, succédant à Adrian Newey qui se concentre désormais sur les aspects techniques. L'annonce officielle vient après des rumeurs depuis mars.",
-      "summary_en": "Jonathan Wheatley has been appointed Aston Martin's team principal, replacing Adrian Newey who will focus on technical matters. The official announcement follows rumors dating back to March."
     }
   ]
 }
