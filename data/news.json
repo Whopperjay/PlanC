@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-13T09:09:48Z",
+  "last_updated": "2026-12-13T12:11:17Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "e4c70a92a8dc",
+      "title": "Charles Leclerc spotted driving rare Ferrari in Monaco after \"season to learn from\"",
+      "title_fr": "Leclerc fait sensation à Monaco dans une Ferrari 812 rare",
+      "title_en": "Leclerc spotted driving rare Ferrari 812 in Monaco",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKNmLY/s6/charles-leclerc-ferrari-a10882470-b708-2.jpg",
+      "published_at": "2026-12-13T12:00:02+00:00",
+      "race_id": "monaco",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Charles Leclerc a été aperçu en train de conduire une Ferrari 812 Competizione Aperta personnalisée à Monaco, après le Grand Prix d'Abu Dhabi. La vidéo a déjà dépassé 61 000 likes.",
+      "summary_en": "Ferrari driver Charles Leclerc was seen driving a personalized 812 Competizione Aperta in Monaco after the Abu Dhabi Grand Prix. The clip has already amassed over 61,000 likes."
+    },
+    {
+      "id": "38734e92e983",
+      "title": "Lando Norris writes heartfelt message to Kimi Antonelli in F1 helmet swap",
+      "title_fr": "Norris échange son casque avec Kimi Antonelli",
+      "title_en": "Norris swaps helmet with Kimi Antonelli",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882579/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVxWAy0/s6/lando-norris-mclaren-andrea-ki-a10882579-b706-2.jpg",
+      "published_at": "2026-12-13T11:45:02+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris a échangé son casque avec celui de Kimi Antonelli, champion 2026, et a partagé la vidéo sur Instagram. Le pilote McLaren a reçu le casque blanc et or d'Antonelli.",
+      "summary_en": "Lando Norris swapped helmets with Kimi Antonelli, the 2026 world champion, and posted the exchange on Instagram. The McLaren driver received Antonelli's white and gold helmet."
+    },
+    {
+      "id": "0b8a2b1a66a0",
+      "title": "Why Lewis Hamilton feels \"two and a half years younger” in hunt for F1 title",
+      "title_fr": "Hamilton se sent deux ans et demi plus jeune pour chasser le titre",
+      "title_en": "Hamilton feels 'two and a half years younger' in title hunt",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8NMR6/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": "2026-12-13T11:00:03+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton explique qu'il se sent deux ans et demi plus jeune afin de faire face à la fatigue accrue des saisons toujours plus longues. Il garde l'espoir de remporter le championnat.",
+      "summary_en": "Lewis Hamilton says he feels two and a half years younger to cope with the growing fatigue of longer seasons, hoping to secure the championship."
+    },
+    {
+      "id": "86fe8184d8d5",
+      "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
+      "title_fr": "F1 : retour des moteurs V8 confirmé pour 2030",
+      "title_en": "F1 confirms V8 engine return for 2030",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
+      "published_at": "2026-12-13T09:15:24+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "La FIA a ratifié le retour des moteurs V8 en Formule 1, validant un cadre réglementaire qui s'appliquera à partir de 2030. Le dispositif, approuvé par la Commission F1 et les constructeurs, n'a pas encore révélé un facteur clé.",
+      "summary_en": "The FIA ratified the return of V8 engines to Formula 1, establishing a regulatory framework effective from 2030. Approved by the F1 Commission and power‑unit manufacturers, the plan still hides a key factor not publicly disclosed."
+    },
+    {
+      "id": "70ba0187b672",
+      "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
+      "title_fr": "F1 ratifie le retour des moteurs V8 pour 2030",
+      "title_en": "F1 ratifies return of V8 engines for 2030",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882522/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action.jpg",
+      "published_at": "2026-12-13T09:11:32+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "La FIA a officiellement approuvé le cadre V8, ouvrant la voie aux moteurs V8 à partir de 2030. Le règlement, validé par la Commission F1 et les constructeurs, n'a pas révélé de facteur clé supplémentaire.",
+      "summary_en": "The FIA officially ratified the V8 framework, paving the way for V8 engines from 2030. Approved by the F1 Commission and power‑unit makers, the rule set did not disclose an additional key factor."
+    },
     {
       "id": "4e7de7e88846",
       "title": "Poll: Vote for your 2027 RaceFans Formula 1 Driver of the Year | Debates and Polls",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Gianpiero Lambiase, ancien stratège de Max Verstappen, arrive à McLaren pour apporter une décennie d’intelligence de course. Son expérience de 11 saisons avec le champion sera un atout majeur pour l’équipe britannique.",
       "summary_en": "Gianpiero Lambiase, former Max Verstappen strategist, joins McLaren to bring a decade of race intelligence. His 11 seasons with the champion will be a major asset for the British team."
-    },
-    {
-      "id": "1594c3c31a19",
-      "title": "Lewis Hamilton: Ferrari would have won F1 title with better engine",
-      "title_fr": "Hamilton : Ferrari aurait gagné le titre avec un moteur meilleur",
-      "title_en": "Hamilton: Ferrari would have won the title with a better engine",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-ferrari-would-have-won-f1-title-with-better-engine/10882038/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8Zo432/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": "2026-12-11T10:33:10+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a déclaré que Ferrari aurait pu remporter le championnat du monde en 2026 si son moteur était à la hauteur de Mercedes. Le pilote Mercedes a remporté le titre, tandis que Ferrari reste à la deuxième place.",
-      "summary_en": "Lewis Hamilton said Ferrari could have won the 2026 world title if its engine matched Mercedes'. Mercedes' driver won the championship, with Ferrari finishing second."
-    },
-    {
-      "id": "40c3ccfb417d",
-      "title": "Isack Hadjar reveals family sacrifice behind his F1 career: 'Didn't make them suffer to be average'",
-      "title_fr": "Hadjar révèle le sacrifice familial derrière sa carrière F1",
-      "title_en": "Hadjar reveals family sacrifice behind his F1 career",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/isack-hadjar-opens-up-on-his-mother-funding-his-f1-dream-i-didnt-make-my-family-suffer-just-to-be-a/10882106/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YWKAW1VY/s6/isack-hadjar-red-bull-racing-a10882106-b707-2.jpg",
-      "published_at": "2026-12-11T10:26:20+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar, pilote de Red Bull, explique comment sa famille parisienne a soutenu son rêve, sans le forcer à souffrir pour atteindre la moyenne.",
-      "summary_en": "Red Bull driver Isack Hadjar says his Parisian family supported his dream, avoiding forcing them to suffer for mediocrity."
-    },
-    {
-      "id": "240fd8d02498",
-      "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
-      "title_fr": "McLaren reste avec Mercedes pour 2030 malgré limite client",
-      "title_en": "McLaren stays with Mercedes for 2030 amid customer limit",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6grQp5lY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": "2026-12-11T09:31:08+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le directeur général de McLaren, Zak Brown, a confirmé que l’équipe conservera le moteur Mercedes en 2030, même si la FIA prévoit de limiter les équipes clientes. Le règlement de 2030 prévoit un retour aux moteurs V8.",
-      "summary_en": "McLaren CEO Zak Brown has confirmed the team will keep its Mercedes engine for 2030, even as the FIA plans to limit customer teams. The 2030 regulations will bring back V8 power units a year early."
-    },
-    {
-      "id": "e1508c799323",
-      "title": "McLaren \"all in\" on Mercedes V8 engines for F1 2030",
-      "title_fr": "McLaren reste fidèle aux moteurs Mercedes V8 pour 2030",
-      "title_en": "McLaren stays with Mercedes V8 engines for 2030",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclaren-all-in-on-mercedes-v8-engines-for-f1-2030/10882052/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQ1z30/s6/george-russell-mercedes-oscar-.jpg",
-      "published_at": "2026-12-11T09:26:18+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "McLaren confirme son choix de moteurs Mercedes V8 pour 2030, malgré la reduction du nombre d'equipes clientes. Le conseil mondial du sport automobile a approuve le cadre reglementaire, precisant le retour anticipate aux V8.",
-      "summary_en": "McLaren confirms its decision to stick with Mercedes V8 engines for 2030, even as the German marque cuts customer teams. The FIA's World Motor Sport Council approved the 2030 power unit framework, confirming an early return to V8s."
-    },
-    {
-      "id": "00d5f6aee219",
-      "title": "McLaren is first racing team to exceed a billion dollars in revenue – Brown | Formula 1",
-      "title_fr": "McLaren franchit le milliard de dollars de revenus",
-      "title_en": "McLaren hits $1 billion in revenue",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/11/mclaren-is-first-racing-team-to-exceed-a-billion-dollars-in-revenue-brown/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-10-15-37-59-1-2265352023.jpg",
-      "published_at": "2026-12-11T07:15:18+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "McLaren est devenue la première équipe de Formule 1 à dépasser le milliard de dollars de chiffre d’affaires, selon le PDG Zak Brown.",
-      "summary_en": "McLaren has become the first F1 team to surpass $1 billion in revenue, says CEO Zak Brown."
     }
   ]
 }
