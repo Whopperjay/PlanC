@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-13T06:09:30Z",
+  "last_updated": "2026-12-13T09:09:48Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "4e7de7e88846",
+      "title": "Poll: Vote for your 2027 RaceFans Formula 1 Driver of the Year | Debates and Polls",
+      "title_fr": "Votez pour le pilote de l'année 2027 selon RaceFans",
+      "title_en": "Vote for your 2027 Driver of the Year according to RaceFans",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/13/poll-vote-for-your-2027-racefans-formula-1-driver-of-the-year/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-12-54-03-1-SI202612060143.jpg",
+      "published_at": "2026-12-13T08:15:49+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Un sondage RaceFans invite les fans à choisir le pilote de l'année 2027, après la première saison avec les nouvelles unités de puissance. Les participants peuvent voter pour le pilote qui a le mieux performé.",
+      "summary_en": "RaceFans runs a poll asking fans to pick the 2027 Driver of the Year after the first season under new power unit regulations. Voters can choose the driver who performed best."
+    },
     {
       "id": "fce079de06cb",
       "title": "Why Isack Hadjar says he didn’t enjoy racing before Formula 1: “Frustration, pain, tears”",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "McLaren est devenue la première équipe de Formule 1 à dépasser le milliard de dollars de chiffre d’affaires, selon le PDG Zak Brown.",
       "summary_en": "McLaren has become the first F1 team to surpass $1 billion in revenue, says CEO Zak Brown."
-    },
-    {
-      "id": "d1d4e71eecce",
-      "title": "Gianpiero Lambiase on what he will miss most about “relentless” Max Verstappen",
-      "title_fr": "Lambiase révèle ce que Verstappen lui manquera le plus",
-      "title_en": "Lambiase says what he'll miss most about Verstappen",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjXm2/s6/max-verstappen-red-bull-racing-a10881491-b707-2.jpg",
-      "published_at": "2026-12-10T19:00:02+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Gianpiero Lambiase, directeur de la stratégie d'Aston Martin, a déclaré qu'il manquerait le rythme sans faille et la présence constante de Max Verstappen sur la radio après la victoire à Abu Dhabi.",
-      "summary_en": "Gianpiero Lambiase, Aston Martin's strategy director, said he will miss Verstappen's relentless pace and constant radio presence after the Abu Dhabi win."
     }
   ]
 }
