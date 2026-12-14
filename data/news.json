@@ -1,7 +1,178 @@
 {
-  "last_updated": "2026-12-14T09:15:26Z",
+  "last_updated": "2026-12-14T12:17:37Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "aa262d358d80",
+      "title": "Data: How often does Ferrari change team principals compared to its rivals? | Formula 1",
+      "title_fr": "Ferrari, quatre chefs d'équipe en cinq ans, à l'opposé de Mercedes",
+      "title_en": "Ferrari has had four team principals in five years, unlike Mercedes",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/14/data-how-often-does-ferrari-change-team-principals-compared-to-its-rivals/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/team-principals.jpg",
+      "published_at": "2026-12-14T11:50:46+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Ferrari a changé de chef d'équipe quatre fois en cinq ans, alors que Toto Wolff reste à Mercedes depuis longtemps. Cette instabilité soulève des questions sur la cohérence de l'équipe italienne.",
+      "summary_en": "Ferrari has switched team principals four times in five years, while Toto Wolff has remained at Mercedes for a long period. This instability raises questions about the Italian team's consistency."
+    },
+    {
+      "id": "4b01cb092a1e",
+      "title": "What Fred Vasseur said about 2027 and Lewis Hamilton before Ferrari resignation",
+      "title_fr": "Vasseur quitte Ferrari après avoir évoqué 2027 et Hamilton",
+      "title_en": "Vasseur resigns from Ferrari after discussing 2027 and Hamilton",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/what-fred-vasseur-said-about-2027-and-lewis-hamilton-before-ferrari-resignation/10882725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10882725-b704-2.jpg",
+      "published_at": "2026-12-14T10:58:43+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Fred Vasseur a quitté Ferrari, évoquant la saison 2027 et Lewis Hamilton, avant de démissionner. La société a accepté sa démission, Benedetto Vigna prenant la relève.",
+      "summary_en": "Fred Vasseur left Ferrari after discussing the 2027 season and Lewis Hamilton, before resigning. The team accepted his resignation, with CEO Benedetto Vigna stepping in."
+    },
+    {
+      "id": "5285137ace4c",
+      "title": "Did Fred Vasseur really make Ferrari better than his predecessors?",
+      "title_fr": "Vasseur quitte Ferrari après quatre ans à la tête",
+      "title_en": "Vasseur leaves Ferrari after four years at helm",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/did-fred-vasseur-really-make-ferrari-better-than-his-predecessors/10882720/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdwZJzY/s6/frederic-vasseur-ferrari.jpg",
+      "published_at": "2026-12-14T10:52:59+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Fred Vasseur, principal de l'équipe Ferrari depuis le 13 décembre 2022, a annoncé son départ le 14 décembre 2026, succédant à Mattia Binotto. La Scuderia cherche désormais un nouveau dirigeant pour relancer la performance.",
+      "summary_en": "Fred Vasseur, Ferrari's team principal since December 13, 2022, announced his departure on December 14, 2026, succeeding Mattia Binotto. The Scuderia is now searching for a new leader to revive its performance."
+    },
+    {
+      "id": "d6ac033300b0",
+      "title": "Kim Kardashian addresses Martin Brundle Monaco GP encounter and Kimi Antonelli towel controversy",
+      "title_fr": "Kim Kardashian évoque son premier GP à Monaco et la serviette de Kimi Antonelli",
+      "title_en": "Kim Kardashian discusses her first Monaco GP and Kimi Antonelli's towel",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/kim-kardashian-addresses-martin-brundle-monaco-gp-encounter-and-kimi-antonelli-towel-controversy/10882718/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YXypLXd6/s6/kim-kardashian-in-parc-ferme-a10882718-b708-2.jpg",
+      "published_at": "2026-12-14T10:38:24+00:00",
+      "race_id": "monaco",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Kim Kardashian a assisté au Grand Prix de Monaco pour soutenir Lewis Hamilton. Elle a évoqué son premier contact avec Martin Brundle et l'utilisation de la serviette de Kimi Antonelli.",
+      "summary_en": "Kim Kardashian attended the Monaco Grand Prix to support Lewis Hamilton. She talked about her first encounter with Martin Brundle and the use of Kimi Antonelli's towel."
+    },
+    {
+      "id": "59a6a726348e",
+      "title": "Vasseur resigns as Ferrari team boss after difficult season",
+      "title_fr": "Vasseur quitte Ferrari",
+      "title_en": "Vasseur resigns from Ferrari",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c493/live/c0f3a940-f7a3-11f1-b770-bfef53247cca.jpg",
+      "published_at": "2026-12-14T10:08:56+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Frédéric Vasseur a démissionné immédiatement en tant que directeur technique de Ferrari après une saison difficile.",
+      "summary_en": "Frédéric Vasseur steps down as Ferrari team principal with immediate effect after a tough season."
+    },
+    {
+      "id": "9a5cc8522aa8",
+      "title": "Ferrari to name Fred Vasseur's successor before 2027 season as team principal steps down",
+      "title_fr": "Ferrari accepte la démission de Vasseur, recherche un successeur",
+      "title_en": "Ferrari accepts Vasseur's resignation, seeks successor",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/ferrari-to-name-fred-vasseurs-successor-before-2027-season-as-team-principal-steps-down/10882697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPdjJ0/s6/fred-vasseur-ferrari-a10882697-b704-2.jpg",
+      "published_at": "2026-12-14T09:31:11+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 88,
+      "is_breaking": true,
+      "summary_fr": "La Scuderia Ferrari a accepté la démission immédiate de Fred Vasseur, son directeur d'équipe. Le PDG Benedetto Vigna assume temporairement les fonctions, tandis que la recherche d'un nouveau chef d'équipe débute.",
+      "summary_en": "Ferrari has accepted the immediate resignation of team principal Fred Vasseur. CEO Benedetto Vigna is taking interim charge while the search for a new team boss begins."
+    },
+    {
+      "id": "ab235ef260da",
+      "title": "Vasseur resigns as Ferrari F1 team principal",
+      "title_fr": "Vasseur démissionne de Ferrari",
+      "title_en": "Vasseur resigns as Ferrari team principal",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-2.jpg",
+      "published_at": "2026-12-14T09:26:22+00:00",
+      "race_id": null,
+      "category": "breaking",
+      "tags": [
+        "breaking"
+      ],
+      "importance": 92,
+      "is_breaking": true,
+      "summary_fr": "Fred Vasseur a démissionné de son poste de directeur de l'équipe Ferrari, effectif immédiatement après quatre ans à la tête de l'écurie. La société nommera un intérim et recherchera un successeur avant la saison 2027.",
+      "summary_en": "Fred Vasseur has resigned as Ferrari team principal, effective immediately after four years at the helm. Ferrari will appoint an interim and seek a successor before the 2027 season."
+    },
+    {
+      "id": "efdd6eedfb64",
+      "title": "Fred Vasseur resigns from Ferrari F1 team principal role",
+      "title_fr": "Vasseur démissionne de Ferrari, Benedetto Vigna prend les rênes",
+      "title_en": "Vasseur resigns from Ferrari, Vigna steps in",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YXypjp76/s6/frederic-vasseur-ferrari.jpg",
+      "published_at": "2026-12-14T09:25:07+00:00",
+      "race_id": null,
+      "category": "breaking",
+      "tags": [
+        "breaking"
+      ],
+      "importance": 92,
+      "is_breaking": true,
+      "summary_fr": "Fred Vasseur a démissionné immédiatement de son poste de directeur de l'équipe Ferrari après quatre ans à la tête de la Scuderia. Le PDG Benedetto Vigna assumera les fonctions provisoires pendant la recherche d'un successeur.",
+      "summary_en": "Fred Vasseur resigned immediately from his role as Ferrari team principal after four years at the helm. CEO Benedetto Vigna will take interim duties while the team searches for a successor."
+    },
+    {
+      "id": "a03c3e02434c",
+      "title": "Vasseur resigns as Ferrari team principal | Formula 1",
+      "title_fr": "Vasseur quitte Ferrari",
+      "title_en": "Vasseur resigns as Ferrari team principal",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/03/racefansdotnet-24-03-28-13-14-01-3-15-japan-gp-2026-saturday_fc656068-2f6e-488d-9bdb-98d3ab59490a.jpg",
+      "published_at": "2026-12-14T09:21:09+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Frédéric Vasseur a démissionné de son poste de directeur technique de Ferrari pour des raisons personnelles, avec effet immédiat.",
+      "summary_en": "Frédéric Vasseur has resigned as Ferrari's team principal for personal reasons, effective immediately."
+    },
     {
       "id": "7ad2c2f01e7a",
       "title": "Aston Martin cancels deal with “global partner” Ondas after less than a month | Formula 1",
@@ -590,177 +761,6 @@
       "is_breaking": false,
       "summary_fr": "La FIA a refusé la demande de McLaren visant à annuler la pénalité infligée à Lando Norris à Abu Dhabi, ce qui a coûté au constructeur la troisième place du championnat des constructeurs.",
       "summary_en": "The FIA rejected McLaren's attempt to overturn the penalty given to Lando Norris in Abu Dhabi, costing the team third place in the constructors' championship."
-    },
-    {
-      "id": "367cf183facc",
-      "title": "McLaren questions stewards’ decision not to penalise Hadjar after Norris petition defeat | Formula 1",
-      "title_fr": "McLaren conteste la décision des commissaires sur Hadjar après la défaite de Norris",
-      "title_en": "McLaren challenges stewards' decision on Hadjar after Norris petition loss",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/12/mclaren-questions-stewards-decision-not-to-penalise-hadjar-after-norris-petition-defeat/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-16-04-59-1-SI202612060383.jpg",
-      "published_at": "2026-12-12T11:15:40+00:00",
-      "race_id": "abudhabi",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "McLaren a exprimé son mécontentement face à la décision des commissaires de ne pas sanctionner Hadjar après la défaite de Norris à Abu Dhabi. Le constructeur soulève deux questions majeures sur la procédure.",
-      "summary_en": "McLaren has voiced its displeasure over the stewards' decision not to penalise Hadjar following Norris's loss in Abu Dhabi. The team raises two major questions about the procedure."
-    },
-    {
-      "id": "652b64be2c20",
-      "title": "Red Bull takes blame for Isack Hadjar's form dip after he 'exceeded expectations'",
-      "title_fr": "Red Bull blâme la baisse de forme d'Isack Hadjar",
-      "title_en": "Red Bull Blames Isack Hadjar's Form Dip After Exceeding Expectations",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bull-takes-blame-for-isack-hadjars-dip-in-results-after-he-went-well-beyond-expectations/10882272/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXb1Xn2/s6/isack-hadjar-red-bull-racing.jpg",
-      "published_at": "2026-12-12T10:39:55+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar a obtenu deux podiums et un seul top‑5 depuis la pause estivale, mais la Formule 1 attribue la baisse de résultats à sa blessure au poignet et à la fatigue. Red Bull en assume la responsabilité.",
-      "summary_en": "Isack Hadjar secured two podiums and one top‑five finish since the summer break, yet Formula 1 attributes his dip in results to a wrist injury and fatigue. Red Bull takes responsibility for the decline."
-    },
-    {
-      "id": "a4846a5fa2b2",
-      "title": "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
-      "title_fr": "Red Bull conserve la troisième place après rejet de la demande de révision de McLaren",
-      "title_en": "Red Bull retains third after McLaren's review rejected",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjd4nY/s6/lando-norris-mclaren-2.jpg",
-      "published_at": "2026-12-12T09:03:53+00:00",
-      "race_id": "abudhabi",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "McLaren a vu son appel contre la pénalité de cinq secondes infligée à Lando Norris à Abu Dhabi rejeté, laissant Red Bull maintenir la troisième place du championnat des constructeurs.",
-      "summary_en": "McLaren's appeal to overturn Lando Norris's five‑second penalty at Abu Dhabi was rejected, allowing Red Bull to keep third in the constructors' standings."
-    },
-    {
-      "id": "31e99e6332a5",
-      "title": "McLaren's Abu Dhabi right of review rejected",
-      "title_fr": "McLaren voit son appel rejeté à Abu Dhabi",
-      "title_en": "McLaren's appeal rejected in Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclarens-abu-dhabi-right-of-review-rejected/10882387/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgrxwY/s6/lando-norris-mclaren.jpg",
-      "published_at": "2026-12-12T09:01:47+00:00",
-      "race_id": "abudhabi",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "McLaren n’a pas réussi à faire annuler la pénalité de cinq secondes infligée à Lando Norris pour avoir coupé la chicane 6-7 à Yas Marina. Red Bull conserve la troisième place du championnat des constructeurs.",
-      "summary_en": "McLaren failed to overturn the five‑second penalty given to Lando Norris for cutting the Turn 6‑7 chicane at Yas Marina, leaving Red Bull in third place in the 2026 constructors' championship."
-    },
-    {
-      "id": "4bfddf3b8101",
-      "title": "McLaren fails in bid to overturn Norris’s Abu Dhabi Grand Prix penalty | Formula 1",
-      "title_fr": "McLaren échoue à faire annuler la pénalité de Norris à Abu Dhabi",
-      "title_en": "McLaren fails to overturn Norris's Abu Dhabi penalty",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/12/mclaren-fails-in-bid-to-overturn-norriss-abu-dhabi-grand-prix-penalty/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-05-18-04-15-1-2308388776.jpg",
-      "published_at": "2026-12-12T08:53:42+00:00",
-      "race_id": "abudhabi",
-      "category": "pénalité",
-      "tags": [
-        "pénalité"
-      ],
-      "importance": 72,
-      "is_breaking": false,
-      "summary_fr": "Les commissaires d'Abu Dhabi ont refusé la demande de McLaren de réexaminer la pénalité infligée à Lando Norris sur deux points. Le pilote reste pénalisé.",
-      "summary_en": "McLaren's request to review Lando Norris's two‑count penalty at Abu Dhabi was denied by the stewards. Norris remains penalised."
-    },
-    {
-      "id": "8aaf2e74831f",
-      "title": "“Enzo Ferrari – The Photographic Biography 1898-1988” by Doug Nye reviewed | Reviews",
-      "title_fr": "Enzo Ferrari : biographie photographique 1898-1988, critique du livre",
-      "title_en": "Enzo Ferrari – The Photographic Biography 1898-1988, review",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/12/enzo-ferrari-the-photographic-biography-by-doug-nye-reviewed/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/enzo-ferrari-photographic-biography.jpg",
-      "published_at": "2026-12-12T07:15:42+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le livre de Doug Nye, 'Enzo Ferrari – The Photographic Biography 1898-1988', est une production somptueuse qui retrace la vie du fondateur de l'équipe la plus historique de la F1. Les fans ne voudront pas le manquer.",
-      "summary_en": "Doug Nye's book 'Enzo Ferrari – The Photographic Biography 1898-1988' is a lavish production that chronicles the life of the founder of F1's most historic team. Fans won't want to miss it."
-    },
-    {
-      "id": "d40632437b50",
-      "title": "On This Day: Race director’s error swings outcome of 2021 F1 championship fight | Brief",
-      "title_fr": "Erreur du directeur de course scelle le titre de Verstappen",
-      "title_en": "Race director error seals Verstappen's 2021 title",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/12/on-this-day-2021-abu-dhabi-grand-prix/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2021/12/racefansdotnet-21-12-12-14-41-55-3.jpg",
-      "published_at": "2026-12-12T00:01:00+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le directeur de course a commis une erreur qui a fait perdre le titre à Hamilton et a confirmé la victoire de Verstappen en 2021. Cette décision controversée a marqué la finale du championnat.",
-      "summary_en": "The race director's mistake cost Hamilton an eighth title and confirmed Verstappen's 2021 championship. The controversial decision sealed the season finale."
-    },
-    {
-      "id": "c8ff25bad30e",
-      "title": "Colton Herta closes the door on Formula 1 and embraces a ‘fresh start’ with Penske Indy 500 shot",
-      "title_fr": "Herta met fin à ses espoirs de F1 pour un nouveau départ chez Penske",
-      "title_en": "Herta closes F1 door for fresh start with Penske",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/indycar/news/colton-herta-closes-the-door-on-formula-1-and-embraces-a-fresh-start-with-penske-indy-500-shot/10882339/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9E8x1Y/s6/colton-herta-java-house-grand-.jpg",
-      "published_at": "2026-12-11T19:36:56+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Colton Herta abandonne la Formule 1 pour reprendre la course en IndyCar avec la Team Penske, visant une participation complète en 2028.",
-      "summary_en": "Colton Herta abandons Formula 1 to return to IndyCar with Team Penske, aiming for a full‑time seat in 2028."
-    },
-    {
-      "id": "88b57a9075b7",
-      "title": "Cadillac F1 reserve role “wasn’t super-appetising” to Herta | Formula 1",
-      "title_fr": "Herta décline le poste de réserve de Cadillac en F1",
-      "title_en": "Herta declines Cadillac's F1 reserve role",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/11/cadillac-f1-reserve-role-wasnt-super-appetising-herta/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-20-10-14-01-1-CadillacF1Team_18717_HiRes.jpg",
-      "published_at": "2026-12-11T17:41:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Colton Herta, ancien pilote de test de Cadillac, a expliqué pourquoi il a refusé l'offre de devenir le pilote de réserve officiel de l'équipe en Formule 1.",
-      "summary_en": "Former Cadillac test driver Colton Herta explained why he declined the offer to become the team's official Formula 1 reserve driver."
     }
   ]
 }
