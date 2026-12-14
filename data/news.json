@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-14T06:14:06Z",
+  "last_updated": "2026-12-14T09:15:26Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "7ad2c2f01e7a",
+      "title": "Aston Martin cancels deal with “global partner” Ondas after less than a month | Formula 1",
+      "title_fr": "Aston Martin annule son partenariat avec Ondas",
+      "title_en": "Aston Martin cancels deal with Ondas",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/14/aston-martin-cancels-deal-with-global-partner-ondas-after-less-than-a-month/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/aston-martin-odas.jpg",
+      "published_at": "2026-12-14T08:46:16+00:00",
+      "race_id": null,
+      "category": "breaking",
+      "tags": [
+        "breaking"
+      ],
+      "importance": 92,
+      "is_breaking": true,
+      "summary_fr": "Aston Martin a annulé son accord de sponsoring avec le fabricant israélien d’armes Ondas après des critiques publiques et le départ de certains employés.",
+      "summary_en": "Aston Martin has cancelled its sponsorship deal with Israeli arms manufacturer Ondas after public criticism and the resignation of some staff."
+    },
+    {
+      "id": "00792c88ded7",
+      "title": "Antonelli’s record-breaking F1 campaign in numbers",
+      "title_fr": "Antonelli brise le record de pole à Shanghai",
+      "title_en": "Antonelli breaks pole record at Shanghai",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
+      "published_at": "2026-12-14T08:11:25+00:00",
+      "race_id": "china",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Kimi Antonelli, 19 ans, a établi un nouveau record de pole à Shanghai, battant Sebastian Vettel. Le pilote italien est devenu le plus jeune pole de l’histoire de la F1.",
+      "summary_en": "Kimi Antonelli, 19, set a new pole record at Shanghai, beating Sebastian Vettel. The Italian driver became the youngest pole sitter in F1 history."
+    },
+    {
+      "id": "0d73cdb58af4",
+      "title": "Kimi Antonelli’s record-breaking F1 season in numbers",
+      "title_fr": "Antonelli brise les records d'âge en F1",
+      "title_en": "Antonelli Breaks Age Records in F1",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
+      "published_at": "2026-12-14T08:11:16+00:00",
+      "race_id": "china",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Kimi Antonelli a brisé plusieurs records d'âge en remportant son premier titre de Formule 1, commençant par le pole du Grand Prix chinois. Il est devenu le plus jeune pilote à atteindre ces jalons.",
+      "summary_en": "Kimi Antonelli broke several age records on his way to his first Formula 1 title, starting with pole at the Chinese Grand Prix. He became the youngest driver to reach these milestones."
+    },
     {
       "id": "25f8de3d38af",
       "title": "Aston Martin ditch sponsor that supplies Israeli army",
@@ -229,6 +286,25 @@
       "is_breaking": false,
       "summary_fr": "Un sondage RaceFans invite les fans à choisir le pilote de l'année 2027, après la première saison avec les nouvelles unités de puissance. Les participants peuvent voter pour le pilote qui a le mieux performé.",
       "summary_en": "RaceFans runs a poll asking fans to pick the 2027 Driver of the Year after the first season under new power unit regulations. Voters can choose the driver who performed best."
+    },
+    {
+      "id": "2ddb4750ba42",
+      "title": "Poll: Vote for your 2026 RaceFans Formula 1 Driver of the Year | Debates and Polls",
+      "title_fr": "Sondage : votez pour le pilote de l'année 2026 selon RaceFans",
+      "title_en": "Poll: Vote for your 2026 RaceFans Formula 1 Driver of the Year",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/13/poll-vote-for-your-2026-racefans-formula-1-driver-of-the-year/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-12-54-03-1-SI202612060143.jpg",
+      "published_at": "2026-12-13T08:15:49+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Les fans de Formule 1 peuvent désormais choisir le pilote de l'année 2026 grâce au sondage RaceFans. Le vote porte sur la performance durant la première saison avec les nouvelles unités de puissance.",
+      "summary_en": "Formula 1 fans can now vote for the 2026 Driver of the Year in the RaceFans poll. The vote focuses on performance during the first season under the new power unit regulations."
     },
     {
       "id": "fce079de06cb",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Colton Herta, ancien pilote de test de Cadillac, a expliqué pourquoi il a refusé l'offre de devenir le pilote de réserve officiel de l'équipe en Formule 1.",
       "summary_en": "Former Cadillac test driver Colton Herta explained why he declined the offer to become the team's official Formula 1 reserve driver."
-    },
-    {
-      "id": "935418927a5e",
-      "title": "Guenther Steiner reveals key to Max Verstappen and Gianpiero Lambiase’s successful partnership",
-      "title_fr": "Steiner révèle le secret de la réussite de Verstappen et Lambiase",
-      "title_en": "Steiner reveals key to Verstappen and Lambiase's success",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/guenther-steiner-reveals-key-to-max-verstappen-and-gianpiero-lambiases-successful-partnership/10882278/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y99ebaPY/s6/gianpiero-lambiase-race-engine-a10882278-b707-2.jpg",
-      "published_at": "2026-12-11T17:00:02+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Guenther Steiner explique que la longévité de Gianpiero Lambiase comme ingénieur de course de Max Verstappen s'explique par son habileté à le faire participer. Le duo a remporté Abu Dhabi après leur premier Grand Prix en 2016.",
-      "summary_en": "Guenther Steiner says Gianpiero Lambiase stayed as Max Verstappen's race engineer because he knows how to involve the four-time world champion. The pair finished Abu Dhabi after winning their first race together in 2016."
-    },
-    {
-      "id": "50c764f3b5f2",
-      "title": "Lewis Hamilton explains why his Ferrari F40 Monza arrival was a 200-metre drive",
-      "title_fr": "Hamilton arrive à Monza en Ferrari F40 en 200 mètres",
-      "title_en": "Hamilton arrives at Monza in Ferrari F40 in 200 metres",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-explains-why-his-ferrari-f40-monza-arrival-was-a-200-metre-drive/10882287/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDAqe0/s6/lewis-hamilton-ferrari-a10882287-b708-2.jpg",
-      "published_at": "2026-12-11T16:00:02+00:00",
-      "race_id": "italy",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a expliqué que son arrivée à Monza en Ferrari F40 n’a nécessité qu’un trajet de 200 mètres. Le champion sept fois champion du monde a fait sensation en se présentant en supercar rouge.",
-      "summary_en": "Lewis Hamilton explained that his arrival at Monza in a Ferrari F40 required only a 200‑metre drive. The seven‑time world champion made a splash in the red supercar."
-    },
-    {
-      "id": "d6b4579a6dc4",
-      "title": "FIA orders Russia to close offices in occupied Ukraine",
-      "title_fr": "FIA ordonne la fermeture des bureaux russes en Ukraine occupée",
-      "title_en": "FIA orders Russia to shut offices in occupied Ukraine",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c849/live/126cfde0-f569-11f1-a177-cdd300155b36.jpg",
-      "published_at": "2026-12-11T15:31:48+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "La FIA a ordonné à la Fédération automobile russe de fermer ses bureaux établis dans les zones occupées de l'Ukraine. Cette décision vise à limiter l'influence russe sur le territoire ukrainien.",
-      "summary_en": "The FIA has ordered the Russian Automobile Federation to shut its offices in occupied parts of Ukraine, aiming to curb Russian influence on Ukrainian territory."
-    },
-    {
-      "id": "a19b776c030a",
-      "title": "Red Bull: 'Performance degradation' a serious issue to fix in F1's off-season",
-      "title_fr": "Red Bull : la dégradation de performance, un problème majeur hors saison",
-      "title_en": "Red Bull: Performance Degradation a Major Off‑Season Issue",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bull-performance-degradation-a-serious-issue-to-fix-over-winter/10882033/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPJjG0/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-11T15:09:19+00:00",
-      "race_id": "italy",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a déclaré que la voiture de Red Bull semblait « faite de papier » après la qualification du Grand Prix d’Italie, soulignant une dégradation de performance qui persiste depuis des mois.",
-      "summary_en": "Max Verstappen said Red Bull's car felt like it was 'made of paper' after qualifying for the Italian Grand Prix, highlighting a performance degradation that has plagued the team for months."
     }
   ]
 }
