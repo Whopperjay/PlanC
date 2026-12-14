@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-14T18:20:06Z",
+  "last_updated": "2026-12-14T21:20:27Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "e9177dfb71fb",
+      "title": "Laurent Mekies shares timeline update on Red Bull’s new wind tunnel",
+      "title_fr": "Red Bull reporte son tunnel à air pour 2027",
+      "title_en": "Red Bull delays new wind tunnel for 2027",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bulls-new-wind-tunnel-wont-be-ready-until-deep-into-2027-says-mekies/10882788/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YWKAdgyY/s6/laurent-mekies-red-bull-racing-a10882788-b707-2.jpg",
+      "published_at": "2026-12-14T19:00:02+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Laurent Mekies a annoncé que le tunnel à air de Red Bull, prévu pour la saison 2027, ne sera pas prêt à temps et pourrait être livré tard dans l'année.",
+      "summary_en": "Laurent Mekies said Red Bull’s new wind tunnel will not be ready for the 2027 launch and could be delivered late in the year."
+    },
     {
       "id": "f47191dc949e",
       "title": "Andrea Stella credits Oscar Piastri's self-work for consistent late-season podiums",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Jacques Villeneuve, champion 1997, avertit les pilotes de la Formule 1 que la performance de Max Verstappen en fin de saison doit les inquiéter pour 2027.",
       "summary_en": "Former champion Jacques Villeneuve warns F1 rivals that Max Verstappen’s late‑season form should alarm them heading into 2027."
-    },
-    {
-      "id": "a617aa2ff31b",
-      "title": "Max Verstappen's \"simply lovely\" catchphrase gets its own Topps trading card",
-      "title_fr": "Topps crée carte à collectionner avec la phrase \"Tout simplement magnifique\" de Verstappen",
-      "title_en": "Topps releases collectible card featuring Verstappen's 'Simply Lovely' phrase",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappens-simply-lovely-catchphrase-gets-its-own-topps-trading-card/10882445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882445-b708-2.jpg",
-      "published_at": "2026-12-12T15:05:01+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Topps a dévoilé une carte à collectionner signée par Max Verstappen, portant la phrase \"Tout simplement magnifique\". La carte figurera dans la prochaine édition Topps Composite Formula 1.",
-      "summary_en": "Topps has released a signed collectible card featuring Max Verstappen's 'Simply Lovely' phrase, set to appear in the upcoming Topps Composite Formula 1 collection."
     }
   ]
 }
