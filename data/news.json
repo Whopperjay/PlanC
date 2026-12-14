@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-14T12:17:37Z",
+  "last_updated": "2026-12-14T15:18:18Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "14ff308df4c9",
+      "title": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal?",
+      "title_fr": "Ferrari cherche son nouveau directeur d'équipe après la démission de Vasseur",
+      "title_en": "Ferrari searches for new team principal after Vasseur's resignation",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/254qaPD0/s6/christian-horner-team-principa.jpg",
+      "published_at": "2026-12-14T13:44:47+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Ferrari a annoncé la démission immédiate de Fred Vasseur et le PDG Benedetto Vigna assumera le rôle intérimaire pendant la recherche d'un nouveau directeur d'équipe.",
+      "summary_en": "Ferrari announced Fred Vasseur’s immediate resignation, with CEO Benedetto Vigna stepping in as interim team principal while the search for a new leader continues."
+    },
+    {
+      "id": "162a860be5ae",
+      "title": "Why Fred Vasseur’s exit alone won’t change Ferrari’s fortunes in F1",
+      "title_fr": "Vasseur quitte Ferrari, l'impact reste limité",
+      "title_en": "Vasseur leaves Ferrari, impact remains limited",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-fred-vasseurs-exit-alone-wont-change-ferraris-fortunes-in-f1/10882744/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNyVQ0/s6/lewis-hamilton-ferrari-2.jpg",
+      "published_at": "2026-12-14T12:25:56+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "La démission de Fred Vasseur de la direction de Ferrari ne suffit pas à transformer la performance de l'équipe. Les dirigeants soulignent que les problèmes sont plus profonds que les changements de personnel.",
+      "summary_en": "Fred Vasseur’s resignation from Ferrari’s team leadership does not automatically change the team’s fortunes. Management stresses that deeper issues, beyond personnel changes, are at play."
+    },
     {
       "id": "aa262d358d80",
       "title": "Data: How often does Ferrari change team principals compared to its rivals? | Formula 1",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "McLaren a reconnu le rejet par la FIA de son droit de révision concernant la pénalité de cinq secondes infligée à Lando Norris à Abu Dhabi. L'équipe soulève alors deux questions sur la cohérence de la régulation",
       "summary_en": "McLaren acknowledged the FIA's rejection of its right of review over Lando Norris's five-second penalty at Abu Dhabi. The team raises two questions about the consistency of stewarding decisions"
-    },
-    {
-      "id": "a29270c67d1c",
-      "title": "McLaren raises two questions in response to right of review rejection",
-      "title_fr": "McLaren conteste la décision de la FIA sur la pénalité de Norris",
-      "title_en": "McLaren questions FIA decision on Norris penalty",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclaren-raises-two-questions-in-response-to-right-of-review-rejection/10882425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lN1LX2/s6/lando-norris-mclaren.jpg",
-      "published_at": "2026-12-12T11:37:02+00:00",
-      "race_id": "abudhabi",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "McLaren a rejeté la demande de révision de la pénalité de cinq secondes infligée à Lando Norris, soulevant deux interrogations sur la cohérence des décisions de stewards.",
-      "summary_en": "McLaren rejected the FIA's refusal to review Lando Norris's five-second penalty, raising two questions about stewarding consistency."
-    },
-    {
-      "id": "a20be1730e3d",
-      "title": "FIA rejects McLaren bid to overturn Norris penalty",
-      "title_fr": "FIA rejette la demande de McLaren de contester la pénalité de Norris",
-      "title_en": "FIA rejects McLaren's bid to overturn Norris penalty",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d37f/live/21b02a30-f617-11f1-9520-2f0ea40690d1.jpg",
-      "published_at": "2026-12-12T11:27:56+00:00",
-      "race_id": "abudhabi",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "La FIA a refusé la demande de McLaren visant à annuler la pénalité infligée à Lando Norris à Abu Dhabi, ce qui a coûté au constructeur la troisième place du championnat des constructeurs.",
-      "summary_en": "The FIA rejected McLaren's attempt to overturn the penalty given to Lando Norris in Abu Dhabi, costing the team third place in the constructors' championship."
     }
   ]
 }
