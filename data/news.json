@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-13T21:13:03Z",
+  "last_updated": "2026-12-14T00:13:22Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "25f8de3d38af",
+      "title": "Aston Martin ditch sponsor that supplies Israeli army",
+      "title_fr": "Aston Martin rompt contrat avec fournisseur de drones israélien",
+      "title_en": "Aston Martin ends sponsorship with Israeli drone supplier",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a72e/live/7b4768b0-f739-11f1-8851-fd9b8f0869f1.jpg",
+      "published_at": "2026-12-13T21:14:00+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Aston Martin a mis fin à son contrat de parrainage avec une société fabriquant des drones pour l’armée israélienne. La décision intervient sans impact immédiat sur la saison.",
+      "summary_en": "Aston Martin has ended its sponsorship deal with a company that makes drones for the Israeli army. The move comes without immediate impact on the season."
+    },
     {
       "id": "53ed20b973da",
       "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a déclaré que la voiture de Red Bull semblait « faite de papier » après la qualification du Grand Prix d’Italie, soulignant une dégradation de performance qui persiste depuis des mois.",
       "summary_en": "Max Verstappen said Red Bull's car felt like it was 'made of paper' after qualifying for the Italian Grand Prix, highlighting a performance degradation that has plagued the team for months."
-    },
-    {
-      "id": "fcfeba11fbab",
-      "title": "Why Isack Hadjar regrets harsh radio exchanges with former Racing Bulls engineer",
-      "title_fr": "Hadjar regrette ses échanges radio avec l'ancien ingénieur de Racing Bulls",
-      "title_en": "Hadjar regrets harsh radio exchanges with former Racing Bulls engineer",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/isack-hadjar-admits-he-regrets-being-mean-to-former-f1-race-engineer-over-team-radio/10882108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyvp56/s6/isack-hadjar-red-bull-racing-a10882108-b707-2.jpg",
-      "published_at": "2026-12-11T15:00:04+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar, pilote de Red Bull, a admis regretter ses propos durs envers l'ancien ingénieur de Racing Bulls après la saison 2023. Il a expliqué que son tempérament l'avait emporté.",
-      "summary_en": "Isack Hadjar, Red Bull driver, admitted regretting his harsh radio remarks toward former Racing Bulls engineer after the 2023 season. He said his temper had gotten the better of him."
     }
   ]
 }
