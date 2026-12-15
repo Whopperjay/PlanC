@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-15T18:26:47Z",
+  "last_updated": "2026-12-15T21:27:08Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "82bec7ba190a",
+      "title": "Cadillac F1 overhaul continues as  Marc Hynes and Pat Symonds leave",
+      "title_fr": "Cadillac F1 se sépare de Hynes et Symonds",
+      "title_en": "Cadillac F1 loses Hynes and Symonds",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
+      "published_at": "2026-12-15T19:46:11+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Les dirigeants Marc Hynes et Pat Symonds quittent l'équipe Cadillac F1 alors que Marcin Budkowski poursuit son réaménagement. Le directeur de course se prépare à la saison 2026.",
+      "summary_en": "Cadillac F1 executives Marc Hynes and Pat Symonds have left the team as Marcin Budkowski continues his overhaul ahead of the 2026 season."
+    },
     {
       "id": "2c6e0bfb3df6",
       "title": "Verstappen race engineer Lambiase to join McLaren in July",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Kimi Antonelli, 19 ans, a établi un nouveau record de pole à Shanghai, battant Sebastian Vettel. Le pilote italien est devenu le plus jeune pole de l’histoire de la F1.",
       "summary_en": "Kimi Antonelli, 19, set a new pole record at Shanghai, beating Sebastian Vettel. The Italian driver became the youngest pole sitter in F1 history."
-    },
-    {
-      "id": "0d73cdb58af4",
-      "title": "Kimi Antonelli’s record-breaking F1 season in numbers",
-      "title_fr": "Antonelli brise les records d'âge en F1",
-      "title_en": "Antonelli Breaks Age Records in F1",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
-      "published_at": "2026-12-14T08:11:16+00:00",
-      "race_id": "china",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli a brisé plusieurs records d'âge en remportant son premier titre de Formule 1, commençant par le pole du Grand Prix chinois. Il est devenu le plus jeune pilote à atteindre ces jalons.",
-      "summary_en": "Kimi Antonelli broke several age records on his way to his first Formula 1 title, starting with pole at the Chinese Grand Prix. He became the youngest driver to reach these milestones."
     }
   ]
 }
