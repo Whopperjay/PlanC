@@ -1,7 +1,159 @@
 {
-  "last_updated": "2026-12-15T15:25:07Z",
+  "last_updated": "2026-12-15T18:26:47Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "2c6e0bfb3df6",
+      "title": "Verstappen race engineer Lambiase to join McLaren in July",
+      "title_fr": "Lambiase, ancien ingénieur de course de Verstappen, rejoint McLaren",
+      "title_en": "Lambiase, former Verstappen race engineer, joins McLaren",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cq0l3dnrw3ngo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1c2/live/90626e00-f8a8-11f1-94a5-a7bbb50a8a75.jpg",
+      "published_at": "2026-12-15T17:35:05+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "McLaren a conclu un accord pour que Gianpiero Lambiase, l'ancien ingénieur de course de Max Verstappen, rejoigne l'équipe en tant que directeur de course à partir du 1er juillet.",
+      "summary_en": "McLaren has struck a deal with Red Bull for former Max Verstappen race engineer Gianpiero Lambiase to join the team as chief racing officer on 1 July."
+    },
+    {
+      "id": "f8ff404e7774",
+      "title": "Ferrari drivers react to Vasseur's exit",
+      "title_fr": "Vasseur quitte Ferrari, les pilotes réagissent",
+      "title_en": "Ferrari drivers react to Vasseur's exit",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/ferrari-drivers-react-to-vasseur-exit/10883030/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NojvR0/s6/charles-leclerc-ferrari-lewis--2.jpg",
+      "published_at": "2026-12-15T16:59:28+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a publié un message de remerciement à Fred Vasseur, qui a joué un rôle clé dans son passage chez Ferrari et dans son ascension en formule junior. Les pilotes de l'équipe ont exprimé leurs émotions.",
+      "summary_en": "Lewis Hamilton released a statement thanking Fred Vasseur for his role in bringing the seven-time champion to Ferrari and guiding him through junior formulas. Ferrari drivers shared their feelings about the departure."
+    },
+    {
+      "id": "07631cbe9da3",
+      "title": "Lambiase to officially join McLaren in July during 2027 F1 season",
+      "title_fr": "Lambiase rejoint officiellement McLaren en juillet 2027",
+      "title_en": "Lambiase officially joins McLaren in July 2027",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
+      "published_at": "2026-12-15T16:42:19+00:00",
+      "race_id": "netherlands",
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Gianpiero Lambiase, ancien directeur technique de Red Bull, prendra ses fonctions de chief racing officer chez McLaren à partir du 1er juillet 2027, après son départ de la Red Bull.",
+      "summary_en": "Gianpiero Lambiase, former Red Bull technical director, will become McLaren's chief racing officer on July 1, 2027, after leaving Red Bull."
+    },
+    {
+      "id": "d62b6abf02c7",
+      "title": "McLaren reveals Gianpiero Lambiase’s start date",
+      "title_fr": "Lambiase devient directeur de course chez McLaren",
+      "title_en": "Lambiase becomes McLaren’s chief racing officer",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra.jpg",
+      "published_at": "2026-12-15T16:38:48+00:00",
+      "race_id": "netherlands",
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Gianpiero Lambiase prendra ses fonctions de directeur de course chez McLaren le 1er juillet 2027, après son départ de Red Bull. Il a dirigé Max Verstappen depuis 2016 et a remporté le dernier Grand Prix d’Abu Dhabi.",
+      "summary_en": "Gianpiero Lambiase will start as McLaren’s chief racing officer on July 1, 2027, after leaving Red Bull. He has overseen Max Verstappen since 2016 and won the final Abu Dhabi Grand Prix."
+    },
+    {
+      "id": "906dbe444c45",
+      "title": "Spotlight: Lambiase to join McLaren in July, reporting to Stella | Brief",
+      "title_fr": "Lambiase vers McLaren en juillet",
+      "title_en": "Lambiase set to join McLaren in July",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/15/spotlight-lambiase-to-join-mclaren-in-july-reporting-to-stella/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-03-12-20-31-2-SI202610110435.jpg",
+      "published_at": "2026-12-15T16:21:26+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Lambiase devrait rejoindre McLaren en juillet, selon les rumeurs, et travaillerait sous la direction de Stella. La décision n'est pas encore confirmée.",
+      "summary_en": "Driver Lambiase is rumored to join McLaren in July, reporting to Stella. The move remains unconfirmed."
+    },
+    {
+      "id": "fda58df4c6b6",
+      "title": "Social Media: Williams to hold “season launch” before F1’s official event | Brief",
+      "title_fr": "Williams prépare son lancement 2027 avant l'événement officiel de F1",
+      "title_en": "Williams to launch 2027 before F1's official event",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/15/social-media-williams-to-hold-season-launch-before-f1s-official-event/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/williams-launch.jpg",
+      "published_at": "2026-12-15T15:41:54+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Williams prévoit de tenir son lancement 2027 avant l'événement officiel de la F1, selon les réseaux sociaux.",
+      "summary_en": "Williams plans to hold its 2027 launch before F1's official event, according to social media."
+    },
+    {
+      "id": "b52bead8bbe2",
+      "title": "Williams to unveil F1 2027 livery on date of 50th anniversary",
+      "title_fr": "Williams dévoile son maquillage 2027 à Londres",
+      "title_en": "Williams unveils 2027 livery in London",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7BbxB2/s6/carlos-sainz-williams-2.jpg",
+      "published_at": "2026-12-15T15:36:15+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Williams présentera son nouveau maquillage 2027 lors d’un lancement à Londres le 8 février, jour du 50e anniversaire de l’incorporation de Williams Grand Prix Engineering. L’équipe organisera ensuite une expérience immersive à Waterloo.",
+      "summary_en": "Williams will unveil its 2027 livery at a London launch on February 8, the 50th anniversary of Williams Grand Prix Engineering. The team will then host a two‑week immersive fan experience in Waterloo."
+    },
+    {
+      "id": "8e92d5b672d1",
+      "title": "Williams chooses 50th anniversary for 2027 season launch date",
+      "title_fr": "Williams choisit le 50e anniversaire pour le lancement de la saison 2027",
+      "title_en": "Williams picks 50th anniversary for 2027 season launch",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/williams-chooses-50th-anniversary-for-2027-season-launch-date/10883001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjN32/s6/carlos-sainz-williams.jpg",
+      "published_at": "2026-12-15T15:28:18+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Williams dévoilera son nouveau look 2027 lors d’un événement à Londres le 8 février, jour de l’incorporation de Williams Grand Prix Engineering. Une expérience immersive suivra du 11 au 28 février à Waterloo.",
+      "summary_en": "Williams will unveil its 2027 livery at a London launch event on 8 February, the anniversary of Williams Grand Prix Engineering’s incorporation. A two‑week immersive fan experience will follow from 11 to 28 February in Waterloo."
+    },
     {
       "id": "734141c60f33",
       "title": "Lando Norris reveals how F1 title eased his self-doubt: \"My lows are not as low\"",
@@ -609,158 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Kimi Antonelli a brisé plusieurs records d'âge en remportant son premier titre de Formule 1, commençant par le pole du Grand Prix chinois. Il est devenu le plus jeune pilote à atteindre ces jalons.",
       "summary_en": "Kimi Antonelli broke several age records on his way to his first Formula 1 title, starting with pole at the Chinese Grand Prix. He became the youngest driver to reach these milestones."
-    },
-    {
-      "id": "25f8de3d38af",
-      "title": "Aston Martin ditch sponsor that supplies Israeli army",
-      "title_fr": "Aston Martin rompt contrat avec fournisseur de drones israélien",
-      "title_en": "Aston Martin ends sponsorship with Israeli drone supplier",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a72e/live/7b4768b0-f739-11f1-8851-fd9b8f0869f1.jpg",
-      "published_at": "2026-12-13T21:14:00+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Aston Martin a mis fin à son contrat de parrainage avec une société fabriquant des drones pour l’armée israélienne. La décision intervient sans impact immédiat sur la saison.",
-      "summary_en": "Aston Martin has ended its sponsorship deal with a company that makes drones for the Israeli army. The move comes without immediate impact on the season."
-    },
-    {
-      "id": "53ed20b973da",
-      "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
-      "title_fr": "Aston Martin rompt son partenariat controversé avec Ondas",
-      "title_en": "Aston Martin ends controversial Ondas partnership",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKJ8EY/s6/mari-boya-aston-martin-f1-team-2.jpg",
-      "published_at": "2026-12-13T19:33:21+00:00",
-      "race_id": "lasvegas",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "L’équipe Aston Martin a mis fin à son partenariat avec le contractant militaire américain Ondas, suite aux critiques concernant la livraison de drones militaires à Israël. Le contrat, signé le 18 novembre, apparaissait sur le nez de l’AMR26.",
-      "summary_en": "Aston Martin terminated its partnership with U.S. military contractor Ondas after backlash over the company's supply of military drones to Israel. The deal, announced on 18 November, was displayed on the nose of the AMR26."
-    },
-    {
-      "id": "e7df94e625a2",
-      "title": "Aston Martin terminates controversial F1 sponsorship deal with military contractor",
-      "title_fr": "Aston Martin rompt son partenariat controversé avec Ondas",
-      "title_en": "Aston Martin ends controversial partnership with Ondas",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/aston-martin-terminates-controversial-sponsor-deal-with-military-contractor/10882650/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7LBRJY/s6/mari-boya-aston-martin-f1-team.jpg",
-      "published_at": "2026-12-13T19:28:59+00:00",
-      "race_id": "lasvegas",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "L’équipe Aston Martin a mis fin à son partenariat avec le contractant militaire Ondas, suite aux critiques concernant la fourniture de drones militaires à Israël.",
-      "summary_en": "Aston Martin has ended its partnership with military contractor Ondas amid backlash over the company's supply of military drones to Israel."
-    },
-    {
-      "id": "a186fbb95f1e",
-      "title": "The story behind F1's world championship trophy",
-      "title_fr": "Le trophée du championnat du monde de F1 : histoire et symbolique",
-      "title_en": "The F1 World Championship Trophy: History and Symbolism",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882566/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
-      "published_at": "2026-12-13T16:00:03+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le trophée du championnat du monde de Formule 1, gravé des noms des champions, symbolise la continuité entre les générations. Sa remise scelle l’entrée d’un pilote dans l’histoire de la F1.",
-      "summary_en": "The Formula 1 World Championship trophy, engraved with champions’ names, links generations and marks a driver’s entry into F1 history. Its presentation symbolizes the ultimate achievement in the sport."
-    },
-    {
-      "id": "8c3b8727999b",
-      "title": "The story behind F1's world championship trophy",
-      "title_fr": "Le trophée du champion du monde de F1, gravé des noms des légendes",
-      "title_en": "The F1 World Championship Trophy, Engraved with Legends",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-4.jpg",
-      "published_at": "2026-12-13T16:00:03+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le trophée du champion du monde de Formule 1, gravé des noms des pilotes légendaires, symbolise l’histoire et la continuité du sport. Il relie les champions d’hier, d’aujourd’hui et de demain.",
-      "summary_en": "The Formula 1 World Championship trophy, engraved with the names of legendary drivers, symbolizes the sport’s history and continuity. It links champions of the past, present and future."
-    },
-    {
-      "id": "4262190719fd",
-      "title": "How delayed growth and an inferiority complex forged Red Bull’s Isack Hadjar",
-      "title_fr": "Hadjar, la petite taille qui forge le futur pilote de Red Bull",
-      "title_en": "Hadjar, the small stature that forged Red Bull's future driver",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/how-delayed-growth-and-an-inferiority-complex-forged-red-bulls-isack-hadjar/10882100/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaRMg2/s6/isack-hadjar-red-bull-racing-a10882100-b707-2.jpg",
-      "published_at": "2026-12-13T13:00:01+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar, 22 ans, a dû surmonter son manque de taille pour s'adapter aux monoplaces. Son parcours montre comment la persévérance et l'adaptation ont façonné son avenir chez Red Bull.",
-      "summary_en": "Isack Hadjar, 22, had to overcome his height disadvantage to fit into single-seaters. His journey shows how perseverance and adaptation have shaped his future with Red Bull."
-    },
-    {
-      "id": "e4c70a92a8dc",
-      "title": "Charles Leclerc spotted driving rare Ferrari in Monaco after \"season to learn from\"",
-      "title_fr": "Leclerc fait sensation à Monaco dans une Ferrari 812 rare",
-      "title_en": "Leclerc spotted driving rare Ferrari 812 in Monaco",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-driving-ultra-rare-ferrari-in-monaco-after-season-to-learn-from/10882470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKNmLY/s6/charles-leclerc-ferrari-a10882470-b708-2.jpg",
-      "published_at": "2026-12-13T12:00:02+00:00",
-      "race_id": "monaco",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Charles Leclerc a été aperçu en train de conduire une Ferrari 812 Competizione Aperta personnalisée à Monaco, après le Grand Prix d'Abu Dhabi. La vidéo a déjà dépassé 61 000 likes.",
-      "summary_en": "Ferrari driver Charles Leclerc was seen driving a personalized 812 Competizione Aperta in Monaco after the Abu Dhabi Grand Prix. The clip has already amassed over 61,000 likes."
-    },
-    {
-      "id": "38734e92e983",
-      "title": "Lando Norris writes heartfelt message to Kimi Antonelli in F1 helmet swap",
-      "title_fr": "Norris échange son casque avec Kimi Antonelli",
-      "title_en": "Norris swaps helmet with Kimi Antonelli",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lando-norris-writes-heartfelt-message-to-kimi-antonelli-in-f1-helmet-swap/10882579/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVxWAy0/s6/lando-norris-mclaren-andrea-ki-a10882579-b706-2.jpg",
-      "published_at": "2026-12-13T11:45:02+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris a échangé son casque avec celui de Kimi Antonelli, champion 2026, et a partagé la vidéo sur Instagram. Le pilote McLaren a reçu le casque blanc et or d'Antonelli.",
-      "summary_en": "Lando Norris swapped helmets with Kimi Antonelli, the 2026 world champion, and posted the exchange on Instagram. The McLaren driver received Antonelli's white and gold helmet."
     }
   ]
 }
