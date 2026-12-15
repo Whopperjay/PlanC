@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-15T09:21:57Z",
+  "last_updated": "2026-12-15T12:23:22Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "36461c238a9a",
+      "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title",
+      "title_fr": "Toto Wolff : 2018, année où il a cru en Kimi Antonelli",
+      "title_en": "Toto Wolff: 2018 was when he first believed Kimi Antonelli could win an F1 title",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEDrJ90/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "published_at": "2026-12-15T12:01:41+00:00",
+      "race_id": "italy",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff, directeur de la Mercedes, affirme que 2018 a été l'année où il a cru que le jeune pilote italien Kimi Antonelli pourrait devenir champion du monde de Formule 1. Depuis, Antonelli a remporté la WSK Euro Series.",
+      "summary_en": "Mercedes team principal Toto Wolff said 2018 was the year he first believed that 11-year-old Kimi Antonelli could become a Formula One world champion. Since then, Antonelli has won the WSK Euro Series."
+    },
+    {
+      "id": "4127fb0a17aa",
+      "title": "When Wolff believed Antonelli would become F1 world champion: \"2018\"",
+      "title_fr": "Wolff, déjà convaincu d'Antonelli en 2018",
+      "title_en": "Wolff already saw Antonelli as future champion in 2018",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/when-wolff-believed-antonelli-would-become-f1-champion/10882938/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-3.jpg",
+      "published_at": "2026-12-15T12:01:34+00:00",
+      "race_id": "italy",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "En 2018, Toto Wolff, alors directeur de Mercedes, voyait déjà Kimi Antonelli comme futur champion de Formule 1. Le jeune pilote a confirmé ses attentes en remportant la WSK Euro Series.",
+      "summary_en": "In 2018, Toto Wolff, then Mercedes team principal, already saw Kimi Antonelli as a future Formula 1 champion. The young driver proved the prediction by winning the WSK Euro Series."
+    },
+    {
+      "id": "def787639742",
+      "title": "Isack Hadjar dismisses breakthrough season pride after painful F1 Abu Dhabi GP",
+      "title_fr": "Hadjar rejette la fierté de sa saison décisive après Abu Dhabi",
+      "title_en": "Hadjar rejects pride after Abu Dhabi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/hadjar-not-much-pride-after-abu-dhabi-despite-his-first-pole/10882779/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NobEm0/s6/isack-hadjar-red-bull-racing-a10882779-b707-2.jpg",
+      "published_at": "2026-12-15T12:00:04+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar, 22 ans, a refusé de célébrer sa première pole et sa saison de rupture avec Red Bull après la course d'Abu Dhabi, déclarant qu'il n'avait aucune envie de victoires morales.",
+      "summary_en": "Isack Hadjar, 22, dismissed pride over his breakthrough season after Abu Dhabi, saying he had no appetite for moral victories despite his pole."
+    },
+    {
+      "id": "d8f491329912",
+      "title": "Bortoleto claims narrow win over Hulkenberg in second season of Formula 1 | 2026 F1 team mates head-to-head",
+      "title_fr": "Bortoleto l'emporte sur Hulkenberg",
+      "title_en": "Bortoleto claims narrow win over Hulkenberg",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/15/bortoleto-narrowly-out-scores-hulkenberg-in-second-season-of-formula-1/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/09/racefansdotnet-24-09-24-13-31-07-2-A2619085.jpg",
+      "published_at": "2026-12-15T11:50:38+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Bortoleto a remporté une victoire serrée contre Hulkenberg lors de la deuxième saison de la Formule 1, tandis que Mercedes n'était pas la seule équipe à voir un pilote de deuxième année battre un coéquipier plus expérimenté.",
+      "summary_en": "Bortoleto secured a narrow victory over Hulkenberg in the second season of Formula 1. Mercedes was not the only team where a second-year driver beat a more experienced teammate, though the margin was tighter at Audi."
+    },
+    {
+      "id": "57136d6df5dc",
+      "title": "Which top team lost the most laps to reliability in 2026?",
+      "title_fr": "Red Bull fragile, McLaren plus endommagé",
+      "title_en": "Red Bull fragile, McLaren more damaged",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/which-top-team-lost-the-most-laps-to-reliability-in-2026/10882872/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjX97Y/s6/lando-norris-mclaren-oscar-pia-a10882872-b706-2.jpg",
+      "published_at": "2026-12-15T10:50:52+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a perdu 270 laps de course en 2026, tandis que McLaren en a perdu 268. En retirant les incidents de pilote, McLaren a perdu le plus de tours à cause de la fiabilité.",
+      "summary_en": "Red Bull lost 270 race laps in 2026, while McLaren lost 268. Removing driver incidents, McLaren lost the most laps to reliability."
+    },
     {
       "id": "25662cf79272",
       "title": "Ferrari comes up short as Hamilton’s better second season leads to clashes with Leclerc | 2026 F1 team mates head-to-head",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Les fans de Formule 1 peuvent désormais choisir le pilote de l'année 2026 grâce au sondage RaceFans. Le vote porte sur la performance durant la première saison avec les nouvelles unités de puissance.",
       "summary_en": "Formula 1 fans can now vote for the 2026 Driver of the Year in the RaceFans poll. The vote focuses on performance during the first season under the new power unit regulations."
-    },
-    {
-      "id": "fce079de06cb",
-      "title": "Why Isack Hadjar says he didn’t enjoy racing before Formula 1: “Frustration, pain, tears”",
-      "title_fr": "Hadjar dénonce la dure route vers la F1",
-      "title_en": "Hadjar blames frustration, pain, tears for not enjoying racing before F1",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/frustration-pain-tears-why-isack-hadjar-says-he-didnt-enjoy-racing-before-reaching-formula-1/10882104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/25dL59n0/s6/isack-hadjar-red-bull-racing-a10882104-b707-2.jpg",
-      "published_at": "2026-12-12T19:00:04+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar, pilote de Red Bull Racing, affirme qu’il n’a jamais apprécié la course avant d’atteindre la Formule 1, citant frustration, douleur et larmes comme obstacles majeurs durant ses années de karting et de séries de développement.",
-      "summary_en": "Isack Hadjar, Red Bull Racing driver, says he never enjoyed racing before reaching Formula 1, blaming frustration, pain and tears as major obstacles during his karting and feeder-series years."
-    },
-    {
-      "id": "627edf5f667f",
-      "title": "Jacques Villeneuve: Lewis Hamilton has taken control from Charles Leclerc at Ferrari",
-      "title_fr": "Hamilton prend le contrôle de Ferrari, déclare Villeneuve",
-      "title_en": "Hamilton takes control of Ferrari, says Villeneuve",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-has-taken-control-of-ferrari-from-charles-leclerc/10882481/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EmnMY/s6/charles-leclerc-ferrari-lewis-a10882481-b704-2.jpg",
-      "published_at": "2026-12-12T18:00:05+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Jacques Villeneuve affirme que Lewis Hamilton a pris le contrôle de Ferrari sur Charles Leclerc, après avoir terminé premier du championnat des pilotes en 2026.",
-      "summary_en": "Jacques Villeneuve claims Lewis Hamilton has taken control of Ferrari from Charles Leclerc, after finishing first in the 2026 drivers' championship."
-    },
-    {
-      "id": "9def3c556373",
-      "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
-      "title_fr": "Bearman 10e avec l'aile renversée prototype de Haas",
-      "title_en": "Bearman 10th with Haas' upside-down wing prototype",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
-      "published_at": "2026-12-12T17:04:09+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Oliver Bearman a terminé 10e à Abu Dhabi, donnant à Haas la septième place du championnat des constructeurs. Le pilote a utilisé un prototype d'aile arrière renversée, non prévu pour la course.",
-      "summary_en": "Oliver Bearman finished 10th in Abu Dhabi, securing Haas the seventh spot in the constructors' standings. He did so with a prototype upside-down rear wing that was not originally intended for race use."
-    },
-    {
-      "id": "f6eb9b225747",
-      "title": "Haas’s 2027 upside-down rear wing prototype worked so well it made an early race debut",
-      "title_fr": "Haas déploie son prototype d'aile inversée à Abu Dhabi",
-      "title_en": "Haas deploys upside‑down wing prototype in Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/haas-upside-down-rear-wing-in-abu-dhabi/10882486/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKa5WY/s6/dettaglio-tecnico-haas-vf-26.jpg",
-      "published_at": "2026-12-12T17:01:31+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Oliver Bearman a terminé dixième à Abu Dhabi, concluant la saison 2026 de Haas sur une note positive. Le pilote a utilisé un prototype d'aile arrière inversée, initialement non prévu pour la course, qui a prouvé son efficacité.",
-      "summary_en": "Oliver Bearman finished tenth in Abu Dhabi, ending Haas's 2026 season on a high note. The driver used an upside‑down rear‑wing prototype, originally not intended for racing, proving its effectiveness."
-    },
-    {
-      "id": "39867bae96ba",
-      "title": "Toto Wolff hands gift to FIA president at prize giving ceremony in China",
-      "title_fr": "Wolff offre un piston de Mercedes à Ben Sulayem à Shanghai",
-      "title_en": "Wolff presents Mercedes piston to Ben Sulayem in Shanghai",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/toto-wolff-hands-gift-to-fia-president-at-prize-giving-ceremony-in-china/10882478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6Al7KdGY/s6/toto-wolff-mercedes.jpg",
-      "published_at": "2026-12-12T16:00:47+00:00",
-      "race_id": "singapore",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff a remis à Mohammed Ben Sulayem, président de la FIA, un piston usagé du moteur Mercedes qui a propulsé George Russell à la victoire à Singapour. L’acte a eu lieu lors de la remise des prix à Shanghai.",
-      "summary_en": "Mercedes team principal Toto Wolff presented a used piston from the engine that powered George Russell to victory in Singapore to FIA president Mohammed Ben Sulayem during the awards ceremony in Shanghai."
     }
   ]
 }
