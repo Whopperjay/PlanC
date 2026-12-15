@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-15T12:23:22Z",
+  "last_updated": "2026-12-15T15:25:07Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "734141c60f33",
+      "title": "Lando Norris reveals how F1 title eased his self-doubt: \"My lows are not as low\"",
+      "title_fr": "Norris affirme que le titre de champion a renforcé sa confiance",
+      "title_en": "Norris says title has boosted his confidence",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-boosted-his-confidence-my-lows-are-not-as-low-/10882977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8mxV6/s6/lando-norris-mclaren-2.jpg",
+      "published_at": "2026-12-15T15:03:33+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris explique que son titre de champion 2025 a réduit ses doutes. Il a remporté le championnat à Abu Dhabi, battant Max Verstappen de deux points, alors que McLaren reste loin derrière Mercedes.",
+      "summary_en": "Lando Norris says his 2025 world title has lessened his self-doubt. He won the championship in Abu Dhabi, beating Max Verstappen by two points, while McLaren lags far behind Mercedes."
+    },
+    {
+      "id": "e790aaa52ae2",
+      "title": "Lewis Hamilton reacts to Fred Vasseur’s Ferrari F1 exit",
+      "title_fr": "Hamilton réagit à la démission de Vasseur chez Ferrari",
+      "title_en": "Hamilton reacts to Vasseur’s resignation from Ferrari",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qe8LoJ2/s6/frederic-vasseur-ferrari-lewis.jpg",
+      "published_at": "2026-12-15T14:38:23+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a publié un message de remerciement après la démission de Fred Vasseur, principal de l’équipe Ferrari. Le champion souligne son rôle dans son ascension vers la Formule 1.",
+      "summary_en": "Lewis Hamilton issued a statement thanking Fred Vasseur after his resignation as Ferrari's team principal. The seven-time world champion praised Vasseur's role in his rise to Formula 1."
+    },
+    {
+      "id": "3da0ed39693a",
+      "title": "Wolff: Antonelli being F1 champion should aid Russell's \"mindset\" in 2027",
+      "title_fr": "Wolff : Antonelli champion, un atout pour Russell en 2027",
+      "title_en": "Wolff: Antonelli champion gives Russell a boost for 2027",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/wolff-antonelli-being-f1-champion-should-help-russell-in-f1-2027/10882951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AVVDY/s6/george-russell-mercedes-andrea-2.jpg",
+      "published_at": "2026-12-15T14:13:12+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff soutient George Russell en affirmant que le fait d’avoir un champion comme Kimi Antonelli en 2026 facilitera son état d’esprit pour la saison 2027. Antonelli a remporté le titre avec quatre manches restantes.",
+      "summary_en": "Toto Wolff backs George Russell, saying Kimi Antonelli’s 2026 championship will make it easier for Russell’s mindset in 2027. Antonelli won the title with four races to spare."
+    },
+    {
+      "id": "555bad4cea2e",
+      "title": "Social media: Hamilton pays tribute to Vasseur after his Ferrari exit | Brief",
+      "title_fr": "Hamilton rend hommage à Vasseur après son départ de Ferrari",
+      "title_en": "Hamilton pays tribute to Vasseur after his Ferrari exit",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/15/social-media-hamilton-pays-tribute-to-vasseur-after-his-ferrari-exit/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2025/03/racefansdotnet-24-03-22-04-07-00-3-250322_R02_CHINA_DP_EA019729_2326045b-c22d-4e75-9e19-d1713d584c32.jpg",
+      "published_at": "2026-12-15T14:09:48+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a salué l’aide de Charles Vasseur, qui quitte Ferrari, en déclarant que son histoire ne serait pas la même sans lui. Le pilote Aston Martin exprime sa gratitude.",
+      "summary_en": "Lewis Hamilton praised Charles Vasseur, who is leaving Ferrari, saying his story wouldn't be the same without him. The Aston Martin driver expressed his gratitude."
+    },
+    {
+      "id": "07753b454c09",
+      "title": "Toto Wolff: F1 2027 should be \"much easier\" for George Russell now Kimi Antonelli is champion",
+      "title_fr": "Wolff soutient Russell après la victoire de Kimi Antonelli",
+      "title_en": "Wolff backs Russell after Antonelli's championship",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vzV46/s6/george-russell-mercedes-andrea.jpg",
+      "published_at": "2026-12-15T14:00:10+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Mercedes a déclaré que la saison 2027 sera « beaucoup plus facile » pour George Russell, désormais rival de Kimi Antonelli, champion du monde 2026. Antonelli a remporté le titre avec quatre courses restantes, laissant Russell 148 points derrière.",
+      "summary_en": "Mercedes says the 2027 season will be “much easier” for George Russell now that Kimi Antonelli has become champion. Antonelli secured the title with four races to go, leaving Russell 148 points behind."
+    },
     {
       "id": "36461c238a9a",
       "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Lando Norris a échangé son casque avec celui de Kimi Antonelli, champion 2026, et a partagé la vidéo sur Instagram. Le pilote McLaren a reçu le casque blanc et or d'Antonelli.",
       "summary_en": "Lando Norris swapped helmets with Kimi Antonelli, the 2026 world champion, and posted the exchange on Instagram. The McLaren driver received Antonelli's white and gold helmet."
-    },
-    {
-      "id": "0b8a2b1a66a0",
-      "title": "Why Lewis Hamilton feels \"two and a half years younger” in hunt for F1 title",
-      "title_fr": "Hamilton se sent deux ans et demi plus jeune pour chasser le titre",
-      "title_en": "Hamilton feels 'two and a half years younger' in title hunt",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-lewis-hamilton-feels-two-and-a-half-years-younger-in-hunt-for-f1-title/10882468/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8NMR6/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": "2026-12-13T11:00:03+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton explique qu'il se sent deux ans et demi plus jeune afin de faire face à la fatigue accrue des saisons toujours plus longues. Il garde l'espoir de remporter le championnat.",
-      "summary_en": "Lewis Hamilton says he feels two and a half years younger to cope with the growing fatigue of longer seasons, hoping to secure the championship."
-    },
-    {
-      "id": "86fe8184d8d5",
-      "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
-      "title_fr": "F1 : retour des moteurs V8 confirmé pour 2030",
-      "title_en": "F1 confirms V8 engine return for 2030",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YP7rVg42/s6/race-start-2.jpg",
-      "published_at": "2026-12-13T09:15:24+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "La FIA a ratifié le retour des moteurs V8 en Formule 1, validant un cadre réglementaire qui s'appliquera à partir de 2030. Le dispositif, approuvé par la Commission F1 et les constructeurs, n'a pas encore révélé un facteur clé.",
-      "summary_en": "The FIA ratified the return of V8 engines to Formula 1, establishing a regulatory framework effective from 2030. Approved by the F1 Commission and power‑unit manufacturers, the plan still hides a key factor not publicly disclosed."
-    },
-    {
-      "id": "70ba0187b672",
-      "title": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
-      "title_fr": "F1 ratifie le retour des moteurs V8 pour 2030",
-      "title_en": "F1 ratifies return of V8 engines for 2030",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882522/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action.jpg",
-      "published_at": "2026-12-13T09:11:32+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "La FIA a officiellement approuvé le cadre V8, ouvrant la voie aux moteurs V8 à partir de 2030. Le règlement, validé par la Commission F1 et les constructeurs, n'a pas révélé de facteur clé supplémentaire.",
-      "summary_en": "The FIA officially ratified the V8 framework, paving the way for V8 engines from 2030. Approved by the F1 Commission and power‑unit makers, the rule set did not disclose an additional key factor."
-    },
-    {
-      "id": "4e7de7e88846",
-      "title": "Poll: Vote for your 2027 RaceFans Formula 1 Driver of the Year | Debates and Polls",
-      "title_fr": "Votez pour le pilote de l'année 2027 selon RaceFans",
-      "title_en": "Vote for your 2027 Driver of the Year according to RaceFans",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/13/poll-vote-for-your-2027-racefans-formula-1-driver-of-the-year/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-12-54-03-1-SI202612060143.jpg",
-      "published_at": "2026-12-13T08:15:49+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Un sondage RaceFans invite les fans à choisir le pilote de l'année 2027, après la première saison avec les nouvelles unités de puissance. Les participants peuvent voter pour le pilote qui a le mieux performé.",
-      "summary_en": "RaceFans runs a poll asking fans to pick the 2027 Driver of the Year after the first season under new power unit regulations. Voters can choose the driver who performed best."
-    },
-    {
-      "id": "2ddb4750ba42",
-      "title": "Poll: Vote for your 2026 RaceFans Formula 1 Driver of the Year | Debates and Polls",
-      "title_fr": "Sondage : votez pour le pilote de l'année 2026 selon RaceFans",
-      "title_en": "Poll: Vote for your 2026 RaceFans Formula 1 Driver of the Year",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/13/poll-vote-for-your-2026-racefans-formula-1-driver-of-the-year/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-06-12-54-03-1-SI202612060143.jpg",
-      "published_at": "2026-12-13T08:15:49+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Les fans de Formule 1 peuvent désormais choisir le pilote de l'année 2026 grâce au sondage RaceFans. Le vote porte sur la performance durant la première saison avec les nouvelles unités de puissance.",
-      "summary_en": "Formula 1 fans can now vote for the 2026 Driver of the Year in the RaceFans poll. The vote focuses on performance during the first season under the new power unit regulations."
     }
   ]
 }
