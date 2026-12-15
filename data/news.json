@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-15T06:21:26Z",
+  "last_updated": "2026-12-15T09:21:57Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "25662cf79272",
+      "title": "Ferrari comes up short as Hamilton’s better second season leads to clashes with Leclerc | 2026 F1 team mates head-to-head",
+      "title_fr": "Hamilton brille à Ferrari, conflit avec Leclerc",
+      "title_en": "Hamilton shines at Ferrari, clashes with Leclerc",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/15/ferrari-come-up-short-as-hamiltons-better-second-season-leads-to-clashes-with-leclerc/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/07/racefansdotnet-24-07-05-16-10-48-6-260705_R09_GRANBRETAGNA_DP_FGO09157.jpg",
+      "published_at": "2026-12-15T07:15:06+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a eu une saison plus réussie à Ferrari, mais son succès a provoqué des tensions avec Charles Leclerc, créant des problèmes internes pour l'équipe.",
+      "summary_en": "Lewis Hamilton had a more successful second season at Ferrari, but his performance sparked tensions with Charles Leclerc, causing internal headaches for the team."
+    },
     {
       "id": "e9177dfb71fb",
       "title": "Laurent Mekies shares timeline update on Red Bull’s new wind tunnel",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Toto Wolff a remis à Mohammed Ben Sulayem, président de la FIA, un piston usagé du moteur Mercedes qui a propulsé George Russell à la victoire à Singapour. L’acte a eu lieu lors de la remise des prix à Shanghai.",
       "summary_en": "Mercedes team principal Toto Wolff presented a used piston from the engine that powered George Russell to victory in Singapore to FIA president Mohammed Ben Sulayem during the awards ceremony in Shanghai."
-    },
-    {
-      "id": "081a56fedf80",
-      "title": "Max Verstappen's end-of-season surge has Jacques Villeneuve warning F1 rivals",
-      "title_fr": "Villeneuve alerte la F1 sur la montée de Verstappen",
-      "title_en": "Villeneuve warns F1 rivals about Verstappen's surge",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappens-end-of-season-surge-has-jacques-villeneuve-warning-f1-rivals/10882447/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXykV56/s6/max-verstappen-red-bull-racing-a10882447-b707-2.jpg",
-      "published_at": "2026-12-12T16:00:02+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Jacques Villeneuve, champion 1997, avertit les pilotes de la Formule 1 que la performance de Max Verstappen en fin de saison doit les inquiéter pour 2027.",
-      "summary_en": "Former champion Jacques Villeneuve warns F1 rivals that Max Verstappen’s late‑season form should alarm them heading into 2027."
     }
   ]
 }
