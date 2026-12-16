@@ -1,7 +1,140 @@
 {
-  "last_updated": "2026-12-16T15:31:47Z",
+  "last_updated": "2026-12-16T18:34:13Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "acbd207590f8",
+      "title": "Ferrari CEO explains Fred Vasseur's exit as F1 team boss",
+      "title_fr": "Vasseur quitte Ferrari, le PDG explique",
+      "title_en": "Ferrari CEO explains Vasseur's exit",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMdw4Mg2/s6/frederic-vasseur-team-principa-2.jpg",
+      "published_at": "2026-12-16T17:24:23+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le PDG de Ferrari a expliqué la démission de Fred Vasseur, qui quittait le poste de directeur technique. L'annonce a surpris les médias lors du déjeuner de Noël à Maranello.",
+      "summary_en": "Ferrari's CEO explained Fred Vasseur's resignation, which had him leaving the team principal role. The announcement surprised the media during the Christmas lunch in Maranello."
+    },
+    {
+      "id": "c3882fac5083",
+      "title": "What Ferrari wants in its next F1 team boss: \"We need leadership, not big names\"",
+      "title_fr": "Ferrari cherche un chef, pas des noms de célébrités",
+      "title_en": "Ferrari seeks leadership, not big names for next team principal",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0ZqAlKN6/s6/charles-leclerc-ferrari-lewis-.jpg",
+      "published_at": "2026-12-16T17:07:40+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Benedetto Vigna, en poste intérimaire, a exprimé sa gratitude à Fred Vasseur lors du déjeuner de Noël de Ferrari. L'italien indique que la prochaine nomination sera axée sur la capacité de direction plutôt que sur les noms connus.",
+      "summary_en": "Benedetto Vigna, Ferrari's interim boss, thanked Fred Vasseur at the team's Christmas lunch. He said the next team principal will be chosen for leadership rather than celebrity status."
+    },
+    {
+      "id": "4024ab7fab2b",
+      "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
+      "title_fr": "Ferrari veut un chef d'équipe : 'Leadership avant célébrité'",
+      "title_en": "Ferrari seeks new team principal: 'Leadership over celebrity'",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVP44G0/s6/benedetto-vigna-ferrari-ceo-2.jpg",
+      "published_at": "2026-12-16T17:03:19+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Benedetto Vigna, en poste intérimaire, a exprimé sa gratitude envers Fred Vasseur lors du déjeuner de Noël de Ferrari à Maranello. La marque cherche désormais un chef d'équipe capable de fournir un leadership solide plutôt que des noms de célébrités.",
+      "summary_en": "Benedetto Vigna, Ferrari's interim boss, thanked Fred Vasseur at the team's Christmas lunch in Maranello. Ferrari is now looking for a new team principal who prioritises leadership over celebrity names."
+    },
+    {
+      "id": "926e31890734",
+      "title": "Ferrari reveals name and launch date for 2027 F1 car",
+      "title_fr": "Ferrari dévoile le nom et la date de lancement du SF-27",
+      "title_en": "Ferrari announces SF-27 name and launch date",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyZq56/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": "2026-12-16T17:01:03+00:00",
+      "race_id": "italy",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Ferrari a nommé son prochain monstre de Formule 1 SF-27 et a fixé la date de lancement au 17 février à Maranello. Le directeur général Benedetto Vigna a annoncé la décision lors du déjeuner de Noël de la Scuderia.",
+      "summary_en": "Ferrari named its 2027 Formula 1 car SF-27 and set its launch for 17 February in Maranello. CEO Benedetto Vigna announced the decision during the Scuderia's Christmas lunch with selected media."
+    },
+    {
+      "id": "8c35dfa76118",
+      "title": "Ferrari reveals name and launch date for 2027 F1 car",
+      "title_fr": "Ferrari dévoile le nom et la date de lancement du SF-27",
+      "title_en": "Ferrari reveals name and launch date for 2027 F1 car",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdKWY/s6/lewis-hamilton-ferrari-2.jpg",
+      "published_at": "2026-12-16T17:00:02+00:00",
+      "race_id": "italy",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Ferrari a annoncé le nom de son prochain monoplane, le SF-27, et la date de son lancement, le 17 février, lors du déjeuner de Noël annuel à Maranello.",
+      "summary_en": "Ferrari announced the name of its 2027 car, the SF-27, and its launch date, February 17, during the annual Christmas lunch in Maranello."
+    },
+    {
+      "id": "94a2ff07d58a",
+      "title": "Cadillac F1 owners cleared from criminal investigation in United States",
+      "title_fr": "Cadillac F1 : Mark Walter libéré d’une enquête criminelle aux États‑Unis",
+      "title_en": "Cadillac F1: Mark Walter cleared of U.S. criminal investigation",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyOEq6/s6/sergio-perez-cadillac-racing.jpg",
+      "published_at": "2026-12-16T16:53:58+00:00",
+      "race_id": "usa",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Mark Walter, actionnaire de Cadillac Formula 1, n’est plus l’objet d’une enquête pour fraude liée à ses compagnies d’assurance. La décision vient après une action collective déposée en Floride.",
+      "summary_en": "Mark Walter, shareholder of Cadillac Formula 1, is no longer the subject of a fraud investigation involving his insurance companies. The ruling follows a class‑action lawsuit filed in Florida."
+    },
+    {
+      "id": "47919cbb2a49",
+      "title": "Cadillac F1 owners cleared from criminal investigation in United States",
+      "title_fr": "Cadillac F1 libéré d'une enquête criminelle aux États-Unis",
+      "title_en": "Cadillac F1 owners cleared of criminal investigation in the United States",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXywp56/s6/sergio-perez-cadillac-racing-2.jpg",
+      "published_at": "2026-12-16T16:49:01+00:00",
+      "race_id": "usa",
+      "category": "breaking",
+      "tags": [
+        "breaking"
+      ],
+      "importance": 92,
+      "is_breaking": true,
+      "summary_fr": "Mark Walter, actionnaire de Cadillac Formula 1, n'est plus l'objet d'une enquête pour fraude entre ses compagnies d'assurance. La plainte collective déposée en Floride a été abandonnée.",
+      "summary_en": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of a fraud investigation involving his insurance companies. The class‑action lawsuit filed in Florida has been dropped."
+    },
     {
       "id": "48597ee74e2a",
       "title": "Lando Norris: Mercedes will remain the team to beat in F1 2027",
@@ -628,139 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le directeur technique d'McLaren, Andrea Stella, a salué le travail personnel d'Oscar Piastri, qui a obtenu trois podiums consécutifs à la fin de la saison. Le pilote australien a montré son potentiel malgré un début difficile.",
       "summary_en": "McLaren's team principal Andrea Stella praised Oscar Piastri's self‑driven effort, which led to three consecutive podiums late in the season. The Australian driver demonstrated his potential after a tough start."
-    },
-    {
-      "id": "2de1c1da6d61",
-      "title": "Featured Comment: If Ferrari hire Horner, would Hamilton be happy? | Brief",
-      "title_fr": "Hamilton se demande si Horner à Ferrari le satisferait",
-      "title_en": "Hamilton wonders if Horner at Ferrari would satisfy him",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/14/featured-comment-if-ferrari-hire-horner-would-hamilton-be-happy/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2022/03/racefansdotnet-21-12-12-14-55-40-4.jpg",
-      "published_at": "2026-12-14T17:16:04+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Hamilton se questionne sur l’impact d’un Horner à la tête de Ferrari. Il se demande si cette nomination le rendrait heureux.",
-      "summary_en": "Hamilton wonders whether a Horner-led Ferrari would make him happy. He questions the impact of such a change on his satisfaction."
-    },
-    {
-      "id": "fc75fcbd14e2",
-      "title": "Max Verstappen reveals F1 retirement mindset after Marc Marquez's shock MotoGP exit",
-      "title_fr": "Verstappen évoque son futur départ après l'exit de Marquez",
-      "title_en": "Verstappen talks retirement mindset after Marquez's exit",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-on-f1-retirement-will-know-when-its-the-right-time/10882822/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7Aq7y6/s6/max-verstappen-red-bull-racing-a10882822-b707-2.jpg",
-      "published_at": "2026-12-14T16:59:12+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le champion Max Verstappen n'a pas encore défini comment il quittera la F1, mais il dira qu'il saura quand le moment sera venu, suivant l'exemple de Marc Marquez.",
-      "summary_en": "Max Verstappen says he hasn't decided how he'll retire from F1 yet, but he'll know when the right moment comes, following Marc Marquez's example."
-    },
-    {
-      "id": "0a38fd9ce6e1",
-      "title": "Spotlight: Brown addresses McLaren’s fans in annual end-of-season open letter | Brief",
-      "title_fr": "Brown s'adresse aux fans de McLaren dans sa lettre annuelle",
-      "title_en": "Brown addresses McLaren fans in annual open letter",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/14/spotlight-brown-addresses-mclarens-fans-in-annual-end-of-season-open-letter/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-09-12-17-04-36-1-2294884329.jpg",
-      "published_at": "2026-12-14T16:32:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Zak Brown a publié sa lettre annuelle aux supporters de McLaren, rappelant les objectifs de l'équipe pour la saison prochaine et remerciant les fans pour leur soutien.",
-      "summary_en": "Zak Brown released his annual open letter to McLaren fans, outlining the team's goals for next season and thanking supporters for their continued backing."
-    },
-    {
-      "id": "64665b6fb182",
-      "title": "Lewis Hamilton and Charles Leclerc clashes a factor in Fred Vasseur's Ferrari exit, says F1 pundit",
-      "title_fr": "Clashes entre Hamilton et Leclerc expliquent le départ de Vasseur",
-      "title_en": "Hamilton-Leclerc clashes factor in Vasseur's Ferrari exit",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-clashes-a-factor-in-fred-vasseurs-ferrari-exit-says-f1-pundit/10882808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgP87yY/s6/charles-leclerc-ferrari-lewis-a10882808-b704-2.jpg",
-      "published_at": "2026-12-14T16:22:29+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Les affrontements répétés entre Lewis Hamilton et Charles Leclerc ont contribué à la décision de Fred Vasseur de quitter son poste de directeur de l’équipe Ferrari. Vasseur a démissionné après quatre ans, Benedetto Vigna l’a remplacé temporairement.",
-      "summary_en": "Repeated clashes between Lewis Hamilton and Charles Leclerc helped prompt Fred Vasseur's resignation as Ferrari team principal. Vasseur stepped down after four years, with CEO Benedetto Vigna taking over on an interim basis."
-    },
-    {
-      "id": "6aa9ff249986",
-      "title": "How Rafael Nadal helped Isack Hadjar understand his competitive F1 mindset",
-      "title_fr": "Hadjar révèle l'influence de Nadal sur sa mentalité de pilote",
-      "title_en": "Hadjar credits Nadal for shaping his competitive mindset",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/isack-hadjar-admits-hes-more-addicted-to-competition-than-driving-an-f1-car-inspired-by-rafael-nadal/10882102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7v5Ba6/s6/isack-hadjar-red-bull-racing-a10882102-b707-2.jpg",
-      "published_at": "2026-12-14T15:48:24+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar, pilote de Red Bull Racing, explique que le champion de tennis Rafael Nadal l'a aidé à comprendre son état d'esprit compétitif. Il affirme être plus accro à la compétition qu'à la conduite.",
-      "summary_en": "Isack Hadjar, Red Bull Racing driver, says tennis champion Rafael Nadal helped him grasp his competitive mindset. He claims to be more addicted to competition than to driving an F1 car."
-    },
-    {
-      "id": "14ff308df4c9",
-      "title": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal?",
-      "title_fr": "Ferrari cherche son nouveau directeur d'équipe après la démission de Vasseur",
-      "title_en": "Ferrari searches for new team principal after Vasseur's resignation",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/254qaPD0/s6/christian-horner-team-principa.jpg",
-      "published_at": "2026-12-14T13:44:47+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Ferrari a annoncé la démission immédiate de Fred Vasseur et le PDG Benedetto Vigna assumera le rôle intérimaire pendant la recherche d'un nouveau directeur d'équipe.",
-      "summary_en": "Ferrari announced Fred Vasseur’s immediate resignation, with CEO Benedetto Vigna stepping in as interim team principal while the search for a new leader continues."
-    },
-    {
-      "id": "162a860be5ae",
-      "title": "Why Fred Vasseur’s exit alone won’t change Ferrari’s fortunes in F1",
-      "title_fr": "Vasseur quitte Ferrari, l'impact reste limité",
-      "title_en": "Vasseur leaves Ferrari, impact remains limited",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-fred-vasseurs-exit-alone-wont-change-ferraris-fortunes-in-f1/10882744/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNyVQ0/s6/lewis-hamilton-ferrari-2.jpg",
-      "published_at": "2026-12-14T12:25:56+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "La démission de Fred Vasseur de la direction de Ferrari ne suffit pas à transformer la performance de l'équipe. Les dirigeants soulignent que les problèmes sont plus profonds que les changements de personnel.",
-      "summary_en": "Fred Vasseur’s resignation from Ferrari’s team leadership does not automatically change the team’s fortunes. Management stresses that deeper issues, beyond personnel changes, are at play."
     }
   ]
 }
