@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-16T09:30:10Z",
+  "last_updated": "2026-12-16T12:31:11Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "cbf680145d0f",
+      "title": "Wolff on why he doesn’t like F1 team orders: 'It puts a shadow onto a championship'",
+      "title_fr": "Wolff dénonce les ordres d'équipe, « ça ternit le championnat »",
+      "title_en": "Wolff criticises team orders, says they tarnish the championship",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdwQvVY/s6/andrea-kimi-antonelli-mercedes-2.jpg",
+      "published_at": "2026-12-16T11:15:09+00:00",
+      "race_id": "qatar",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff, directeur de Mercedes, a déclaré que les ordres d'équipe nuisent à l'esprit de la compétition, après que son équipe ait imposé une 1-2 à Lusail. Il a interviendrait dès le quatrième tour.",
+      "summary_en": "Mercedes team principal Toto Wolff said team orders cast a shadow over the championship, after his team enforced a 1-2 at Lusail. He intervened as early as lap four."
+    },
+    {
+      "id": "893e24ecfedb",
+      "title": "Toto Wolff dislikes team orders: “That shines a shadow onto a championship”",
+      "title_fr": "Wolff dénonce les ordres d'équipe au Qatar",
+      "title_en": "Wolff criticises team orders at Qatar",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EKkwY/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": "2026-12-16T11:04:03+00:00",
+      "race_id": "qatar",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Toto Wolff a dénoncé les ordres d'équipe lors du Grand Prix du Qatar, affirmant que cela ternit le championnat. Il a interrompu l'échange entre Russell et Antonelli dès le quatrième tour.",
+      "summary_en": "Toto Wolff slammed team orders at the Qatar Grand Prix, saying they cast a shadow over the championship. He intervened on lap four to secure a 1-2, ending Russell's push on Antonelli."
+    },
+    {
+      "id": "c92aac9244e5",
+      "title": "Why Ferrari's deficit in F1 is not just about power",
+      "title_fr": "Déficit de Ferrari en Formule 1 : pas seulement la puissance",
+      "title_en": "Ferrari's deficit in F1 is not just about power",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NoL3v0/s6/charles-leclerc-ferrari-lando-.jpg",
+      "published_at": "2026-12-16T09:37:13+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton affirme que Ferrari aurait pu gagner le championnat du monde si son unité de puissance était meilleure, un avis partagé par plusieurs concurrents. Lando Norris a même suggéré que la Scuderia aurait embarrassé l'opposition avec un moteur compétitif.",
+      "summary_en": "Lewis Hamilton says Ferrari could have won the 2026 World Championship if its power unit had been better, a view shared by several rivals. Lando Norris even suggested the Scuderia would have embarrassed the opposition with a more competitive engine."
+    },
     {
       "id": "bf23481ecd3b",
       "title": "Domenicali claims he is “protecting the sport” in letter to Formula 1 fans | Formula 1",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Fred Vasseur a quitté Ferrari, évoquant la saison 2027 et Lewis Hamilton, avant de démissionner. La société a accepté sa démission, Benedetto Vigna prenant la relève.",
       "summary_en": "Fred Vasseur left Ferrari after discussing the 2027 season and Lewis Hamilton, before resigning. The team accepted his resignation, with CEO Benedetto Vigna stepping in."
-    },
-    {
-      "id": "5285137ace4c",
-      "title": "Did Fred Vasseur really make Ferrari better than his predecessors?",
-      "title_fr": "Vasseur quitte Ferrari après quatre ans à la tête",
-      "title_en": "Vasseur leaves Ferrari after four years at helm",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/did-fred-vasseur-really-make-ferrari-better-than-his-predecessors/10882720/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdwZJzY/s6/frederic-vasseur-ferrari.jpg",
-      "published_at": "2026-12-14T10:52:59+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Fred Vasseur, principal de l'équipe Ferrari depuis le 13 décembre 2022, a annoncé son départ le 14 décembre 2026, succédant à Mattia Binotto. La Scuderia cherche désormais un nouveau dirigeant pour relancer la performance.",
-      "summary_en": "Fred Vasseur, Ferrari's team principal since December 13, 2022, announced his departure on December 14, 2026, succeeding Mattia Binotto. The Scuderia is now searching for a new leader to revive its performance."
-    },
-    {
-      "id": "d6ac033300b0",
-      "title": "Kim Kardashian addresses Martin Brundle Monaco GP encounter and Kimi Antonelli towel controversy",
-      "title_fr": "Kim Kardashian évoque son premier GP à Monaco et la serviette de Kimi Antonelli",
-      "title_en": "Kim Kardashian discusses her first Monaco GP and Kimi Antonelli's towel",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/kim-kardashian-addresses-martin-brundle-monaco-gp-encounter-and-kimi-antonelli-towel-controversy/10882718/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YXypLXd6/s6/kim-kardashian-in-parc-ferme-a10882718-b708-2.jpg",
-      "published_at": "2026-12-14T10:38:24+00:00",
-      "race_id": "monaco",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Kim Kardashian a assisté au Grand Prix de Monaco pour soutenir Lewis Hamilton. Elle a évoqué son premier contact avec Martin Brundle et l'utilisation de la serviette de Kimi Antonelli.",
-      "summary_en": "Kim Kardashian attended the Monaco Grand Prix to support Lewis Hamilton. She talked about her first encounter with Martin Brundle and the use of Kimi Antonelli's towel."
-    },
-    {
-      "id": "59a6a726348e",
-      "title": "Vasseur resigns as Ferrari team boss after difficult season",
-      "title_fr": "Vasseur quitte Ferrari",
-      "title_en": "Vasseur resigns from Ferrari",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c493/live/c0f3a940-f7a3-11f1-b770-bfef53247cca.jpg",
-      "published_at": "2026-12-14T10:08:56+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Frédéric Vasseur a démissionné immédiatement en tant que directeur technique de Ferrari après une saison difficile.",
-      "summary_en": "Frédéric Vasseur steps down as Ferrari team principal with immediate effect after a tough season."
     }
   ]
 }
