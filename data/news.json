@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-16T00:27:25Z",
+  "last_updated": "2026-12-16T03:28:20Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "c689bb476814",
+      "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
+      "title_fr": "Villeneuve critique Hamilton et Leclerc pour la chute de Ferrari",
+      "title_en": "Villeneuve blames Hamilton and Leclerc for Ferrari's collapse",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXylA46/s6/charles-leclerc-ferrari-lewis-a10882942-b704-2.jpg",
+      "published_at": "2026-12-16T00:40:18+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Jacques Villeneuve accuse Lewis Hamilton et Charles Leclerc d'avoir provoqué la chute de Ferrari en 2026, tout en rejetant la responsabilité exclusive de Fred Vasseur.",
+      "summary_en": "Jacques Villeneuve accuses Lewis Hamilton and Charles Leclerc of causing Ferrari's 2026 collapse, while rejecting Fred Vasseur's sole responsibility."
+    },
+    {
+      "id": "484153c01d8d",
+      "title": "Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit",
+      "title_fr": "Hamilton conserve option 2028 chez Ferrari malgré le départ de Vasseur",
+      "title_en": "Hamilton keeps 2028 Ferrari option despite Vasseur's exit",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10882944-b704-2.jpg",
+      "published_at": "2026-12-16T00:30:16+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Après la démission soudaine de Fred Vasseur, Lewis Hamilton garde une option unilatérale pour 2028 chez Ferrari, selon Martin Brundle.",
+      "summary_en": "Following Fred Vasseur's sudden resignation, Lewis Hamilton retains a unilateral 2028 option with Ferrari, Martin Brundle reports."
+    },
     {
       "id": "82bec7ba190a",
       "title": "Cadillac F1 overhaul continues as  Marc Hynes and Pat Symonds leave",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Frédéric Vasseur a démissionné de son poste de directeur technique de Ferrari pour des raisons personnelles, avec effet immédiat.",
       "summary_en": "Frédéric Vasseur has resigned as Ferrari's team principal for personal reasons, effective immediately."
-    },
-    {
-      "id": "7ad2c2f01e7a",
-      "title": "Aston Martin cancels deal with “global partner” Ondas after less than a month | Formula 1",
-      "title_fr": "Aston Martin annule son partenariat avec Ondas",
-      "title_en": "Aston Martin cancels deal with Ondas",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/14/aston-martin-cancels-deal-with-global-partner-ondas-after-less-than-a-month/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/aston-martin-odas.jpg",
-      "published_at": "2026-12-14T08:46:16+00:00",
-      "race_id": null,
-      "category": "breaking",
-      "tags": [
-        "breaking"
-      ],
-      "importance": 92,
-      "is_breaking": true,
-      "summary_fr": "Aston Martin a annulé son accord de sponsoring avec le fabricant israélien d’armes Ondas après des critiques publiques et le départ de certains employés.",
-      "summary_en": "Aston Martin has cancelled its sponsorship deal with Israeli arms manufacturer Ondas after public criticism and the resignation of some staff."
-    },
-    {
-      "id": "00792c88ded7",
-      "title": "Antonelli’s record-breaking F1 campaign in numbers",
-      "title_fr": "Antonelli brise le record de pole à Shanghai",
-      "title_en": "Antonelli breaks pole record at Shanghai",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/63Qa3m72/s6/lewis-hamilton-ferrari-max-ver.jpg",
-      "published_at": "2026-12-14T08:11:25+00:00",
-      "race_id": "china",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Kimi Antonelli, 19 ans, a établi un nouveau record de pole à Shanghai, battant Sebastian Vettel. Le pilote italien est devenu le plus jeune pole de l’histoire de la F1.",
-      "summary_en": "Kimi Antonelli, 19, set a new pole record at Shanghai, beating Sebastian Vettel. The Italian driver became the youngest pole sitter in F1 history."
     }
   ]
 }
