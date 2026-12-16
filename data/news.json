@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-12-16T06:29:17Z",
+  "last_updated": "2026-12-16T09:30:10Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "bf23481ecd3b",
+      "title": "Domenicali claims he is “protecting the sport” in letter to Formula 1 fans | Formula 1",
+      "title_fr": "Domenicali affirme protéger le sport dans sa lettre aux fans",
+      "title_en": "Domenicali says he is protecting the sport in letter to fans",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/16/domenicali-claims-he-is-protecting-the-sport-in-letter-to-formula-1-fans/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/01/racefansdotnet-24-01-20-09-42-26-14-Stefano-Domenicali-at-the-Tokyo-event.jpg",
+      "published_at": "2026-12-16T09:28:08+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Stefano Domenicali, directeur de la F1, déclare dans une lettre aux fans qu’il protège le sport face aux critiques de manque d'authenticité. Il souligne l'importance de préserver l'intégrité de la compétition.",
+      "summary_en": "Stefano Domenicali, F1 chief, says in a letter to fans that he is protecting the sport amid criticism over lack of authenticity. He stresses the need to preserve the competition's integrity."
+    },
+    {
+      "id": "08f43b7d9aa7",
+      "title": "Spotlight: FIA president Ben Sulayem wants F1’s 12 team to come from China | Brief",
+      "title_fr": "FIA : Ben Sulayem réclame une équipe chinoise pour la F1",
+      "title_en": "FIA president Ben Sulayem calls for a Chinese team in F1",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/16/spotlight-fia-president-ben-sulayem-wants-f1s-12-team-to-come-from-china/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2024/04/racefansdotnet-7263419_HiRes.jpg",
+      "published_at": "2026-12-16T09:04:32+00:00",
+      "race_id": "china",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le président de la FIA, Ben Sulayem, affirme que la Formule 1 a besoin d’une équipe chinoise. Il souhaite que la douzième équipe provienne de Chine.",
+      "summary_en": "FIA president Ben Sulayem says Formula 1 needs a Chinese team. He wants the twelfth entry to come from China."
+    },
+    {
+      "id": "ac6eecd0a989",
+      "title": "Cadillac F1 overhaul continues as  Hynes and Symonds leave",
+      "title_fr": "Cadillac F1 perd Hynes et Symonds",
+      "title_en": "Cadillac F1 loses Hynes and Symonds",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
+      "published_at": "2026-12-16T08:13:10+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Les dirigeants Marc Hynes et Pat Symonds quittent l’équipe Cadillac, alors que Marcin Budkowski poursuit la refonte de la scuderie. La décision intervient avant le début de la saison 2026.",
+      "summary_en": "Cadillac F1 executives Marc Hynes and Pat Symonds have left the team as Marcin Budkowski continues its overhaul ahead of the 2026 season."
+    },
+    {
+      "id": "f87282f24668",
+      "title": "Piastri takes a step backwards as Norris is McLaren’s only race-winner in 2026 | 2026 F1 team mates head-to-head",
+      "title_fr": "Piastri recule alors que Norris reste le seul vainqueur de McLaren en 2026",
+      "title_en": "Piastri regresses as Norris remains McLaren’s sole winner in 2026",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/16/piastri-takes-a-step-backwards-as-norris-is-mclarens-only-race-winner-in-2026/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/07/racefansdotnet-21-07-26-15-39-10-1.jpg",
+      "published_at": "2026-12-16T07:15:43+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri a vu son progrès s’inverser, tandis que Lando Norris reste le seul pilote de McLaren à remporter une course en 2026, faute de performances satisfaisantes de la voiture.",
+      "summary_en": "Oscar Piastri’s progress has reversed, while Lando Norris remains McLaren’s only race winner in 2026, hampered by the car’s lack of performance."
+    },
     {
       "id": "c689bb476814",
       "title": "Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Frédéric Vasseur a démissionné immédiatement en tant que directeur technique de Ferrari après une saison difficile.",
       "summary_en": "Frédéric Vasseur steps down as Ferrari team principal with immediate effect after a tough season."
-    },
-    {
-      "id": "9a5cc8522aa8",
-      "title": "Ferrari to name Fred Vasseur's successor before 2027 season as team principal steps down",
-      "title_fr": "Ferrari accepte la démission de Vasseur, recherche un successeur",
-      "title_en": "Ferrari accepts Vasseur's resignation, seeks successor",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/ferrari-to-name-fred-vasseurs-successor-before-2027-season-as-team-principal-steps-down/10882697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPdjJ0/s6/fred-vasseur-ferrari-a10882697-b704-2.jpg",
-      "published_at": "2026-12-14T09:31:11+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 88,
-      "is_breaking": true,
-      "summary_fr": "La Scuderia Ferrari a accepté la démission immédiate de Fred Vasseur, son directeur d'équipe. Le PDG Benedetto Vigna assume temporairement les fonctions, tandis que la recherche d'un nouveau chef d'équipe débute.",
-      "summary_en": "Ferrari has accepted the immediate resignation of team principal Fred Vasseur. CEO Benedetto Vigna is taking interim charge while the search for a new team boss begins."
-    },
-    {
-      "id": "ab235ef260da",
-      "title": "Vasseur resigns as Ferrari F1 team principal",
-      "title_fr": "Vasseur démissionne de Ferrari",
-      "title_en": "Vasseur resigns as Ferrari team principal",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-2.jpg",
-      "published_at": "2026-12-14T09:26:22+00:00",
-      "race_id": null,
-      "category": "breaking",
-      "tags": [
-        "breaking"
-      ],
-      "importance": 92,
-      "is_breaking": true,
-      "summary_fr": "Fred Vasseur a démissionné de son poste de directeur de l'équipe Ferrari, effectif immédiatement après quatre ans à la tête de l'écurie. La société nommera un intérim et recherchera un successeur avant la saison 2027.",
-      "summary_en": "Fred Vasseur has resigned as Ferrari team principal, effective immediately after four years at the helm. Ferrari will appoint an interim and seek a successor before the 2027 season."
-    },
-    {
-      "id": "efdd6eedfb64",
-      "title": "Fred Vasseur resigns from Ferrari F1 team principal role",
-      "title_fr": "Vasseur démissionne de Ferrari, Benedetto Vigna prend les rênes",
-      "title_en": "Vasseur resigns from Ferrari, Vigna steps in",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YXypjp76/s6/frederic-vasseur-ferrari.jpg",
-      "published_at": "2026-12-14T09:25:07+00:00",
-      "race_id": null,
-      "category": "breaking",
-      "tags": [
-        "breaking"
-      ],
-      "importance": 92,
-      "is_breaking": true,
-      "summary_fr": "Fred Vasseur a démissionné immédiatement de son poste de directeur de l'équipe Ferrari après quatre ans à la tête de la Scuderia. Le PDG Benedetto Vigna assumera les fonctions provisoires pendant la recherche d'un successeur.",
-      "summary_en": "Fred Vasseur resigned immediately from his role as Ferrari team principal after four years at the helm. CEO Benedetto Vigna will take interim duties while the team searches for a successor."
-    },
-    {
-      "id": "a03c3e02434c",
-      "title": "Vasseur resigns as Ferrari team principal | Formula 1",
-      "title_fr": "Vasseur quitte Ferrari",
-      "title_en": "Vasseur resigns as Ferrari team principal",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/03/racefansdotnet-24-03-28-13-14-01-3-15-japan-gp-2026-saturday_fc656068-2f6e-488d-9bdb-98d3ab59490a.jpg",
-      "published_at": "2026-12-14T09:21:09+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Frédéric Vasseur a démissionné de son poste de directeur technique de Ferrari pour des raisons personnelles, avec effet immédiat.",
-      "summary_en": "Frédéric Vasseur has resigned as Ferrari's team principal for personal reasons, effective immediately."
     }
   ]
 }
