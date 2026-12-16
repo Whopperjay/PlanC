@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-16T12:31:11Z",
+  "last_updated": "2026-12-16T15:31:47Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "48597ee74e2a",
+      "title": "Lando Norris: Mercedes will remain the team to beat in F1 2027",
+      "title_fr": "Norris confie à Mercedes, mais McLaren peut le suivre",
+      "title_en": "Norris trusts Mercedes, but McLaren can keep pace",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6grQJz7Y/s6/lando-norris-mclaren-max-verst.jpg",
+      "published_at": "2026-12-16T15:00:04+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris estime que Mercedes restera la référence en 2027, tout en ayant confiance dans son équipe McLaren pour rivaliser avec champions. Le pilote souligne que la domination de Mercedes pourrait se réduire face à Ferrari, McLaren et Red Bull",
+      "summary_en": "Lando Norris believes Mercedes will remain the benchmark in 2027, yet he has confidence in his McLaren team to challenge the works. He notes Mercedes’ dominance could shrink against Ferrari, McLaren and Red Bull"
+    },
+    {
+      "id": "7310f7146b42",
+      "title": "Karun Chandhok reveals his \"favourite\" for Fred Vasseur replacement at Ferrari",
+      "title_fr": "Chandhok pointe Massimo Rivola pour Ferrari",
+      "title_en": "Chandhok backs Massimo Rivola for Ferrari chief",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGRDgY/s6/sebastian-vettel-red-bull-raci-a10882959-b704-2.jpg",
+      "published_at": "2026-12-16T12:53:37+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Karun Chandhok, ancien pilote de F1, a déclaré que Massimo Rivola, directeur d'Aprilia Racing, serait le candidat idéal pour succéder à Fred Vasseur à Ferrari.",
+      "summary_en": "Karun Chandhok, former F1 driver, said Massimo Rivola, Aprilia Racing CEO, would be the ideal candidate to replace Fred Vasseur at Ferrari."
+    },
     {
       "id": "cbf680145d0f",
       "title": "Wolff on why he doesn’t like F1 team orders: 'It puts a shadow onto a championship'",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "La démission de Fred Vasseur de la direction de Ferrari ne suffit pas à transformer la performance de l'équipe. Les dirigeants soulignent que les problèmes sont plus profonds que les changements de personnel.",
       "summary_en": "Fred Vasseur’s resignation from Ferrari’s team leadership does not automatically change the team’s fortunes. Management stresses that deeper issues, beyond personnel changes, are at play."
-    },
-    {
-      "id": "aa262d358d80",
-      "title": "Data: How often does Ferrari change team principals compared to its rivals? | Formula 1",
-      "title_fr": "Ferrari, quatre chefs d'équipe en cinq ans, à l'opposé de Mercedes",
-      "title_en": "Ferrari has had four team principals in five years, unlike Mercedes",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/14/data-how-often-does-ferrari-change-team-principals-compared-to-its-rivals/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/team-principals.jpg",
-      "published_at": "2026-12-14T11:50:46+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Ferrari a changé de chef d'équipe quatre fois en cinq ans, alors que Toto Wolff reste à Mercedes depuis longtemps. Cette instabilité soulève des questions sur la cohérence de l'équipe italienne.",
-      "summary_en": "Ferrari has switched team principals four times in five years, while Toto Wolff has remained at Mercedes for a long period. This instability raises questions about the Italian team's consistency."
-    },
-    {
-      "id": "4b01cb092a1e",
-      "title": "What Fred Vasseur said about 2027 and Lewis Hamilton before Ferrari resignation",
-      "title_fr": "Vasseur quitte Ferrari après avoir évoqué 2027 et Hamilton",
-      "title_en": "Vasseur resigns from Ferrari after discussing 2027 and Hamilton",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/what-fred-vasseur-said-about-2027-and-lewis-hamilton-before-ferrari-resignation/10882725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10882725-b704-2.jpg",
-      "published_at": "2026-12-14T10:58:43+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Fred Vasseur a quitté Ferrari, évoquant la saison 2027 et Lewis Hamilton, avant de démissionner. La société a accepté sa démission, Benedetto Vigna prenant la relève.",
-      "summary_en": "Fred Vasseur left Ferrari after discussing the 2027 season and Lewis Hamilton, before resigning. The team accepted his resignation, with CEO Benedetto Vigna stepping in."
     }
   ]
 }
