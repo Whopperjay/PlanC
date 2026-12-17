@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-17T12:42:30Z",
+  "last_updated": "2026-12-17T15:43:24Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "07364ad229ad",
+      "title": "Otmar Szafnauer flags two major roadblocks to Christian Horner taking over at Ferrari",
+      "title_fr": "Horner face à deux obstacles majeurs pour rejoindre Ferrari",
+      "title_en": "Horner faces two major roadblocks to joining Ferrari",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-flags-two-major-roadblocks-to-christian-horner-taking-over-at-ferrari/10883107/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/24QewOeY/s6/christian-horner-red-bull-raci-a10883107-b704-2.jpg",
+      "published_at": "2026-12-17T13:00:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Christian Horner, candidat évident pour le poste de directeur de Ferrari, se heurte à deux obstacles majeurs selon Otmar Szafnauer.",
+      "summary_en": "Christian Horner, the obvious choice to lead Ferrari, faces two major roadblocks according to Otmar Szafnauer."
+    },
+    {
+      "id": "91ded730f8b3",
+      "title": "Ferrari track engineering chief reportedly set to leave after Fred Vasseur exit",
+      "title_fr": "Togninalli quitte Ferrari après le départ de Vasseur",
+      "title_en": "Ferrari's Togninalli set to depart after Vasseur exit",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/ferrari-track-engineering-chief-reportedly-set-to-leave-after-fred-vasseur-exit/10883475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2eZg8gaY/s6/charles-leclerc-ferrari-lewis-a10883475-b704-2.jpg",
+      "published_at": "2026-12-17T12:58:12+00:00",
+      "race_id": "italy",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Matteo Togninalli, chef de l'ingénierie de piste chez Ferrari, devrait quitter l'équipe après le départ de Fred Vasseur, selon un site italien. L'annonce officielle pourrait attendre un nouveau directeur.",
+      "summary_en": "Ferrari's track engineering chief Matteo Togninalli is set to leave after Fred Vasseur's exit, AutoRacer reports. The official announcement may wait for a new team principal or the new year."
+    },
     {
       "id": "a27ca3490e24",
       "title": "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen's Abu Dhabi 2021 title",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Après la démission soudaine de Fred Vasseur, Lewis Hamilton garde une option unilatérale pour 2028 chez Ferrari, selon Martin Brundle.",
       "summary_en": "Following Fred Vasseur's sudden resignation, Lewis Hamilton retains a unilateral 2028 option with Ferrari, Martin Brundle reports."
-    },
-    {
-      "id": "82bec7ba190a",
-      "title": "Cadillac F1 overhaul continues as  Marc Hynes and Pat Symonds leave",
-      "title_fr": "Cadillac F1 se sépare de Hynes et Symonds",
-      "title_en": "Cadillac F1 loses Hynes and Symonds",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6n7ApNl0/s6/marc-hynes-cadillac-f1-team-ch.jpg",
-      "published_at": "2026-12-15T19:46:11+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Les dirigeants Marc Hynes et Pat Symonds quittent l'équipe Cadillac F1 alors que Marcin Budkowski poursuit son réaménagement. Le directeur de course se prépare à la saison 2026.",
-      "summary_en": "Cadillac F1 executives Marc Hynes and Pat Symonds have left the team as Marcin Budkowski continues his overhaul ahead of the 2026 season."
-    },
-    {
-      "id": "2c6e0bfb3df6",
-      "title": "Verstappen race engineer Lambiase to join McLaren in July",
-      "title_fr": "Lambiase, ancien ingénieur de course de Verstappen, rejoint McLaren",
-      "title_en": "Lambiase, former Verstappen race engineer, joins McLaren",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cq0l3dnrw3ngo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1c2/live/90626e00-f8a8-11f1-94a5-a7bbb50a8a75.jpg",
-      "published_at": "2026-12-15T17:35:05+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "McLaren a conclu un accord pour que Gianpiero Lambiase, l'ancien ingénieur de course de Max Verstappen, rejoigne l'équipe en tant que directeur de course à partir du 1er juillet.",
-      "summary_en": "McLaren has struck a deal with Red Bull for former Max Verstappen race engineer Gianpiero Lambiase to join the team as chief racing officer on 1 July."
     }
   ]
 }
