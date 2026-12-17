@@ -1,7 +1,197 @@
 {
-  "last_updated": "2026-12-17T06:35:35Z",
+  "last_updated": "2026-12-17T09:39:04Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "344c1ef25047",
+      "title": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
+      "title_fr": "Hulkenberg enfin dans les points à Budapest",
+      "title_en": "Hulkenberg finally scores points at Budapest",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyaMq6/s6/top-50-2026-dotcom49.jpg",
+      "published_at": "2026-12-17T08:30:27+00:00",
+      "race_id": "hungary",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Nico Hulkenberg a franchi la barre des points lors du Grand Prix d'Hongrie, après une saison marquée par des problèmes de fiabilité et des démarrages lents. Le pilote allemand a enfin brisé son déficit de points.",
+      "summary_en": "Nico Hulkenberg finally broke into the points at the Hungarian Grand Prix after a season hampered by reliability issues and slow starts. The German driver ended his points drought."
+    },
+    {
+      "id": "21109c86374b",
+      "title": "Autosport Top 50 of 2026: #40 Gabriel Bortoleto",
+      "title_fr": "Bortoleto 40e place du Top 50 2026",
+      "title_en": "Bortoleto 40th in 2026 Top 50",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68VwXBX2/s6/top-50-2026-dotcom40.jpg",
+      "published_at": "2026-12-17T08:27:32+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Gabriel Bortoleto, pilote Audi, a terminé neuvième à Melbourne avant de rester en dehors du top 10 la plupart de la saison. Il a obtenu deux huitièmes consécutifs à Silverstone et Spa, battant Arvid Lindblad.",
+      "summary_en": "Gabriel Bortoleto, Audi's driver, finished ninth in Melbourne before spending most of the season outside the top ten. He secured back-to-back eighth places at Silverstone and Spa, out-scoring Arvid Lindblad."
+    },
+    {
+      "id": "f133fb174442",
+      "title": "Autosport Top 50 of 2026: #31 Rafael Camara",
+      "title_fr": "Camara, 31e du Top 50 2026",
+      "title_en": "Camara ranks 31st in Autosport Top 50 2026",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDr4p0/s6/top-50-2026-dotcom31.jpg",
+      "published_at": "2026-12-17T08:23:16+00:00",
+      "race_id": "monaco",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Rafael Camara, 31e du Top 50 2026, a obtenu cinq pole positions et a toujours qualifié dans le top six. Sa victoire à Spa a marqué son parcours, malgré des erreurs en combat roue à roue.",
+      "summary_en": "Rafael Camara, ranked 31st in Autosport's Top 50 2026, secured five pole positions and never qualified outside the top six. His Spa win stood out, though wheel‑to‑wheel mistakes cost him in Montreal, Monaco and Madrid."
+    },
+    {
+      "id": "6350364920c3",
+      "title": "Autosport Top 50 of 2026: #29 Oscar Piastri",
+      "title_fr": "Piastri, l'ombre de l'Australie",
+      "title_en": "Piastri, the shadow of Australia",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0arE4Aw2/s6/top-50-2026-dotcom29.jpg",
+      "published_at": "2026-12-17T08:22:21+00:00",
+      "race_id": null,
+      "category": "accident",
+      "tags": [
+        "accident"
+      ],
+      "importance": 90,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri a connu une saison mystérieuse, marquée par une poussée de couple inattendue qui l'a fait heurter la barrière en Australie, empêchant même le départ de sa course d'accueil. Le MCL40 souffre de problèmes de maniabilité.",
+      "summary_en": "Oscar Piastri had a mysterious season, highlighted by an unexpected torque surge that sent him into the barrier in Australia, preventing him from even starting his home race. The MCL40 suffers from handling issues."
+    },
+    {
+      "id": "505503cbe5c9",
+      "title": "Autosport Top 50 of 2026: #25 Ollie Bearman",
+      "title_fr": "Bearman brille en 2026, 5e à Shanghai",
+      "title_en": "Bearman shines in 2026, 5th in Shanghai",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDrZl0/s6/top-50-2026-dotcom25.jpg",
+      "published_at": "2026-12-17T08:20:12+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Ollie Bearman a été l'un des points lumineux du début de saison 2026, terminant septième à Albert Park puis cinquième à Shanghai, battant Pierre Gasly.",
+      "summary_en": "Ollie Bearman was one of the brightest lights of the opening 2026 season, finishing seventh at Albert Park and fifth in Shanghai, beating Pierre Gasly."
+    },
+    {
+      "id": "c8184122161f",
+      "title": "Autosport Top 50 of 2026: #24 Arvid Lindblad",
+      "title_fr": "Lindblad 24e au Top 50 2026",
+      "title_en": "Lindblad 24th in 2026 Top 50",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-24-arvid-lindblad/10883231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVP4JG0/s6/top-50-2026-dotcom24.jpg",
+      "published_at": "2026-12-17T08:20:02+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Arvid Lindblad, le rookie britannique, a marqué la saison 2026 en terminant huitième à Melbourne et en accumulant des points constants. Il se retrouve 24e dans le Top 50 d'Autosport.",
+      "summary_en": "Arvid Lindblad, the rookie from Britain, made an immediate impact in 2026, finishing eighth in Melbourne and consistently scoring points. He is ranked 24th in Autosport's Top 50."
+    },
+    {
+      "id": "6b8038e72d91",
+      "title": "Autosport Top 50 of 2026: #22 Pierre Gasly",
+      "title_fr": "Gasly 22e du Top 50 2026",
+      "title_en": "Gasly 22nd in Autosport Top 50 2026",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-22-pierre-gasly/10883239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9Ek8KY/s6/top-50-2026-dotcom22.jpg",
+      "published_at": "2026-12-17T08:19:11+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Pierre Gasly se classe 22e dans le Top 50 2026 d'Autosport, après une saison pleine de hauts et de bas. Sa voiture a montré une efficacité remarquable en ligne droite, mais a parfois raté la course.",
+      "summary_en": "Pierre Gasly finishes 22nd in Autosport's 2026 Top 50 after a season of highs and lows. His car showed remarkable straight-line efficiency, yet it sometimes fell short on the track."
+    },
+    {
+      "id": "4533fa262d62",
+      "title": "Autosport Top 50 of 2026: #19 Isack Hadjar",
+      "title_fr": "Isack Hadjar, rival de Verstappen, dans le Top 50 2026",
+      "title_en": "Isack Hadjar, Verstappen’s rival, in the 2026 Top 50",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-19-isack-hadjar/10883250/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lN1OX2/s6/top-50-2026-dotcom19.jpg",
+      "published_at": "2026-12-17T08:18:08+00:00",
+      "race_id": "monaco",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar, promu dans l’équipe Red Bull dès sa deuxième saison, a rivalisé avec Max Verstappen grâce à un rythme de qualification exceptionnel. Il a brillé malgré trois absences pour blessure et a obtenu un podium à Monaco, puis réattribué.",
+      "summary_en": "Isack Hadjar, promoted to Red Bull in his second season, has matched Max Verstappen thanks to exceptional qualifying pace. Despite missing three races due to injury, he secured a podium at Monaco, initially taken away then reinstated."
+    },
+    {
+      "id": "ab687777e4f5",
+      "title": "Autosport Top 50 of 2026: #13 George Russell",
+      "title_fr": "Russell, 13e du Top 50 2026",
+      "title_en": "Russell, 13th in Autosport Top 50 2026",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-13-george-russell/10883279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8Z4Jw2/s6/top-50-2026-dotcom13.jpg",
+      "published_at": "2026-12-17T08:16:35+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "George Russell, favori de départ pour le championnat 2026, voit sa saison s'effondrer sous la pluie de malchance : déploiement de voiture de sécurité, pannes moteur et erreurs de stratégie. Le règlement ne lui convient pas.",
+      "summary_en": "George Russell, 2026 championship favourite, saw his season unravel with bad luck: a safety car deployment after a pit stop in Japan, engine failures in Barcelona and Sepang, and opening‑lap glitches in Belgium and Mexico. The rules didn't suit him."
+    },
+    {
+      "id": "f5be93127a6e",
+      "title": "Autosport Top 50 of 2026: #11 Liam Lawson",
+      "title_fr": "Liam Lawson, renaissance de carrière, parmi les 50 meilleurs",
+      "title_en": "Liam Lawson, career renaissance, tops Autosport 2026 list",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-11-liam-lawson/10883283/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbkj12/s6/top-50-2026-dotcom11.jpg",
+      "published_at": "2026-12-17T08:15:52+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Après son départ de Red Bull, Liam Lawson a redéfini sa carrière en 2026, se hissant parmi les meilleurs pilotes. Sa performance constante a fait de lui l'un des 11 premiers de la liste Autosport.",
+      "summary_en": "After being dropped from Red Bull, Liam Lawson reinvented himself in 2026, becoming one of the top performers. His consistent excellence earned him a spot among the top 11 on Autosport's list."
+    },
     {
       "id": "c6ee90a37430",
       "title": "On This Day: Ben Sulayem wins FIA president election | Brief",
@@ -571,196 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Lewis Hamilton a publié un message de remerciement après la démission de Fred Vasseur, principal de l’équipe Ferrari. Le champion souligne son rôle dans son ascension vers la Formule 1.",
       "summary_en": "Lewis Hamilton issued a statement thanking Fred Vasseur after his resignation as Ferrari's team principal. The seven-time world champion praised Vasseur's role in his rise to Formula 1."
-    },
-    {
-      "id": "3da0ed39693a",
-      "title": "Wolff: Antonelli being F1 champion should aid Russell's \"mindset\" in 2027",
-      "title_fr": "Wolff : Antonelli champion, un atout pour Russell en 2027",
-      "title_en": "Wolff: Antonelli champion gives Russell a boost for 2027",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/wolff-antonelli-being-f1-champion-should-help-russell-in-f1-2027/10882951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AVVDY/s6/george-russell-mercedes-andrea-2.jpg",
-      "published_at": "2026-12-15T14:13:12+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff soutient George Russell en affirmant que le fait d’avoir un champion comme Kimi Antonelli en 2026 facilitera son état d’esprit pour la saison 2027. Antonelli a remporté le titre avec quatre manches restantes.",
-      "summary_en": "Toto Wolff backs George Russell, saying Kimi Antonelli’s 2026 championship will make it easier for Russell’s mindset in 2027. Antonelli won the title with four races to spare."
-    },
-    {
-      "id": "555bad4cea2e",
-      "title": "Social media: Hamilton pays tribute to Vasseur after his Ferrari exit | Brief",
-      "title_fr": "Hamilton rend hommage à Vasseur après son départ de Ferrari",
-      "title_en": "Hamilton pays tribute to Vasseur after his Ferrari exit",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/15/social-media-hamilton-pays-tribute-to-vasseur-after-his-ferrari-exit/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2025/03/racefansdotnet-24-03-22-04-07-00-3-250322_R02_CHINA_DP_EA019729_2326045b-c22d-4e75-9e19-d1713d584c32.jpg",
-      "published_at": "2026-12-15T14:09:48+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a salué l’aide de Charles Vasseur, qui quitte Ferrari, en déclarant que son histoire ne serait pas la même sans lui. Le pilote Aston Martin exprime sa gratitude.",
-      "summary_en": "Lewis Hamilton praised Charles Vasseur, who is leaving Ferrari, saying his story wouldn't be the same without him. The Aston Martin driver expressed his gratitude."
-    },
-    {
-      "id": "07753b454c09",
-      "title": "Toto Wolff: F1 2027 should be \"much easier\" for George Russell now Kimi Antonelli is champion",
-      "title_fr": "Wolff soutient Russell après la victoire de Kimi Antonelli",
-      "title_en": "Wolff backs Russell after Antonelli's championship",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YN7vzV46/s6/george-russell-mercedes-andrea.jpg",
-      "published_at": "2026-12-15T14:00:10+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Mercedes a déclaré que la saison 2027 sera « beaucoup plus facile » pour George Russell, désormais rival de Kimi Antonelli, champion du monde 2026. Antonelli a remporté le titre avec quatre courses restantes, laissant Russell 148 points derrière.",
-      "summary_en": "Mercedes says the 2027 season will be “much easier” for George Russell now that Kimi Antonelli has become champion. Antonelli secured the title with four races to go, leaving Russell 148 points behind."
-    },
-    {
-      "id": "36461c238a9a",
-      "title": "Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title",
-      "title_fr": "Toto Wolff : 2018, année où il a cru en Kimi Antonelli",
-      "title_en": "Toto Wolff: 2018 was when he first believed Kimi Antonelli could win an F1 title",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEDrJ90/s6/andrea-kimi-antonelli-mercedes-2.jpg",
-      "published_at": "2026-12-15T12:01:41+00:00",
-      "race_id": "italy",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff, directeur de la Mercedes, affirme que 2018 a été l'année où il a cru que le jeune pilote italien Kimi Antonelli pourrait devenir champion du monde de Formule 1. Depuis, Antonelli a remporté la WSK Euro Series.",
-      "summary_en": "Mercedes team principal Toto Wolff said 2018 was the year he first believed that 11-year-old Kimi Antonelli could become a Formula One world champion. Since then, Antonelli has won the WSK Euro Series."
-    },
-    {
-      "id": "4127fb0a17aa",
-      "title": "When Wolff believed Antonelli would become F1 world champion: \"2018\"",
-      "title_fr": "Wolff, déjà convaincu d'Antonelli en 2018",
-      "title_en": "Wolff already saw Antonelli as future champion in 2018",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/when-wolff-believed-antonelli-would-become-f1-champion/10882938/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvmG1Y/s6/andrea-kimi-antonelli-3.jpg",
-      "published_at": "2026-12-15T12:01:34+00:00",
-      "race_id": "italy",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "En 2018, Toto Wolff, alors directeur de Mercedes, voyait déjà Kimi Antonelli comme futur champion de Formule 1. Le jeune pilote a confirmé ses attentes en remportant la WSK Euro Series.",
-      "summary_en": "In 2018, Toto Wolff, then Mercedes team principal, already saw Kimi Antonelli as a future Formula 1 champion. The young driver proved the prediction by winning the WSK Euro Series."
-    },
-    {
-      "id": "def787639742",
-      "title": "Isack Hadjar dismisses breakthrough season pride after painful F1 Abu Dhabi GP",
-      "title_fr": "Hadjar rejette la fierté de sa saison décisive après Abu Dhabi",
-      "title_en": "Hadjar rejects pride after Abu Dhabi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/hadjar-not-much-pride-after-abu-dhabi-despite-his-first-pole/10882779/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NobEm0/s6/isack-hadjar-red-bull-racing-a10882779-b707-2.jpg",
-      "published_at": "2026-12-15T12:00:04+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar, 22 ans, a refusé de célébrer sa première pole et sa saison de rupture avec Red Bull après la course d'Abu Dhabi, déclarant qu'il n'avait aucune envie de victoires morales.",
-      "summary_en": "Isack Hadjar, 22, dismissed pride over his breakthrough season after Abu Dhabi, saying he had no appetite for moral victories despite his pole."
-    },
-    {
-      "id": "d8f491329912",
-      "title": "Bortoleto claims narrow win over Hulkenberg in second season of Formula 1 | 2026 F1 team mates head-to-head",
-      "title_fr": "Bortoleto l'emporte sur Hulkenberg",
-      "title_en": "Bortoleto claims narrow win over Hulkenberg",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/15/bortoleto-narrowly-out-scores-hulkenberg-in-second-season-of-formula-1/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/09/racefansdotnet-24-09-24-13-31-07-2-A2619085.jpg",
-      "published_at": "2026-12-15T11:50:38+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Bortoleto a remporté une victoire serrée contre Hulkenberg lors de la deuxième saison de la Formule 1, tandis que Mercedes n'était pas la seule équipe à voir un pilote de deuxième année battre un coéquipier plus expérimenté.",
-      "summary_en": "Bortoleto secured a narrow victory over Hulkenberg in the second season of Formula 1. Mercedes was not the only team where a second-year driver beat a more experienced teammate, though the margin was tighter at Audi."
-    },
-    {
-      "id": "57136d6df5dc",
-      "title": "Which top team lost the most laps to reliability in 2026?",
-      "title_fr": "Red Bull fragile, McLaren plus endommagé",
-      "title_en": "Red Bull fragile, McLaren more damaged",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/which-top-team-lost-the-most-laps-to-reliability-in-2026/10882872/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjX97Y/s6/lando-norris-mclaren-oscar-pia-a10882872-b706-2.jpg",
-      "published_at": "2026-12-15T10:50:52+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a perdu 270 laps de course en 2026, tandis que McLaren en a perdu 268. En retirant les incidents de pilote, McLaren a perdu le plus de tours à cause de la fiabilité.",
-      "summary_en": "Red Bull lost 270 race laps in 2026, while McLaren lost 268. Removing driver incidents, McLaren lost the most laps to reliability."
-    },
-    {
-      "id": "25662cf79272",
-      "title": "Ferrari comes up short as Hamilton’s better second season leads to clashes with Leclerc | 2026 F1 team mates head-to-head",
-      "title_fr": "Hamilton brille à Ferrari, conflit avec Leclerc",
-      "title_en": "Hamilton shines at Ferrari, clashes with Leclerc",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/15/ferrari-come-up-short-as-hamiltons-better-second-season-leads-to-clashes-with-leclerc/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/07/racefansdotnet-24-07-05-16-10-48-6-260705_R09_GRANBRETAGNA_DP_FGO09157.jpg",
-      "published_at": "2026-12-15T07:15:06+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a eu une saison plus réussie à Ferrari, mais son succès a provoqué des tensions avec Charles Leclerc, créant des problèmes internes pour l'équipe.",
-      "summary_en": "Lewis Hamilton had a more successful second season at Ferrari, but his performance sparked tensions with Charles Leclerc, causing internal headaches for the team."
-    },
-    {
-      "id": "e9177dfb71fb",
-      "title": "Laurent Mekies shares timeline update on Red Bull’s new wind tunnel",
-      "title_fr": "Red Bull reporte son tunnel à air pour 2027",
-      "title_en": "Red Bull delays new wind tunnel for 2027",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bulls-new-wind-tunnel-wont-be-ready-until-deep-into-2027-says-mekies/10882788/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YWKAdgyY/s6/laurent-mekies-red-bull-racing-a10882788-b707-2.jpg",
-      "published_at": "2026-12-14T19:00:02+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Laurent Mekies a annoncé que le tunnel à air de Red Bull, prévu pour la saison 2027, ne sera pas prêt à temps et pourrait être livré tard dans l'année.",
-      "summary_en": "Laurent Mekies said Red Bull’s new wind tunnel will not be ready for the 2027 launch and could be delivered late in the year."
     }
   ]
 }
