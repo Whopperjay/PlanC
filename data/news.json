@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-17T18:45:41Z",
+  "last_updated": "2026-12-17T21:46:42Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "3eac608fbdd5",
+      "title": "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car",
+      "title_fr": "Vasseur quitte Ferrari, l'avenir du 2027 en jeu",
+      "title_en": "Vasseur leaves Ferrari, 2027 future in question",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-a10883056-b704-2.jpg",
+      "published_at": "2026-12-17T19:00:04+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Fred Vasseur a démissionné de Ferrari le 14 décembre, laissant l'équipe sans directeur technique. La décision soulève des interrogations sur le projet 2027 de Maranello.",
+      "summary_en": "Fred Vasseur resigned from Ferrari on December 14, leaving the team without a technical director. The move raises questions about Maranello's 2027 car plans."
+    },
     {
       "id": "9b969a4b849c",
       "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Lando Norris estime que Mercedes restera la référence en 2027, tout en ayant confiance dans son équipe McLaren pour rivaliser avec champions. Le pilote souligne que la domination de Mercedes pourrait se réduire face à Ferrari, McLaren et Red Bull",
       "summary_en": "Lando Norris believes Mercedes will remain the benchmark in 2027, yet he has confidence in his McLaren team to challenge the works. He notes Mercedes’ dominance could shrink against Ferrari, McLaren and Red Bull"
-    },
-    {
-      "id": "7310f7146b42",
-      "title": "Karun Chandhok reveals his \"favourite\" for Fred Vasseur replacement at Ferrari",
-      "title_fr": "Chandhok pointe Massimo Rivola pour Ferrari",
-      "title_en": "Chandhok backs Massimo Rivola for Ferrari chief",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGRDgY/s6/sebastian-vettel-red-bull-raci-a10882959-b704-2.jpg",
-      "published_at": "2026-12-16T12:53:37+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Karun Chandhok, ancien pilote de F1, a déclaré que Massimo Rivola, directeur d'Aprilia Racing, serait le candidat idéal pour succéder à Fred Vasseur à Ferrari.",
-      "summary_en": "Karun Chandhok, former F1 driver, said Massimo Rivola, Aprilia Racing CEO, would be the ideal candidate to replace Fred Vasseur at Ferrari."
     }
   ]
 }
