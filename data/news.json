@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-18T06:49:41Z",
+  "last_updated": "2026-12-18T09:50:35Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "2f5229f5e29a",
+      "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
+      "title_fr": "Matteo Togninalli quitte Ferrari",
+      "title_en": "Ferrari engineer Matteo Togninalli departs",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg",
+      "published_at": "2026-12-18T09:20:57+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Matteo Togninalli, chef de l'ingénierie de piste de Ferrari depuis 2003, a quitté la Scuderia. Son départ marque la deuxième perte majeure après Fred Vasseur.",
+      "summary_en": "Ferrari's long-standing track-engineering chief Matteo Togninalli has left the team, marking the second major exit after team principal Fred Vasseur."
+    },
+    {
+      "id": "9fb4a617fc8f",
+      "title": "Key Ferrari F1 engineer Matteo Togninalli departs Maranello",
+      "title_fr": "Matteo Togninalli quitte Ferrari",
+      "title_en": "Matteo Togninalli leaves Ferrari",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg",
+      "published_at": "2026-12-18T09:16:42+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Matteo Togninalli, ancien chef de l'ingénierie de piste de Ferrari, a quitté la Scuderia Maranello après plus de deux décennies de service. Son départ marque la deuxième grande perte de l'équipe depuis Fred Vasseur.",
+      "summary_en": "Matteo Togninalli, Ferrari's long-time head of track engineering, has left the Scuderia after more than two decades of service. His departure marks the team's second major loss since Fred Vasseur."
+    },
+    {
+      "id": "fbbf33675b93",
+      "title": "Antonelli’s huge swing in form against Russell decided the 2026 F1 title fight | 2026 F1 team mates head-to-head",
+      "title_fr": "Antonelli remporte le titre 2026 après une excellente montée",
+      "title_en": "Antonelli clinches 2026 title after dramatic form swing",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/18/antonellis-huge-swing-in-form-against-russell-decided-the-2026-f1-title-fight/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-09-08-54-15-4-M651499_F1_Grand_Prix_of_Brazil.jpg",
+      "published_at": "2026-12-18T07:15:37+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Andrea Kimi Antonelli, qui avait été loin derrière George Russell lors de sa première saison, a connu une amélioration spectaculaire en 2026, remportant le championnat avec aisance.",
+      "summary_en": "Andrea Kimi Antonelli, who trailed George Russell in his debut season, delivered a dramatic turnaround in 2026, clinching the championship with ease."
+    },
     {
       "id": "d987c36b8578",
       "title": "Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Ferrari a nommé son prochain monstre de Formule 1 SF-27 et a fixé la date de lancement au 17 février à Maranello. Le directeur général Benedetto Vigna a annoncé la décision lors du déjeuner de Noël de la Scuderia.",
       "summary_en": "Ferrari named its 2027 Formula 1 car SF-27 and set its launch for 17 February in Maranello. CEO Benedetto Vigna announced the decision during the Scuderia's Christmas lunch with selected media."
-    },
-    {
-      "id": "8c35dfa76118",
-      "title": "Ferrari reveals name and launch date for 2027 F1 car",
-      "title_fr": "Ferrari dévoile le nom et la date de lancement du SF-27",
-      "title_en": "Ferrari reveals name and launch date for 2027 F1 car",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdKWY/s6/lewis-hamilton-ferrari-2.jpg",
-      "published_at": "2026-12-16T17:00:02+00:00",
-      "race_id": "italy",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Ferrari a annoncé le nom de son prochain monoplane, le SF-27, et la date de son lancement, le 17 février, lors du déjeuner de Noël annuel à Maranello.",
-      "summary_en": "Ferrari announced the name of its 2027 car, the SF-27, and its launch date, February 17, during the annual Christmas lunch in Maranello."
-    },
-    {
-      "id": "94a2ff07d58a",
-      "title": "Cadillac F1 owners cleared from criminal investigation in United States",
-      "title_fr": "Cadillac F1 : Mark Walter libéré d’une enquête criminelle aux États‑Unis",
-      "title_en": "Cadillac F1: Mark Walter cleared of U.S. criminal investigation",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyOEq6/s6/sergio-perez-cadillac-racing.jpg",
-      "published_at": "2026-12-16T16:53:58+00:00",
-      "race_id": "usa",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Mark Walter, actionnaire de Cadillac Formula 1, n’est plus l’objet d’une enquête pour fraude liée à ses compagnies d’assurance. La décision vient après une action collective déposée en Floride.",
-      "summary_en": "Mark Walter, shareholder of Cadillac Formula 1, is no longer the subject of a fraud investigation involving his insurance companies. The ruling follows a class‑action lawsuit filed in Florida."
-    },
-    {
-      "id": "47919cbb2a49",
-      "title": "Cadillac F1 owners cleared from criminal investigation in United States",
-      "title_fr": "Cadillac F1 libéré d'une enquête criminelle aux États-Unis",
-      "title_en": "Cadillac F1 owners cleared of criminal investigation in the United States",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXywp56/s6/sergio-perez-cadillac-racing-2.jpg",
-      "published_at": "2026-12-16T16:49:01+00:00",
-      "race_id": "usa",
-      "category": "breaking",
-      "tags": [
-        "breaking"
-      ],
-      "importance": 92,
-      "is_breaking": true,
-      "summary_fr": "Mark Walter, actionnaire de Cadillac Formula 1, n'est plus l'objet d'une enquête pour fraude entre ses compagnies d'assurance. La plainte collective déposée en Floride a été abandonnée.",
-      "summary_en": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of a fraud investigation involving his insurance companies. The class‑action lawsuit filed in Florida has been dropped."
     }
   ]
 }
