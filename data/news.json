@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-18T03:48:46Z",
+  "last_updated": "2026-12-18T06:49:41Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "d987c36b8578",
+      "title": "Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT",
+      "title_fr": "Doohan rejoint Toyota pour la saison Super GT",
+      "title_en": "Jack Doohan joins Toyota for full Super GT season",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedk3J2/s6/jack-doohan-vantelin-team-tom-.jpg",
+      "published_at": "2026-12-18T04:25:32+00:00",
+      "race_id": "australia",
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Jack Doohan, ancien pilote de Formule 1, rejoint Toyota pour la saison complète de Super GT au Japon. Il conduira la Supra de Team SARD en GT500 aux côtés du champion Yuhi Sekiguchi.",
+      "summary_en": "Former F1 driver Jack Doohan has secured a full-season drive with Toyota in Japan's Super GT series. He will race the Toyota Supra for Team SARD in the GT500 class alongside 2021 champion Yuhi Sekiguchi."
+    },
     {
       "id": "3eac608fbdd5",
       "title": "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car",
@@ -742,25 +761,6 @@
       "is_breaking": true,
       "summary_fr": "Mark Walter, actionnaire de Cadillac Formula 1, n'est plus l'objet d'une enquête pour fraude entre ses compagnies d'assurance. La plainte collective déposée en Floride a été abandonnée.",
       "summary_en": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of a fraud investigation involving his insurance companies. The class‑action lawsuit filed in Florida has been dropped."
-    },
-    {
-      "id": "48597ee74e2a",
-      "title": "Lando Norris: Mercedes will remain the team to beat in F1 2027",
-      "title_fr": "Norris confie à Mercedes, mais McLaren peut le suivre",
-      "title_en": "Norris trusts Mercedes, but McLaren can keep pace",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6grQJz7Y/s6/lando-norris-mclaren-max-verst.jpg",
-      "published_at": "2026-12-16T15:00:04+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris estime que Mercedes restera la référence en 2027, tout en ayant confiance dans son équipe McLaren pour rivaliser avec champions. Le pilote souligne que la domination de Mercedes pourrait se réduire face à Ferrari, McLaren et Red Bull",
-      "summary_en": "Lando Norris believes Mercedes will remain the benchmark in 2027, yet he has confidence in his McLaren team to challenge the works. He notes Mercedes’ dominance could shrink against Ferrari, McLaren and Red Bull"
     }
   ]
 }
