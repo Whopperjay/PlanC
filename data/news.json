@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-18T09:50:35Z",
+  "last_updated": "2026-12-18T11:13:42Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "0af92a123510",
+      "title": "Ferrari fire head of track engineering Togninalli",
+      "title_fr": "Ferrari renvoie son responsable d'ingénierie de piste",
+      "title_en": "Ferrari fires head of track engineering",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg",
+      "published_at": "2026-12-18T10:23:24+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Ferrari a licencié Matteo Togninalli, chef de l'ingénierie de piste, dans le cadre d'une réorganisation interne. Le pilote et l'équipe devront s'adapter à ce changement.",
+      "summary_en": "Ferrari has dismissed Matteo Togninalli, the head of track engineering, as part of an internal reshuffle. The team will need to adjust to the change."
+    },
+    {
+      "id": "e5f36a38be7d",
+      "title": "Gianpiero Lambiase names the one F1 radio call he regrets with Max Verstappen",
+      "title_fr": "Lambiase confie un regret radio avec Verstappen",
+      "title_en": "Lambiase names the one radio call he regrets with Verstappen",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lambiase-names-the-one-radio-call-he-regrets-with-verstappen/10883585/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-a10883585-b707-2.jpg",
+      "published_at": "2026-12-18T10:12:07+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Gianpiero Lambiase, ingénieur de Red Bull, a révélé lors du podcast Talking Bull qu'il regrette une seule phrase radio qu'il a dite à Max Verstappen. Le commentaire a été publié le 15 décembre, jour du transfert de Lambiase vers McLaren.",
+      "summary_en": "Gianpiero Lambiase, former Red Bull engineer, revealed on the Talking Bull podcast that he regrets a single radio call he made to Max Verstappen. The confession was released on December 15, the same day Lambiase's move to McLaren was confirmed."
+    },
     {
       "id": "2f5229f5e29a",
       "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Benedetto Vigna, en poste intérimaire, a exprimé sa gratitude à Fred Vasseur lors du déjeuner de Noël de Ferrari. L'italien indique que la prochaine nomination sera axée sur la capacité de direction plutôt que sur les noms connus.",
       "summary_en": "Benedetto Vigna, Ferrari's interim boss, thanked Fred Vasseur at the team's Christmas lunch. He said the next team principal will be chosen for leadership rather than celebrity status."
-    },
-    {
-      "id": "4024ab7fab2b",
-      "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
-      "title_fr": "Ferrari veut un chef d'équipe : 'Leadership avant célébrité'",
-      "title_en": "Ferrari seeks new team principal: 'Leadership over celebrity'",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVP44G0/s6/benedetto-vigna-ferrari-ceo-2.jpg",
-      "published_at": "2026-12-16T17:03:19+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Benedetto Vigna, en poste intérimaire, a exprimé sa gratitude envers Fred Vasseur lors du déjeuner de Noël de Ferrari à Maranello. La marque cherche désormais un chef d'équipe capable de fournir un leadership solide plutôt que des noms de célébrités.",
-      "summary_en": "Benedetto Vigna, Ferrari's interim boss, thanked Fred Vasseur at the team's Christmas lunch in Maranello. Ferrari is now looking for a new team principal who prioritises leadership over celebrity names."
-    },
-    {
-      "id": "926e31890734",
-      "title": "Ferrari reveals name and launch date for 2027 F1 car",
-      "title_fr": "Ferrari dévoile le nom et la date de lancement du SF-27",
-      "title_en": "Ferrari announces SF-27 name and launch date",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyZq56/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": "2026-12-16T17:01:03+00:00",
-      "race_id": "italy",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Ferrari a nommé son prochain monstre de Formule 1 SF-27 et a fixé la date de lancement au 17 février à Maranello. Le directeur général Benedetto Vigna a annoncé la décision lors du déjeuner de Noël de la Scuderia.",
-      "summary_en": "Ferrari named its 2027 Formula 1 car SF-27 and set its launch for 17 February in Maranello. CEO Benedetto Vigna announced the decision during the Scuderia's Christmas lunch with selected media."
     }
   ]
 }
