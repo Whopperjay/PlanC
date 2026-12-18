@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-18T14:15:45Z",
+  "last_updated": "2026-12-18T17:18:01Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "a683e0ef84d1",
+      "title": "Red Bull adds another Dutch talent to its F1 junior programme",
+      "title_fr": "Red Bull intègre un nouveau pilote néerlandais dans son programme junior",
+      "title_en": "Red Bull brings another Dutch driver into its F1 junior programme",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7Bkgr2/s6/kasper-schormans-red-bull-juni.jpg",
+      "published_at": "2026-12-18T17:07:59+00:00",
+      "race_id": "spain-barcelona",
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Kasper Schormans, champion de la Formule 4 espagnole, rejoint le programme de développement de Red Bull. Ce 17-ans de Born, deuxième Néerlandais du Junior Team, entame déjà une carrière prometteuse.",
+      "summary_en": "Kasper Schormans, the Spanish F4 champion, has joined Red Bull's development programme. The 17-year-old from Born, Limburg, is the second Dutch driver in the Junior Team and is already making a flying start to his single-seater career."
+    },
+    {
+      "id": "03d7f08e3e9b",
+      "title": "Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc",
+      "title_fr": "Szafnauer : un seul critère pour le futur directeur de Ferrari",
+      "title_en": "Szafnauer: One Rule for Ferrari's Next Boss",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgbp7Y/s6/charles-leclerc-ferrari-lewis-a10883104-b704-2.jpg",
+      "published_at": "2026-12-18T15:00:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Otmar Szafnauer a déclaré que le futur directeur de Ferrari doit immédiatement désigner un pilote numéro un, qu'il s'agisse de Lewis Hamilton ou de Charles Leclerc. Cette règle vise à clarifier la hiérarchie du garage.",
+      "summary_en": "Otmar Szafnauer said Ferrari's next boss must immediately appoint a number‑one driver, whether Lewis Hamilton or Charles Leclerc, to clarify the team's hierarchy."
+    },
+    {
+      "id": "6005deead49d",
+      "title": "Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027",
+      "title_fr": "Ferrari juge inutile sa dernière mise à jour F1",
+      "title_en": "Ferrari deems its final F1 upgrade unnecessary",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNyv50/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": "2026-12-18T14:54:34+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Ferrari a introduit cinq mises à jour majeures en 2026, mais le directeur Fred Vasseur estime que la dernière était superflue et pourrait nuire à l'équipe en 2027.",
+      "summary_en": "Ferrari introduced five major upgrades in 2026, but former team principal Fred Vasseur says the last one was unnecessary and could hurt the team in 2027."
+    },
     {
       "id": "df6ee2b1c17a",
       "title": "Max Verstappen: Tom Hart doesn’t need to be Gianpiero Lambiase",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Oscar Piastri a connu une saison mystérieuse, marquée par une poussée de couple inattendue qui l'a fait heurter la barrière en Australie, empêchant même le départ de sa course d'accueil. Le MCL40 souffre de problèmes de maniabilité.",
       "summary_en": "Oscar Piastri had a mysterious season, highlighted by an unexpected torque surge that sent him into the barrier in Australia, preventing him from even starting his home race. The MCL40 suffers from handling issues."
-    },
-    {
-      "id": "505503cbe5c9",
-      "title": "Autosport Top 50 of 2026: #25 Ollie Bearman",
-      "title_fr": "Bearman brille en 2026, 5e à Shanghai",
-      "title_en": "Bearman shines in 2026, 5th in Shanghai",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDrZl0/s6/top-50-2026-dotcom25.jpg",
-      "published_at": "2026-12-17T08:20:12+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Ollie Bearman a été l'un des points lumineux du début de saison 2026, terminant septième à Albert Park puis cinquième à Shanghai, battant Pierre Gasly.",
-      "summary_en": "Ollie Bearman was one of the brightest lights of the opening 2026 season, finishing seventh at Albert Park and fifth in Shanghai, beating Pierre Gasly."
-    },
-    {
-      "id": "c8184122161f",
-      "title": "Autosport Top 50 of 2026: #24 Arvid Lindblad",
-      "title_fr": "Lindblad 24e au Top 50 2026",
-      "title_en": "Lindblad 24th in 2026 Top 50",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-24-arvid-lindblad/10883231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVP4JG0/s6/top-50-2026-dotcom24.jpg",
-      "published_at": "2026-12-17T08:20:02+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Arvid Lindblad, le rookie britannique, a marqué la saison 2026 en terminant huitième à Melbourne et en accumulant des points constants. Il se retrouve 24e dans le Top 50 d'Autosport.",
-      "summary_en": "Arvid Lindblad, the rookie from Britain, made an immediate impact in 2026, finishing eighth in Melbourne and consistently scoring points. He is ranked 24th in Autosport's Top 50."
-    },
-    {
-      "id": "6b8038e72d91",
-      "title": "Autosport Top 50 of 2026: #22 Pierre Gasly",
-      "title_fr": "Gasly 22e du Top 50 2026",
-      "title_en": "Gasly 22nd in Autosport Top 50 2026",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-22-pierre-gasly/10883239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9Ek8KY/s6/top-50-2026-dotcom22.jpg",
-      "published_at": "2026-12-17T08:19:11+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Pierre Gasly se classe 22e dans le Top 50 2026 d'Autosport, après une saison pleine de hauts et de bas. Sa voiture a montré une efficacité remarquable en ligne droite, mais a parfois raté la course.",
-      "summary_en": "Pierre Gasly finishes 22nd in Autosport's 2026 Top 50 after a season of highs and lows. His car showed remarkable straight-line efficiency, yet it sometimes fell short on the track."
     }
   ]
 }
