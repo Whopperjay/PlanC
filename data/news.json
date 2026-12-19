@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-19T14:33:04Z",
+  "last_updated": "2026-12-19T17:34:10Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "71f1a81f0650",
+      "title": "Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems",
+      "title_fr": "Verstappen remporte le Grand Prix de Singapour malgré l'absence de micro",
+      "title_en": "Verstappen wins Singapore GP despite no microphone",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10883591-b707-2.jpg",
+      "published_at": "2026-12-19T16:00:04+00:00",
+      "race_id": "singapore",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a brisé son déficit de dix ans à Singapour en remportant le Grand Prix, même sans micro. Il rappelle comment Gianpiero Lambiase a géré les problèmes radio.",
+      "summary_en": "Max Verstappen broke a decade-long drought at Singapore by winning the Grand Prix, even without a microphone. He recalls how Gianpiero Lambiase handled the radio issues."
+    },
+    {
+      "id": "961273353743",
+      "title": "20,000 fans cheer Kimi Antonelli as they celebrate F1 2026 world title in Imola",
+      "title_fr": "Antonelli remporte le titre mondial à Imola devant 20 000 spectateurs",
+      "title_en": "Antonelli wins 2026 World Title in Imola before 20,000 fans",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EkvwY/s6/andrea-kimi-antonelli-saluta-i.jpg",
+      "published_at": "2026-12-19T14:46:39+00:00",
+      "race_id": "italy",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Le pilote italien Andrea Kimi Antonelli a couronné son année en remportant le championnat du monde F1 2026 à l'Autodromo Enzo e Dino Ferrari. Plus de 20 000 supporters l'ont acclamé dans la brume d'Imola.",
+      "summary_en": "Italian driver Andrea Kimi Antonelli clinched the 2026 F1 World Championship at the Enzo e Dino Ferrari circuit in Imola, with more than 20,000 fans cheering him on amid the misty atmosphere."
+    },
+    {
+      "id": "cc85e1b430ba",
+      "title": "\"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\"",
+      "title_fr": "Lily Collins se souvient des tours brûlants de Sergio Perez",
+      "title_en": "Lily Collins recalls Sergio Perez's blistering laps",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVokJnY/s6/lily-collins-sergio-perez-cadi-a10883912-b708-2.jpg",
+      "published_at": "2026-12-19T14:30:02+00:00",
+      "race_id": "monaco",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lily Collins, actrice de 'Emily in Paris', a rappelé les tours rapides de Sergio Perez en Formule 1 qui l'ont presque fait vomir. L'expérience a été filmée pour la prochaine saison de Netflix.",
+      "summary_en": "Lily Collins, star of 'Emily in Paris', recalled Sergio Perez's blistering Formula 1 laps that nearly made her vomit. The footage was shot for the upcoming Netflix season."
+    },
     {
       "id": "85bcfbf8b835",
       "title": "Martin Brundle recalls Kim Kardashian Monaco GP run-in and admits F1 grid walk still scares him",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "La ligue de karting Smedley, FAT, annonce la création d’une équipe de monoplaces pour trois championnats. Cette expansion marque son entrée dans le monde des courses à moteur.",
       "summary_en": "Smedley's karting league FAT announces the launch of its own single‑seater team for three championships, marking its entry into the world of motor racing."
-    },
-    {
-      "id": "ae06108eba38",
-      "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
-      "title_fr": "Mercedes désigne 2026 comme « notre année »",
-      "title_en": "Mercedes calls 2026 its \"our year\" amid ground‑effect woes",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg",
-      "published_at": "2026-12-17T17:00:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff a déclaré que Mercedes considère la saison 2026 comme « notre année », malgré les difficultés liées à l’effet de sol. Le constructeur a remporté son neuvième titre de constructeurs et le dixième du pilote cette saison.",
-      "summary_en": "Toto Wolff said Mercedes sees 2026 as “our year” despite ground‑effect challenges. The team clinched its ninth constructors’ title and the driver’s tenth this season."
-    },
-    {
-      "id": "125cdbe4a190",
-      "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
-      "title_fr": "Mercedes vise 2026 comme « notre année »",
-      "title_en": "Mercedes calls 2026 its \"our year\" amid ground‑effect woes",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjRgJY/s6/george-russell-mercedes-andrea.jpg",
-      "published_at": "2026-12-17T17:00:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff a déclaré que Mercedes considère la saison 2026 comme « notre année », malgré les difficultés liées à l’effet de sol. Le constructeur vise à reprendre la domination après une période sans titres.",
-      "summary_en": "Toto Wolff said Mercedes sees 2026 as \"our year\" despite ground‑effect challenges. The team aims to reclaim dominance after a title drought."
-    },
-    {
-      "id": "7bab61ed685a",
-      "title": "Max Verstappen moved to tears by Gianpiero Lambiase farewell video",
-      "title_fr": "Verstappen ému par la vidéo d'adieu de Lambiase",
-      "title_en": "Verstappen moved to tears by Lambiase farewell video",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-wipes-away-tears-as-he-watches-farewell-video-with-gianpiero-lambiase/10883533/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AVQ7Y/s6/max-verstappen-red-bull-racing-a10883533-b707-2.jpg",
-      "published_at": "2026-12-17T16:54:24+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a versé des larmes en regardant une compilation de ses meilleurs moments avec son ancien ingénieur de course Gianpiero Lambiase, qui l'a accompagné lors de ses quatre titres consécutifs.",
-      "summary_en": "Max Verstappen cried while watching a montage of his best moments with former race engineer Gianpiero Lambiase, who helped him win four consecutive F1 titles."
     }
   ]
 }
