@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-12-19T08:31:00Z",
+  "last_updated": "2026-12-19T11:32:12Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "05c2a26d3934",
+      "title": "Kimi Antonelli’s first autograph as F1 world champion goes on a one-of-one Topps card",
+      "title_fr": "Antonelli signe sa première signature de champion sur carte Topps",
+      "title_en": "Antonelli signs first champion autograph on Topps card",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/kimi-antonellis-first-autograph-as-f1-world-champion-goes-on-a-one-of-one-topps-card/10883905/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaDaJ2/s6/andrea-kimi-antonelli-mercedes-a10883905-b708-2.jpg",
+      "published_at": "2026-12-19T11:23:30+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Après avoir couronné champion du monde 2026, Kimi Antonelli a signé une carte Topps NOW unique pour commémorer l'événement. La société a dévoilé la carte sur Instagram.",
+      "summary_en": "After clinching the 2026 Formula 1 World Championship, Kimi Antonelli signed a one-of-one Topps NOW card to mark the moment. The company revealed the card on Instagram."
+    },
+    {
+      "id": "82155188fab8",
+      "title": "Guenther Steiner says Fred Vasseur “regrets” signing Lewis Hamilton in Michael Schumacher comparison",
+      "title_fr": "Steiner : Vasseur regrette Hamilton",
+      "title_en": "Steiner says Vasseur regrets signing Hamilton",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/steiner-says-vasseur-regrets-signing-lewis-hamilton-and-contrasts-him-with-michael-schumacher/10883864/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7ZkA1Y/s6/lewis-hamilton-ferrari-a10883864-b704-2.jpg",
+      "published_at": "2026-12-19T11:00:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Après son départ de Ferrari, l'ancien dirigeant de Haas, Guenther Steiner, a déclaré que Fred Vasseur regrette d'avoir signé Lewis Hamilton, le comparant à Michael Schumacher.",
+      "summary_en": "After leaving Ferrari, former Haas boss Guenther Steiner said Fred Vasseur regrets signing Lewis Hamilton, comparing him to Michael Schumacher."
+    },
+    {
+      "id": "23e2285f5508",
+      "title": "George Russell teases January reveal for \"summery\" new car he came up with in 2023",
+      "title_fr": "Russell promet une nouvelle voiture en janvier",
+      "title_en": "Russell hints at January reveal of new car",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/george-russell-teases-january-reveal-for-summery-new-car-he-came-up-with-in-2023/10883898/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGqXQGY/s6/george-russell-mercedes-a10883898-b708-2.jpg",
+      "published_at": "2026-12-19T10:49:31+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "George Russell, pilote Mercedes, a annoncé qu’une nouvelle voiture, conçue en 2023, sera dévoilée en janvier. Il a évoqué le projet lors d’un clip à Yas Marina.",
+      "summary_en": "Mercedes driver George Russell said a new car he designed in 2023 will be revealed in January. He mentioned the project in a clip filmed at Yas Marina."
+    },
+    {
+      "id": "927c0d77fdc3",
+      "title": "Ferrari unhappy with fading finish to F1 2026 as CEO calls for harmony to be restored",
+      "title_fr": "Ferrari mécontent de la fin décevante de la saison 2026",
+      "title_en": "Ferrari unhappy with fading finish of 2026 season",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/ferrari-unhappy-with-fading-finish-to-f1-2026-as-ceo-calls-for-harmony-to-be-restored/10883702/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaRBb2/s6/charles-leclerc-ferrari.jpg",
+      "published_at": "2026-12-19T09:12:29+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Ferrari a exprimé son mécontentement après une fin de saison 2026 décevante, le PDG appelant à restaurer l'harmonie au sein de l'équipe.",
+      "summary_en": "Ferrari expressed disappointment after a disappointing 2026 season finish, with the CEO calling for harmony to be restored within the team."
+    },
     {
       "id": "31eb0a8fa388",
       "title": "Cadillac opens factory for F1 2030 V8 engines",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Matteo Togninalli, chef de l'ingénierie de piste chez Ferrari, devrait quitter l'équipe après le départ de Fred Vasseur, selon un site italien. L'annonce officielle pourrait attendre un nouveau directeur.",
       "summary_en": "Ferrari's track engineering chief Matteo Togninalli is set to leave after Fred Vasseur's exit, AutoRacer reports. The official announcement may wait for a new team principal or the new year."
-    },
-    {
-      "id": "a27ca3490e24",
-      "title": "Gianpiero Lambiase had \"given up all hope\" before Max Verstappen's Abu Dhabi 2021 title",
-      "title_fr": "Lambiase avoue avoir abandonné l'espoir de Verstappen à Abu Dhabi",
-      "title_en": "Lambiase admits he had given up hope of Verstappen's Abu Dhabi win",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-had-given-up-all-hope-before-max-verstappens-abu-dhabi-2021-title/10883470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68ygGDQ0/s6/gianpiero-lambiase-race-engine-a10883470-b707-2.jpg",
-      "published_at": "2026-12-17T12:33:22+00:00",
-      "race_id": "netherlands",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Gianpiero Lambiase a déclaré qu'il avait abandonné l'espoir de voir Max Verstappen remporter le championnat 2021 à Abu Dhabi avant la décision finale.",
-      "summary_en": "Gianpiero Lambiase said he had given up hope of Max Verstappen winning the 2021 title at Abu Dhabi before the final decision."
-    },
-    {
-      "id": "941101c39099",
-      "title": "Colapinto makes amends for point-less 2025 with strong first full season for Alpine | 2026 F1 team mates head-to-head",
-      "title_fr": "Colapinto compense 2025 en menant Alpine",
-      "title_en": "Colapinto makes amends for 2025 by leading Alpine",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/17/colapinto-makes-amends-for-point-less-2025-with-strong-first-full-season-for-alpine/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/05/racefansdotnet-24-05-03-13-27-50-7-11-sunday-miami-2026.jpg",
-      "published_at": "2026-12-17T11:58:47+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Franco Colapinto a enfin eu sa première saison complète en Formule 1 et a contribué de façon décisive aux points d'Alpine.",
-      "summary_en": "Franco Colapinto finally had his first full F1 season and delivered a decisive contribution to Alpine's points tally."
-    },
-    {
-      "id": "e6cfad19a409",
-      "title": "Ferrari want 'confident humility' from new team boss",
-      "title_fr": "Ferrari veut une \"humilité confiante\" chez son prochain directeur",
-      "title_en": "Ferrari seeks \"confident humility\" in new team principal",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b2/live/cf8ce6c0-fa0e-11f1-9bd3-41cc38a77406.jpg",
-      "published_at": "2026-12-17T11:55:07+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le directeur général de Ferrari, Benedetto Vigna, a précisé les qualités qu’il attend du prochain directeur technique. Il souhaite un pilote capable d’allier confiance et humilité pour guider l’équipe vers la victoire.",
-      "summary_en": "Ferrari CEO Benedetto Vigna outlined the traits he wants in the next team principal. He seeks a driver who can combine confidence with humility to steer the team toward success."
-    },
-    {
-      "id": "7a499f548037",
-      "title": "Will Audi’s 2027 F1 season actually be a write-off?",
-      "title_fr": "Audi 2027 : la saison pourrait être un échec",
-      "title_en": "Audi 2027: Season May Be a Write-Off",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/will-audis-2027-f1-season-actually-be-a-write-off/10883255/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEJmw2/s6/freddie-slater-audi-f1-team.jpg",
-      "published_at": "2026-12-17T11:47:44+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Audi a fait son entrée en 2026, mais reste loin derrière Red Bull. La saison 2027 pourrait s’avérer un échec, selon les experts.",
-      "summary_en": "Audi debuted in 2026 but lags more than 4% behind Red Bull. The 2027 season may turn out to be a write-off, analysts say."
     }
   ]
 }
