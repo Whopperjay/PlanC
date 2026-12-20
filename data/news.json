@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-20T08:05:47Z",
+  "last_updated": "2026-12-20T11:06:16Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "15c3986cb5bb",
+      "title": "Three things Ferrari’s CEO wants the Scuderia to improve on in 2027",
+      "title_fr": "Vigna fixe trois axes d’amélioration pour la Scuderia en 2027",
+      "title_en": "Vigna sets three improvement goals for Scuderia in 2027",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/three-things-ferraris-ceo-wants-the-scuderia-to-improve-on-in-2027/10883910/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaDqb2/s6/lewis-hamilton-ferrari-charles.jpg",
+      "published_at": "2026-12-20T09:26:36+00:00",
+      "race_id": null,
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Le directeur général de Ferrari, Benedetto Vigna, désormais chef d’équipe, a annoncé que la Scuderia doit se concentrer sur trois domaines clés pour être compétitive en 2027.",
+      "summary_en": "Ferrari CEO Benedetto Vigna, now team principal, has outlined three key areas the Scuderia must focus on to stay competitive in 2027."
+    },
+    {
+      "id": "29af19f835f2",
+      "title": "Which team produced the best (and worst) special livery design of 2026? | Debates and Polls",
+      "title_fr": "Meilleure et pire carrosserie 2026 : votez",
+      "title_en": "Best and worst 2026 liveries: vote now",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/20/which-team-produced-the-best-and-worst-special-livery-design-of-2026/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/four-liveries.jpg",
+      "published_at": "2026-12-20T08:15:31+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Des dizaines de carrosseries ont orné les voitures de F1 en 2026. Le public est invité à choisir la plus belle et la moins appréciée via un sondage.",
+      "summary_en": "Dozens of liveries graced F1 cars in 2026. Fans are asked to pick the best and worst in this week's poll."
+    },
     {
       "id": "8cf0d81a5020",
       "title": "Was Ocon hard done by again when Haas moved early to drop him for 2027? | 2026 F1 team mates head-to-head",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le champion de Formule 2, Alex Dunne, déclare que son rêve de Formule 1 n'est pas terminé, même s'il poursuit son calendrier confirmé en IndyCar.",
       "summary_en": "Formula 2 champion Alex Dunne says his F1 dream is still alive, even as he keeps his confirmed IndyCar schedule."
-    },
-    {
-      "id": "a9146168f185",
-      "title": "Ferrari urged to put Lewis Hamilton \"in the room\" to pick Fred Vasseur’s replacement by F1 pundit",
-      "title_fr": "Ferrari doit faire appel à Hamilton pour choisir le successeur de Vasseur",
-      "title_en": "Ferrari urged to involve Hamilton in picking Vasseur's replacement",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/karun-chandhok-urges-ferrari-to-put-lewis-hamilton-in-the-room-to-pick-fred-vasseurs-replacement/10883097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgzK7Y/s6/lewis-hamilton-ferrari-a10883097-b704-2.jpg",
-      "published_at": "2026-12-17T18:00:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Karun Chandhok suggère que Ferrari fasse appel à Lewis Hamilton pour sélectionner le remplaçant de Fred Vasseur, qui a démissionné le 14 décembre pour des raisons personnelles.",
-      "summary_en": "Karun Chandhok urges Ferrari to involve Lewis Hamilton in choosing Fred Vasseur's replacement after the former team boss resigned on 14 December for personal reasons."
-    },
-    {
-      "id": "eb9f66bc4588",
-      "title": "How a grandfather's F1 surprise kept getting bigger: \"Best present I've ever had\"",
-      "title_fr": "Papa Joe, fan de F1, fait sensation",
-      "title_en": "Grandpa Joe, F1 fan, makes a splash",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoNdDY/s6/mercedes-team-member-with-winn-a10883546-b708-2.jpg",
-      "published_at": "2026-12-17T17:29:23+00:00",
-      "race_id": "usa",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Caroline Dobbs partage un appel vidéo avec son grand-père, Papa Joe, qui est un fervent fan de Formule 1. La vidéo, publiée avant le Grand Prix des États-Unis 2026, a touché de nombreux fans.",
-      "summary_en": "Caroline Dobbs shared a FaceTime call with her grandfather, Papa Joe, a diehard F1 fan. The clip, posted before the 2026 United States Grand Prix, warmed hearts across the fan community."
     }
   ]
 }
