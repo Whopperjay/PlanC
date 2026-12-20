@@ -1,7 +1,159 @@
 {
-  "last_updated": "2026-12-20T11:06:16Z",
+  "last_updated": "2026-12-20T14:08:18Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "b78be9b0db2c",
+      "title": "Why Martin Brundle names Ayrton Senna as greatest F1 driver",
+      "title_fr": "Brundle explique pourquoi Senna est le meilleur pilote de F1",
+      "title_en": "Brundle explains why Senna is the greatest F1 driver",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/24Qe79AY/s6/ayrton-senna-mclaren-a10884054-b708-2.jpg",
+      "published_at": "2026-12-20T13:30:03+00:00",
+      "race_id": "brazil",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Martin Brundle, ancien pilote et commentateur Sky Sports, affirme qu'Ayrton Senna est le meilleur pilote de F1 grâce à son approche unique, qu'il compare favorablement à Michael Schumacher.",
+      "summary_en": "Former F1 driver and Sky Sports pundit Martin Brundle says Ayrton Senna is the greatest driver ever, citing his unique approach and comparing it favorably to Michael Schumacher."
+    },
+    {
+      "id": "ef295071cf12",
+      "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
+      "title_fr": "Lambiase révèle que la collaboration Verstappen-Red Bull aurait failli échouer",
+      "title_en": "Lambiase reveals Verstappen-Red Bull partnership almost fell apart",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10883587-b707-2.jpg",
+      "published_at": "2026-12-20T13:00:03+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Gianpiero Lambiase a expliqué que la collaboration entre Max Verstappen et Red Bull aurait presque échoué, révélant un secret de 2016 qui a sauvé la relation.",
+      "summary_en": "Gianpiero Lambiase revealed that the Verstappen‑Red Bull partnership almost collapsed, exposing a 2016 secret that saved the alliance."
+    },
+    {
+      "id": "8689947ac542",
+      "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
+      "title_fr": "Tests pré-saison 2027 : dates, détails et infos clés",
+      "title_en": "2027 F1 pre-season testing: dates, details and key info",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVoEWvY/s6/cadillac-pushed-down-the-pit-l.jpg",
+      "published_at": "2026-12-20T13:00:03+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Les tests pré-saison 2027 de Formule 1 débuteront réunissant toutes les équipes pour tester leurs nouvelles voitures. Les dates, le calendrier et les points clés sont détaillés dans l'aperçu officiel.",
+      "summary_en": "The 2027 F1 pre-season tests will bring all teams together to run their new cars. Dates, schedule and key details are outlined in the official overview."
+    },
+    {
+      "id": "a58569a1d304",
+      "title": "F1 2027 pre-season testing: All dates, details and key information",
+      "title_fr": "Tests pré-saison 2027 : dates, détails et informations clés",
+      "title_en": "2027 Pre‑season Testing: Dates, Details and Key Information",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0ZqAz9V6/s6/lewis-hamilton-ferrari-2.jpg",
+      "published_at": "2026-12-20T13:00:03+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Les tests pré-saison 2027 de Formule 1 réuniront les nouvelles voitures sur les circuits pour la première fois. Les pilotes et équipes profiteront de ce temps limité pour affiner leurs performances avant la saison.",
+      "summary_en": "The 2027 Formula 1 pre‑season tests will bring the new cars onto the track together for the first time. Drivers and teams will use the limited testing window to fine‑tune their cars ahead of the season."
+    },
+    {
+      "id": "fdcea3a78df2",
+      "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
+      "title_fr": "Irvine nie la supériorité de la rigueur de Schumacher",
+      "title_en": "Irvine dismisses the idea that Schumacher’s work ethic set him apart",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMdLRRl2/s6/eddie-irvine-2nd-position-mich-a10884031-b708-2.jpg",
+      "published_at": "2026-12-20T12:04:48+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Eddie Irvine affirme que le succès de Michael Schumacher repose sur son talent, pas sur une éthique de travail exceptionnelle. Il rejette l’idée que la rigueur de Schumacher l’ait distingué.",
+      "summary_en": "Eddie Irvine says Michael Schumacher’s success comes from talent, not an exceptional work ethic, dismissing the notion that his rigorous testing set him apart."
+    },
+    {
+      "id": "51aa914cbade",
+      "title": "Otmar Szafnauer sends blunt Ferrari warning on driver politics after Fred Vasseur exit",
+      "title_fr": "Szafnauer met en garde les pilotes sur la politique de Ferrari",
+      "title_en": "Szafnauer warns drivers on Ferrari politics",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/players-should-play-otmar-szafnauer-sends-blunt-warning-on-driver-politics-after-fred-vasseurs-exit/10883102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPdjJ0/s6/fred-vasseur-ferrari-a10883102-b704-2.jpg",
+      "published_at": "2026-12-20T12:00:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "L’ancien directeur de l’Aston Martin, Otmar Szafnauer, a averti les pilotes que la politique de Ferrari ne se limite pas aux dirigeants, après la démission soudaine de Fred Vasseur.",
+      "summary_en": "Former Aston Martin chief Otmar Szafnauer warned drivers that Ferrari politics extend beyond management after Fred Vasseur’s sudden resignation."
+    },
+    {
+      "id": "6fbb5aee82a6",
+      "title": "Sainz asserts himself in second year alongside Albon – as Williams take a huge step backwards | 2026 F1 team mates head-to-head",
+      "title_fr": "Sainz affirme son leadership chez Williams, Albon en retrait",
+      "title_en": "Sainz asserts leadership at Williams, Albon in the shadows",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/20/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/05/racefansdotnet-24-05-01-18-17-15-7-Williams-Miami-Friday_PRN8454_sInCc3HZ_20260502055557.jpg",
+      "published_at": "2026-12-20T11:45:52+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Carlos Sainz Jnr a clairement indiqué qu'il était le leader de l'équipe Williams en 2026, tandis que l'équipe perd de son cap. Albon reste en retrait.",
+      "summary_en": "Carlos Sainz Jr. made it clear he is the team leader at Williams in 2026, while the team has lost its way. Albon remains in the background."
+    },
+    {
+      "id": "3c2315ee8528",
+      "title": "Lewis Hamilton teases huge reveal after fighter jet flight with USA demonstration team",
+      "title_fr": "Hamilton dévoile les coulisses d’un vol F‑16 avec l’équipe Viper",
+      "title_en": "Hamilton reveals behind‑the‑scenes of F‑16 flight with Viper team",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-teases-f-16-fighter-jet-video-after-9g-flight-with-usa-demonstration-team/10884028/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBayx6/s6/lewis-hamilton-ferrari-a10884028-b708-2.jpg",
+      "published_at": "2026-12-20T11:27:00+00:00",
+      "race_id": "usa",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a partagé sur Instagram les coulisses de son vol en F‑16 avec l’équipe de démonstration Viper de l’Armée de l’air américaine, avant le Grand Prix des États‑Unis.",
+      "summary_en": "Lewis Hamilton shared on Instagram the behind‑the‑scenes of his F‑16 flight with the U.S. Air Force’s Viper Demonstration Team ahead of the United States Grand Prix."
+    },
     {
       "id": "15c3986cb5bb",
       "title": "Three things Ferrari’s CEO wants the Scuderia to improve on in 2027",
@@ -609,158 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Fred Vasseur, ancien directeur de la Scuderia Ferrari, a annoncé sa démission en adressant un message de remerciement aux tifosi et aux partenaires. Il décrit son passage à Maranello comme un privilège.",
       "summary_en": "Former Ferrari team principal Fred Vasseur announced his departure, thanking tifosi and partners in a LinkedIn post. He described his time at Maranello as a privilege."
-    },
-    {
-      "id": "0af92a123510",
-      "title": "Ferrari fire head of track engineering Togninalli",
-      "title_fr": "Ferrari renvoie son responsable d'ingénierie de piste",
-      "title_en": "Ferrari fires head of track engineering",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg",
-      "published_at": "2026-12-18T10:23:24+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Ferrari a licencié Matteo Togninalli, chef de l'ingénierie de piste, dans le cadre d'une réorganisation interne. Le pilote et l'équipe devront s'adapter à ce changement.",
-      "summary_en": "Ferrari has dismissed Matteo Togninalli, the head of track engineering, as part of an internal reshuffle. The team will need to adjust to the change."
-    },
-    {
-      "id": "e5f36a38be7d",
-      "title": "Gianpiero Lambiase names the one F1 radio call he regrets with Max Verstappen",
-      "title_fr": "Lambiase confie un regret radio avec Verstappen",
-      "title_en": "Lambiase names the one radio call he regrets with Verstappen",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lambiase-names-the-one-radio-call-he-regrets-with-verstappen/10883585/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/27NQlQR0/s6/gianpiero-lambiase-red-bull-ra-a10883585-b707-2.jpg",
-      "published_at": "2026-12-18T10:12:07+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Gianpiero Lambiase, ingénieur de Red Bull, a révélé lors du podcast Talking Bull qu'il regrette une seule phrase radio qu'il a dite à Max Verstappen. Le commentaire a été publié le 15 décembre, jour du transfert de Lambiase vers McLaren.",
-      "summary_en": "Gianpiero Lambiase, former Red Bull engineer, revealed on the Talking Bull podcast that he regrets a single radio call he made to Max Verstappen. The confession was released on December 15, the same day Lambiase's move to McLaren was confirmed."
-    },
-    {
-      "id": "2f5229f5e29a",
-      "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
-      "title_fr": "Matteo Togninalli quitte Ferrari",
-      "title_en": "Ferrari engineer Matteo Togninalli departs",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg",
-      "published_at": "2026-12-18T09:20:57+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Matteo Togninalli, chef de l'ingénierie de piste de Ferrari depuis 2003, a quitté la Scuderia. Son départ marque la deuxième perte majeure après Fred Vasseur.",
-      "summary_en": "Ferrari's long-standing track-engineering chief Matteo Togninalli has left the team, marking the second major exit after team principal Fred Vasseur."
-    },
-    {
-      "id": "9fb4a617fc8f",
-      "title": "Key Ferrari F1 engineer Matteo Togninalli departs Maranello",
-      "title_fr": "Matteo Togninalli quitte Ferrari",
-      "title_en": "Matteo Togninalli leaves Ferrari",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/key-ferrari-engineer-matteo-togninalli-departs-maranello/10883642/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmdloK0/s6/matteo-togninalli-ferrari-head-2.jpg",
-      "published_at": "2026-12-18T09:16:42+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Matteo Togninalli, ancien chef de l'ingénierie de piste de Ferrari, a quitté la Scuderia Maranello après plus de deux décennies de service. Son départ marque la deuxième grande perte de l'équipe depuis Fred Vasseur.",
-      "summary_en": "Matteo Togninalli, Ferrari's long-time head of track engineering, has left the Scuderia after more than two decades of service. His departure marks the team's second major loss since Fred Vasseur."
-    },
-    {
-      "id": "fbbf33675b93",
-      "title": "Antonelli’s huge swing in form against Russell decided the 2026 F1 title fight | 2026 F1 team mates head-to-head",
-      "title_fr": "Antonelli remporte le titre 2026 après une excellente montée",
-      "title_en": "Antonelli clinches 2026 title after dramatic form swing",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/18/antonellis-huge-swing-in-form-against-russell-decided-the-2026-f1-title-fight/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-09-08-54-15-4-M651499_F1_Grand_Prix_of_Brazil.jpg",
-      "published_at": "2026-12-18T07:15:37+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Andrea Kimi Antonelli, qui avait été loin derrière George Russell lors de sa première saison, a connu une amélioration spectaculaire en 2026, remportant le championnat avec aisance.",
-      "summary_en": "Andrea Kimi Antonelli, who trailed George Russell in his debut season, delivered a dramatic turnaround in 2026, clinching the championship with ease."
-    },
-    {
-      "id": "d987c36b8578",
-      "title": "Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT",
-      "title_fr": "Doohan rejoint Toyota pour la saison Super GT",
-      "title_en": "Jack Doohan joins Toyota for full Super GT season",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qedk3J2/s6/jack-doohan-vantelin-team-tom-.jpg",
-      "published_at": "2026-12-18T04:25:32+00:00",
-      "race_id": "australia",
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Jack Doohan, ancien pilote de Formule 1, rejoint Toyota pour la saison complète de Super GT au Japon. Il conduira la Supra de Team SARD en GT500 aux côtés du champion Yuhi Sekiguchi.",
-      "summary_en": "Former F1 driver Jack Doohan has secured a full-season drive with Toyota in Japan's Super GT series. He will race the Toyota Supra for Team SARD in the GT500 class alongside 2021 champion Yuhi Sekiguchi."
-    },
-    {
-      "id": "3eac608fbdd5",
-      "title": "Fred Vasseur’s shock exit sparks fresh questions over Ferrari’s 2027 F1 car",
-      "title_fr": "Vasseur quitte Ferrari, l'avenir du 2027 en jeu",
-      "title_en": "Vasseur leaves Ferrari, 2027 future in question",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fred-vasseurs-shock-exit-sparks-fresh-questions-over-ferraris-2027-car-and-small-turbo-concept/10883056/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-a10883056-b704-2.jpg",
-      "published_at": "2026-12-17T19:00:04+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Fred Vasseur a démissionné de Ferrari le 14 décembre, laissant l'équipe sans directeur technique. La décision soulève des interrogations sur le projet 2027 de Maranello.",
-      "summary_en": "Fred Vasseur resigned from Ferrari on December 14, leaving the team without a technical director. The move raises questions about Maranello's 2027 car plans."
-    },
-    {
-      "id": "9b969a4b849c",
-      "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
-      "title_fr": "Dunne vise la F1 tout en restant en IndyCar",
-      "title_en": "Dunne eyes F1 while staying in IndyCar",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eaf0/live/1cd41980-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "published_at": "2026-12-17T18:14:55+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le champion de Formule 2, Alex Dunne, déclare que son rêve de Formule 1 n'est pas terminé, même s'il poursuit son calendrier confirmé en IndyCar.",
-      "summary_en": "Formula 2 champion Alex Dunne says his F1 dream is still alive, even as he keeps his confirmed IndyCar schedule."
     }
   ]
 }
