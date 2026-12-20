@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-20T14:08:18Z",
+  "last_updated": "2026-12-20T17:08:59Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "07fefd42a4b2",
+      "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
+      "title_fr": "Lambiase révèle la statistique méconnue de Verstappen en 2023",
+      "title_en": "Lambiase reveals overlooked Verstappen statistic from 2023",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoJeye0/s6/max-verstappen-red-bull-racing-a10883589-b707-2.jpg",
+      "published_at": "2026-12-20T16:00:04+00:00",
+      "race_id": "singapore",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Gianpiero Lambiase, ancien ingénieur de course de Red Bull, souligne qu’en 2023, Max Verstappen aurait pu battre un record supplémentaire, à peine un podium de moins de la victoire à Singapour.",
+      "summary_en": "Former Red Bull race engineer Gianpiero Lambiase points out that in 2023, Max Verstappen was just one win shy of setting another record, missing a milestone by the Singapore victory."
+    },
+    {
+      "id": "64f9c0c7673d",
+      "title": "Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari leadership role",
+      "title_fr": "Stella reste à McLaren, Steiner doute de son retour chez Ferrari",
+      "title_en": "Stella stays at McLaren, Steiner doubts his return to Ferrari",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKR1lY/s6/andrea-stella-mclaren-a10883816-b704-2.jpg",
+      "published_at": "2026-12-20T15:00:04+00:00",
+      "race_id": "italy",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Guenther Steiner a exprimé des doutes sur le retour d'Andrea Stella à Ferrari, soulignant deux raisons majeures pour lesquelles le pilote resterait à McLaren.",
+      "summary_en": "Guenther Steiner expressed doubts about Andrea Stella's return to Ferrari, citing two major reasons why the driver would stay at McLaren."
+    },
+    {
+      "id": "a62e7d6fa565",
+      "title": "Oscar Piastri under \"no illusion\" McLaren's 2027 F1 car will \"magically solve all my problems\"",
+      "title_fr": "Piastri reste réaliste sur la McLaren 2027",
+      "title_en": "Piastri stays realistic about McLaren 2027",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyoQk6/s6/oscar-piastri-mclaren-a10884058-b706-2.jpg",
+      "published_at": "2026-12-20T14:30:04+00:00",
+      "race_id": "australia",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri, pilote australien de McLaren, a mis les pieds sur la réalité en déclarant que la voiture 2027 ne résoudra pas automatiquement les problèmes de 2026. Il reste convaincu que la charge de travail incombe encore à l'équipe.",
+      "summary_en": "Australian McLaren driver Oscar Piastri tempered expectations for 2027, saying the 2027 car won't magically fix 2026's issues. He remains convinced the team still bears the bulk of the work."
+    },
     {
       "id": "b78be9b0db2c",
       "title": "Why Martin Brundle names Ayrton Senna as greatest F1 driver",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Après la démission de Vasseur, Martin Brundle a contacté Christian Horner pour le poste de directeur technique de Ferrari, mais l'Indien est resté silencieux, indiquant qu'il ne souhaite pas accepter le rôle.",
       "summary_en": "After Vasseur's resignation, Martin Brundle reached out to Christian Horner about the Ferrari technical director role, but the Indian stayed silent, signalling he will not take the position."
-    },
-    {
-      "id": "55abc3523930",
-      "title": "Toto Wolff: Regulation \"naysayers got quieter\" during 2026 F1 season",
-      "title_fr": "Wolff : les sceptiques se taisent sur les régulations 2026",
-      "title_en": "Wolff: Doubters quieted over 2026 regulations",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/toto-wolff-regulation-naysayers-got-quieter-during-2026-f1-season/10883673/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YpbPgqZ0/s6/andrea-kimi-antonelli-mercedes.jpg",
-      "published_at": "2026-12-18T11:59:30+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Toto Wolff affirme que les critiques des nouvelles règles de 2026 se sont calmées après des courses divertissantes. La réforme a introduit des changements majeurs au châssis et au moteur, avec près de 50 % de puissance électrique.",
-      "summary_en": "Toto Wolff says doubters of the 2026 regulations have quieted after entertaining races. The overhaul introduced major changes to chassis and engine, with nearly 50% electric power."
-    },
-    {
-      "id": "978264fe50d6",
-      "title": "Alonso’s points-scoring is the only upside to Aston Martin’s horrible season | 2026 F1 team mates head-to-head",
-      "title_fr": "Alonso domine les qualifications, Aston Martin reste en difficulté",
-      "title_en": "Alonso dominates qualifying, Aston Martin remains in trouble",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/18/alonsos-points-scoring-is-the-only-upside-to-aston-martins-horrible-season/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/06/racefansdotnet-24-06-05-14-20-35-5-2279999005.jpg",
-      "published_at": "2026-12-18T11:50:14+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Fernando Alonso a surpassé Lance Stroll en qualifications, 80 à 10 sur quatre ans. Les deux pilotes restent toutefois déçus par la saison désastreuse d'Aston Martin en 2026.",
-      "summary_en": "Fernando Alonso has out-qualified Lance Stroll 80‑10 over four years, yet both drivers remain disappointed by Aston Martin’s disastrous 2026 season."
-    },
-    {
-      "id": "022a6fcabad6",
-      "title": "Fred Vasseur breaks silence after Ferrari exit with message to Tifosi",
-      "title_fr": "Vasseur quitte Ferrari, adresse un message aux tifosi",
-      "title_en": "Vasseur leaves Ferrari, sends message to tifosi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fred-vasseur-breaks-silence-after-ferrari-departure-with-message-to-tifosi/10883697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68VwjKB2/s6/frederic-vasseur-ferrari-a10883697-b704-2.jpg",
-      "published_at": "2026-12-18T11:44:53+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Fred Vasseur, ancien directeur de la Scuderia Ferrari, a annoncé sa démission en adressant un message de remerciement aux tifosi et aux partenaires. Il décrit son passage à Maranello comme un privilège.",
-      "summary_en": "Former Ferrari team principal Fred Vasseur announced his departure, thanking tifosi and partners in a LinkedIn post. He described his time at Maranello as a privilege."
     }
   ]
 }
