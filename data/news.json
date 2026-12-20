@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-20T05:35:18Z",
+  "last_updated": "2026-12-20T08:05:47Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "8cf0d81a5020",
+      "title": "Was Ocon hard done by again when Haas moved early to drop him for 2027? | 2026 F1 team mates head-to-head",
+      "title_fr": "Ocon victime d’une décision de Haas pour 2027",
+      "title_en": "Ocon faces early drop by Haas for 2027",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/20/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/10/racefansdotnet-24-10-11-20-07-17-3-2299657564-857.jpg",
+      "published_at": "2026-12-20T07:16:33+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Esteban Ocon, qui a perdu son poste il y a huit ans, se retrouve de nouveau en difficulté après que Haas ait décidé de le laisser partir dès 2027. La situation semble différente cette fois.",
+      "summary_en": "Esteban Ocon, who lost his seat eight years ago, now faces a new setback after Haas decided to drop him for 2027. The situation appears different this time."
+    },
     {
       "id": "71f1a81f0650",
       "title": "Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Caroline Dobbs partage un appel vidéo avec son grand-père, Papa Joe, qui est un fervent fan de Formule 1. La vidéo, publiée avant le Grand Prix des États-Unis 2026, a touché de nombreux fans.",
       "summary_en": "Caroline Dobbs shared a FaceTime call with her grandfather, Papa Joe, a diehard F1 fan. The clip, posted before the 2026 United States Grand Prix, warmed hearts across the fan community."
-    },
-    {
-      "id": "d6b002b3da84",
-      "title": "Spotlight: Smedley’s karting series FAT to enter team in three single-seater championships | Formula 1",
-      "title_fr": "FAT lance son équipe de monoplaces",
-      "title_en": "FAT launches its single‑seater team",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/17/spotlight-smedleys-karting-series-fat-to-enter-team-in-three-single-seater-championships/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-17-17-00-49-1.jpg",
-      "published_at": "2026-12-17T17:11:14+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "La ligue de karting Smedley, FAT, annonce la création d’une équipe de monoplaces pour trois championnats. Cette expansion marque son entrée dans le monde des courses à moteur.",
-      "summary_en": "Smedley's karting league FAT announces the launch of its own single‑seater team for three championships, marking its entry into the world of motor racing."
     }
   ]
 }
