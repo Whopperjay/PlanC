@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-21T17:13:24Z",
+  "last_updated": "2026-12-21T20:13:56Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "6aeaeb4da73e",
+      "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
+      "title_fr": "McLaren ne peut pas blâmer uniquement le moteur, déclare Bernie Collins",
+      "title_en": "McLaren Can't Blame Engine Alone, Says Bernie Collins",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAGWk0/s6/lando-norris-mclaren-oscar-pia-a10884291-b706-2.jpg",
+      "published_at": "2026-12-21T19:00:04+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Bernie Collins, ancien stratège d'Aston Martin, affirme que McLaren ne peut pas se contenter de blâmer le moteur Mercedes pour sa saison 2026. Le constructeur a terminé quatrième après deux titres consécutifs.",
+      "summary_en": "Bernie Collins, former Aston Martin strategist, says McLaren cannot blame the Mercedes engine alone for its 2026 season. The team finished fourth after back-to-back titles in 2024 and 2025."
+    },
+    {
+      "id": "f509724fef95",
+      "title": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
+      "title_fr": "Lazenby pointe Christian Horner comme la clé de la renaissance de Ferrari",
+      "title_en": "Lazenby names Christian Horner as the key to Ferrari's revival",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9wg8MY/s6/charles-leclerc-ferrari-lewis-a10884284-b704-2.jpg",
+      "published_at": "2026-12-21T18:00:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Simon Lazenby, animateur de Sky Sports F1, a déclaré que Christian Horner, ancien directeur de Red Bull Racing, pourrait redonner du succès à Ferrari. Cette remarque intervient avant l’annonce du départ de Fred Vasseur.",
+      "summary_en": "Sky Sports F1 presenter Simon Lazenby said former Red Bull Racing chief Christian Horner could bring success back to Ferrari, a claim made before Fred Vasseur announced his exit as team principal."
+    },
     {
       "id": "345efb11e116",
       "title": "The key factor behind Racing Bulls' best ever F1 season in 2026",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "General Motors a inauguré une usine à Concord, en Caroline du Nord, pour fabriquer les moteurs V8 de la Formule 1 2030. La joint-venture GM Performance Power Units, avec TWG, consolide la production.",
       "summary_en": "General Motors has opened a factory in Concord, North Carolina, to build 2030 Formula 1 V8 engines. The GM Performance Power Units joint venture with TWG consolidates production."
-    },
-    {
-      "id": "98930ec303ca",
-      "title": "Only one F1 team would have dithered over re-signing Lawson after a season like that | 2026 F1 team mates head-to-head",
-      "title_fr": "Lawson, moteur des Racing Bulls, attend son contrat",
-      "title_en": "Lawson, Racing Bulls' engine, waits for new contract",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/19/only-one-f1-team-would-have-dithered-over-re-signing-lawson-after-a-season-like-that/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-06-21-54-21-2-SI202611020006.jpg",
-      "published_at": "2026-12-19T08:15:22+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Liam Lawson a presque assuré la meilleure fin de championnat des Racing Bulls, mais l'équipe l'a laissé attendre son nouveau contrat. Le pilote, clé de la performance, attend désormais la confirmation officielle.",
-      "summary_en": "Liam Lawson nearly secured Racing Bulls' best championship finish, yet the team left him waiting for a new contract. The driver, pivotal to the success, now awaits official confirmation."
-    },
-    {
-      "id": "809dcbabf817",
-      "title": "Martin Brundle reveals personal “twist of fate” behind F1’s London Marathon run",
-      "title_fr": "Brundle explique le destin derrière le marathon de la F1 à Londres",
-      "title_en": "Brundle explains the personal twist behind F1's London Marathon",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-personal-twist-of-fate-behind-f1s-london-marathon-run/10883809/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y3eBVp6/s6/martin-brundle-a10883809-b708-2.jpg",
-      "published_at": "2026-12-18T20:00:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le commentateur Martin Brundle, ancien pilote de Formule 1, explique que le projet de marathon londonien de la F1 a une signification personnelle : il a survécu à une amputation il y a 42 ans grâce à la même organisation caritative",
-      "summary_en": "Former F1 driver and Sky Sports pundit Martin Brundle says the London Marathon project has a personal twist, as the charity that saved his life 42 years ago is behind it."
     }
   ]
 }
