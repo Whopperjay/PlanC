@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-20T23:09:32Z",
+  "last_updated": "2026-12-21T02:09:50Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "8a3dd7011bab",
+      "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
+      "title_fr": "Ferrari ne peut pas privilégier Hamilton ou Leclerc, déclare Eddie Irvine",
+      "title_en": "Ferrari Cannot Justify Favoring Hamilton or Leclerc, Says Eddie Irvine",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10884111-b704-2.jpg",
+      "published_at": "2026-12-20T23:55:12+00:00",
+      "race_id": "uk",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Eddie Irvine affirme que Ferrari ne peut pas justifier de privilégier Lewis Hamilton ou Charles Leclerc comme pilote principal. Les deux pilotes, gagnants à Barcelone et au Grand Prix d'Angleterre, ont terminé la saison cinquième.",
+      "summary_en": "Eddie Irvine says Ferrari cannot justify favoring Lewis Hamilton or Charles Leclerc as the lead driver. Both drivers, winners in Barcelona and the British Grand Prix, finished the season in fifth place."
+    },
     {
       "id": "07fefd42a4b2",
       "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "McLaren a exploité un stéthoscope de médecin caché pour gagner des millisecondes lors du ravitaillement, évitant d'intervenir sur l'équipement obligatoire. Cette astuce ingénieuse a permis d'optimiser le temps de pit‑stop.",
       "summary_en": "McLaren used a hidden doctor's stethoscope to shave milliseconds off refueling stops, sidestepping the mandatory equipment. The clever trick helped optimize pit‑stop times."
-    },
-    {
-      "id": "240cfffad138",
-      "title": "Why Martin Brundle says Christian Horner won’t take the \"poisoned chalice\" Ferrari team chief role",
-      "title_fr": "Brundle tente de convaincre Horner, mais silence",
-      "title_en": "Brundle reaches out to Horner, but no reply",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/martin-brundle-calls-ferrari-a-revolving-door-and-explains-why-christian-horner-wont-take-the-poiso/10882952/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0JXwZQRY/s6/christian-horner-red-bull-raci-a10882952-b704-2.jpg",
-      "published_at": "2026-12-18T12:00:04+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Après la démission de Vasseur, Martin Brundle a contacté Christian Horner pour le poste de directeur technique de Ferrari, mais l'Indien est resté silencieux, indiquant qu'il ne souhaite pas accepter le rôle.",
-      "summary_en": "After Vasseur's resignation, Martin Brundle reached out to Christian Horner about the Ferrari technical director role, but the Indian stayed silent, signalling he will not take the position."
     }
   ]
 }
