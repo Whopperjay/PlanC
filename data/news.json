@@ -1,7 +1,121 @@
 {
-  "last_updated": "2026-12-21T11:10:57Z",
+  "last_updated": "2026-12-21T14:12:52Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "3669fdcb444e",
+      "title": "How Jenson Button carried Brawn GP's iconic colours from F1 to electric hypercar",
+      "title_fr": "Button perpétue les couleurs mythiques de Brawn GP dans un hypercar électrique",
+      "title_en": "Button carries Brawn GP's iconic colours into an electric hypercar",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/culture/news/why-button-races-in-brawn-colours-ross-brawn-said-of-course-jb/10883853/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/24QeLwNY/s6/jenson-button-brawn-gp-ross-br-a10883853-b708-2.jpg",
+      "published_at": "2026-12-21T14:00:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Jenson Button continue d’utiliser les couleurs emblématiques de Brawn GP, le blanc, le jaune fluo et le noir, dans un hypercar électrique. Cette décision rappelle son succès en 2009 et son lien durable avec l’équipe.",
+      "summary_en": "Jenson Button keeps using Brawn GP's iconic white, fluorescent yellow and black livery in an electric hypercar, recalling his 2009 triumphs and enduring connection to the team."
+    },
+    {
+      "id": "cb8cdc32be73",
+      "title": "Cowell leaves Aston Martin as former Honda engineer joins",
+      "title_fr": "Cowell quitte Aston Martin, David George arrive",
+      "title_en": "Cowell departs Aston Martin, David George joins",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg",
+      "published_at": "2026-12-21T13:38:29+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Andy Cowell, ancien directeur général d’Aston Martin, quitte l’équipe après une restructuration. Le club recrute David George, ex‑ingénieur Honda, pour renforcer l’intégration des moteurs.",
+      "summary_en": "Andy Cowell, former Aston Martin chief, departs after a restructuring. The team hires David George, ex‑Honda engineer, to bolster power‑unit integration."
+    },
+    {
+      "id": "131539574b0b",
+      "title": "Andy Cowell formally leaves Aston Martin as former Honda engineer joins",
+      "title_fr": "Cowell quitte Aston Martin, David George arrive",
+      "title_en": "Cowell departs Aston Martin, David George joins",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg",
+      "published_at": "2026-12-21T13:33:23+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Andy Cowell, ancien directeur général d'Aston Martin, quitte l'équipe après une restructuration. Le constructeur accueille David George, ex-ingénieur Honda, pour renforcer l'intégration de la motorisation.",
+      "summary_en": "Andy Cowell, former Aston Martin chief, leaves after a restructuring. The team brings in David George, ex-Honda engineer, to strengthen power unit integration."
+    },
+    {
+      "id": "7becb51ebc1d",
+      "title": "Former Mercedes engine chief Cowell leaves Aston Martin after two years | Formula 1",
+      "title_fr": "Cowell quitte Aston Martin après deux ans",
+      "title_en": "Cowell leaves Aston Martin after two years",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/21/cowell-leaves-aston-martin-honda-after-two-years/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2025/02/racefansdotnet-24-02-27-10-44-36-7-ZM2_2100_Cnz3DUk5_20250227090707.jpg",
+      "published_at": "2026-12-21T13:21:55+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Andy Cowell, ancien chef moteur de Mercedes, quitte Aston Martin à la fin de l'année. Le poste sera pourvu par un nouveau directeur technique.",
+      "summary_en": "Andy Cowell, former Mercedes engine chief, departs Aston Martin at the end of the year. The role will be filled by a new technical director."
+    },
+    {
+      "id": "78ecba2b5dd1",
+      "title": "David Croft argues Lando Norris drove better in 2026 than in his F1 title-winning season",
+      "title_fr": "Croft affirme que Norris a mieux roulé en 2026 qu'en 2025",
+      "title_en": "Croft claims Norris performed better in 2026 than in 2025",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/david-croft-argues-lando-norris-drove-better-in-2026-than-in-his-f1-title-winning-season/10884191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKygBY/s6/lando-norris-mclaren-a10884191-b706-2.jpg",
+      "published_at": "2026-12-21T12:28:08+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le commentateur Sky Sports David Croft soutient que Lando Norris a été plus performant en 2026, malgré une saison 2025 couronnée de titre. Le pilote McLaren a terminé quatrième en 2026 après trois victoires.",
+      "summary_en": "Sky Sports commentator David Croft argues that Lando Norris performed better in 2026 than during his title-winning 2025 season. The McLaren driver finished fourth in 2026 after winning three races."
+    },
+    {
+      "id": "62dd9b8a341c",
+      "title": "Sainz asserts himself over Albon in otherwise disappointing second year at Williams | 2026 F1 team mates head-to-head",
+      "title_fr": "Sainz impose son leadership sur Albon chez Williams",
+      "title_en": "Sainz asserts leadership over Albon at Williams",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/21/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/05/racefansdotnet-24-05-01-18-17-15-7-Williams-Miami-Friday_PRN8454_sInCc3HZ_20260502055557.jpg",
+      "published_at": "2026-12-21T11:45:52+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Carlos Sainz Jnr a clairement affirmé son rôle de leader chez Williams, surpassant Albon, alors que l'équipe peine à retrouver son rythme en 2026.",
+      "summary_en": "Carlos Sainz Jr. has made it clear he is the team leader at Williams, outshining Albon, while the team struggles to regain its pace in 2026."
+    },
     {
       "id": "8d9e135d7df7",
       "title": "Red Bull picks out the key factors to its 2026 F1 turnaround",
@@ -647,120 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen, champion du monde à quatre titres, a refusé de se présenter aux prix FIA de Shanghai, marquant la deuxième année consécutive où il a sauté la cérémonie après une maladie en 2025.",
       "summary_en": "Max Verstappen, the four-time world champion, skipped the FIA awards in Shanghai, marking the second consecutive year he missed the ceremony after falling ill in 2025."
-    },
-    {
-      "id": "982244458b4c",
-      "title": "Featured Comment: Domenicali’s vision for F1 is causing fans to switch off | Brief",
-      "title_fr": "Domenicali : la vision qui repousse les fans",
-      "title_en": "Domenicali's vision drives fans away",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/18/featured-comment-domenicalis-vision-for-f1-is-causing-fans-to-switch-off/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2024/11/racefansdotnet-7660586_HiRes.jpg",
-      "published_at": "2026-12-18T17:19:22+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le directeur de la F1, Domenicali, affirme que sa vision ne protège pas la discipline, mais éloigne les spectateurs. Ses propos suscitent l'indignation parmi les fans.",
-      "summary_en": "F1 chief Domenicali claims his vision is not protecting the sport but driving fans away, sparking backlash among supporters."
-    },
-    {
-      "id": "a683e0ef84d1",
-      "title": "Red Bull adds another Dutch talent to its F1 junior programme",
-      "title_fr": "Red Bull intègre un nouveau pilote néerlandais dans son programme junior",
-      "title_en": "Red Bull brings another Dutch driver into its F1 junior programme",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7Bkgr2/s6/kasper-schormans-red-bull-juni.jpg",
-      "published_at": "2026-12-18T17:07:59+00:00",
-      "race_id": "spain-barcelona",
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Kasper Schormans, champion de la Formule 4 espagnole, rejoint le programme de développement de Red Bull. Ce 17-ans de Born, deuxième Néerlandais du Junior Team, entame déjà une carrière prometteuse.",
-      "summary_en": "Kasper Schormans, the Spanish F4 champion, has joined Red Bull's development programme. The 17-year-old from Born, Limburg, is the second Dutch driver in the Junior Team and is already making a flying start to his single-seater career."
-    },
-    {
-      "id": "ae50861fbd2d",
-      "title": "The Chequered Flag Podcast",
-      "title_fr": "Chequered Flag revient sur la saison 2026",
-      "title_en": "Chequered Flag looks back at the 2026 season",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0036nkn?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv01zn.png",
-      "published_at": "2026-12-18T17:00:00+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "La série Chequered Flag revisite la saison 2026 de Formule 1, mettant en lumière les moments clés et les performances marquantes.",
-      "summary_en": "The Chequered Flag podcast revisits the 2026 Formula 1 season, highlighting key moments and standout performances."
-    },
-    {
-      "id": "03d7f08e3e9b",
-      "title": "Otmar Szafnauer reveals one rule Ferrari’s next boss needs for Lewis Hamilton and Charles Leclerc",
-      "title_fr": "Szafnauer : un seul critère pour le futur directeur de Ferrari",
-      "title_en": "Szafnauer: One Rule for Ferrari's Next Boss",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-reveals-the-de-facto-number-one-rule-ferraris-next-boss-needs-for-hamilton-and-lecl/10883104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgbp7Y/s6/charles-leclerc-ferrari-lewis-a10883104-b704-2.jpg",
-      "published_at": "2026-12-18T15:00:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Otmar Szafnauer a déclaré que le futur directeur de Ferrari doit immédiatement désigner un pilote numéro un, qu'il s'agisse de Lewis Hamilton ou de Charles Leclerc. Cette règle vise à clarifier la hiérarchie du garage.",
-      "summary_en": "Otmar Szafnauer said Ferrari's next boss must immediately appoint a number‑one driver, whether Lewis Hamilton or Charles Leclerc, to clarify the team's hierarchy."
-    },
-    {
-      "id": "6005deead49d",
-      "title": "Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027",
-      "title_fr": "Ferrari juge inutile sa dernière mise à jour F1",
-      "title_en": "Ferrari deems its final F1 upgrade unnecessary",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-ferrari-feels-its-final-f1-upgrade-was-unnecessary-and-could-cost-the-team-in-2027/10883580/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNyv50/s6/lewis-hamilton-ferrari.jpg",
-      "published_at": "2026-12-18T14:54:34+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Ferrari a introduit cinq mises à jour majeures en 2026, mais le directeur Fred Vasseur estime que la dernière était superflue et pourrait nuire à l'équipe en 2027.",
-      "summary_en": "Ferrari introduced five major upgrades in 2026, but former team principal Fred Vasseur says the last one was unnecessary and could hurt the team in 2027."
-    },
-    {
-      "id": "df6ee2b1c17a",
-      "title": "Max Verstappen: Tom Hart doesn’t need to be Gianpiero Lambiase",
-      "title_fr": "Verstappen conseille Tom Hart : ne pas suivre Lambiase",
-      "title_en": "Verstappen advises Tom Hart: don't follow Lambiase",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/verstappen-tom-hart-doesnt-need-to-be-gp/10883594/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdwPGzY/s6/max-verstappen-red-bull-racing-a10883594-b707-2.jpg",
-      "published_at": "2026-12-18T14:00:06+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a averti Tom Hart, nouvel ingénieur de course, de ne pas essayer d'imiter Gianpiero Lambiase. Le pilote a partagé son conseil lors du podcast Talking Bull.",
-      "summary_en": "Max Verstappen warned Tom Hart, Red Bull's new race engineer, not to emulate Gianpiero Lambiase. The driver shared the advice on the Talking Bull podcast."
     }
   ]
 }
