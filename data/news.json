@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-21T08:10:27Z",
+  "last_updated": "2026-12-21T11:10:57Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "8d9e135d7df7",
+      "title": "Red Bull picks out the key factors to its 2026 F1 turnaround",
+      "title_fr": "Red Bull révèle les facteurs de son retour en 2026",
+      "title_en": "Red Bull pinpoints key factors behind its 2026 comeback",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-21T09:24:52+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a expliqué que son retour en 2026 repose sur plusieurs facteurs, dont la stratégie de développement et la gestion de la régulation, qui ont permis de dépasser la moyenne et de battre McLaren pour la troisième place.",
+      "summary_en": "Red Bull explained that its 2026 comeback hinges on several factors, including development strategy and regulation management, which helped it outpace the midfield and beat McLaren for third in the constructors' standings."
+    },
+    {
+      "id": "263fddf5a3fe",
+      "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
+      "title_fr": "Red Bull détaille les clés de son retour en 2026",
+      "title_en": "Red Bull explains the key factors to its 2026 F1 turnaround",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyMaM6/s6/max-verstappen-red-bull-racing-2.jpg",
+      "published_at": "2026-12-21T09:24:17+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a expliqué que sa remontée en 2026, passant d’une victoire marginale à la troisième place du championnat des constructeurs, repose sur plusieurs facteurs, dont la stratégie de développement et la gestion des ressources.",
+      "summary_en": "Red Bull explained that its 2026 turnaround, moving from a narrow win over the midfield to securing third in the constructors' championship, is due to several factors, including development strategy and resource management."
+    },
     {
       "id": "1f271b1a5117",
       "title": "Was Ocon hard done by again when Haas moved early to drop him for 2027? | 2026 F1 team mates head-to-head",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a averti Tom Hart, nouvel ingénieur de course, de ne pas essayer d'imiter Gianpiero Lambiase. Le pilote a partagé son conseil lors du podcast Talking Bull.",
       "summary_en": "Max Verstappen warned Tom Hart, Red Bull's new race engineer, not to emulate Gianpiero Lambiase. The driver shared the advice on the Talking Bull podcast."
-    },
-    {
-      "id": "c1cf1d8dfbf5",
-      "title": "Isack Hadjar takes on WRC, Dakar and Formula E drivers in Red Bull off-road challenge",
-      "title_fr": "Hadjar remporte le saut, Katsuta champion à quatre roues",
-      "title_en": "Hadjar Wins Long Jump, Katsuta Crowned Four‑Wheel Champion",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/isack-hadjar-takes-on-wrc-dakar-and-formula-e-drivers-in-red-bull-off-road-challenge/10883715/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGqX1DY/s6/6-isack-hadjar-red-bull-a10883715-b708-2.jpg",
-      "published_at": "2026-12-18T13:00:04+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar a remporté le concours de saut à longue distance lors du défi hors route, tandis que Takamoto Katsuta a été déclaré champion à quatre roues. Les pilotes ont également testé leurs compétences sur trois épreuves.",
-      "summary_en": "Isack Hadjar won the long‑jump contest in Red Bull's off‑road challenge, while Takamoto Katsuta was crowned the four‑wheel champion. The drivers also tested their skills across three events."
-    },
-    {
-      "id": "f6503efb6f66",
-      "title": "Liam Lawson names his dream car and the \"trophy truck for the road\" he loves to drive",
-      "title_fr": "Lawson révèle sa voiture de rêve au Festival Goodwood",
-      "title_en": "Lawson Reveals His Dream Car at Goodwood Festival",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/liam-lawson-names-his-dream-car-and-the-trophy-truck-for-the-road-he-loves-to-drive/10883705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/25d3gGD0/s6/liam-lawson-racing-bulls-a10883705-b708-2.jpg",
-      "published_at": "2026-12-18T12:30:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Au Festival Goodwood, le pilote de la Formule 1, Liam Lawson, a déclaré que sa voiture de rêve est un classique des années 1960. Il a également cité un camion de trophée qu’il aime conduire.",
-      "summary_en": "At the Goodwood Festival of Speed, Formula 1 driver Liam Lawson said his dream car is a 1960s classic. He also mentioned a trophy truck he loves to drive."
     }
   ]
 }
