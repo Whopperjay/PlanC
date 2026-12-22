@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-22T14:16:25Z",
+  "last_updated": "2026-12-22T17:17:09Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "8855707af9b6",
+      "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
+      "title_fr": "Alpine dévoile son nouveau livery Gucci le 17 février",
+      "title_en": "Alpine sets date to unveil new Gucci livery",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/01Qdg9o0/s6/gucci-alpine-2027-2.jpg",
+      "published_at": "2026-12-22T15:18:48+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Alpine a fixé le 17 février pour présenter son nouveau livery 2027, avec Gucci comme sponsor principal. Le design, abandonnant le bleu habituel, sera dévoilé à Milan.",
+      "summary_en": "Alpine has set February 17 as the date to unveil its 2027 livery, featuring Gucci as the title sponsor. The new design, moving away from its usual blue, will debut in Milan."
+    },
+    {
+      "id": "5b6e46ceee9f",
+      "title": "Social Media: Alpine reveals new colours and 2027 launch plans | Brief",
+      "title_fr": "Alpine dévoile ses nouvelles couleurs et plans de lancement 2027",
+      "title_en": "Alpine reveals new colours and 2027 launch plans",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/22/social-media-alpine-reveals-new-colours-and-2027-launch-plans/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/alpine-colours.jpg",
+      "published_at": "2026-12-22T15:15:05+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Alpine a annoncé ses nouvelles couleurs et a détaillé les plans de lancement pour 2027, avec un événement prévu avant le début officiel de la saison de Formule 1.",
+      "summary_en": "Alpine announced its new colours and outlined 2027 launch plans, scheduling an event before the official start of the Formula 1 season."
+    },
+    {
+      "id": "6a2fa6e26f27",
+      "title": "Alpine sets date to reveal new 2027 Gucci livery",
+      "title_fr": "Alpine devoile le nouveau look 2027 avec Gucci",
+      "title_en": "Alpine sets date to unveil 2027 Gucci livery",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YP74XNA2/s6/pierre-gasly-alpine.jpg",
+      "published_at": "2026-12-22T15:11:45+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Alpine a fixe le 17 fevrier pour devoiler son nouveau look 2027, avec Gucci comme sponsor principal. Le vehicule A527 portera un melange d'or, de vert et de rouge, a presenter a Milan",
+      "summary_en": "Alpine has set February 17 to reveal its 2027 livery, with Gucci as title sponsor. The A527 chassis will feature a gold, green and red scheme, to be unveiled in Milan"
+    },
     {
       "id": "80b0edcdc7e4",
       "title": "Why Horner should be Ferrari's first choice to replace Vasseur",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Martin Brundle, ancien pilote de F1, se souvient de son passage à Monaco et confie que la marche sur la grille le terrifie encore, même trois décennies après.",
       "summary_en": "Former F1 driver Martin Brundle recalls his Monaco run-in and admits the grid walk still frightens him, even after nearly thirty years."
-    },
-    {
-      "id": "755731e4adeb",
-      "title": "Otmar Szafnauer questions Ferrari's handling of Fred Vasseur's shock F1 exit",
-      "title_fr": "Szafnauer critique la gestion de Vasseur chez Ferrari",
-      "title_en": "Szafnauer questions Ferrari's handling of Vasseur's exit",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/otmar-szafnauer-calls-ferrari-job-a-poisoned-chalice-and-questions-personal-reasons-behind-fred-vas/10883099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKEeoY/s6/frederic-vasseur-ferrari-a10883099-b704-2.jpg",
-      "published_at": "2026-12-19T13:00:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Otmar Szafnauer, ancien directeur d'Aston Martin, qualifie le poste de Ferrari de \"coupe empoisonnée\" après le départ immédiat de Fred Vasseur. Il remet en cause les raisons personnelles.",
-      "summary_en": "Former Aston Martin chief Otmar Szafnauer calls Ferrari's top seat a 'poisoned chalice' after Fred Vasseur's sudden resignation, questioning the personal reasons behind the move."
-    },
-    {
-      "id": "19cedf830ce2",
-      "title": "Eddie Irvine sees shades of Michael Schumacher in Max Verstappen: \"Monster every lap\"",
-      "title_fr": "Irvine compare Verstappen à Schumacher, le monstre de chaque tour",
-      "title_en": "Irvine likens Verstappen to Schumacher, the monster of every lap",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/eddie-irvine-sees-shades-of-michael-schumacher-in-max-verstappen-monster-every-lap/10883901/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoJeye0/s6/max-verstappen-red-bull-racing-a10883901-b707-2.jpg",
-      "published_at": "2026-12-19T12:35:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Eddie Irvine estime que Max Verstappen, champion à quatre titres, se démarque dans le peloton actuel, comparant son intensité à celle de Michael Schumacher. Le pilote Red Bull reste le monstre de chaque tour.",
-      "summary_en": "Former F1 driver Eddie Irvine says Max Verstappen stands alone in the field, likening him to Michael Schumacher. The Red Bull driver remains a monster every lap."
-    },
-    {
-      "id": "0462a906ddfb",
-      "title": "Perez and Bottas left hoping 2027 will offer more after unrewarding first season at Cadillac | 2026 F1 team mates head-to-head",
-      "title_fr": "Perez et Bottas espèrent 2027 après une saison décevante à Cadillac",
-      "title_en": "Perez and Bottas hope for 2027 after disappointing first season at Cadillac",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/19/perez-and-bottas-left-hoping-2027-will-offer-more-after-unrewarding-first-season-at-cadillac/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-cadillac.jpg",
-      "published_at": "2026-12-19T11:50:29+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Sergio Perez et Valtteri Bottas, anciens coéquipiers de champions en 2021, attendent une meilleure saison 2027 après une première année peu fructueuse à Cadillac",
-      "summary_en": "Sergio Perez and Valtteri Bottas, former teammates of champions in 2021, look forward to a better 2027 season after a disappointing first year at Cadillac"
     }
   ]
 }
