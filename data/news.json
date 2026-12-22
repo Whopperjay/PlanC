@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-22T08:15:12Z",
+  "last_updated": "2026-12-22T11:15:54Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "bce8388941e8",
+      "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
+      "title_fr": "Piastri doit revoir son style de conduite pour 2026",
+      "title_en": "Piastri must rethink driving style for 2026",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dE7BeBY/s6/oscar-piastri-mclaren.jpg",
+      "published_at": "2026-12-22T09:25:53+00:00",
+      "race_id": "australia",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri, champion du monde en 2025, a vu son ambition s'effondrer en 2026. Le pilote australien a du mal à piloter la McLaren MCL40, ce qui l'a fait rater les deux premiers Grands Prix.",
+      "summary_en": "Oscar Piastri, the 2025 world champion, saw his hopes crumble in 2026. The Australian driver struggled to handle the McLaren MCL40, missing the first two Grands Prix."
+    },
+    {
+      "id": "b4c51e2e3d32",
+      "title": "Why Miami was the first sign Piastri needed driving style change",
+      "title_fr": "Piastri à Miami : le premier signe d'un changement de style de conduite",
+      "title_en": "Piastri's Miami debut signals need for driving style change",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9wGvDY/s6/oscar-piastri-mclaren.jpg",
+      "published_at": "2026-12-22T09:25:32+00:00",
+      "race_id": "australia",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri a montré en 2026 qu'il avait du mal à piloter la McLaren MCL40, après avoir manqué les deux premiers départs et un accident à Miami. Le pilote doit ajuster son style.",
+      "summary_en": "Oscar Piastri struggled with the McLaren MCL40 in 2026, missing the first two starts and crashing out in Miami. The driver needs to adapt his driving style."
+    },
     {
       "id": "a2b3b5a3c69e",
       "title": "Low ratings keep all 2026 F1 races out of RaceFans readers’ Top 100 | Formula 1",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Après son départ de Ferrari, l'ancien dirigeant de Haas, Guenther Steiner, a déclaré que Fred Vasseur regrette d'avoir signé Lewis Hamilton, le comparant à Michael Schumacher.",
       "summary_en": "After leaving Ferrari, former Haas boss Guenther Steiner said Fred Vasseur regrets signing Lewis Hamilton, comparing him to Michael Schumacher."
-    },
-    {
-      "id": "23e2285f5508",
-      "title": "George Russell teases January reveal for \"summery\" new car he came up with in 2023",
-      "title_fr": "Russell promet une nouvelle voiture en janvier",
-      "title_en": "Russell hints at January reveal of new car",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/george-russell-teases-january-reveal-for-summery-new-car-he-came-up-with-in-2023/10883898/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGqXQGY/s6/george-russell-mercedes-a10883898-b708-2.jpg",
-      "published_at": "2026-12-19T10:49:31+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "George Russell, pilote Mercedes, a annoncé qu’une nouvelle voiture, conçue en 2023, sera dévoilée en janvier. Il a évoqué le projet lors d’un clip à Yas Marina.",
-      "summary_en": "Mercedes driver George Russell said a new car he designed in 2023 will be revealed in January. He mentioned the project in a clip filmed at Yas Marina."
-    },
-    {
-      "id": "927c0d77fdc3",
-      "title": "Ferrari unhappy with fading finish to F1 2026 as CEO calls for harmony to be restored",
-      "title_fr": "Ferrari mécontent de la fin décevante de la saison 2026",
-      "title_en": "Ferrari unhappy with fading finish of 2026 season",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/ferrari-unhappy-with-fading-finish-to-f1-2026-as-ceo-calls-for-harmony-to-be-restored/10883702/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/63QaRBb2/s6/charles-leclerc-ferrari.jpg",
-      "published_at": "2026-12-19T09:12:29+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Ferrari a exprimé son mécontentement après une fin de saison 2026 décevante, le PDG appelant à restaurer l'harmonie au sein de l'équipe.",
-      "summary_en": "Ferrari expressed disappointment after a disappointing 2026 season finish, with the CEO calling for harmony to be restored within the team."
     }
   ]
 }
