@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-22T17:17:09Z",
+  "last_updated": "2026-12-22T20:18:04Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "29a991fcd982",
+      "title": "Guenther Steiner warns Christian Horner and Ferrari could clash",
+      "title_fr": "Steiner met en garde : Horner et Ferrari pourraient se heurter",
+      "title_en": "Steiner warns: Horner and Ferrari could clash",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/24v34nd6/s6/christian-horner-team-principa-a10883821-b704-2.jpg",
+      "published_at": "2026-12-22T20:00:05+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Guenther Steiner, ancien directeur de Haas, avertit que Christian Horner, désormais libre, pourrait entrer en conflit avec la direction de Ferrari. Il souligne que la société ne souhaite pas le recruter à ses conditions.",
+      "summary_en": "Guenther Steiner, former Haas boss, warns that Christian Horner, now a free agent, could clash with Ferrari's leadership. He says the team does not want him on its terms."
+    },
+    {
+      "id": "b0d8487d54bd",
+      "title": "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola",
+      "title_fr": "Verstappen évoque le jour où Lambiase quitte le pitwall à Imola",
+      "title_en": "Verstappen recalls the day Lambiase walked off the pitwall at Imola",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68ygGDQ0/s6/gianpiero-lambiase-race-engine-a10883599-b707-2.jpg",
+      "published_at": "2026-12-22T19:00:04+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a rappelé l’incident où son ingénieur Gianpiero Lambiase a quitté le pitwall à Imola, soulignant l’importance d’une communication claire.",
+      "summary_en": "Max Verstappen recalled the moment his engineer Gianpiero Lambiase walked off the pitwall at Imola, highlighting the need for clear communication."
+    },
+    {
+      "id": "a08541251656",
+      "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac",
+      "title_fr": "Cadillac réorganise son équipe à Silverstone",
+      "title_en": "Cadillac reorganizes its team at Silverstone",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AJXPY/s6/sergio-perez-cadillac-racing.jpg",
+      "published_at": "2026-12-22T17:37:37+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Marcin Budkowski, directeur de l'ingénierie chez Cadillac, a identifié les failles structurelles de l'équipe à Silverstone et détermine les priorités d'amélioration pour rester compétitif.",
+      "summary_en": "Engineering director Marcin Budkowski has pinpointed structural gaps in Cadillac's Silverstone team and is prioritising improvements to keep the outfit competitive."
+    },
     {
       "id": "8855707af9b6",
       "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a brisé son déficit de dix ans à Singapour en remportant le Grand Prix, même sans micro. Il rappelle comment Gianpiero Lambiase a géré les problèmes radio.",
       "summary_en": "Max Verstappen broke a decade-long drought at Singapore by winning the Grand Prix, even without a microphone. He recalls how Gianpiero Lambiase handled the radio issues."
-    },
-    {
-      "id": "961273353743",
-      "title": "20,000 fans cheer Kimi Antonelli as they celebrate F1 2026 world title in Imola",
-      "title_fr": "Antonelli remporte le titre mondial à Imola devant 20 000 spectateurs",
-      "title_en": "Antonelli wins 2026 World Title in Imola before 20,000 fans",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/20000-fans-cheer-kimi-antonelli-as-they-celebrate-f1-2026-world-title-in-imola/10883944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EkvwY/s6/andrea-kimi-antonelli-saluta-i.jpg",
-      "published_at": "2026-12-19T14:46:39+00:00",
-      "race_id": "italy",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Le pilote italien Andrea Kimi Antonelli a couronné son année en remportant le championnat du monde F1 2026 à l'Autodromo Enzo e Dino Ferrari. Plus de 20 000 supporters l'ont acclamé dans la brume d'Imola.",
-      "summary_en": "Italian driver Andrea Kimi Antonelli clinched the 2026 F1 World Championship at the Enzo e Dino Ferrari circuit in Imola, with more than 20,000 fans cheering him on amid the misty atmosphere."
-    },
-    {
-      "id": "cc85e1b430ba",
-      "title": "\"Emily in Paris\" star Lily Collins recalls Sergio Perez F1 hot laps that left her \"almost vomiting\"",
-      "title_fr": "Lily Collins se souvient des tours brûlants de Sergio Perez",
-      "title_en": "Lily Collins recalls Sergio Perez's blistering laps",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/emily-in-paris-star-lily-collins-recalls-sergio-perez-f1-hot-laps-that-left-her-almost-vomiting/10883912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVokJnY/s6/lily-collins-sergio-perez-cadi-a10883912-b708-2.jpg",
-      "published_at": "2026-12-19T14:30:02+00:00",
-      "race_id": "monaco",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lily Collins, actrice de 'Emily in Paris', a rappelé les tours rapides de Sergio Perez en Formule 1 qui l'ont presque fait vomir. L'expérience a été filmée pour la prochaine saison de Netflix.",
-      "summary_en": "Lily Collins, star of 'Emily in Paris', recalled Sergio Perez's blistering Formula 1 laps that nearly made her vomit. The footage was shot for the upcoming Netflix season."
-    },
-    {
-      "id": "85bcfbf8b835",
-      "title": "Martin Brundle recalls Kim Kardashian Monaco GP run-in and admits F1 grid walk still scares him",
-      "title_fr": "Brundle se souvient de son passage à Monaco",
-      "title_en": "Brundle recalls Monaco run-in and admits grid walk still frightens him",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/martin-brundle-recalls-kim-kardashian-monaco-gp-run-in-and-admits-f1-grid-walk-still-scares-him/10883907/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YXypLXd6/s6/kim-kardashian-in-parc-ferme-a10883907-b708-2.jpg",
-      "published_at": "2026-12-19T13:30:02+00:00",
-      "race_id": "monaco",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Martin Brundle, ancien pilote de F1, se souvient de son passage à Monaco et confie que la marche sur la grille le terrifie encore, même trois décennies après.",
-      "summary_en": "Former F1 driver Martin Brundle recalls his Monaco run-in and admits the grid walk still frightens him, even after nearly thirty years."
     }
   ]
 }
