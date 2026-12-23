@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-12-23T14:21:19Z",
+  "last_updated": "2026-12-23T17:22:43Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "0acc31012c84",
+      "title": "F1 power units 2027: All engine suppliers and contract durations",
+      "title_fr": "Audi, Honda, Red Bull et Ford : nouveaux constructeurs d'unités de puissance en F1",
+      "title_en": "Audi, Honda, Red Bull and Ford: New Power Unit Manufacturers in F1",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-power-units-2027-all-engine-suppliers-and-contract-durations/10884593/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dLdEQ0/s6/race-start.jpg",
+      "published_at": "2026-12-23T17:10:18+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Les nouvelles règles techniques de 2026 ont redéfini le paysage des constructeurs d'unités de puissance en F1 : Audi rejoint la compétition, Honda revient, Red Bull développe son propre moteur en partenariat avec Ford, tandis que Renault se retire.",
+      "summary_en": "The 2026 technical regulations reshaped F1's power unit landscape: Audi joined, Honda returned, Red Bull developed its own unit with Ford, and Renault withdrew."
+    },
+    {
+      "id": "b59b49c26a68",
+      "title": "Oscar Piastri swaps F1 circuits for snowy Subaru rally car during winter break",
+      "title_fr": "Piastri échange circuits F1 contre rallye Subaru enneigé",
+      "title_en": "Piastri swaps F1 circuits for snowy Subaru rally",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/oscar-piastri-swaps-f1-circuits-for-snowy-subaru-rally-car-during-winter-break/10884662/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5PDx1Y/s6/oscar-piastri-mclaren-a10884662-b708-2.jpg",
+      "published_at": "2026-12-23T17:04:41+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote McLaren, Oscar Piastri, a partagé des photos d’une sortie en Subaru rallye sur les pistes enneigées pendant la pause hivernale. La publication a recueilli plus de 600000 j'aime.",
+      "summary_en": "McLaren driver Oscar Piastri posted snowy Subaru rally photos during the winter break, amassing over 600,000 likes in less than a day."
+    },
+    {
+      "id": "53eb1ce98a18",
+      "title": "Max Verstappen's sim racers had \"never seen anything like\" his radio with Gianpiero Lambiase",
+      "title_fr": "Verstappen révèle la radio de Lambiase aux simulateurs",
+      "title_en": "Verstappen reveals Lambiase's radio to sim racers",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/verstappens-sim-racers-had-never-seen-anything-like-his-radio-with-lambiase/10883606/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YXypxl76/s6/max-verstappen-red-bull-racing-a10883606-b707-2.jpg",
+      "published_at": "2026-12-23T16:00:02+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a révélé que les simulateurs n'avaient jamais vu une radio comme celle de Gianpiero Lambiase, son directeur de course. Le pilote a partagé cette anecdote lors du podcast Talking Bull, avant le départ de Lambiase vers McLaren.",
+      "summary_en": "Max Verstappen revealed that sim racers had never seen a radio like Gianpiero Lambiase’s. The driver shared the anecdote on the Talking Bull podcast before Lambiase’s move to McLaren as chief racing officer."
+    },
+    {
+      "id": "64f79bacd6c4",
+      "title": "Oscar Piastri should leave McLaren for Audi in 2028, says Guenther Steiner",
+      "title_fr": "Piastri, cible Audi en 2028 selon Steiner",
+      "title_en": "Piastri eyed by Audi for 2028, Steiner says",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/oscar-piastri-should-leave-mclaren-for-audi-in-2028-says-steiner-calling-lando-norris-the-chosen-one/10884293/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyoQk6/s6/oscar-piastri-mclaren-a10884293-b706-2.jpg",
+      "published_at": "2026-12-23T15:00:03+00:00",
+      "race_id": "australia",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Guenther Steiner a déclaré que Oscar Piastri quitterait McLaren pour Audi en 2028, après la sortie de Nico Hulkenberg. Steiner estime qu'Audi deviendra un concurrent fort dans trois à cinq ans.",
+      "summary_en": "Guenther Steiner says Oscar Piastri will leave McLaren for Audi in 2028, after Nico Hulkenberg departs. Steiner predicts Audi will be a strong contender in three to five years."
+    },
     {
       "id": "a601e5491439",
       "title": "George Russell applauded for standing up to Max Verstappen’s “Formula 3” tactics by 1979 champion",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Oscar Piastri, pilote australien de McLaren, a mis les pieds sur la réalité en déclarant que la voiture 2027 ne résoudra pas automatiquement les problèmes de 2026. Il reste convaincu que la charge de travail incombe encore à l'équipe.",
       "summary_en": "Australian McLaren driver Oscar Piastri tempered expectations for 2027, saying the 2027 car won't magically fix 2026's issues. He remains convinced the team still bears the bulk of the work."
-    },
-    {
-      "id": "b78be9b0db2c",
-      "title": "Why Martin Brundle names Ayrton Senna as greatest F1 driver",
-      "title_fr": "Brundle explique pourquoi Senna est le meilleur pilote de F1",
-      "title_en": "Brundle explains why Senna is the greatest F1 driver",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-martin-brundle-names-ayrton-senna-as-greatest-f1-driver/10884054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24Qe79AY/s6/ayrton-senna-mclaren-a10884054-b708-2.jpg",
-      "published_at": "2026-12-20T13:30:03+00:00",
-      "race_id": "brazil",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Martin Brundle, ancien pilote et commentateur Sky Sports, affirme qu'Ayrton Senna est le meilleur pilote de F1 grâce à son approche unique, qu'il compare favorablement à Michael Schumacher.",
-      "summary_en": "Former F1 driver and Sky Sports pundit Martin Brundle says Ayrton Senna is the greatest driver ever, citing his unique approach and comparing it favorably to Michael Schumacher."
-    },
-    {
-      "id": "ef295071cf12",
-      "title": "Gianpiero Lambiase reveals how Max Verstappen Red Bull partnership almost didn't happen",
-      "title_fr": "Lambiase révèle que la collaboration Verstappen-Red Bull aurait failli échouer",
-      "title_en": "Lambiase reveals Verstappen-Red Bull partnership almost fell apart",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/verstappen-wanted-to-bring-his-toro-rosso-race-engineer-to-red-bull/10883587/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/254NVEN0/s6/gianpiero-lambiase-race-engine-a10883587-b707-2.jpg",
-      "published_at": "2026-12-20T13:00:03+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Gianpiero Lambiase a expliqué que la collaboration entre Max Verstappen et Red Bull aurait presque échoué, révélant un secret de 2016 qui a sauvé la relation.",
-      "summary_en": "Gianpiero Lambiase revealed that the Verstappen‑Red Bull partnership almost collapsed, exposing a 2016 secret that saved the alliance."
-    },
-    {
-      "id": "8689947ac542",
-      "title": "2027 Formula 1 pre-season testing: All dates, details and key information",
-      "title_fr": "Tests pré-saison 2027 : dates, détails et infos clés",
-      "title_en": "2027 F1 pre-season testing: dates, details and key info",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/2027-formula-1-pre-season-testing-all-dates-details-and-key-information/10883772/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVoEWvY/s6/cadillac-pushed-down-the-pit-l.jpg",
-      "published_at": "2026-12-20T13:00:03+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Les tests pré-saison 2027 de Formule 1 débuteront réunissant toutes les équipes pour tester leurs nouvelles voitures. Les dates, le calendrier et les points clés sont détaillés dans l'aperçu officiel.",
-      "summary_en": "The 2027 F1 pre-season tests will bring all teams together to run their new cars. Dates, schedule and key details are outlined in the official overview."
-    },
-    {
-      "id": "a58569a1d304",
-      "title": "F1 2027 pre-season testing: All dates, details and key information",
-      "title_fr": "Tests pré-saison 2027 : dates, détails et informations clés",
-      "title_en": "2027 Pre‑season Testing: Dates, Details and Key Information",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0ZqAz9V6/s6/lewis-hamilton-ferrari-2.jpg",
-      "published_at": "2026-12-20T13:00:03+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Les tests pré-saison 2027 de Formule 1 réuniront les nouvelles voitures sur les circuits pour la première fois. Les pilotes et équipes profiteront de ce temps limité pour affiner leurs performances avant la saison.",
-      "summary_en": "The 2027 Formula 1 pre‑season tests will bring the new cars onto the track together for the first time. Drivers and teams will use the limited testing window to fine‑tune their cars ahead of the season."
     }
   ]
 }
