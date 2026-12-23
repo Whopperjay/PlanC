@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-23T05:18:59Z",
+  "last_updated": "2026-12-23T08:19:31Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "82bb57b1d56a",
+      "title": "The Formula 1 cars of 2026 ranked from slowest to fastest | Formula 1",
+      "title_fr": "Les voitures de F1 2026 classées du plus lent au plus rapide",
+      "title_en": "2026 F1 Cars Ranked from Slowest to Fastest",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/03/racefansdotnet-24-03-08-04-30-25-10-SI202603080124.jpg",
+      "published_at": "2026-12-23T07:15:27+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Les équipes de Formule 1 2026 sont classées du plus lent au plus rapide. L'écart de temps entre les pilotes a diminué, les quatre premiers étant désormais très proches.",
+      "summary_en": "The 2026 F1 teams are ranked from slowest to fastest. The time gap between drivers has narrowed, with the top four now very close."
+    },
     {
       "id": "29a991fcd982",
       "title": "Guenther Steiner warns Christian Horner and Ferrari could clash",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Esteban Ocon, qui a perdu son poste il y a huit ans, se retrouve de nouveau en difficulté après que Haas ait décidé de le laisser partir dès 2027. La situation semble différente cette fois.",
       "summary_en": "Esteban Ocon, who lost his seat eight years ago, now faces a new setback after Haas decided to drop him for 2027. The situation appears different this time."
-    },
-    {
-      "id": "71f1a81f0650",
-      "title": "Max Verstappen recalls how Gianpiero Lambiase overcame his \"total disaster\" radio problems",
-      "title_fr": "Verstappen remporte le Grand Prix de Singapour malgré l'absence de micro",
-      "title_en": "Verstappen wins Singapore GP despite no microphone",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/verstappen-lambiase-told-me-90-of-what-i-needed-when-my-radio-failed-in-singapore/10883591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10883591-b707-2.jpg",
-      "published_at": "2026-12-19T16:00:04+00:00",
-      "race_id": "singapore",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a brisé son déficit de dix ans à Singapour en remportant le Grand Prix, même sans micro. Il rappelle comment Gianpiero Lambiase a géré les problèmes radio.",
-      "summary_en": "Max Verstappen broke a decade-long drought at Singapore by winning the Grand Prix, even without a microphone. He recalls how Gianpiero Lambiase handled the radio issues."
     }
   ]
 }
