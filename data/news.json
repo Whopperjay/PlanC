@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-23T17:22:43Z",
+  "last_updated": "2026-12-23T20:23:14Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "1024a3d20a4d",
+      "title": "Eddie Irvine reveals how Michael Schumacher defied Ferrari's \"shocker of a car\" in 1996",
+      "title_fr": "Irvine : Schumacher a maîtrisé la pire Ferrari de 1996",
+      "title_en": "Irvine says Schumacher conquered Ferrari’s worst car of 1996",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/eddie-irvine-reveals-how-michael-schumacher-defied-ferraris-shocker-of-a-car-in-1996/10884669/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YpbP8WW0/s6/michael-schumacher-ferrari-a10884669-b708-2.jpg",
+      "published_at": "2026-12-23T20:00:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Eddie Irvine affirme que la Ferrari 1996 était la pire voiture de sa carrière, mais que Michael Schumacher a su la gagner, démontrant son avance sur les concurrents.",
+      "summary_en": "Eddie Irvine says Ferrari’s 1996 car was the worst in his career, yet Michael Schumacher managed to win in it, proving his superiority over rivals."
+    },
+    {
+      "id": "64ebdcc1b1c5",
+      "title": "Arvid Lindblad and family volunteer at London homelessness charity",
+      "title_fr": "Lindblad et sa famille aident à Londres",
+      "title_en": "Lindblad and family volunteer in London",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/arvid-lindblad-and-family-volunteer-at-london-homelessness-charity/10884666/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0ZqAQvR6/s6/arvid-lindblad-racing-bulls-a10884666-b708-2.jpg",
+      "published_at": "2026-12-23T19:00:04+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le rookie Arvid Lindblad et sa famille ont participé à une journée de bénévolat à Londres, aidant la charité The Passage contre le sans‑abri. Le 19‑an a échangé le paddock pour une cuisine solidaire.",
+      "summary_en": "Rookie Arvid Lindblad and his family spent a day volunteering at London's The Passage charity, helping with food preparation. The 19‑year‑old swapped the F1 paddock for a kitchen to support the homeless."
+    },
     {
       "id": "0acc31012c84",
       "title": "F1 power units 2027: All engine suppliers and contract durations",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Gianpiero Lambiase, ancien ingénieur de course de Red Bull, souligne qu’en 2023, Max Verstappen aurait pu battre un record supplémentaire, à peine un podium de moins de la victoire à Singapour.",
       "summary_en": "Former Red Bull race engineer Gianpiero Lambiase points out that in 2023, Max Verstappen was just one win shy of setting another record, missing a milestone by the Singapore victory."
-    },
-    {
-      "id": "64f9c0c7673d",
-      "title": "Guenther Steiner casts doubt on Andrea Stella leaving McLaren for Ferrari leadership role",
-      "title_fr": "Stella reste à McLaren, Steiner doute de son retour chez Ferrari",
-      "title_en": "Stella stays at McLaren, Steiner doubts his return to Ferrari",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/guenther-steiner-doubts-andrea-stella-will-return-to-ferrari-never-forget-that-he-was-let-go/10883816/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKR1lY/s6/andrea-stella-mclaren-a10883816-b704-2.jpg",
-      "published_at": "2026-12-20T15:00:04+00:00",
-      "race_id": "italy",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Guenther Steiner a exprimé des doutes sur le retour d'Andrea Stella à Ferrari, soulignant deux raisons majeures pour lesquelles le pilote resterait à McLaren.",
-      "summary_en": "Guenther Steiner expressed doubts about Andrea Stella's return to Ferrari, citing two major reasons why the driver would stay at McLaren."
-    },
-    {
-      "id": "a62e7d6fa565",
-      "title": "Oscar Piastri under \"no illusion\" McLaren's 2027 F1 car will \"magically solve all my problems\"",
-      "title_fr": "Piastri reste réaliste sur la McLaren 2027",
-      "title_en": "Piastri stays realistic about McLaren 2027",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/oscar-piastri-under-no-illusion-mclarens-2027-f1-car-will-magically-solve-all-my-problems/10884058/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyoQk6/s6/oscar-piastri-mclaren-a10884058-b706-2.jpg",
-      "published_at": "2026-12-20T14:30:04+00:00",
-      "race_id": "australia",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Oscar Piastri, pilote australien de McLaren, a mis les pieds sur la réalité en déclarant que la voiture 2027 ne résoudra pas automatiquement les problèmes de 2026. Il reste convaincu que la charge de travail incombe encore à l'équipe.",
-      "summary_en": "Australian McLaren driver Oscar Piastri tempered expectations for 2027, saying the 2027 car won't magically fix 2026's issues. He remains convinced the team still bears the bulk of the work."
     }
   ]
 }
