@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-23T11:20:24Z",
+  "last_updated": "2026-12-23T14:21:19Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "a601e5491439",
+      "title": "George Russell applauded for standing up to Max Verstappen’s “Formula 3” tactics by 1979 champion",
+      "title_fr": "Scheckter félicite Russell pour avoir défié Verstappen",
+      "title_en": "Scheckter praises Russell for standing up to Verstappen",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/scheckter-applauds-russell-for-standing-up-to-verstappens-formula-3-tactics-i-would-have-done-the-s/10884489/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68VWGZ82/s6/max-verstappen-red-bull-racing-a10884489-b707-2.jpg",
+      "published_at": "2026-12-23T13:00:02+00:00",
+      "race_id": null,
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Le champion 1979 Jody Scheckter a salué George Russell et Lewis Hamilton pour avoir refusé de se plier aux tactiques de Max Verstappen, qu'il qualifie de « Formula 3 ».",
+      "summary_en": "Former champion Jody Scheckter praised George Russell and Lewis Hamilton for refusing to bend to Max Verstappen’s “Formula 3” tactics."
+    },
+    {
+      "id": "4eafb121496a",
+      "title": "Lewis Hamilton joining Ferrari was a “mistake,” says Guenther Steiner",
+      "title_fr": "Hamilton rejoint Ferrari : Steiner qualifie le transfert d'erreur",
+      "title_en": "Hamilton joins Ferrari: Steiner calls move a mistake",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-joining-ferrari-was-a-mistake-says-guenther-steiner-grading-his-2026-wow-not-wow-wow/10884286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBmn16/s6/lewis-hamilton-ferrari-a10884286-b704-2.jpg",
+      "published_at": "2026-12-23T12:00:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Guenther Steiner a qualifié le passage de Lewis Hamilton à Ferrari d'une erreur, soulignant la différence de performance entre Mercedes et Ferrari. Le pilote a mis en avant la victoire de Hamilton sur Leclerc en 2026.",
+      "summary_en": "Guenther Steiner called Lewis Hamilton’s switch to Ferrari a mistake, citing the gap between Mercedes and Ferrari. He highlighted Hamilton’s 2026 win over Leclerc."
+    },
+    {
+      "id": "8254b812f72a",
+      "title": "Official 2027 F1 entry list: What's new?",
+      "title_fr": "Liste officielle 2027 : les nouveautés de la F1",
+      "title_en": "Official 2027 F1 entry list: What's new?",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/official-2027-formula-1-entry-list-whats-new/10884573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlK8GbY/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": "2026-12-23T11:42:12+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "La FIA a publié la liste officielle des équipes et pilotes pour la saison 2027. Aucun changement de pilote par rapport à Abu Dhabi, mais plusieurs évolutions méritent attention.",
+      "summary_en": "The FIA released the official entry list for the 2027 season. No driver changes from Abu Dhabi, but several updates are worth noting."
+    },
     {
       "id": "c005bf67d41d",
       "title": "Why Gianpiero Lambiase is \"really proud\" of 2025 despite losing the F1 title",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Les tests pré-saison 2027 de Formule 1 réuniront les nouvelles voitures sur les circuits pour la première fois. Les pilotes et équipes profiteront de ce temps limité pour affiner leurs performances avant la saison.",
       "summary_en": "The 2027 Formula 1 pre‑season tests will bring the new cars onto the track together for the first time. Drivers and teams will use the limited testing window to fine‑tune their cars ahead of the season."
-    },
-    {
-      "id": "fdcea3a78df2",
-      "title": "Eddie Irvine dismisses \"bulls**t\" idea that Michael Schumacher's work ethic set him apart",
-      "title_fr": "Irvine nie la supériorité de la rigueur de Schumacher",
-      "title_en": "Irvine dismisses the idea that Schumacher’s work ethic set him apart",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/eddie-irvine-dismisses-bullst-idea-that-michael-schumachers-work-ethic-set-him-apart/10884031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMdLRRl2/s6/eddie-irvine-2nd-position-mich-a10884031-b708-2.jpg",
-      "published_at": "2026-12-20T12:04:48+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Eddie Irvine affirme que le succès de Michael Schumacher repose sur son talent, pas sur une éthique de travail exceptionnelle. Il rejette l’idée que la rigueur de Schumacher l’ait distingué.",
-      "summary_en": "Eddie Irvine says Michael Schumacher’s success comes from talent, not an exceptional work ethic, dismissing the notion that his rigorous testing set him apart."
-    },
-    {
-      "id": "51aa914cbade",
-      "title": "Otmar Szafnauer sends blunt Ferrari warning on driver politics after Fred Vasseur exit",
-      "title_fr": "Szafnauer met en garde les pilotes sur la politique de Ferrari",
-      "title_en": "Szafnauer warns drivers on Ferrari politics",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/players-should-play-otmar-szafnauer-sends-blunt-warning-on-driver-politics-after-fred-vasseurs-exit/10883102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPdjJ0/s6/fred-vasseur-ferrari-a10883102-b704-2.jpg",
-      "published_at": "2026-12-20T12:00:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "L’ancien directeur de l’Aston Martin, Otmar Szafnauer, a averti les pilotes que la politique de Ferrari ne se limite pas aux dirigeants, après la démission soudaine de Fred Vasseur.",
-      "summary_en": "Former Aston Martin chief Otmar Szafnauer warned drivers that Ferrari politics extend beyond management after Fred Vasseur’s sudden resignation."
-    },
-    {
-      "id": "6fbb5aee82a6",
-      "title": "Sainz asserts himself in second year alongside Albon – as Williams take a huge step backwards | 2026 F1 team mates head-to-head",
-      "title_fr": "Sainz affirme son leadership chez Williams, Albon en retrait",
-      "title_en": "Sainz asserts leadership at Williams, Albon in the shadows",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/20/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/05/racefansdotnet-24-05-01-18-17-15-7-Williams-Miami-Friday_PRN8454_sInCc3HZ_20260502055557.jpg",
-      "published_at": "2026-12-20T11:45:52+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Carlos Sainz Jnr a clairement indiqué qu'il était le leader de l'équipe Williams en 2026, tandis que l'équipe perd de son cap. Albon reste en retrait.",
-      "summary_en": "Carlos Sainz Jr. made it clear he is the team leader at Williams in 2026, while the team has lost its way. Albon remains in the background."
     }
   ]
 }
