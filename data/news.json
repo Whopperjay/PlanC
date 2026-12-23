@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-23T20:23:14Z",
+  "last_updated": "2026-12-23T23:23:47Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "6ab6fde2534d",
+      "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
+      "title_fr": "Norris surpris par le repas de Noël de Piastri",
+      "title_en": "Norris shocked by Piastri's Christmas meal",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2eZxdbbY/s6/oscar-piastri-mclaren-lando-no-a10884676-b708-2.jpg",
+      "published_at": "2026-12-23T21:00:02+00:00",
+      "race_id": "australia",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lando Norris a été surpris lorsqu'Oscar Piastri a dévoilé son repas de Noël australien, composé de pommes de terre, de pois et de petits porcs en manteau. Le duo McLaren a partagé le clip sur les réseaux.",
+      "summary_en": "Lando Norris was stunned when Oscar Piastri revealed his Australian Christmas lunch, featuring potatoes, peas and pigs in blankets. The McLaren pair shared the clip on social media."
+    },
     {
       "id": "1024a3d20a4d",
       "title": "Eddie Irvine reveals how Michael Schumacher defied Ferrari's \"shocker of a car\" in 1996",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Eddie Irvine affirme que Ferrari ne peut pas justifier de privilégier Lewis Hamilton ou Charles Leclerc comme pilote principal. Les deux pilotes, gagnants à Barcelone et au Grand Prix d'Angleterre, ont terminé la saison cinquième.",
       "summary_en": "Eddie Irvine says Ferrari cannot justify favoring Lewis Hamilton or Charles Leclerc as the lead driver. Both drivers, winners in Barcelona and the British Grand Prix, finished the season in fifth place."
-    },
-    {
-      "id": "07fefd42a4b2",
-      "title": "Gianpiero Lambiase points to overlooked Max Verstappen statistic from dominant 2023 season",
-      "title_fr": "Lambiase révèle la statistique méconnue de Verstappen en 2023",
-      "title_en": "Lambiase reveals overlooked Verstappen statistic from 2023",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lambiase-verstappen-was-one-singapore-win-away-from-20-in-a-row/10883589/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoJeye0/s6/max-verstappen-red-bull-racing-a10883589-b707-2.jpg",
-      "published_at": "2026-12-20T16:00:04+00:00",
-      "race_id": "singapore",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Gianpiero Lambiase, ancien ingénieur de course de Red Bull, souligne qu’en 2023, Max Verstappen aurait pu battre un record supplémentaire, à peine un podium de moins de la victoire à Singapour.",
-      "summary_en": "Former Red Bull race engineer Gianpiero Lambiase points out that in 2023, Max Verstappen was just one win shy of setting another record, missing a milestone by the Singapore victory."
     }
   ]
 }
