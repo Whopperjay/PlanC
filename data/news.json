@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-24T05:24:24Z",
+  "last_updated": "2026-12-24T08:24:40Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "76a144161db6",
+      "title": "2026 in stats: Antonelli’s achievement, Red Bull-Ford’s triumph, Hirakawa’s surprise and more | Formula 1",
+      "title_fr": "Antonelli, Red Bull et Hirakawa : les chiffres marquants de 2026",
+      "title_en": "Antonelli, Red Bull and Hirakawa: 2026 stats highlight",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/24/2026-in-stats-antonellis-achievement-red-bull-fords-triumph-hirakawas-surprise-and-more/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-mexico-podium.jpg",
+      "published_at": "2026-12-24T07:15:21+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Andrea Kimi Antonelli a remporté le championnat 2026 en battant tous les records. Les statistiques clés de la saison, incluant les performances de Red Bull-Ford et la surprise de Hirakawa, sont détaillées.",
+      "summary_en": "Andrea Kimi Antonelli clinched the 2026 title with record-breaking performances. The article outlines key statistics of the season, highlighting Red Bull-Ford's dominance and Hirakawa's unexpected surge."
+    },
     {
       "id": "b7bf9c5251b1",
       "title": "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Red Bull a expliqué que sa remontée en 2026, passant d’une victoire marginale à la troisième place du championnat des constructeurs, repose sur plusieurs facteurs, dont la stratégie de développement et la gestion des ressources.",
       "summary_en": "Red Bull explained that its 2026 turnaround, moving from a narrow win over the midfield to securing third in the constructors' championship, is due to several factors, including development strategy and resource management."
-    },
-    {
-      "id": "1f271b1a5117",
-      "title": "Was Ocon hard done by again when Haas moved early to drop him for 2027? | 2026 F1 team mates head-to-head",
-      "title_fr": "Ocon victime d'une décision de Haas pour 2027",
-      "title_en": "Ocon faces early drop by Haas for 2027",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/21/was-ocon-hard-done-by-again-when-haas-moved-early-to-drop-him-for-2027/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/10/racefansdotnet-24-10-11-20-07-17-3-2299657564-857.jpg",
-      "published_at": "2026-12-21T07:16:33+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Esteban Ocon a perdu son poste chez Haas alors qu'il était prévu de rester jusqu'en 2027, mais il revient en Formule 1 après une absence de huit ans. La décision de Haas semble différente cette fois.",
-      "summary_en": "Esteban Ocon lost his seat at Haas ahead of the 2027 season, but returned to Formula 1 after an eight-year absence. The team's early decision appears different this time."
     }
   ]
 }
