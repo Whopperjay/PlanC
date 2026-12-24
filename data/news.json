@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-24T14:27:07Z",
+  "last_updated": "2026-12-24T17:27:38Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "28871ed14d25",
+      "title": "F1 2026 Recap - Debutant Cadillac stalls after respectable debut",
+      "title_fr": "Cadillac stagne après un début respectable en F1 2026",
+      "title_en": "Cadillac stalls after respectable debut in F1 2026",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9ED9qY/s6/sergio-perez-cadillac-racing-2.jpg",
+      "published_at": "2026-12-24T17:11:07+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Cadillac, dernier du tableau en 2026, a montré des progrès lors de son entrée en F1, mais reste loin de la compétition. Les règles de 2026 et le plafond de dépenses rendent l'entrée encore plus difficile.",
+      "summary_en": "Cadillac, last in the 2026 standings, showed progress in its F1 debut but remains far from the competition. The 2026 regulations and cost cap make entry even more challenging."
+    },
+    {
+      "id": "ac57675bb04e",
+      "title": "Karun Chandhok explains why he changed his 2026 F1 driver rankings to put Max Verstappen first",
+      "title_fr": "Chandhok change son classement 2026 : Verstappen en tête",
+      "title_en": "Chandhok swaps 2026 driver ranking, puts Verstappen first",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/karun-chandhok-changes-his-mind-and-names-max-verstappen-f1s-best-driver-of-2026/10884586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeXB90/s6/max-verstappen-red-bull-racing-a10884586-b707-2.jpg",
+      "published_at": "2026-12-24T16:00:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Karun Chandhok a révisé son classement des pilotes 2026 en le mettant à la première place, après la victoire de Kimi Antonelli. Il a placé Max Verstappen en tête, après avoir pris en compte la finale.",
+      "summary_en": "Karun Chandhok revised his 2026 F1 driver rankings after the season finale, moving Max Verstappen to the top spot and demoting Kimi Antonelli. He said the championship outcome influenced his decision."
+    },
     {
       "id": "609b14f1ffb5",
       "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Selon Karun Chandhok, Ferrari a perdu une occasion de rivaliser en 2026 malgré une deuxième place au championnat des constructeurs. La Scuderia a terminé 191 points derrière Mercedes, et ses performances ont décliné en fin de saison.",
       "summary_en": "Karun Chandhok says Ferrari squandered a chance to challenge for success in 2026, even after finishing second in the constructors' championship. The Scuderia ended 191 points behind Mercedes, with performance dropping in the closing rounds."
-    },
-    {
-      "id": "3669fdcb444e",
-      "title": "How Jenson Button carried Brawn GP's iconic colours from F1 to electric hypercar",
-      "title_fr": "Button perpétue les couleurs mythiques de Brawn GP dans un hypercar électrique",
-      "title_en": "Button carries Brawn GP's iconic colours into an electric hypercar",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/culture/news/why-button-races-in-brawn-colours-ross-brawn-said-of-course-jb/10883853/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QeLwNY/s6/jenson-button-brawn-gp-ross-br-a10883853-b708-2.jpg",
-      "published_at": "2026-12-21T14:00:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Jenson Button continue d’utiliser les couleurs emblématiques de Brawn GP, le blanc, le jaune fluo et le noir, dans un hypercar électrique. Cette décision rappelle son succès en 2009 et son lien durable avec l’équipe.",
-      "summary_en": "Jenson Button keeps using Brawn GP's iconic white, fluorescent yellow and black livery in an electric hypercar, recalling his 2009 triumphs and enduring connection to the team."
-    },
-    {
-      "id": "cb8cdc32be73",
-      "title": "Cowell leaves Aston Martin as former Honda engineer joins",
-      "title_fr": "Cowell quitte Aston Martin, David George arrive",
-      "title_en": "Cowell departs Aston Martin, David George joins",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg",
-      "published_at": "2026-12-21T13:38:29+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Andy Cowell, ancien directeur général d’Aston Martin, quitte l’équipe après une restructuration. Le club recrute David George, ex‑ingénieur Honda, pour renforcer l’intégration des moteurs.",
-      "summary_en": "Andy Cowell, former Aston Martin chief, departs after a restructuring. The team hires David George, ex‑Honda engineer, to bolster power‑unit integration."
     }
   ]
 }
