@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-24T08:24:40Z",
+  "last_updated": "2026-12-24T11:25:59Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "f5863d14ada7",
+      "title": "Charles Leclerc’s Maranello move gets a reality check from Guenther Steiner",
+      "title_fr": "Leclerc à Maranello : Steiner rappelle la réalité",
+      "title_en": "Leclerc’s Maranello move gets a reality check from Steiner",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/charles-leclercs-maranello-move-gets-a-reality-check-from-steiner-max-doesnt-live-in-bloody-milton-/10884288/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZoLn2/s6/charles-leclerc-ferrari-a10884288-b704-2.jpg",
+      "published_at": "2026-12-24T11:00:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Charles Leclerc ne gagnera pas automatiquement la tête en s'installant à Maranello, a déclaré Guenther Steiner, ancien directeur de Haas. Le commentaire rappelle que la proximité du siège Ferrari ne garantit pas de meilleures performances.",
+      "summary_en": "Former Haas chief Guenther Steiner cautioned that Leclerc’s move to Maranello won’t automatically close Ferrari’s gap to the front. He stressed that proximity to the factory doesn’t guarantee better performance."
+    },
+    {
+      "id": "c071031d1f12",
+      "title": "Max Verstappen and Gianpiero Lambiase revisit Red Bull’s decisive 2021 Abu Dhabi finale",
+      "title_fr": "Verstappen et Lambiase revisitent la finale décisive d'Abu Dhabi 2021",
+      "title_en": "Verstappen and Lambiase revisit Red Bull's decisive 2021 Abu Dhabi finale",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lambiase-had-given-up-all-hope-in-abu-dhabi-2021/10883603/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dE79deY/s6/max-verstappen-red-bull-racing-a10883603-b707-2.jpg",
+      "published_at": "2026-12-24T10:00:01+00:00",
+      "race_id": "abudhabi",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Max Verstappen et l'ingénieur de course Gianpiero Lambiase se remémorent l'influence décisive de la dernière ligne d'Abu Dhabi 2021, révélant les pensées de Lambiase avant la victoire de Red Bull.",
+      "summary_en": "Max Verstappen and race engineer Gianpiero Lambiase revisit the decisive 2021 Abu Dhabi finale, revealing Lambiase’s thoughts before Red Bull’s victory."
+    },
+    {
+      "id": "b92c5f90dd96",
+      "title": "What Formula 1 teams are still allowed to do between Christmas and New Year",
+      "title_fr": "Quelles activités restent autorisées aux équipes de F1 entre Noël et le Nouvel An",
+      "title_en": "What F1 teams can still do between Christmas and New Year",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/what-formula-1-teams-are-still-allowed-to-do-between-christmas-and-new-year/10884716/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y3eJlo6/s6/racing-bulls-faenza-factory.jpg",
+      "published_at": "2026-12-24T08:39:51+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Pendant la pause hivernale, la FIA impose un arrêt obligatoire, mais les équipes peuvent encore travailler sur certains aspects de leurs voitures et moteurs. Les règles précisent les activités autorisées.",
+      "summary_en": "During the winter break, the FIA imposes a mandatory shutdown, but teams can still work on certain aspects of their cars and engines. The rules specify the allowed activities."
+    },
     {
       "id": "76a144161db6",
       "title": "2026 in stats: Antonelli’s achievement, Red Bull-Ford’s triumph, Hirakawa’s surprise and more | Formula 1",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le commentateur Sky Sports David Croft soutient que Lando Norris a été plus performant en 2026, malgré une saison 2025 couronnée de titre. Le pilote McLaren a terminé quatrième en 2026 après trois victoires.",
       "summary_en": "Sky Sports commentator David Croft argues that Lando Norris performed better in 2026 than during his title-winning 2025 season. The McLaren driver finished fourth in 2026 after winning three races."
-    },
-    {
-      "id": "62dd9b8a341c",
-      "title": "Sainz asserts himself over Albon in otherwise disappointing second year at Williams | 2026 F1 team mates head-to-head",
-      "title_fr": "Sainz impose son leadership sur Albon chez Williams",
-      "title_en": "Sainz asserts leadership over Albon at Williams",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/21/sainz-asserts-himself-in-second-year-alongside-albon-as-williams-take-a-huge-step-backwards/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/05/racefansdotnet-24-05-01-18-17-15-7-Williams-Miami-Friday_PRN8454_sInCc3HZ_20260502055557.jpg",
-      "published_at": "2026-12-21T11:45:52+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Carlos Sainz Jnr a clairement affirmé son rôle de leader chez Williams, surpassant Albon, alors que l'équipe peine à retrouver son rythme en 2026.",
-      "summary_en": "Carlos Sainz Jr. has made it clear he is the team leader at Williams, outshining Albon, while the team struggles to regain its pace in 2026."
-    },
-    {
-      "id": "8d9e135d7df7",
-      "title": "Red Bull picks out the key factors to its 2026 F1 turnaround",
-      "title_fr": "Red Bull révèle les facteurs de son retour en 2026",
-      "title_en": "Red Bull pinpoints key factors behind its 2026 comeback",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bull-picks-out-the-key-factors-to-its-2026-f1-turnaround-/10883805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YpbAJvJ0/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-21T09:24:52+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a expliqué que son retour en 2026 repose sur plusieurs facteurs, dont la stratégie de développement et la gestion de la régulation, qui ont permis de dépasser la moyenne et de battre McLaren pour la troisième place.",
-      "summary_en": "Red Bull explained that its 2026 comeback hinges on several factors, including development strategy and regulation management, which helped it outpace the midfield and beat McLaren for third in the constructors' standings."
-    },
-    {
-      "id": "263fddf5a3fe",
-      "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
-      "title_fr": "Red Bull détaille les clés de son retour en 2026",
-      "title_en": "Red Bull explains the key factors to its 2026 F1 turnaround",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0mXyMaM6/s6/max-verstappen-red-bull-racing-2.jpg",
-      "published_at": "2026-12-21T09:24:17+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a expliqué que sa remontée en 2026, passant d’une victoire marginale à la troisième place du championnat des constructeurs, repose sur plusieurs facteurs, dont la stratégie de développement et la gestion des ressources.",
-      "summary_en": "Red Bull explained that its 2026 turnaround, moving from a narrow win over the midfield to securing third in the constructors' championship, is due to several factors, including development strategy and resource management."
     }
   ]
 }
