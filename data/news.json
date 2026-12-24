@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-24T17:27:38Z",
+  "last_updated": "2026-12-24T20:28:59Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "b4be9617bc5f",
+      "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
+      "title_fr": "Hamilton réplique espiègle aux fans de Las Vegas",
+      "title_en": "Hamilton gives cheeky reply to Las Vegas fans offering cash",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8jBjj2/s6/lewis-hamilton-ferrari-a10884758-b708-2.jpg",
+      "published_at": "2026-12-24T18:00:03+00:00",
+      "race_id": "lasvegas",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a répliqué de façon espiègle lorsqu’un fan de Las Vegas lui a tendu des billets en dollars pour son autographe. Le clip a fait le tour des réseaux.",
+      "summary_en": "Lewis Hamilton gave a cheeky reply when a Las Vegas fan offered him US dollar bills for his autograph. The clip went viral on social media."
+    },
+    {
+      "id": "280f49b39c75",
+      "title": "Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins",
+      "title_fr": "Red Bull : ses rivaux ont obtenu des améliorations moteurs grâce à la politique",
+      "title_en": "Red Bull rivals secured engine upgrades through political maneuvering, says Bernie Collins",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dLGwM0/s6/max-verstappen-red-bull-racing-a10884769-b707-2.jpg",
+      "published_at": "2026-12-24T17:30:03+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Selon Bernie Collins, analyste de la chaîne de sport britannique, les concurrents de Red Bull ont réussi politiquement à obtenir des améliorations moteurs supplémentaires pour 2026, grâce au nouveau système ADUO de la FIA.",
+      "summary_en": "Sky Sports analyst Bernie Collins says Red Bull rivals secured extra engine upgrades for 2026 by political maneuvering under the FIA's new ADUO system."
+    },
     {
       "id": "28871ed14d25",
       "title": "F1 2026 Recap - Debutant Cadillac stalls after respectable debut",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Simon Lazenby, animateur de Sky Sports F1, a déclaré que Christian Horner, ancien directeur de Red Bull Racing, pourrait redonner du succès à Ferrari. Cette remarque intervient avant l’annonce du départ de Fred Vasseur.",
       "summary_en": "Sky Sports F1 presenter Simon Lazenby said former Red Bull Racing chief Christian Horner could bring success back to Ferrari, a claim made before Fred Vasseur announced his exit as team principal."
-    },
-    {
-      "id": "345efb11e116",
-      "title": "The key factor behind Racing Bulls' best ever F1 season in 2026",
-      "title_fr": "Racing Bulls, la surprise de 2026, atteint le cinquième du championnat des constructeurs",
-      "title_en": "Racing Bulls surprise 2026, finish fifth in constructors' standings",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/the-key-factor-behind-racing-bulls-best-ever-f1-season-in-2026/10883713/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9wLbKY/s6/arvid-lindblad-racing-bulls-li.jpg",
-      "published_at": "2026-12-21T17:00:24+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Racing Bulls, la surprise de la saison 2026, a terminé cinquième du championnat des constructeurs, grâce à une performance solide de Liam Lawson et Arvid Lindblad.",
-      "summary_en": "Racing Bulls, the surprise of the 2026 season, finished fifth in the constructors' championship thanks to solid performances from Liam Lawson and Arvid Lindblad."
-    },
-    {
-      "id": "f8e7f0a18d5b",
-      "title": "Ferrari \"squandered an opportunity to have more success\" in 2026, says former F1 driver",
-      "title_fr": "Ferrari a gaspillé une opportunité en 2026, affirme l'ancien pilote",
-      "title_en": "Ferrari squandered a chance in 2026, says former driver",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/ferrari-squandered-an-opportunity-to-have-more-success-in-2026-says-former-f1-driver/10884270/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgjMGY/s6/lewis-hamilton-ferrari-a10884270-b704-2.jpg",
-      "published_at": "2026-12-21T17:00:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Selon Karun Chandhok, Ferrari a perdu une occasion de rivaliser en 2026 malgré une deuxième place au championnat des constructeurs. La Scuderia a terminé 191 points derrière Mercedes, et ses performances ont décliné en fin de saison.",
-      "summary_en": "Karun Chandhok says Ferrari squandered a chance to challenge for success in 2026, even after finishing second in the constructors' championship. The Scuderia ended 191 points behind Mercedes, with performance dropping in the closing rounds."
     }
   ]
 }
