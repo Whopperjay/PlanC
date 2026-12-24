@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-24T11:25:59Z",
+  "last_updated": "2026-12-24T14:27:07Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "609b14f1ffb5",
+      "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement",
+      "title_fr": "Horner abandonne la demande d'actionnaire, Ferrari cherche un remplaçant",
+      "title_en": "Horner drops ownership demand as Ferrari looks for Vasseur replacement",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/68VwdaV2/s6/christian-horner-a10884737-b704-2.jpg",
+      "published_at": "2026-12-24T14:00:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Christian Horner, ancien directeur de Red Bull Racing, a déclaré qu'il abandonnerait sa demande d'actionnaire pour devenir le nouveau directeur de Ferrari. L'équipe de Maranello cherche un successeur à Fred Vasseur, qui a démissionné le 14 décembre.",
+      "summary_en": "Christian Horner, former Red Bull Racing chief, said he would drop his ownership stake demand to become Ferrari's next team principal. Ferrari is searching for a replacement for Fred Vasseur, who resigned on December 14."
+    },
+    {
+      "id": "6d2929454a2b",
+      "title": "Karun Chandhok praises Isack Hadjar’s qualifying pace but questions his Sunday form",
+      "title_fr": "Chandhok loue le qualif d'Hadjar, doute de son dimanche",
+      "title_en": "Chandhok praises Hadjar's qualifying pace, doubts his Sunday",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7Q4NK6/s6/isack-hadjar-red-bull-racing-a10884764-b707-2.jpg",
+      "published_at": "2026-12-24T13:30:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Karun Chandhok a salué la performance de qualification d'Isack Hadjar, mais a exprimé des doutes quant à son résultat du dimanche.",
+      "summary_en": "Karun Chandhok praised Isack Hadjar's qualifying pace, but expressed doubts about his Sunday performance."
+    },
+    {
+      "id": "6d970caa0e9d",
+      "title": "Why Haas's seventh place tells only half the story of its 2026 season",
+      "title_fr": "Haas se classe septième grâce à Bearman",
+      "title_en": "Haas finish seventh thanks to Bearman",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-haass-seventh-place-tells-only-half-the-story-of-its-2026-season/10884756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgrlDY/s6/oliver-bearman-haas-f1-team.jpg",
+      "published_at": "2026-12-24T13:00:03+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Oliver Bearman a terminé dixième à Abu Dhabi, ce qui a permis à Haas de terminer septième du championnat des constructeurs en 2026. Ce résultat a généré plusieurs millions de dollars pour l’équipe américaine.",
+      "summary_en": "Oliver Bearman finished tenth in Abu Dhabi, securing Haas a seventh-place finish in the 2026 constructors' championship. The result brought the team several million dollars."
+    },
     {
       "id": "f5863d14ada7",
       "title": "Charles Leclerc’s Maranello move gets a reality check from Guenther Steiner",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Andy Cowell, ancien directeur général d’Aston Martin, quitte l’équipe après une restructuration. Le club recrute David George, ex‑ingénieur Honda, pour renforcer l’intégration des moteurs.",
       "summary_en": "Andy Cowell, former Aston Martin chief, departs after a restructuring. The team hires David George, ex‑Honda engineer, to bolster power‑unit integration."
-    },
-    {
-      "id": "131539574b0b",
-      "title": "Andy Cowell formally leaves Aston Martin as former Honda engineer joins",
-      "title_fr": "Cowell quitte Aston Martin, David George arrive",
-      "title_en": "Cowell departs Aston Martin, David George joins",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/andy-cowell-formally-leaves-aston-martin-as-former-honda-engineer-joins/10884213/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6xEwV7M0/s6/andy-cowell-aston-martin-racin-2.jpg",
-      "published_at": "2026-12-21T13:33:23+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Andy Cowell, ancien directeur général d'Aston Martin, quitte l'équipe après une restructuration. Le constructeur accueille David George, ex-ingénieur Honda, pour renforcer l'intégration de la motorisation.",
-      "summary_en": "Andy Cowell, former Aston Martin chief, leaves after a restructuring. The team brings in David George, ex-Honda engineer, to strengthen power unit integration."
-    },
-    {
-      "id": "7becb51ebc1d",
-      "title": "Former Mercedes engine chief Cowell leaves Aston Martin after two years | Formula 1",
-      "title_fr": "Cowell quitte Aston Martin après deux ans",
-      "title_en": "Cowell leaves Aston Martin after two years",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/21/cowell-leaves-aston-martin-honda-after-two-years/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2025/02/racefansdotnet-24-02-27-10-44-36-7-ZM2_2100_Cnz3DUk5_20250227090707.jpg",
-      "published_at": "2026-12-21T13:21:55+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Andy Cowell, ancien chef moteur de Mercedes, quitte Aston Martin à la fin de l'année. Le poste sera pourvu par un nouveau directeur technique.",
-      "summary_en": "Andy Cowell, former Mercedes engine chief, departs Aston Martin at the end of the year. The role will be filled by a new technical director."
-    },
-    {
-      "id": "78ecba2b5dd1",
-      "title": "David Croft argues Lando Norris drove better in 2026 than in his F1 title-winning season",
-      "title_fr": "Croft affirme que Norris a mieux roulé en 2026 qu'en 2025",
-      "title_en": "Croft claims Norris performed better in 2026 than in 2025",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/david-croft-argues-lando-norris-drove-better-in-2026-than-in-his-f1-title-winning-season/10884191/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlKygBY/s6/lando-norris-mclaren-a10884191-b706-2.jpg",
-      "published_at": "2026-12-21T12:28:08+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le commentateur Sky Sports David Croft soutient que Lando Norris a été plus performant en 2026, malgré une saison 2025 couronnée de titre. Le pilote McLaren a terminé quatrième en 2026 après trois victoires.",
-      "summary_en": "Sky Sports commentator David Croft argues that Lando Norris performed better in 2026 than during his title-winning 2025 season. The McLaren driver finished fourth in 2026 after winning three races."
     }
   ]
 }
