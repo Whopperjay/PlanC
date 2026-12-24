@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-23T23:23:47Z",
+  "last_updated": "2026-12-24T02:24:07Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "b7bf9c5251b1",
+      "title": "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa",
+      "title_fr": "Alonso se moque de Norris lors du Secret Santa d'Abu Dhabi",
+      "title_en": "Alonso teases Norris over losing No. 1 in F1 Secret Santa",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QgaK6/s6/lando-norris-mclaren-a10884690-b708-2.jpg",
+      "published_at": "2026-12-23T23:53:00+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le champion Fernando Alonso a taquiné Lando Norris lors du Secret Santa d'Abu Dhabi, après que le pilote ait perdu le titre de numéro 1. Le moment a été filmé pendant le week-end final de la saison.",
+      "summary_en": "Fernando Alonso teased Lando Norris during Abu Dhabi's Secret Santa after the driver lost the No. 1 title. The clip was filmed during the season finale weekend."
+    },
     {
       "id": "6ab6fde2534d",
       "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Esteban Ocon a perdu son poste chez Haas alors qu'il était prévu de rester jusqu'en 2027, mais il revient en Formule 1 après une absence de huit ans. La décision de Haas semble différente cette fois.",
       "summary_en": "Esteban Ocon lost his seat at Haas ahead of the 2027 season, but returned to Formula 1 after an eight-year absence. The team's early decision appears different this time."
-    },
-    {
-      "id": "8a3dd7011bab",
-      "title": "Ferrari cannot justify favouring Lewis Hamilton or Charles Leclerc, according to Eddie Irvine",
-      "title_fr": "Ferrari ne peut pas privilégier Hamilton ou Leclerc, déclare Eddie Irvine",
-      "title_en": "Ferrari Cannot Justify Favoring Hamilton or Leclerc, Says Eddie Irvine",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/ferrari-cannot-justify-favouring-lewis-hamilton-or-charles-leclerc-according-to-eddie-irvine/10884111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10884111-b704-2.jpg",
-      "published_at": "2026-12-20T23:55:12+00:00",
-      "race_id": "uk",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Eddie Irvine affirme que Ferrari ne peut pas justifier de privilégier Lewis Hamilton ou Charles Leclerc comme pilote principal. Les deux pilotes, gagnants à Barcelone et au Grand Prix d'Angleterre, ont terminé la saison cinquième.",
-      "summary_en": "Eddie Irvine says Ferrari cannot justify favoring Lewis Hamilton or Charles Leclerc as the lead driver. Both drivers, winners in Barcelona and the British Grand Prix, finished the season in fifth place."
     }
   ]
 }
