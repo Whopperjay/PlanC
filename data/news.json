@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-25T11:31:00Z",
+  "last_updated": "2026-12-25T14:31:30Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "c8406099c77e",
+      "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
+      "title_fr": "Aston Martin subit un début de saison dévastateur avec Honda",
+      "title_en": "Aston Martin suffers a disastrous start with Honda",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2Qe8xBN2/s6/fernando-alonso-aston-martin-r.jpg",
+      "published_at": "2026-12-25T14:00:04+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Adrian Newey a admis que la saison 2026 serait difficile pour Aston Martin. Le partenariat avec Honda, accompagné de nouvelles règles de châssis et de moteurs, a déjà coûté cher au constructeur",
+      "summary_en": "Adrian Newey admitted 2026 would be tough for Aston Martin. The Honda partnership, coupled with new chassis and engine rules, has already taken a heavy toll"
+    },
+    {
+      "id": "08ef8b4606bc",
+      "title": "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027",
+      "title_fr": "Steiner mise sur Max-Bull pour 2027",
+      "title_en": "Steiner bets on Max-Bull for 2027",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10884295-b707-2.jpg",
+      "published_at": "2026-12-25T12:00:04+00:00",
+      "race_id": "abudhabi",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Guenther Steiner, ancien directeur de Haas, affirme que la refonte de la direction de Red Bull pourrait porter ses fruits en 2027. Il mise son argent sur Max Verstappen, estimant que l’équipe a été à toute allure en décembre.",
+      "summary_en": "Guenther Steiner, former Haas chief, says Red Bull's leadership overhaul could pay off in 2027. He is betting on Max Verstappen, claiming the team fired on all cylinders in December."
+    },
     {
       "id": "e48740253ff5",
       "title": "Gianpiero Lambiase recalls first impression of Max Verstappen: \"I could be this kid's dad\"",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Horner est considéré comme la première option pour succéder à Fred Vasseur chez Ferrari, après que Massimo Rivola et Antonello Coletta aient été évoqués. Le directeur de la direction technique est vu comme le candidat idéal.",
       "summary_en": "Horner is seen as Ferrari's top choice to replace Fred Vasseur, after Massimo Rivola and Antonello Coletta were mentioned. The technical director is viewed as the ideal candidate."
-    },
-    {
-      "id": "869ed287b731",
-      "title": "Why Christian Horner should be Ferrari's first choice to replace Frederic Vasseur",
-      "title_fr": "Christian Horner, la première option de Ferrari pour remplacer Vasseur",
-      "title_en": "Christian Horner, Ferrari's top choice to replace Vasseur",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-ferrari-and-the-horner-option-why-he-should-be-first-choice/10884374/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0Ld5ynN0/s6/christian-horner-red-bull-raci.jpg",
-      "published_at": "2026-12-22T11:41:12+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Christian Horner est considéré comme la première option de Ferrari pour succéder à Frédéric Vasseur. Massimo Rivola et Antonello Coletta sont également en lice, mais Horner se démarque par son expérience en Formule 1.",
-      "summary_en": "Christian Horner is seen as Ferrari's top choice to replace Frédéric Vasseur. Massimo Rivola and Antonello Coletta are also in the mix, but Horner stands out for his F1 experience."
-    },
-    {
-      "id": "bce8388941e8",
-      "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
-      "title_fr": "Piastri doit revoir son style de conduite pour 2026",
-      "title_en": "Piastri must rethink driving style for 2026",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dE7BeBY/s6/oscar-piastri-mclaren.jpg",
-      "published_at": "2026-12-22T09:25:53+00:00",
-      "race_id": "australia",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Oscar Piastri, champion du monde en 2025, a vu son ambition s'effondrer en 2026. Le pilote australien a du mal à piloter la McLaren MCL40, ce qui l'a fait rater les deux premiers Grands Prix.",
-      "summary_en": "Oscar Piastri, the 2025 world champion, saw his hopes crumble in 2026. The Australian driver struggled to handle the McLaren MCL40, missing the first two Grands Prix."
     }
   ]
 }
