@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-25T14:31:30Z",
+  "last_updated": "2026-12-25T17:32:36Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "15942d028f3e",
+      "title": "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari",
+      "title_fr": "Brundle : Hamilton, un spectacle à Ferrari",
+      "title_en": "Brundle: Hamilton has been a one-man show at Ferrari",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBmn16/s6/lewis-hamilton-ferrari-a10884780-b704-2.jpg",
+      "published_at": "2026-12-25T16:00:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Martin Brundle affirme que le problème de Lewis Hamilton à Ferrari est son arrivée sans équipe propre, comparant sa situation à celle de Michael Schumacher. Le pilote britannique estime que Hamilton doit construire son propre groupe.",
+      "summary_en": "Martin Brundle says Lewis Hamilton’s issue at Ferrari is that he arrived without his own team, likening his situation to Michael Schumacher’s. The Briton believes Hamilton needs to build his own crew."
+    },
+    {
+      "id": "7a578cdfcacb",
+      "title": "Oscar Piastri: First time in my career I had to adapt so much",
+      "title_fr": "Piastri s'adapte à la nouvelle génération de F1",
+      "title_en": "Piastri Adapts to the New Generation of F1 Cars",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg",
+      "published_at": "2026-12-25T15:30:05+00:00",
+      "race_id": "lasvegas",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Oscar Piastri explique que les voitures de 2026 exigent un changement fondamental de style de conduite, et qu'il n'a jamais eu à s'adapter autant. Il a terminé sur trois podiums, dont un second à Abu Dhabi.",
+      "summary_en": "Oscar Piastri says 2026 F1 cars demand a fundamental shift in driving style, a change he hasn't faced before. He finished on three podiums, including a second place in Abu Dhabi."
+    },
+    {
+      "id": "018464070d3e",
+      "title": "Oscar Piastri: First time in my career I had to adapt so much",
+      "title_fr": "Piastri : 2026 l'a obligé à repenser son style de conduite",
+      "title_en": "Piastri says 2026 cars forced him to rethink his driving style",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgwbxY/s6/oscar-piastri-mclaren.jpg",
+      "published_at": "2026-12-25T15:30:05+00:00",
+      "race_id": "lasvegas",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Piastri affirme que les voitures 2026 l'ont obligé à revoir son style de conduite, et qu'il n'avait jamais eu à s'adapter autant. Il a terminé la saison par trois podiums, dont une deuxième à Abu Dhabi.",
+      "summary_en": "Piastri says 2026 cars forced him to rethink his driving style, and he has never had to adapt so much. He finished the season with three podiums, including a second place in Abu Dhabi."
+    },
     {
       "id": "c8406099c77e",
       "title": "F1 2026 recap: Aston Martin’s nightmare start to its Honda partnership",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Alpine a fixé le 17 février pour présenter son nouveau livery 2027, avec Gucci comme sponsor principal. Le design, abandonnant le bleu habituel, sera dévoilé à Milan.",
       "summary_en": "Alpine has set February 17 as the date to unveil its 2027 livery, featuring Gucci as the title sponsor. The new design, moving away from its usual blue, will debut in Milan."
-    },
-    {
-      "id": "5b6e46ceee9f",
-      "title": "Social Media: Alpine reveals new colours and 2027 launch plans | Brief",
-      "title_fr": "Alpine dévoile ses nouvelles couleurs et plans de lancement 2027",
-      "title_en": "Alpine reveals new colours and 2027 launch plans",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/22/social-media-alpine-reveals-new-colours-and-2027-launch-plans/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/alpine-colours.jpg",
-      "published_at": "2026-12-22T15:15:05+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Alpine a annoncé ses nouvelles couleurs et a détaillé les plans de lancement pour 2027, avec un événement prévu avant le début officiel de la saison de Formule 1.",
-      "summary_en": "Alpine announced its new colours and outlined 2027 launch plans, scheduling an event before the official start of the Formula 1 season."
-    },
-    {
-      "id": "6a2fa6e26f27",
-      "title": "Alpine sets date to reveal new 2027 Gucci livery",
-      "title_fr": "Alpine devoile le nouveau look 2027 avec Gucci",
-      "title_en": "Alpine sets date to unveil 2027 Gucci livery",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884428/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YP74XNA2/s6/pierre-gasly-alpine.jpg",
-      "published_at": "2026-12-22T15:11:45+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Alpine a fixe le 17 fevrier pour devoiler son nouveau look 2027, avec Gucci comme sponsor principal. Le vehicule A527 portera un melange d'or, de vert et de rouge, a presenter a Milan",
-      "summary_en": "Alpine has set February 17 to reveal its 2027 livery, with Gucci as title sponsor. The A527 chassis will feature a gold, green and red scheme, to be unveiled in Milan"
-    },
-    {
-      "id": "80b0edcdc7e4",
-      "title": "Why Horner should be Ferrari's first choice to replace Vasseur",
-      "title_fr": "Horner, la première option pour remplacer Vasseur chez Ferrari",
-      "title_en": "Horner, Ferrari's top pick to replace Vasseur",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0arKkQM2/s6/christian-horner-red-bull-raci-2.jpg",
-      "published_at": "2026-12-22T11:48:45+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Horner est considéré comme la première option pour succéder à Fred Vasseur chez Ferrari, après que Massimo Rivola et Antonello Coletta aient été évoqués. Le directeur de la direction technique est vu comme le candidat idéal.",
-      "summary_en": "Horner is seen as Ferrari's top choice to replace Fred Vasseur, after Massimo Rivola and Antonello Coletta were mentioned. The technical director is viewed as the ideal candidate."
     }
   ]
 }
