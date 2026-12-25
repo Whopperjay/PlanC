@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-12-25T08:30:08Z",
+  "last_updated": "2026-12-25T11:31:00Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "e48740253ff5",
+      "title": "Gianpiero Lambiase recalls first impression of Max Verstappen: \"I could be this kid's dad\"",
+      "title_fr": "Lambiase évoque son premier regard sur Verstappen : « Je pourrais être son père »",
+      "title_en": "Lambiase recalls first impression of Verstappen: 'I could be his dad'",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lambiase-on-verstappens-first-win-i-could-be-this-kids-dad/10883613/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGqXrKY/s6/max-verstappen-red-bull-racing-a10883613-b707-2.jpg",
+      "published_at": "2026-12-25T10:05:01+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Gianpiero Lambiase, ancien directeur de la F1, se souvient de son premier regard sur le jeune pilote Max Verstappen à Milton Keynes. Il affirme que le talent de Verstappen lui rappelle un enfant qu'il pourrait être son père.",
+      "summary_en": "Former F1 director Gianpiero Lambiase recalls his first look at young Max Verstappen in Milton Keynes, saying the Dutchman's talent reminds him of a child he could be his dad for."
+    },
+    {
+      "id": "39c8f0ccd5fe",
+      "title": "Antonelli voted 2026 Formula 1 Driver of the Year by RaceFans readers | Formula 1",
+      "title_fr": "Antonelli élu pilote de l'année 2026 par les lecteurs RaceFans",
+      "title_en": "Antonelli named 2026 Formula 1 Driver of the Year by RaceFans readers",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/25/antonelli-voted-2026-formula-1-driver-of-the-year-by-racefans-readers/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/08/racefansdotnet-24-08-23-19-47-21-5-M622732_F1_Grand_Prix_of_Netherlands.jpg",
+      "published_at": "2026-12-25T09:00:33+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Le nouveau champion du monde Andrea Kimi Antonelli a rompu la série de cinq ans de Max Verstappen en tant que pilote de l'année selon les lecteurs RaceFans.",
+      "summary_en": "New world champion Andrea Kimi Antonelli has ended Max Verstappen's five‑year streak as RaceFans readers' Driver of the Year."
+    },
+    {
+      "id": "e1cd87608087",
+      "title": "FIA on F1 2026 rules: \"Far more complex than we would like it to be\"",
+      "title_fr": "FIA : les règles 2026 plus complexes que prévu",
+      "title_en": "FIA: 2026 rules are far more complex than expected",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action-4.jpg",
+      "published_at": "2026-12-25T09:00:02+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "La FIA juge les nouvelles règles techniques 2026 plus complexes que prévu, les pilotes et les fans les trouvent trop artificielles. Max Verstappen les a qualifiées de « Formula E à l’ultraviolence »",
+      "summary_en": "The FIA says the 2026 technical regulations are far more complex than expected, with drivers and fans finding them too artificial. Max Verstappen even dubbed them 'Formula E on steroids'"
+    },
+    {
+      "id": "0cf7f15f2760",
+      "title": "FIA reflects on F1's 2026 rules: \"Far more complex than we would like it to be\"",
+      "title_fr": "FIA juge les règles 2026 trop complexes",
+      "title_en": "FIA calls 2026 rules too complex",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action-4.jpg",
+      "published_at": "2026-12-25T09:00:02+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "La FIA a déclaré que les nouvelles règles techniques de 2026 sont beaucoup plus complexes qu’on ne l’aurait souhaité, suscitant un débat intense parmi pilotes et fans.",
+      "summary_en": "The FIA said the 2026 technical regulations are far more complex than desired, sparking intense debate among drivers and fans."
+    },
     {
       "id": "b4be9617bc5f",
       "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Oscar Piastri, champion du monde en 2025, a vu son ambition s'effondrer en 2026. Le pilote australien a du mal à piloter la McLaren MCL40, ce qui l'a fait rater les deux premiers Grands Prix.",
       "summary_en": "Oscar Piastri, the 2025 world champion, saw his hopes crumble in 2026. The Australian driver struggled to handle the McLaren MCL40, missing the first two Grands Prix."
-    },
-    {
-      "id": "b4c51e2e3d32",
-      "title": "Why Miami was the first sign Piastri needed driving style change",
-      "title_fr": "Piastri à Miami : le premier signe d'un changement de style de conduite",
-      "title_en": "Piastri's Miami debut signals need for driving style change",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9wGvDY/s6/oscar-piastri-mclaren.jpg",
-      "published_at": "2026-12-22T09:25:32+00:00",
-      "race_id": "australia",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Oscar Piastri a montré en 2026 qu'il avait du mal à piloter la McLaren MCL40, après avoir manqué les deux premiers départs et un accident à Miami. Le pilote doit ajuster son style.",
-      "summary_en": "Oscar Piastri struggled with the McLaren MCL40 in 2026, missing the first two starts and crashing out in Miami. The driver needs to adapt his driving style."
-    },
-    {
-      "id": "a2b3b5a3c69e",
-      "title": "Low ratings keep all 2026 F1 races out of RaceFans readers’ Top 100 | Formula 1",
-      "title_fr": "Aucun Grand Prix 2026 ne fait partie du Top 100 des lecteurs RaceFans",
-      "title_en": "No 2026 Grand Prix Makes RaceFans Top 100",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/22/low-ratings-keep-all-2026-f1-races-out-of-racefans-readers-top-100/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/09/racefansdotnet-24-09-14-10-32-48-6-M629071_Motorsport__FIA_F1_Grand_Prix_of_Spain__Formula_1_2026.jpg",
-      "published_at": "2026-12-22T07:15:42+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Les lecteurs de RaceFans ont évalué chaque Grand Prix de 2026, mais aucune course n'a obtenu la note suffisante pour entrer dans le Top 100. Aucun événement n'a été jugé exceptionnel.",
-      "summary_en": "RaceFans readers scored every 2026 Grand Prix, but none earned a high enough rating to make the Top 100. No race was deemed exceptional."
-    },
-    {
-      "id": "6aeaeb4da73e",
-      "title": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
-      "title_fr": "McLaren ne peut pas blâmer uniquement le moteur, déclare Bernie Collins",
-      "title_en": "McLaren Can't Blame Engine Alone, Says Bernie Collins",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAGWk0/s6/lando-norris-mclaren-oscar-pia-a10884291-b706-2.jpg",
-      "published_at": "2026-12-21T19:00:04+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Bernie Collins, ancien stratège d'Aston Martin, affirme que McLaren ne peut pas se contenter de blâmer le moteur Mercedes pour sa saison 2026. Le constructeur a terminé quatrième après deux titres consécutifs.",
-      "summary_en": "Bernie Collins, former Aston Martin strategist, says McLaren cannot blame the Mercedes engine alone for its 2026 season. The team finished fourth after back-to-back titles in 2024 and 2025."
-    },
-    {
-      "id": "f509724fef95",
-      "title": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
-      "title_fr": "Lazenby pointe Christian Horner comme la clé de la renaissance de Ferrari",
-      "title_en": "Lazenby names Christian Horner as the key to Ferrari's revival",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9wg8MY/s6/charles-leclerc-ferrari-lewis-a10884284-b704-2.jpg",
-      "published_at": "2026-12-21T18:00:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Simon Lazenby, animateur de Sky Sports F1, a déclaré que Christian Horner, ancien directeur de Red Bull Racing, pourrait redonner du succès à Ferrari. Cette remarque intervient avant l’annonce du départ de Fred Vasseur.",
-      "summary_en": "Sky Sports F1 presenter Simon Lazenby said former Red Bull Racing chief Christian Horner could bring success back to Ferrari, a claim made before Fred Vasseur announced his exit as team principal."
     }
   ]
 }
