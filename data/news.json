@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-26T05:33:48Z",
+  "last_updated": "2026-12-26T08:34:18Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "486820b257a0",
+      "title": "Ferrari’s next team principal? Christian Horner’s autobiography “Drive” reviewed | Review",
+      "title_fr": "Horner, futur directeur de Ferrari ? Son livre révèle-t-il ses priorités ?",
+      "title_en": "Horner, Ferrari’s next team principal? What does his autobiography say about his priorities?",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/26/ferraris-next-team-principal-christian-horners-autobiography-drive-reviewed/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/christian-horner-drive.jpg",
+      "published_at": "2026-12-26T08:15:20+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "L’autobiographie de Christian Horner, « Drive », donne un aperçu de ses priorités potentielles si jamais il prenait les rênes de Ferrari. Le livre évoque ses ambitions de performance et de gestion d’équipe.",
+      "summary_en": "Christian Horner’s autobiography, “Drive,” offers a glimpse of what he might prioritise if he ever took the helm at Ferrari. The book highlights his focus on performance and team management."
+    },
+    {
+      "id": "6cc3a82d86ff",
+      "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+      "title_fr": "Palmowski, championne de l'Academy, se prépare à Las Vegas",
+      "title_en": "Palmowski, F1 Academy champion, heads to Las Vegas",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b46d/live/98565230-fde8-11f1-aeca-836e7cd560a6.jpg",
+      "published_at": "2026-12-26T07:54:39+00:00",
+      "race_id": "lasvegas",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Alisha Palmowski, nouvelle championne de l'Academy, se prépare à participer au Race of Champions à Las Vegas, un événement qu'elle admirait enfant.",
+      "summary_en": "Alisha Palmowski, the new F1 Academy champion, is gearing up to compete in the Race of Champions in Las Vegas, an event she once watched as a young fan."
+    },
     {
       "id": "15942d028f3e",
       "title": "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a rappelé l’incident où son ingénieur Gianpiero Lambiase a quitté le pitwall à Imola, soulignant l’importance d’une communication claire.",
       "summary_en": "Max Verstappen recalled the moment his engineer Gianpiero Lambiase walked off the pitwall at Imola, highlighting the need for clear communication."
-    },
-    {
-      "id": "a08541251656",
-      "title": "The structural disconnect that Marcin Budkowski is addressing at Cadillac",
-      "title_fr": "Cadillac réorganise son équipe à Silverstone",
-      "title_en": "Cadillac reorganizes its team at Silverstone",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/the-structural-disconnect-that-budkowski-is-addressing-at-cadillac/10884304/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5AJXPY/s6/sergio-perez-cadillac-racing.jpg",
-      "published_at": "2026-12-22T17:37:37+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Marcin Budkowski, directeur de l'ingénierie chez Cadillac, a identifié les failles structurelles de l'équipe à Silverstone et détermine les priorités d'amélioration pour rester compétitif.",
-      "summary_en": "Engineering director Marcin Budkowski has pinpointed structural gaps in Cadillac's Silverstone team and is prioritising improvements to keep the outfit competitive."
-    },
-    {
-      "id": "8855707af9b6",
-      "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
-      "title_fr": "Alpine dévoile son nouveau livery Gucci le 17 février",
-      "title_en": "Alpine sets date to unveil new Gucci livery",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/01Qdg9o0/s6/gucci-alpine-2027-2.jpg",
-      "published_at": "2026-12-22T15:18:48+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Alpine a fixé le 17 février pour présenter son nouveau livery 2027, avec Gucci comme sponsor principal. Le design, abandonnant le bleu habituel, sera dévoilé à Milan.",
-      "summary_en": "Alpine has set February 17 as the date to unveil its 2027 livery, featuring Gucci as the title sponsor. The new design, moving away from its usual blue, will debut in Milan."
     }
   ]
 }
