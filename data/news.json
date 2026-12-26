@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-26T11:34:49Z",
+  "last_updated": "2026-12-26T14:35:31Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "80f21983892e",
+      "title": "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo",
+      "title_fr": "Vettel, le mentor de Ricciardo",
+      "title_en": "Vettel, the mentor of Ricciardo",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKkXNY/s6/sebastian-vettel-red-bull-raci.jpg",
+      "published_at": "2026-12-26T13:00:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Sebastian Vettel a montré une grande gentillesse envers Renault, ce qui a motivé Daniel Ricciardo à rejoindre Red Bull en 2014. Cette relation a aidé le pilote australien à s'adapter à la nouvelle ère turbo-hybrid.",
+      "summary_en": "Sebastian Vettel showed great kindness towards Renault, inspiring Daniel Ricciardo to join Red Bull in 2014. The relationship helped the Australian driver adapt to the new turbo-hybrid era."
+    },
+    {
+      "id": "a704140d96d2",
+      "title": "Ricciardo is still using the lessons he learned as Vettel's team-mate",
+      "title_fr": "Ricciardo continue d'appliquer les leçons de son coéquipier Vettel",
+      "title_en": "Ricciardo still applies lessons learned from teammate Vettel",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8k7R6/s6/ricciardo-and-vettel-in-canada-2.jpg",
+      "published_at": "2026-12-26T13:00:03+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Depuis son passage chez Red Bull en 2014, Daniel Ricciardo se sert des enseignements acquis aux côtés de Sebastian Vettel pour affiner sa performance. Le pilote australien met en pratique ces expériences pour rester compétitif",
+      "summary_en": "Since joining Red Bull in 2014, Daniel Ricciardo has been applying lessons learned alongside Sebastian Vettel to sharpen his performance. The Australian driver continues to use those experiences to stay competitive"
+    },
+    {
+      "id": "8009afce07ec",
+      "title": "F1 2026 recap: Williams fails to deliver",
+      "title_fr": "Williams, 2026 : 9e place, 16 points",
+      "title_en": "Williams, 2026: 9th place, 16 points",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDP9P0/s6/carlos-sainz-williams.jpg",
+      "published_at": "2026-12-26T12:00:05+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Williams a terminé neuvième du championnat en 2026, avec seulement 16 points, malgré les promesses de James Vowles d'un tournant décisif. L'équipe n'a pas réussi à revenir sur la pointe de l'axe.",
+      "summary_en": "Williams finished ninth in the 2026 championship with just 16 points, falling short of James Vowles' promise of a turning point. The team failed to return to the front of the grid."
+    },
     {
       "id": "7a9842cfe311",
       "title": "Honda details the reasons behind its struggles in F1 2026",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Jody Scheckter a déclaré que la Scuderia devrait licencier l'un des pilotes après le conflit entre Lewis Hamilton et Charles Leclerc. Le champion 1979 a refusé de préciser qui.",
       "summary_en": "Jody Scheckter said Ferrari should fire one of its drivers after the clash between Lewis Hamilton and Charles Leclerc. The 1979 champion declined to specify which."
-    },
-    {
-      "id": "238f8686b499",
-      "title": "Why Laurent Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
-      "title_fr": "Red Bull, de 2025 à 2026, un compromis gagnant",
-      "title_en": "Red Bull's 2025 push leads to 2026 compromise",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884407/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-23T09:28:49+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a transformé son programme de 2025 pour atteindre un compromis en 2026, consolidant son statut de constructeur de moteurs. Le succès repose sur une montée en puissance et un développement en saison sans précédent.",
-      "summary_en": "Red Bull's 2025 push set the stage for a 2026 compromise, cementing its status as a power unit manufacturer. The success hinges on a powerful engine and unprecedented in-season development."
-    },
-    {
-      "id": "dd073be76e2b",
-      "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
-      "title_fr": "Red Bull, le 2025 qui façonne le 2026",
-      "title_en": "Red Bull’s 2025 push shapes 2026",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24QGEnAY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-23T09:26:38+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a transformé son programme 2025, créant un moteur plus puissant et un développement en saison qui a mené à un compromis 2026. Le constructeur a ainsi rivalisé dès le départ avec Mercedes.",
-      "summary_en": "Red Bull’s 2025 push reshaped its power unit, producing a more powerful engine and a season‑long development program that led to a 2026 compromise. The team has been able to challenge Mercedes from day one."
-    },
-    {
-      "id": "82bb57b1d56a",
-      "title": "The Formula 1 cars of 2026 ranked from slowest to fastest | Formula 1",
-      "title_fr": "Les voitures de F1 2026 classées du plus lent au plus rapide",
-      "title_en": "2026 F1 Cars Ranked from Slowest to Fastest",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/23/the-formula-1-cars-of-2026-ranked-from-slowest-to-fastest/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/03/racefansdotnet-24-03-08-04-30-25-10-SI202603080124.jpg",
-      "published_at": "2026-12-23T07:15:27+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Les équipes de Formule 1 2026 sont classées du plus lent au plus rapide. L'écart de temps entre les pilotes a diminué, les quatre premiers étant désormais très proches.",
-      "summary_en": "The 2026 F1 teams are ranked from slowest to fastest. The time gap between drivers has narrowed, with the top four now very close."
     }
   ]
 }
