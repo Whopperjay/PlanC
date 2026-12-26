@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-26T08:34:18Z",
+  "last_updated": "2026-12-26T11:34:49Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "7a9842cfe311",
+      "title": "Honda details the reasons behind its struggles in F1 2026",
+      "title_fr": "Honda expose les raisons de ses difficultés en F1 2026",
+      "title_en": "Honda explains why it struggled in F1 2026",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBzEe6/s6/fernando-alonso-aston-martin-r-2.jpg",
+      "published_at": "2026-12-26T09:35:49+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Honda détaille les causes de ses problèmes avec Aston Martin en 2026, après 23 retirements et un taux de panne de 50%.",
+      "summary_en": "Honda explains the causes of its struggles with Aston Martin in 2026, after 23 retirements and a 50% failure rate."
+    },
+    {
+      "id": "6c8bc8d72bd9",
+      "title": "Honda reveals why its \"unique technology\" no longer worked under F1's new rules",
+      "title_fr": "Honda révèle pourquoi sa technologie unique échoue sous les nouvelles règles F1",
+      "title_en": "Honda explains why its unique tech fails under new F1 rules",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZXBxV6/s6/fernando-alonso-aston-martin-r.jpg",
+      "published_at": "2026-12-26T09:30:31+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Honda a détaillé dans une interview exclusive pourquoi sa technologie unique ne fonctionne plus sous les nouvelles règles de la F1, soulignant les défis rencontrés par Aston Martin en 2026.",
+      "summary_en": "In an exclusive interview, Honda explained why its unique technology no longer works under F1's new regulations, highlighting the challenges faced by Aston Martin in 2026."
+    },
     {
       "id": "486820b257a0",
       "title": "Ferrari’s next team principal? Christian Horner’s autobiography “Drive” reviewed | Review",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Les équipes de Formule 1 2026 sont classées du plus lent au plus rapide. L'écart de temps entre les pilotes a diminué, les quatre premiers étant désormais très proches.",
       "summary_en": "The 2026 F1 teams are ranked from slowest to fastest. The time gap between drivers has narrowed, with the top four now very close."
-    },
-    {
-      "id": "29a991fcd982",
-      "title": "Guenther Steiner warns Christian Horner and Ferrari could clash",
-      "title_fr": "Steiner met en garde : Horner et Ferrari pourraient se heurter",
-      "title_en": "Steiner warns: Horner and Ferrari could clash",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/24v34nd6/s6/christian-horner-team-principa-a10883821-b704-2.jpg",
-      "published_at": "2026-12-22T20:00:05+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Guenther Steiner, ancien directeur de Haas, avertit que Christian Horner, désormais libre, pourrait entrer en conflit avec la direction de Ferrari. Il souligne que la société ne souhaite pas le recruter à ses conditions.",
-      "summary_en": "Guenther Steiner, former Haas boss, warns that Christian Horner, now a free agent, could clash with Ferrari's leadership. He says the team does not want him on its terms."
-    },
-    {
-      "id": "b0d8487d54bd",
-      "title": "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola",
-      "title_fr": "Verstappen évoque le jour où Lambiase quitte le pitwall à Imola",
-      "title_en": "Verstappen recalls the day Lambiase walked off the pitwall at Imola",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68ygGDQ0/s6/gianpiero-lambiase-race-engine-a10883599-b707-2.jpg",
-      "published_at": "2026-12-22T19:00:04+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a rappelé l’incident où son ingénieur Gianpiero Lambiase a quitté le pitwall à Imola, soulignant l’importance d’une communication claire.",
-      "summary_en": "Max Verstappen recalled the moment his engineer Gianpiero Lambiase walked off the pitwall at Imola, highlighting the need for clear communication."
     }
   ]
 }
