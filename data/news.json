@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-27T14:39:37Z",
+  "last_updated": "2026-12-27T17:39:59Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "2d1496b0f3d2",
+      "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
+      "title_fr": "Audi débute en 2026 avec un retour respectable",
+      "title_en": "Audi makes a solid debut in 2026",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2QedeE32/s6/gabriel-bortoleto-audi.jpg",
+      "published_at": "2026-12-27T15:00:04+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Audi a fait un retour respectable en 2026, mais sans éclat. La marque allemande a marqué la saison en arrivant en janvier et en testant à Barcelone, mais reste en phase de transition.",
+      "summary_en": "Audi delivered a solid but unspectacular debut in 2026, arriving early in January and testing in Barcelona, but remains in a transition phase."
+    },
     {
       "id": "32b2fa8a30d6",
       "title": "Verstappen seriously considered F1 retirement in 2026",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Lando Norris a été surpris lorsqu'Oscar Piastri a dévoilé son repas de Noël australien, composé de pommes de terre, de pois et de petits porcs en manteau. Le duo McLaren a partagé le clip sur les réseaux.",
       "summary_en": "Lando Norris was stunned when Oscar Piastri revealed his Australian Christmas lunch, featuring potatoes, peas and pigs in blankets. The McLaren pair shared the clip on social media."
-    },
-    {
-      "id": "1024a3d20a4d",
-      "title": "Eddie Irvine reveals how Michael Schumacher defied Ferrari's \"shocker of a car\" in 1996",
-      "title_fr": "Irvine : Schumacher a maîtrisé la pire Ferrari de 1996",
-      "title_en": "Irvine says Schumacher conquered Ferrari’s worst car of 1996",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/eddie-irvine-reveals-how-michael-schumacher-defied-ferraris-shocker-of-a-car-in-1996/10884669/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YpbP8WW0/s6/michael-schumacher-ferrari-a10884669-b708-2.jpg",
-      "published_at": "2026-12-23T20:00:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Eddie Irvine affirme que la Ferrari 1996 était la pire voiture de sa carrière, mais que Michael Schumacher a su la gagner, démontrant son avance sur les concurrents.",
-      "summary_en": "Eddie Irvine says Ferrari’s 1996 car was the worst in his career, yet Michael Schumacher managed to win in it, proving his superiority over rivals."
     }
   ]
 }
