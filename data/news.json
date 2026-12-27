@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-27T05:37:28Z",
+  "last_updated": "2026-12-27T08:37:48Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "016d3c4bb3a3",
+      "title": "Which three drivers surprised our readers by beating their team mates in 2026? | Formula 1",
+      "title_fr": "Trois pilotes surprennent en 2026 en battant leurs coéquipiers",
+      "title_en": "Three drivers surprise in 2026 by beating teammates",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/27/which-three-drivers-surprised-our-readers-by-beating-their-team-mates-in-2026/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/02/racefansdotnet-21-02-16-07-55-59-1.jpg",
+      "published_at": "2026-12-27T07:15:26+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Les fans de RaceFans avaient prédit les pilotes qui surpasseraient leurs coéquipiers en 2026, mais les résultats ont étonné : trois pilotes des meilleures équipes ont battu leurs coéquipiers.",
+      "summary_en": "RaceFans readers had predicted which drivers would outscore their teammates in 2026, but the results surprised everyone: three drivers from the top teams beat their co-riders."
+    },
     {
       "id": "a972e698e071",
       "title": "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Guenther Steiner a déclaré que Oscar Piastri quitterait McLaren pour Audi en 2028, après la sortie de Nico Hulkenberg. Steiner estime qu'Audi deviendra un concurrent fort dans trois à cinq ans.",
       "summary_en": "Guenther Steiner says Oscar Piastri will leave McLaren for Audi in 2028, after Nico Hulkenberg departs. Steiner predicts Audi will be a strong contender in three to five years."
-    },
-    {
-      "id": "a601e5491439",
-      "title": "George Russell applauded for standing up to Max Verstappen’s “Formula 3” tactics by 1979 champion",
-      "title_fr": "Scheckter félicite Russell pour avoir défié Verstappen",
-      "title_en": "Scheckter praises Russell for standing up to Verstappen",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/scheckter-applauds-russell-for-standing-up-to-verstappens-formula-3-tactics-i-would-have-done-the-s/10884489/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68VWGZ82/s6/max-verstappen-red-bull-racing-a10884489-b707-2.jpg",
-      "published_at": "2026-12-23T13:00:02+00:00",
-      "race_id": null,
-      "category": "stratégie",
-      "tags": [
-        "stratégie"
-      ],
-      "importance": 45,
-      "is_breaking": false,
-      "summary_fr": "Le champion 1979 Jody Scheckter a salué George Russell et Lewis Hamilton pour avoir refusé de se plier aux tactiques de Max Verstappen, qu'il qualifie de « Formula 3 ».",
-      "summary_en": "Former champion Jody Scheckter praised George Russell and Lewis Hamilton for refusing to bend to Max Verstappen’s “Formula 3” tactics."
     }
   ]
 }
