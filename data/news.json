@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-12-28T17:46:14Z",
+  "last_updated": "2026-12-28T20:47:24Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "16d504548271",
+      "title": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
+      "title_fr": "Red Bull sécurise Verstappen et Mekies jusqu'en 2030/31",
+      "title_en": "Red Bull secures Verstappen and Mekies until 2030/31",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-28T20:25:41+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a prolongé le contrat de Max Verstappen jusqu'en 2030 et celui de Laurent Mekies jusqu'en 2031, assurant la stabilité de l'équipe pour 2026.",
+      "summary_en": "Red Bull has extended Max Verstappen's contract through 2030 and Laurent Mekies' through 2031, securing the team's stability for 2026."
+    },
+    {
+      "id": "d105ac75e19e",
+      "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
+      "title_fr": "Hamilton et Mission 44 réclament des données pour mesurer la diversité en F1",
+      "title_en": "Hamilton and Mission 44 call for data to gauge F1 diversity efforts",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVx9rJ0/s6/lewis-hamilton-ferrari-a10885343-b708-2.jpg",
+      "published_at": "2026-12-28T19:00:04+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton, champion sept fois, a souligné que la Formule 1 doit mesurer ses actions pour la diversité. Sa fondation Mission 44 demande des indicateurs concrets.",
+      "summary_en": "Lewis Hamilton, a seven‑time champion, says Formula 1 must measure its diversity initiatives. His Mission 44 charity calls for concrete metrics."
+    },
+    {
+      "id": "25b60749fe13",
+      "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
+      "title_fr": "Mekies apporte calme et harmonie à Red Bull",
+      "title_en": "Mekies brings calm and harmony to Red Bull",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEV5G2/s6/laurent-mekies-red-bull-racing-a10885334-b707-2.jpg",
+      "published_at": "2026-12-28T18:00:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Laurent Mekies, nouveau directeur de Red Bull, est salué pour avoir instauré calme et harmonie dans l'équipe de Milton Keynes, selon le commentateur David Croft.",
+      "summary_en": "Laurent Mekies, Red Bull's new team principal, is praised for bringing calm and harmony to the Milton Keynes outfit, according to commentator David Croft."
+    },
+    {
+      "id": "7ec46abf4124",
+      "title": "F1 2026 recap: Haas making steps forward despite turmoil",
+      "title_fr": "Haas démarre fort en 2026 malgré les turbulences",
+      "title_en": "Haas starts strong in 2026 amid turmoil",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7wmkZ2/s6/oliver-bearman-haas-f1-team-es.jpg",
+      "published_at": "2026-12-28T17:55:04+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "La Haas a bien démarré la saison 2026, affichant un pack solide dès le départ, grâce notamment à Oliver Bearman, malgré les turbulences internes.",
+      "summary_en": "Haas began the 2026 season strongly, showcasing a solid package from the start thanks to Oliver Bearman, despite internal turmoil."
+    },
     {
       "id": "09281bd7b5f8",
       "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Adrian Newey a admis que la saison 2026 serait difficile pour Aston Martin. Le partenariat avec Honda, accompagné de nouvelles règles de châssis et de moteurs, a déjà coûté cher au constructeur",
       "summary_en": "Adrian Newey admitted 2026 would be tough for Aston Martin. The Honda partnership, coupled with new chassis and engine rules, has already taken a heavy toll"
-    },
-    {
-      "id": "08ef8b4606bc",
-      "title": "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027",
-      "title_fr": "Steiner mise sur Max-Bull pour 2027",
-      "title_en": "Steiner bets on Max-Bull for 2027",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10884295-b707-2.jpg",
-      "published_at": "2026-12-25T12:00:04+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Guenther Steiner, ancien directeur de Haas, affirme que la refonte de la direction de Red Bull pourrait porter ses fruits en 2027. Il mise son argent sur Max Verstappen, estimant que l’équipe a été à toute allure en décembre.",
-      "summary_en": "Guenther Steiner, former Haas chief, says Red Bull's leadership overhaul could pay off in 2027. He is betting on Max Verstappen, claiming the team fired on all cylinders in December."
-    },
-    {
-      "id": "e48740253ff5",
-      "title": "Gianpiero Lambiase recalls first impression of Max Verstappen: \"I could be this kid's dad\"",
-      "title_fr": "Lambiase évoque son premier regard sur Verstappen : « Je pourrais être son père »",
-      "title_en": "Lambiase recalls first impression of Verstappen: 'I could be his dad'",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lambiase-on-verstappens-first-win-i-could-be-this-kids-dad/10883613/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGqXrKY/s6/max-verstappen-red-bull-racing-a10883613-b707-2.jpg",
-      "published_at": "2026-12-25T10:05:01+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Gianpiero Lambiase, ancien directeur de la F1, se souvient de son premier regard sur le jeune pilote Max Verstappen à Milton Keynes. Il affirme que le talent de Verstappen lui rappelle un enfant qu'il pourrait être son père.",
-      "summary_en": "Former F1 director Gianpiero Lambiase recalls his first look at young Max Verstappen in Milton Keynes, saying the Dutchman's talent reminds him of a child he could be his dad for."
-    },
-    {
-      "id": "39c8f0ccd5fe",
-      "title": "Antonelli voted 2026 Formula 1 Driver of the Year by RaceFans readers | Formula 1",
-      "title_fr": "Antonelli élu pilote de l'année 2026 par les lecteurs RaceFans",
-      "title_en": "Antonelli named 2026 Formula 1 Driver of the Year by RaceFans readers",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/25/antonelli-voted-2026-formula-1-driver-of-the-year-by-racefans-readers/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/08/racefansdotnet-24-08-23-19-47-21-5-M622732_F1_Grand_Prix_of_Netherlands.jpg",
-      "published_at": "2026-12-25T09:00:33+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Le nouveau champion du monde Andrea Kimi Antonelli a rompu la série de cinq ans de Max Verstappen en tant que pilote de l'année selon les lecteurs RaceFans.",
-      "summary_en": "New world champion Andrea Kimi Antonelli has ended Max Verstappen's five‑year streak as RaceFans readers' Driver of the Year."
-    },
-    {
-      "id": "e1cd87608087",
-      "title": "FIA on F1 2026 rules: \"Far more complex than we would like it to be\"",
-      "title_fr": "FIA : les règles 2026 plus complexes que prévu",
-      "title_en": "FIA: 2026 rules are far more complex than expected",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action-4.jpg",
-      "published_at": "2026-12-25T09:00:02+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "La FIA juge les nouvelles règles techniques 2026 plus complexes que prévu, les pilotes et les fans les trouvent trop artificielles. Max Verstappen les a qualifiées de « Formula E à l’ultraviolence »",
-      "summary_en": "The FIA says the 2026 technical regulations are far more complex than expected, with drivers and fans finding them too artificial. Max Verstappen even dubbed them 'Formula E on steroids'"
     }
   ]
 }
