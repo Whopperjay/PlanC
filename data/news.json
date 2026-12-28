@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-28T05:41:14Z",
+  "last_updated": "2026-12-28T08:41:34Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "e5a677781bed",
+      "title": "Stats: How Ocon measured up against his six Formula 1 team mates, 2016-26 | Formula 1",
+      "title_fr": "Ocon : bilan de ses six coéquipiers 2016-26",
+      "title_en": "Ocon: How He Stacked Up Against Six Teammates",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/28/stats-how-ocon-measured-up-against-his-six-formula-1-team-mates-2016-26/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2021/07/racefansdotnet-21-07-15-16-51-33-65.jpg",
+      "published_at": "2026-12-28T07:15:25+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Esteban Ocon, après près de 200 courses, voit son avenir en F1 remis en question. Ce bilan compare ses performances à celles de ses six coéquipiers depuis 2016.",
+      "summary_en": "Esteban Ocon's Formula 1 career, after nearly 200 races, looks uncertain. This analysis compares his results to those of his six teammates from 2016 to 2026."
+    },
     {
       "id": "352d17bca897",
       "title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Andrea Kimi Antonelli a remporté le championnat 2026 en battant tous les records. Les statistiques clés de la saison, incluant les performances de Red Bull-Ford et la surprise de Hirakawa, sont détaillées.",
       "summary_en": "Andrea Kimi Antonelli clinched the 2026 title with record-breaking performances. The article outlines key statistics of the season, highlighting Red Bull-Ford's dominance and Hirakawa's unexpected surge."
-    },
-    {
-      "id": "b7bf9c5251b1",
-      "title": "Fernando Alonso pokes fun at Lando Norris losing No. 1 in F1 Secret Santa",
-      "title_fr": "Alonso se moque de Norris lors du Secret Santa d'Abu Dhabi",
-      "title_en": "Alonso teases Norris over losing No. 1 in F1 Secret Santa",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fernando-alonso-pokes-fun-at-lando-norris-losing-no-1-in-f1-secret-santa/10884690/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7QgaK6/s6/lando-norris-mclaren-a10884690-b708-2.jpg",
-      "published_at": "2026-12-23T23:53:00+00:00",
-      "race_id": "abudhabi",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le champion Fernando Alonso a taquiné Lando Norris lors du Secret Santa d'Abu Dhabi, après que le pilote ait perdu le titre de numéro 1. Le moment a été filmé pendant le week-end final de la saison.",
-      "summary_en": "Fernando Alonso teased Lando Norris during Abu Dhabi's Secret Santa after the driver lost the No. 1 title. The clip was filmed during the season finale weekend."
     }
   ]
 }
