@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-28T08:41:34Z",
+  "last_updated": "2026-12-28T11:42:31Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "8e37a4082d33",
+      "title": "The hidden reasons that affected Alpine's 2026 F1 season",
+      "title_fr": "Alpine : la raison cachée qui a impacté la saison 2026",
+      "title_en": "Alpine: hidden factors shaping the 2026 season",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/the-hidden-factors-that-affected-alpines-2026-f1-season/10885195/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlEneWY/s6/pierre-gasly-alpine-a526-2.jpg",
+      "published_at": "2026-12-28T10:30:02+00:00",
+      "race_id": "abudhabi",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Alpine a vu son positionnement en 2026 influencé par la localisation de son stand de hospitality à l'extrémité du paddock d'Abu Dhabi, conséquence des résultats de 2025. Le pilote Pierre Gasly a souligné cette situation lorsqu'il arrivait.",
+      "summary_en": "Alpine's 2026 season was shaped by the placement of its hospitality unit at the far end of Abu Dhabi's paddock, a consequence of its 2025 standings. Driver Pierre Gasly highlighted the issue upon arrival."
+    },
+    {
+      "id": "df7caba1ecd6",
+      "title": "The factors behind Red Bull's slow start to F1 2026",
+      "title_fr": "Red Bull débute lentement en 2026 après le changement de règlement",
+      "title_en": "Red Bull's Slow Start in 2026 After Regulation Change",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YMX3RWG2/s6/max-verstappen-red-bull-racing-2.jpg",
+      "published_at": "2026-12-28T09:14:06+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a connu un début lent en 2026 après le passage aux nouvelles règles, sans podiums lors des quatre premiers tours, et Verstappen est tombé jusqu’à la sixième place.",
+      "summary_en": "Red Bull struggled early in 2026 after the new regulations, missing podiums in the first four races and seeing Verstappen drop to sixth place."
+    },
+    {
+      "id": "b970958db80f",
+      "title": "The three factors behind Red Bull's slow start to F1 2026",
+      "title_fr": "Red Bull en retard après le passage aux nouvelles règles 2026",
+      "title_en": "Red Bull's slow start after 2026 regulation change",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvmxvY/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-28T09:12:14+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a débuté 2026 en difficulté, sans podiums lors des quatre premiers tours, et Verstappen a même chuté jusqu'au sixième. Malgré cela, il reste favori pour le titre 2027.",
+      "summary_en": "Red Bull struggled in the opening 2026 season, missing podiums in the first four rounds and seeing Verstappen drop to sixth. Yet he remains the favourite for the 2027 title."
+    },
     {
       "id": "e5a677781bed",
       "title": "Stats: How Ocon measured up against his six Formula 1 team mates, 2016-26 | Formula 1",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le pilote Charles Leclerc ne gagnera pas automatiquement la tête en s'installant à Maranello, a déclaré Guenther Steiner, ancien directeur de Haas. Le commentaire rappelle que la proximité du siège Ferrari ne garantit pas de meilleures performances.",
       "summary_en": "Former Haas chief Guenther Steiner cautioned that Leclerc’s move to Maranello won’t automatically close Ferrari’s gap to the front. He stressed that proximity to the factory doesn’t guarantee better performance."
-    },
-    {
-      "id": "c071031d1f12",
-      "title": "Max Verstappen and Gianpiero Lambiase revisit Red Bull’s decisive 2021 Abu Dhabi finale",
-      "title_fr": "Verstappen et Lambiase revisitent la finale décisive d'Abu Dhabi 2021",
-      "title_en": "Verstappen and Lambiase revisit Red Bull's decisive 2021 Abu Dhabi finale",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lambiase-had-given-up-all-hope-in-abu-dhabi-2021/10883603/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dE79deY/s6/max-verstappen-red-bull-racing-a10883603-b707-2.jpg",
-      "published_at": "2026-12-24T10:00:01+00:00",
-      "race_id": "abudhabi",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Max Verstappen et l'ingénieur de course Gianpiero Lambiase se remémorent l'influence décisive de la dernière ligne d'Abu Dhabi 2021, révélant les pensées de Lambiase avant la victoire de Red Bull.",
-      "summary_en": "Max Verstappen and race engineer Gianpiero Lambiase revisit the decisive 2021 Abu Dhabi finale, revealing Lambiase’s thoughts before Red Bull’s victory."
-    },
-    {
-      "id": "b92c5f90dd96",
-      "title": "What Formula 1 teams are still allowed to do between Christmas and New Year",
-      "title_fr": "Quelles activités restent autorisées aux équipes de F1 entre Noël et le Nouvel An",
-      "title_en": "What F1 teams can still do between Christmas and New Year",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/what-formula-1-teams-are-still-allowed-to-do-between-christmas-and-new-year/10884716/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y3eJlo6/s6/racing-bulls-faenza-factory.jpg",
-      "published_at": "2026-12-24T08:39:51+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Pendant la pause hivernale, la FIA impose un arrêt obligatoire, mais les équipes peuvent encore travailler sur certains aspects de leurs voitures et moteurs. Les règles précisent les activités autorisées.",
-      "summary_en": "During the winter break, the FIA imposes a mandatory shutdown, but teams can still work on certain aspects of their cars and engines. The rules specify the allowed activities."
-    },
-    {
-      "id": "76a144161db6",
-      "title": "2026 in stats: Antonelli’s achievement, Red Bull-Ford’s triumph, Hirakawa’s surprise and more | Formula 1",
-      "title_fr": "Antonelli, Red Bull et Hirakawa : les chiffres marquants de 2026",
-      "title_en": "Antonelli, Red Bull and Hirakawa: 2026 stats highlight",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/24/2026-in-stats-antonellis-achievement-red-bull-fords-triumph-hirakawas-surprise-and-more/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-mexico-podium.jpg",
-      "published_at": "2026-12-24T07:15:21+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Andrea Kimi Antonelli a remporté le championnat 2026 en battant tous les records. Les statistiques clés de la saison, incluant les performances de Red Bull-Ford et la surprise de Hirakawa, sont détaillées.",
-      "summary_en": "Andrea Kimi Antonelli clinched the 2026 title with record-breaking performances. The article outlines key statistics of the season, highlighting Red Bull-Ford's dominance and Hirakawa's unexpected surge."
     }
   ]
 }
