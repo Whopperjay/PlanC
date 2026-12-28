@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-27T23:40:33Z",
+  "last_updated": "2026-12-28T02:40:54Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "352d17bca897",
+      "title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
+      "title_fr": "Scheckter remet en cause la passion de Hamilton",
+      "title_en": "Scheckter questions Hamilton's love for racing",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EZWMY/s6/lewis-hamilton-ferrari-a10884493-b704-2.jpg",
+      "published_at": "2026-12-27T23:47:31+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Jody Scheckter, champion du monde 1979, critique la passion de Lewis Hamilton pour la Formule 1 et explique pourquoi il abandonne les grids. Le pilote Ferrari souligne que la course n'est pas un divertissement.",
+      "summary_en": "Jody Scheckter, 1979 world champion, challenges Lewis Hamilton's passion for Formula 1 and explains why he skips the grids. The Ferrari driver says the race is not entertainment."
+    },
     {
       "id": "2d1496b0f3d2",
       "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le champion Fernando Alonso a taquiné Lando Norris lors du Secret Santa d'Abu Dhabi, après que le pilote ait perdu le titre de numéro 1. Le moment a été filmé pendant le week-end final de la saison.",
       "summary_en": "Fernando Alonso teased Lando Norris during Abu Dhabi's Secret Santa after the driver lost the No. 1 title. The clip was filmed during the season finale weekend."
-    },
-    {
-      "id": "6ab6fde2534d",
-      "title": "Lando Norris shocked at Oscar Piastri’s seafood Christmas meal",
-      "title_fr": "Norris surpris par le repas de Noël de Piastri",
-      "title_en": "Norris shocked by Piastri's Christmas meal",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lando-norris-shocked-at-oscar-piastris-seafood-christmas-meal/10884676/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2eZxdbbY/s6/oscar-piastri-mclaren-lando-no-a10884676-b708-2.jpg",
-      "published_at": "2026-12-23T21:00:02+00:00",
-      "race_id": "australia",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lando Norris a été surpris lorsqu'Oscar Piastri a dévoilé son repas de Noël australien, composé de pommes de terre, de pois et de petits porcs en manteau. Le duo McLaren a partagé le clip sur les réseaux.",
-      "summary_en": "Lando Norris was stunned when Oscar Piastri revealed his Australian Christmas lunch, featuring potatoes, peas and pigs in blankets. The McLaren pair shared the clip on social media."
     }
   ]
 }
