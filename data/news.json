@@ -1,7 +1,121 @@
 {
-  "last_updated": "2026-12-28T14:43:29Z",
+  "last_updated": "2026-12-28T17:46:14Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "09281bd7b5f8",
+      "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
+      "title_fr": "Hadjar ravi après que Verstappen rappelle son premier tour de pole",
+      "title_en": "Hadjar delighted as Verstappen recalls his first pole lap",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YWKAW1VY/s6/isack-hadjar-red-bull-racing-a10885330-b707-2.jpg",
+      "published_at": "2026-12-28T17:00:05+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Isack Hadjar a été ravi lorsque Max Verstappen a rappelé le temps de son premier tour de pole en Formule 1. Le duo a partagé un jeu de devinettes dans une vidéo publiée par Red Bull.",
+      "summary_en": "Isack Hadjar was delighted when teammate Max Verstappen recalled the lap time that earned him his first F1 pole position. The pair shared a playful guessing game in a video posted by Red Bull."
+    },
+    {
+      "id": "6e6245f220eb",
+      "title": "Horner in the running to be Ferrari team boss",
+      "title_fr": "Horner candidat à la direction de Ferrari",
+      "title_en": "Horner in line to lead Ferrari",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f6c0/live/a41f46d0-0202-11f2-a9ee-63164e9a10c6.jpg",
+      "published_at": "2026-12-28T16:25:32+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Ferrari a contacté l'ancien directeur de Red Bull Racing, Christian Horner, pour le poste vacant de directeur d'équipe.",
+      "summary_en": "Ferrari has approached former Red Bull Racing chief Christian Horner for the vacant team‑boss role."
+    },
+    {
+      "id": "c688d8c971fa",
+      "title": "Bruno Senna: “No reason” a woman can’t be F1 champion",
+      "title_fr": "Bruno Senna : aucune raison qu'une femme ne devienne championne de F1",
+      "title_en": "Bruno Senna: No reason a woman can't be F1 champion",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/bruno-senna-no-reason-a-woman-cant-be-f1-champion/10885324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0k7JKAj0/s6/1-rebellion-racing-rebellion-r-a10885324-b708-2.jpg",
+      "published_at": "2026-12-28T16:22:06+00:00",
+      "race_id": "uk",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Bruno Senna affirme qu'il n'y a aucune raison qu'une femme ne puisse devenir championne de Formule 1, rappelant que la dernière pilote à participer à un week-end de F1 était Susie Wolff en 2015.",
+      "summary_en": "Bruno Senna says there's no reason a woman cannot become a Formula 1 champion, noting that the last female driver to race in an F1 weekend was Susie Wolff in 2015."
+    },
+    {
+      "id": "d9fa7d3273e3",
+      "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
+      "title_fr": "Perez quitte Red Bull après une saison difficile",
+      "title_en": "Perez leaves Red Bull after a tough season",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNodQ0/s6/sergio-perez-cadillac-racing.jpg",
+      "published_at": "2026-12-28T15:00:03+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Sergio Perez, champion à cinq titres avec Red Bull, a été relégué à la fin de 2024 après une saison marquée par des difficultés avec le RB20 et un seul podium. Le pilote se prépare à un nouveau défi.",
+      "summary_en": "Sergio Perez, a five-time champion with Red Bull, was dropped at the end of 2024 after a season plagued by struggles with the RB20 and only one podium finish. The driver is now looking for a new challenge."
+    },
+    {
+      "id": "839a51ee2d38",
+      "title": "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli",
+      "title_fr": "Régulateur Ferrari dissipe les rumeurs sur Kimi Antonelli",
+      "title_en": "Ferrari ex-Director clears rumours about Kimi Antonelli",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAx440/s6/andrea-kimi-antonelli-mercedes-a10885246-b704-2.jpg",
+      "published_at": "2026-12-28T15:00:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Massimo Rivola, directeur Ferrari, a expliqué que Maranello n’a pas « manqué » Kimi Antonelli, qui a remporté le championnat des pilotes F1 en 2024 avec Mercedes. Il a précisé que la décision était liée à des critères techniques.",
+      "summary_en": "Massimo Rivola, former Ferrari Driver Academy director, clarified that Maranello did not 'miss' Kimi Antonelli, who won the 2024 F1 Drivers' Championship with Mercedes. He said the decision was based on technical criteria."
+    },
+    {
+      "id": "df66e2a86ba0",
+      "title": "The crucial lesson Perez didn’t expect to learn at Cadillac",
+      "title_fr": "Perez largué par Red Bull après 2024",
+      "title_en": "Perez Dropped by Red Bull After 2024 Season",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/the-crucial-lesson-perez-didnt-expect-to-learn-at-cadillac/10885311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNx4q0/s6/sergio-perez-cadillac-2.jpg",
+      "published_at": "2026-12-28T15:00:03+00:00",
+      "race_id": null,
+      "category": "transfert",
+      "tags": [
+        "transfert"
+      ],
+      "importance": 68,
+      "is_breaking": false,
+      "summary_fr": "Sergio Perez, champion à cinq titres avec Red Bull, a été relégué à la fin de 2024 après une saison marquée par un seul podium sur le RB20. Le pilote a tiré une leçon à Cadillac.",
+      "summary_en": "Sergio Perez, five-time champion with Red Bull, was dropped after the 2024 season, having secured only one podium on the RB20. The driver learned a hard lesson at Cadillac."
+    },
     {
       "id": "b9c7200e800f",
       "title": "Domenicali says F1 movie sequel is already being made with different projects following",
@@ -647,120 +761,6 @@
       "is_breaking": false,
       "summary_fr": "La FIA juge les nouvelles règles techniques 2026 plus complexes que prévu, les pilotes et les fans les trouvent trop artificielles. Max Verstappen les a qualifiées de « Formula E à l’ultraviolence »",
       "summary_en": "The FIA says the 2026 technical regulations are far more complex than expected, with drivers and fans finding them too artificial. Max Verstappen even dubbed them 'Formula E on steroids'"
-    },
-    {
-      "id": "0cf7f15f2760",
-      "title": "FIA reflects on F1's 2026 rules: \"Far more complex than we would like it to be\"",
-      "title_fr": "FIA juge les règles 2026 trop complexes",
-      "title_en": "FIA calls 2026 rules too complex",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action-4.jpg",
-      "published_at": "2026-12-25T09:00:02+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "La FIA a déclaré que les nouvelles règles techniques de 2026 sont beaucoup plus complexes qu’on ne l’aurait souhaité, suscitant un débat intense parmi pilotes et fans.",
-      "summary_en": "The FIA said the 2026 technical regulations are far more complex than desired, sparking intense debate among drivers and fans."
-    },
-    {
-      "id": "b4be9617bc5f",
-      "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
-      "title_fr": "Hamilton réplique espiègle aux fans de Las Vegas",
-      "title_en": "Hamilton gives cheeky reply to Las Vegas fans offering cash",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8jBjj2/s6/lewis-hamilton-ferrari-a10884758-b708-2.jpg",
-      "published_at": "2026-12-24T18:00:03+00:00",
-      "race_id": "lasvegas",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a répliqué de façon espiègle lorsqu’un fan de Las Vegas lui a tendu des billets en dollars pour son autographe. Le clip a fait le tour des réseaux.",
-      "summary_en": "Lewis Hamilton gave a cheeky reply when a Las Vegas fan offered him US dollar bills for his autograph. The clip went viral on social media."
-    },
-    {
-      "id": "280f49b39c75",
-      "title": "Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins",
-      "title_fr": "Red Bull : ses rivaux ont obtenu des améliorations moteurs grâce à la politique",
-      "title_en": "Red Bull rivals secured engine upgrades through political maneuvering, says Bernie Collins",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/25dLGwM0/s6/max-verstappen-red-bull-racing-a10884769-b707-2.jpg",
-      "published_at": "2026-12-24T17:30:03+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Selon Bernie Collins, analyste de la chaîne de sport britannique, les concurrents de Red Bull ont réussi politiquement à obtenir des améliorations moteurs supplémentaires pour 2026, grâce au nouveau système ADUO de la FIA.",
-      "summary_en": "Sky Sports analyst Bernie Collins says Red Bull rivals secured extra engine upgrades for 2026 by political maneuvering under the FIA's new ADUO system."
-    },
-    {
-      "id": "28871ed14d25",
-      "title": "F1 2026 Recap - Debutant Cadillac stalls after respectable debut",
-      "title_fr": "Cadillac stagne après un début respectable en F1 2026",
-      "title_en": "Cadillac stalls after respectable debut in F1 2026",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9ED9qY/s6/sergio-perez-cadillac-racing-2.jpg",
-      "published_at": "2026-12-24T17:11:07+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Cadillac, dernier du tableau en 2026, a montré des progrès lors de son entrée en F1, mais reste loin de la compétition. Les règles de 2026 et le plafond de dépenses rendent l'entrée encore plus difficile.",
-      "summary_en": "Cadillac, last in the 2026 standings, showed progress in its F1 debut but remains far from the competition. The 2026 regulations and cost cap make entry even more challenging."
-    },
-    {
-      "id": "ac57675bb04e",
-      "title": "Karun Chandhok explains why he changed his 2026 F1 driver rankings to put Max Verstappen first",
-      "title_fr": "Chandhok change son classement 2026 : Verstappen en tête",
-      "title_en": "Chandhok swaps 2026 driver ranking, puts Verstappen first",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/karun-chandhok-changes-his-mind-and-names-max-verstappen-f1s-best-driver-of-2026/10884586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0LdeXB90/s6/max-verstappen-red-bull-racing-a10884586-b707-2.jpg",
-      "published_at": "2026-12-24T16:00:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Karun Chandhok a révisé son classement des pilotes 2026 en le mettant à la première place, après la victoire de Kimi Antonelli. Il a placé Max Verstappen en tête, après avoir pris en compte la finale.",
-      "summary_en": "Karun Chandhok revised his 2026 F1 driver rankings after the season finale, moving Max Verstappen to the top spot and demoting Kimi Antonelli. He said the championship outcome influenced his decision."
-    },
-    {
-      "id": "609b14f1ffb5",
-      "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement",
-      "title_fr": "Horner abandonne la demande d'actionnaire, Ferrari cherche un remplaçant",
-      "title_en": "Horner drops ownership demand as Ferrari looks for Vasseur replacement",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/68VwdaV2/s6/christian-horner-a10884737-b704-2.jpg",
-      "published_at": "2026-12-24T14:00:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Christian Horner, ancien directeur de Red Bull Racing, a déclaré qu'il abandonnerait sa demande d'actionnaire pour devenir le nouveau directeur de Ferrari. L'équipe de Maranello cherche un successeur à Fred Vasseur, qui a démissionné le 14 décembre.",
-      "summary_en": "Christian Horner, former Red Bull Racing chief, said he would drop his ownership stake demand to become Ferrari's next team principal. Ferrari is searching for a replacement for Fred Vasseur, who resigned on December 14."
     }
   ]
 }
