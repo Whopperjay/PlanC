@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-28T11:42:31Z",
+  "last_updated": "2026-12-28T14:43:29Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "b9c7200e800f",
+      "title": "Domenicali says F1 movie sequel is already being made with different projects following",
+      "title_fr": "Domenicali confirme la production d'un second film F1",
+      "title_en": "Domenicali confirms production of a second F1 film",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/domenicali-says-f1-movie-sequel-is-already-being-made-with-different-projects-following/10885291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6l9roDK0/s6/silvia-colombo-and-stefano-dom-a10885291-b708-2.jpg",
+      "published_at": "2026-12-28T14:05:02+00:00",
+      "race_id": "italy",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Stefano Domenicali a annoncé que le prochain film de la franchise F1 est déjà en cours de réalisation, avec un scénario différent du premier.",
+      "summary_en": "Stefano Domenicali announced that a sequel to the F1 film franchise is already in production, with a different storyline from the first."
+    },
+    {
+      "id": "5f3a97f46912",
+      "title": "Why Haas switched between Brembo and Carbone Industrie brakes throughout 2026",
+      "title_fr": "Haas alterne freins Brembo et Carbone Industrie en 2026",
+      "title_en": "Haas switches between Brembo and Carbone Industrie brakes in 2026",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-haas-switched-between-brembo-and-carbone-industrie-brakes-throughout-2026/10885242/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7wWvB2/s6/oliver-bearman-haas-f1-team-2.jpg",
+      "published_at": "2026-12-28T13:30:03+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Le directeur technique d'Haas, Andrea De Zordo, explique pourquoi l'equipe a alterné les freins Brembo et Carbone Industrie durant la saison 2026, soulignant l'impact sur la performance et la position septieme du championnat des constructeurs.",
+      "summary_en": "Haas technical director Andrea De Zordo explains why the team switched between Brembo and Carbone Industrie brakes during the 2026 season, highlighting the impact on performance and the team's seventh-place finish in the constructors' championship."
+    },
+    {
+      "id": "f3f96d7afa43",
+      "title": "Ferrari Sporting Director: Felipe Massa could have won Kimi Räikkönen’s 2007 title",
+      "title_fr": "Massa aurait pu gagner le titre 2007 selon l'ancien directeur sportif",
+      "title_en": "Massa Could Have Won 2007 Title, Says Former Ferrari Sporting Director",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/either-one-could-have-won-former-ferrari-sporting-director-says-felipe-massa-had-kimi-raikkonens-sp/10885223/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKvaOY/s6/felipe-massa-michael-schumache-a10885223-b704-2.jpg",
+      "published_at": "2026-12-28T13:00:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Massimo Rivola, ancien directeur sportif de Ferrari, affirme que Felipe Massa aurait pu remporter le championnat de pilotes 2007, titre remporté par Kimi Räikkönen.",
+      "summary_en": "Massimo Rivola, former Ferrari sporting director, claims Felipe Massa could have won the 2007 drivers' championship, which was taken by Kimi Räikkönen."
+    },
     {
       "id": "8e37a4082d33",
       "title": "The hidden reasons that affected Alpine's 2026 F1 season",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Christian Horner, ancien directeur de Red Bull Racing, a déclaré qu'il abandonnerait sa demande d'actionnaire pour devenir le nouveau directeur de Ferrari. L'équipe de Maranello cherche un successeur à Fred Vasseur, qui a démissionné le 14 décembre.",
       "summary_en": "Christian Horner, former Red Bull Racing chief, said he would drop his ownership stake demand to become Ferrari's next team principal. Ferrari is searching for a replacement for Fred Vasseur, who resigned on December 14."
-    },
-    {
-      "id": "6d2929454a2b",
-      "title": "Karun Chandhok praises Isack Hadjar’s qualifying pace but questions his Sunday form",
-      "title_fr": "Chandhok loue le qualif d'Hadjar, doute de son dimanche",
-      "title_en": "Chandhok praises Hadjar's qualifying pace, doubts his Sunday",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7Q4NK6/s6/isack-hadjar-red-bull-racing-a10884764-b707-2.jpg",
-      "published_at": "2026-12-24T13:30:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Karun Chandhok a salué la performance de qualification d'Isack Hadjar, mais a exprimé des doutes quant à son résultat du dimanche.",
-      "summary_en": "Karun Chandhok praised Isack Hadjar's qualifying pace, but expressed doubts about his Sunday performance."
-    },
-    {
-      "id": "6d970caa0e9d",
-      "title": "Why Haas's seventh place tells only half the story of its 2026 season",
-      "title_fr": "Haas se classe septième grâce à Bearman",
-      "title_en": "Haas finish seventh thanks to Bearman",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-haass-seventh-place-tells-only-half-the-story-of-its-2026-season/10884756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgrlDY/s6/oliver-bearman-haas-f1-team.jpg",
-      "published_at": "2026-12-24T13:00:03+00:00",
-      "race_id": "abudhabi",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Oliver Bearman a terminé dixième à Abu Dhabi, ce qui a permis à Haas de terminer septième du championnat des constructeurs en 2026. Ce résultat a généré plusieurs millions de dollars pour l’équipe américaine.",
-      "summary_en": "Oliver Bearman finished tenth in Abu Dhabi, securing Haas a seventh-place finish in the 2026 constructors' championship. The result brought the team several million dollars."
-    },
-    {
-      "id": "f5863d14ada7",
-      "title": "Charles Leclerc’s Maranello move gets a reality check from Guenther Steiner",
-      "title_fr": "Leclerc à Maranello : Steiner rappelle la réalité",
-      "title_en": "Leclerc’s Maranello move gets a reality check from Steiner",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/charles-leclercs-maranello-move-gets-a-reality-check-from-steiner-max-doesnt-live-in-bloody-milton-/10884288/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6b8ZoLn2/s6/charles-leclerc-ferrari-a10884288-b704-2.jpg",
-      "published_at": "2026-12-24T11:00:02+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Charles Leclerc ne gagnera pas automatiquement la tête en s'installant à Maranello, a déclaré Guenther Steiner, ancien directeur de Haas. Le commentaire rappelle que la proximité du siège Ferrari ne garantit pas de meilleures performances.",
-      "summary_en": "Former Haas chief Guenther Steiner cautioned that Leclerc’s move to Maranello won’t automatically close Ferrari’s gap to the front. He stressed that proximity to the factory doesn’t guarantee better performance."
     }
   ]
 }
