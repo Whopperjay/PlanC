@@ -1,7 +1,140 @@
 {
-  "last_updated": "2026-12-29T11:50:11Z",
+  "last_updated": "2026-12-29T14:52:34Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "02ea82cf59d5",
+      "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
+      "title_fr": "FIA propose plafonnement des salaires des pilotes de F1",
+      "title_en": "FIA proposes cap on F1 driver salaries",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6VRqpe76/s6/mohammed-bin-sulayem-president-a10885454-b708-2.jpg",
+      "published_at": "2026-12-29T14:11:46+00:00",
+      "race_id": "brazil",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le président de la FIA, Mohammed Ben Sulayem, a suggéré de limiter les salaires des pilotes de Formule 1, citant les montants astronomiques versés aux meilleurs. Il a plaisanté que l’idée le rendrait impopulaire.",
+      "summary_en": "FIA president Mohammed Ben Sulayem suggested capping Formula 1 driver salaries, citing the huge payouts to top earners. He joked the proposal would make him unpopular again."
+    },
+    {
+      "id": "1206ffda4f88",
+      "title": "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi",
+      "title_fr": "Hamilton fait un tour café à New York avec la Ferrari Amalfi",
+      "title_en": "Hamilton takes a coffee run in New York with the Ferrari Amalfi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNyxv0/s6/lewis-hamilton-ferrari-a10885423-b708-2.jpg",
+      "published_at": "2026-12-29T13:35:03+00:00",
+      "race_id": "italy",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a quitté le garage Ferrari pour les rues de New York, apparaissant aux côtés de la Ferrari Amalfi dans une série de photos inédites. Le pilote se retrouve devant le nouveau flagship Ferrari Style à SoHo.",
+      "summary_en": "Lewis Hamilton swapped the Ferrari garage for the streets of New York, posing with the Ferrari Amalfi in a fresh photo shoot. The driver was photographed outside Ferrari Style’s new flagship in SoHo."
+    },
+    {
+      "id": "7be34978911b",
+      "title": "Sepang denies talks over hosting F1’s 2027 season opener",
+      "title_fr": "Sepang nie les négociations pour ouvrir la saison 2027",
+      "title_en": "Sepang denies talks to host 2027 season opener",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKpWBY/s6/lewis-hamilton-ferrari-a10885434-b708-2.jpg",
+      "published_at": "2026-12-29T12:39:40+00:00",
+      "race_id": "bahrain",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le circuit de Sepang a rejeté les rumeurs selon lesquelles il négocierait l'ouverture de la saison 2027 ou le transfert des essais pré-saison de Bahreïn. Liberty Media aurait sollicité les organisateurs, mais Sepang a refusé.",
+      "summary_en": "Sepang has rejected rumors that it is negotiating to host the opening round of the 2027 Formula 1 season or to take over pre‑season testing from Bahrain. Liberty Media reportedly asked organisers to be ready, but Sepang declined."
+    },
+    {
+      "id": "ba3b760a3f91",
+      "title": "Bruno Senna on missing out on Brawn’s title-winning F1 seat: “You have to take the gambles”",
+      "title_fr": "Bruno Senna se souvient de son échec à Brawn",
+      "title_en": "Bruno Senna recalls missing Brawn seat",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6D1wQR90/s6/1-rebellion-racing-rebellion-r-a10885425-b708-2.jpg",
+      "published_at": "2026-12-29T12:08:31+00:00",
+      "race_id": "brazil",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Bruno Senna, ancien pilote de Formule 1, se souvient de son échec à obtenir un siège chez Brawn, l'équipe qui a remporté le championnat 2009. Il évoque la nécessité de prendre des risques.",
+      "summary_en": "Bruno Senna, former F1 driver, recalls missing a seat with Brawn, the 2009 title‑winning team. He stresses the need to take gambles."
+    },
+    {
+      "id": "5bf3f3ed8cdc",
+      "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
+      "title_fr": "Williams fête ses 50 ans : fierté et culpabilité",
+      "title_en": "Williams celebrates 50th anniversary amid pride and guilt",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
+      "published_at": "2026-12-29T11:55:55+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Williams marque son 50e anniversaire le 8 février avec un événement à Londres, mêlant fierté pour son héritage et culpabilité pour ses performances récentes.",
+      "summary_en": "Williams marks its 50th anniversary on February 8 with a London event, mixing pride in its legacy with guilt over recent results."
+    },
+    {
+      "id": "c010e6edefe5",
+      "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
+      "title_fr": "Williams fete son 50e anniversaire avec fierte et culpabilite",
+      "title_en": "Williams celebrates 50th anniversary amid pride and guilt",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885390/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
+      "published_at": "2026-12-29T11:54:39+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Williams marque son 50e anniversaire le 8 febrier avec un evenement a Londres, melant fierte pour ses succes et culpabilite pour ses eches passes.",
+      "summary_en": "Williams marks its 50th anniversary on February 8 with a London event, mixing pride for its successes and guilt over past failures."
+    },
+    {
+      "id": "68e5d3758389",
+      "title": "Zak Brown puts McLaren Speedtail production prototype up for sale",
+      "title_fr": "Zak Brown met en vente le prototype Speedtail de McLaren",
+      "title_en": "Zak Brown puts McLaren Speedtail prototype up for sale",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/zak-brown-puts-mclaren-speedtail-production-prototype-up-for-sale/10885415/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6l9rEnN0/s6/zak-brown-mclaren-a10885415-b708-2.jpg",
+      "published_at": "2026-12-29T11:50:05+00:00",
+      "race_id": "uk",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le directeur général de McLaren, Zak Brown, propose à la vente son Speedtail, prototype de production PP1, sans prix annoncé.",
+      "summary_en": "McLaren Racing CEO Zak Brown is selling his Speedtail prototype PP1, with no price disclosed."
+    },
     {
       "id": "d048db16dd44",
       "title": "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report",
@@ -628,139 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Karun Chandhok explique que la différence de 84 points entre Oscar Piastri et Lando Norris s’est creusée lorsqu’ils étaient loin les uns des autres les dimanches.",
       "summary_en": "Karun Chandhok explains that the 84-point gap between Oscar Piastri and Lando Norris widened when they were far apart on Sundays."
-    },
-    {
-      "id": "28dbc9756b18",
-      "title": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
-      "title_fr": "Perez expose les faiblesses de l'infrastructure Cadillac en F1",
-      "title_en": "Perez exposes Cadillac F1's infrastructure shortcomings",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YK154L80/s6/sergio-perez-cadillac-racing.jpg",
-      "published_at": "2026-12-26T15:00:02+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Sergio Perez a souligné les problèmes d'infrastructure de Cadillac en F1, notamment les difficultés de freinage qui ont retardé la mise en service de deux voitures pour le Grand Prix de Melbourne.",
-      "summary_en": "Sergio Perez highlighted Cadillac F1's infrastructure issues, especially brake problems that delayed getting two cars to the grid for the Melbourne opener."
-    },
-    {
-      "id": "3f4e8bf9e35a",
-      "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
-      "title_fr": "Cadillac : les problèmes de freinage révèlent une infrastructure fragile",
-      "title_en": "Cadillac's brake woes expose weak infrastructure",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0Ld5b1j0/s6/valtteri-bottas-cadillac-racin-2.jpg",
-      "published_at": "2026-12-26T15:00:02+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Les problèmes de freinage persistants de Cadillac en 2026 montrent les faiblesses de son infrastructure, rendant la mise en service de deux voitures à Melbourne plus difficile que prévu.",
-      "summary_en": "Cadillac's persistent brake problems in 2026 expose infrastructure weaknesses, making it harder than expected to field two cars at Melbourne."
-    },
-    {
-      "id": "80f21983892e",
-      "title": "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo",
-      "title_fr": "Vettel, le mentor de Ricciardo",
-      "title_en": "Vettel, the mentor of Ricciardo",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6VyKkXNY/s6/sebastian-vettel-red-bull-raci.jpg",
-      "published_at": "2026-12-26T13:00:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Sebastian Vettel a montré une grande gentillesse envers Renault, ce qui a motivé Daniel Ricciardo à rejoindre Red Bull en 2014. Cette relation a aidé le pilote australien à s'adapter à la nouvelle ère turbo-hybrid.",
-      "summary_en": "Sebastian Vettel showed great kindness towards Renault, inspiring Daniel Ricciardo to join Red Bull in 2014. The relationship helped the Australian driver adapt to the new turbo-hybrid era."
-    },
-    {
-      "id": "a704140d96d2",
-      "title": "Ricciardo is still using the lessons he learned as Vettel's team-mate",
-      "title_fr": "Ricciardo continue d'appliquer les leçons de son coéquipier Vettel",
-      "title_en": "Ricciardo still applies lessons learned from teammate Vettel",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8k7R6/s6/ricciardo-and-vettel-in-canada-2.jpg",
-      "published_at": "2026-12-26T13:00:03+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Depuis son passage chez Red Bull en 2014, Daniel Ricciardo se sert des enseignements acquis aux côtés de Sebastian Vettel pour affiner sa performance. Le pilote australien met en pratique ces expériences pour rester compétitif",
-      "summary_en": "Since joining Red Bull in 2014, Daniel Ricciardo has been applying lessons learned alongside Sebastian Vettel to sharpen his performance. The Australian driver continues to use those experiences to stay competitive"
-    },
-    {
-      "id": "8009afce07ec",
-      "title": "F1 2026 recap: Williams fails to deliver",
-      "title_fr": "Williams, 2026 : 9e place, 16 points",
-      "title_en": "Williams, 2026: 9th place, 16 points",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-williams-fails-to-deliver/10884279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6zoDP9P0/s6/carlos-sainz-williams.jpg",
-      "published_at": "2026-12-26T12:00:05+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Williams a terminé neuvième du championnat en 2026, avec seulement 16 points, malgré les promesses de James Vowles d'un tournant décisif. L'équipe n'a pas réussi à revenir sur la pointe de l'axe.",
-      "summary_en": "Williams finished ninth in the 2026 championship with just 16 points, falling short of James Vowles' promise of a turning point. The team failed to return to the front of the grid."
-    },
-    {
-      "id": "7a9842cfe311",
-      "title": "Honda details the reasons behind its struggles in F1 2026",
-      "title_fr": "Honda expose les raisons de ses difficultés en F1 2026",
-      "title_en": "Honda explains why it struggled in F1 2026",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKBzEe6/s6/fernando-alonso-aston-martin-r-2.jpg",
-      "published_at": "2026-12-26T09:35:49+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Honda détaille les causes de ses problèmes avec Aston Martin en 2026, après 23 retirements et un taux de panne de 50%.",
-      "summary_en": "Honda explains the causes of its struggles with Aston Martin in 2026, after 23 retirements and a 50% failure rate."
-    },
-    {
-      "id": "6c8bc8d72bd9",
-      "title": "Honda reveals why its \"unique technology\" no longer worked under F1's new rules",
-      "title_fr": "Honda révèle pourquoi sa technologie unique échoue sous les nouvelles règles F1",
-      "title_en": "Honda explains why its unique tech fails under new F1 rules",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0kZXBxV6/s6/fernando-alonso-aston-martin-r.jpg",
-      "published_at": "2026-12-26T09:30:31+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Honda a détaillé dans une interview exclusive pourquoi sa technologie unique ne fonctionne plus sous les nouvelles règles de la F1, soulignant les défis rencontrés par Aston Martin en 2026.",
-      "summary_en": "In an exclusive interview, Honda explained why its unique technology no longer works under F1's new regulations, highlighting the challenges faced by Aston Martin in 2026."
     }
   ]
 }
