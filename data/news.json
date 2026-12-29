@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-29T14:52:34Z",
+  "last_updated": "2026-12-29T17:53:46Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "954fdfbb3a46",
+      "title": "Simone Resta on the choices, doubts and strategies behind Mercedes' title win",
+      "title_fr": "Resta révèle les secrets de la victoire de Mercedes",
+      "title_en": "Resta reveals the secrets behind Mercedes' title win",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-simone-resta-on-the-choices-doubts-and-strategies-behind-mercedes-title-win/10885412/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7L4wjY/s6/simone-resta-mercedes.jpg",
+      "published_at": "2026-12-29T17:31:43+00:00",
+      "race_id": null,
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Simone Resta explique comment Mercedes a gagné le championnat grâce à des choix stratégiques, des doutes sur la régulation et une voiture déjà compétitive dès le départ.",
+      "summary_en": "Simone Resta explains how Mercedes clinched the championship through strategic choices, doubts over regulation changes, and a car that was already competitive from the start."
+    },
+    {
+      "id": "74082ef3d13c",
+      "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
+      "title_fr": "Verstappen se compare à Pogacar, plaisante sur la course yo-yo 2026",
+      "title_en": "Verstappen likens himself to Pogacar, jokes about 2026 yo-yo racing",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-29T15:34:20+00:00",
+      "race_id": "netherlands",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen, mécontent des règles actuelles, a déclaré qu'il se sentait comme Pogacar en F1, évoquant la course yo-yo de 2026 après avoir maîtrisé la gestion énergétique à Las Vegas et Abu Dhabi.",
+      "summary_en": "Max Verstappen, unhappy with current F1 rules, joked that he feels like Pogacar, teasing 2026 yo-yo racing after mastering energy management in Las Vegas and Abu Dhabi."
+    },
+    {
+      "id": "7822477cfdf4",
+      "title": "\"Then I'm like the Pogacar of F1\" – Max Verstappen jokes about yo-yo racing in 2026",
+      "title_fr": "Verstappen se compare à Pogacar, critique les règles de 2026",
+      "title_en": "Verstappen likens himself to Pogacar, critiques 2026 rules",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885397/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-29T15:32:41+00:00",
+      "race_id": "netherlands",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen se compare à Pogacar et se moque de la course yo-yo prévue en 2026, tout en soulignant son contrôle de la gestion énergétique à Las Vegas et Abu Dhabi.",
+      "summary_en": "Max Verstappen likens himself to Pogacar, jokes about yo-yo racing in 2026, while highlighting his mastery of energy management in Las Vegas and Abu Dhabi."
+    },
     {
       "id": "02ea82cf59d5",
       "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Les nouvelles règles techniques de 2026, notamment sur le châssis et l'unité de puissance, ont soulevé des inquiétudes. Cependant, l'impact sur la compétitivité reste moindre que prévu.",
       "summary_en": "The 2026 technical rule changes, especially to chassis and power units, raised concerns. Yet the impact on competitiveness is less severe than feared."
-    },
-    {
-      "id": "016d3c4bb3a3",
-      "title": "Which three drivers surprised our readers by beating their team mates in 2026? | Formula 1",
-      "title_fr": "Trois pilotes surprennent en 2026 en battant leurs coéquipiers",
-      "title_en": "Three drivers surprise in 2026 by beating teammates",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/27/which-three-drivers-surprised-our-readers-by-beating-their-team-mates-in-2026/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/02/racefansdotnet-21-02-16-07-55-59-1.jpg",
-      "published_at": "2026-12-27T07:15:26+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Les fans de RaceFans avaient prédit les pilotes qui surpasseraient leurs coéquipiers en 2026, mais les résultats ont étonné : trois pilotes des meilleures équipes ont battu leurs coéquipiers.",
-      "summary_en": "RaceFans readers had predicted which drivers would outscore their teammates in 2026, but the results surprised everyone: three drivers from the top teams beat their co-riders."
-    },
-    {
-      "id": "a972e698e071",
-      "title": "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes",
-      "title_fr": "Bernie Collins désigne Laurent Mekies meilleur directeur technique",
-      "title_en": "Bernie Collins names Laurent Mekies F1 team principal of the year",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YWKAdgyY/s6/laurent-mekies-red-bull-racing-a10884571-b707-2.jpg",
-      "published_at": "2026-12-26T20:00:04+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Bernie Collins, ancien responsable de stratégie d'Aston Martin, a déclaré que Laurent Mekies était le directeur technique de l'année, soulignant son impact sur la performance de Red Bull.",
-      "summary_en": "Bernie Collins, former Aston Martin race‑strategy chief, said Laurent Mekies is F1 team principal of the year, praising his impact on Red Bull's performance."
-    },
-    {
-      "id": "0e0cb07ea1d2",
-      "title": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
-      "title_fr": "Chandhok révèle où la bataille McLaren s’est ouverte",
-      "title_en": "Chandhok reveals where McLaren title fight opened",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoq5pY/s6/oscar-piastri-mclaren-a10884582-b706-2.jpg",
-      "published_at": "2026-12-26T17:48:12+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Karun Chandhok explique que la différence de 84 points entre Oscar Piastri et Lando Norris s’est creusée lorsqu’ils étaient loin les uns des autres les dimanches.",
-      "summary_en": "Karun Chandhok explains that the 84-point gap between Oscar Piastri and Lando Norris widened when they were far apart on Sundays."
     }
   ]
 }
