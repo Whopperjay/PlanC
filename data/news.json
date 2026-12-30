@@ -1,7 +1,102 @@
 {
-  "last_updated": "2026-12-30T08:55:56Z",
+  "last_updated": "2026-12-30T11:58:04Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "f958de7fec3b",
+      "title": "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate",
+      "title_fr": "Schumacher vend son Bugatti EB110 Super Sport à Paris",
+      "title_en": "Schumacher's Bugatti EB110 Super Sport heads to Paris auction",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YXyKrp76/s6/cc892a21eb67d1f184b1ba0fcfb5d7-a10885574-b708-2.jpg",
+      "published_at": "2026-12-30T11:47:50+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le champion à sept titres, Michael Schumacher, met son Bugatti EB110 Super Sport en vente à Paris. L’estimation est de 7 à 8 millions d’euros.",
+      "summary_en": "Michael Schumacher’s Bugatti EB110 Super Sport is headed to a Paris auction with an estimated €7‑8 million."
+    },
+    {
+      "id": "913c3e2d1301",
+      "title": "Charles Leclerc spotted in what could be latest luxury car in his collection",
+      "title_fr": "Leclerc ajoute un Range Rover à sa collection familiale",
+      "title_en": "Leclerc Adds a Range Rover to His Collection",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-with-alexandra-and-bianca-in-what-could-be-latest-car-in-his-collection/10885568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8Wp86/s6/charles-leclerc-ferrari-a10885568-b708-2.jpg",
+      "published_at": "2026-12-30T11:18:08+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Ferrari Charles Leclerc a été aperçu avec un Range Rover argenté, un SUV familial, dans son garage. Le véhicule est présenté comme une nouvelle acquisition pour lui et sa femme Alexandra.",
+      "summary_en": "Ferrari driver Charles Leclerc was spotted with a silver Range Rover, a family SUV, in his garage. The car is said to be a new addition for him and his wife Alexandra."
+    },
+    {
+      "id": "dfb2d6eb6805",
+      "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
+      "title_fr": "Red Bull révèle la cause de la perte de performance de Verstappen",
+      "title_en": "Red Bull explains cause of Verstappen's performance loss",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoAP3Y/s6/max-verstappen-red-bull-racing-2.jpg",
+      "published_at": "2026-12-30T09:13:33+00:00",
+      "race_id": "netherlands",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a expliqué que la dégradation arrière de la RB22 de Max Verstappen provoquait une perte de performance durant les sessions et les courses.",
+      "summary_en": "Red Bull explained that the rear degradation of Max Verstappen's RB22 caused a loss of performance during sessions and races."
+    },
+    {
+      "id": "b06fa6c590be",
+      "title": "Red Bull explains what was behind Max Verstappen's mysterious issue in 2026",
+      "title_fr": "Red Bull révèle la cause de la perte de performance de Verstappen",
+      "title_en": "Red Bull explains cause of Verstappen's performance drop",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/red-bull-explains-what-was-behind-max-verstappens-mysterious-issue-in-2026/10885524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7Qzyg6/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2026-12-30T09:09:04+00:00",
+      "race_id": "netherlands",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a expliqué que la dégradation de la RB22, surtout à l'arrière, était à l'origine de la perte de performance de Max Verstappen à Monza.",
+      "summary_en": "Red Bull said the RB22's degradation, especially at the rear, caused Max Verstappen's performance drop during qualifying at Monza."
+    },
+    {
+      "id": "f2c52f410d59",
+      "title": "Ben Sulayem warned drivers they could “lose their position” if they missed Middle East races | Formula 1",
+      "title_fr": "Ben Sulayem avertit les pilotes : risque de perdre leur place",
+      "title_en": "Ben Sulayem warns drivers of losing seats if they skip Middle East races",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/30/ben-sulayem-warned-drivers-they-could-lose-their-position-if-they-missed-middle-east-races/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-09-05-11-43-16-1.jpg",
+      "published_at": "2026-12-30T09:08:35+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le président de la FIA, Mohammed Ben Sulayem, a déclaré que les pilotes qui refuseraient de participer aux courses du Moyen-Orient courraient le risque de perdre leur place en Formule 1.",
+      "summary_en": "FIA president Mohammed Ben Sulayem warned that drivers who skip Middle East races risk losing their Formula 1 seats."
+    },
     {
       "id": "2b895d397fea",
       "title": "Alonso races on and no points for Cadillac: Our readers’ right and wrong 2026 predictions | Formula 1",
@@ -666,101 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Esteban Ocon, après près de 200 courses, voit son avenir en F1 remis en question. Ce bilan compare ses performances à celles de ses six coéquipiers depuis 2016.",
       "summary_en": "Esteban Ocon's Formula 1 career, after nearly 200 races, looks uncertain. This analysis compares his results to those of his six teammates from 2016 to 2026."
-    },
-    {
-      "id": "352d17bca897",
-      "title": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
-      "title_fr": "Scheckter remet en cause la passion de Hamilton",
-      "title_en": "Scheckter questions Hamilton's love for racing",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EZWMY/s6/lewis-hamilton-ferrari-a10884493-b704-2.jpg",
-      "published_at": "2026-12-27T23:47:31+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Jody Scheckter, champion du monde 1979, critique la passion de Lewis Hamilton pour la Formule 1 et explique pourquoi il abandonne les grids. Le pilote Ferrari souligne que la course n'est pas un divertissement.",
-      "summary_en": "Jody Scheckter, 1979 world champion, challenges Lewis Hamilton's passion for Formula 1 and explains why he skips the grids. The Ferrari driver says the race is not entertainment."
-    },
-    {
-      "id": "2d1496b0f3d2",
-      "title": "F1 2026 recap: Audi’s solid if unspectacular debut season",
-      "title_fr": "Audi débute en 2026 avec un retour respectable",
-      "title_en": "Audi makes a solid debut in 2026",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2QedeE32/s6/gabriel-bortoleto-audi.jpg",
-      "published_at": "2026-12-27T15:00:04+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Audi a fait un retour respectable en 2026, mais sans éclat. La marque allemande a marqué la saison en arrivant en janvier et en testant à Barcelone, mais reste en phase de transition.",
-      "summary_en": "Audi delivered a solid but unspectacular debut in 2026, arriving early in January and testing in Barcelona, but remains in a transition phase."
-    },
-    {
-      "id": "32b2fa8a30d6",
-      "title": "Verstappen seriously considered F1 retirement in 2026",
-      "title_fr": "Verstappen envisage la retraite en 2026",
-      "title_en": "Verstappen seriously considers retiring from F1 in 2026",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6O7zvoG6/s6/max-verstappen-red-bull-racing-2.jpg",
-      "published_at": "2026-12-27T11:34:37+00:00",
-      "race_id": "netherlands",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a déclaré qu’il envisageait de quitter la Formule 1 en 2026, après avoir prolongé son contrat à Zandvoort. Le pilote néerlandais a évoqué la possibilité de mettre fin à sa carrière.",
-      "summary_en": "Max Verstappen said he was seriously considering leaving Formula 1 in 2026 after extending his contract at Zandvoort. The Dutch driver also mentioned the possibility of ending his racing career."
-    },
-    {
-      "id": "cabb146e1777",
-      "title": "This is how close Max Verstappen came to retiring from F1 in 2026",
-      "title_fr": "Verstappen, proche du départ de la Formule 1 en 2026",
-      "title_en": "Verstappen Nears Retirement from F1 in 2026",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjXm2/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-27T11:30:14+00:00",
-      "race_id": "netherlands",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen a prolongé son contrat à Zandvoort, mais a révélé qu’il était plus proche de quitter la Formule 1 que de changer d’équipe. Il se demandait alors si son avenir devait rester chez McLaren.",
-      "summary_en": "Max Verstappen extended his contract at Zandvoort, yet admitted he was closer to quitting Formula 1 than switching teams. He questioned whether his future should remain with McLaren."
-    },
-    {
-      "id": "05a9fa3fa997",
-      "title": "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound",
-      "title_fr": "Steiner met en garde contre la nostalgie du son V8 2030",
-      "title_en": "Steiner warns fans against nostalgia for 2030 V8 sound",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0JXRDxpY/s6/max-verstappen-red-bull-racing-a10884315-b708-2.jpg",
-      "published_at": "2026-12-27T10:00:02+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Guenther Steiner rappelle que les moteurs V8 turbochargés approuvés pour 2030 ne reproduiront pas le cri caractéristique des V8 d’antan. Les fans doivent ajuster leurs attentes.",
-      "summary_en": "Guenther Steiner reminds that the 2030 turbo V8s approved will not reproduce the iconic roar of past V8s. Fans should adjust their expectations."
     }
   ]
 }
