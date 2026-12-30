@@ -1,7 +1,83 @@
 {
-  "last_updated": "2026-12-30T11:58:04Z",
+  "last_updated": "2026-12-30T14:59:02Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "b67da728dc2d",
+      "title": "Social Media: Boss of Alpine’s new title sponsor Gucci admits it ‘milks’ customers | Brief",
+      "title_fr": "Alpine : Gucci se moque des clients",
+      "title_en": "Alpine: Gucci mocks customers",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2024/06/racefansdotnet-7383845_HiRes.jpg",
+      "published_at": "2026-12-30T14:31:42+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le nouveau sponsor principal d'Alpine, Gucci, a déclaré que les clients étaient des 'vaches' qu'il 'milque', suscitant l'indignation parmi les fans.",
+      "summary_en": "Alpine's new title sponsor Gucci said customers were 'cows' it 'milks', sparking outrage among fans."
+    },
+    {
+      "id": "32c4de65e185",
+      "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses’ 2026 vote",
+      "title_fr": "Verstappen domine le vote des responsables d'équipe malgré la victoire d'Antonelli",
+      "title_en": "Verstappen tops team‑boss poll despite Antonelli’s championship win",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKRzEY/s6/max-verstappen-red-bull-racing-a10885565-b707-2.jpg",
+      "published_at": "2026-12-30T14:00:02+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a perdu son cinquième titre en 2026, finissant à 101 points de derrière le nouveau champion Kimi Antonelli. Pourtant, il reste le modèle de référence pour les responsables d'équipe, ayant gagné le vote pour la sixième saison consécutive.",
+      "summary_en": "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Nevertheless, he remains the benchmark for team bosses, winning the poll for a sixth straight season."
+    },
+    {
+      "id": "a0cdfc3f3c12",
+      "title": "\"We were on the floor, but got back up again\" – Franco Colapinto on Baku clash and F1 2026",
+      "title_fr": "Colapinto : 'Nous étions au sol, mais nous nous sommes relevés'",
+      "title_en": "Colapinto: 'We were on the floor, but got back up again'",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/we-were-on-the-floor-but-got-back-up-again-franco-colapinto-on-baku-clash-and-f1-2026/10885514/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Lde97P0/s6/franco-colapinto-alpine.jpg",
+      "published_at": "2026-12-30T13:00:03+00:00",
+      "race_id": "azerbaijan",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Franco Colapinto, pilote argentin de l'Aston Martin, évoque la saison 2026, marquée par les nouvelles règles et son combat à Baku. Il a terminé 12e du championnat, mais souligne les défis et les points obtenus.",
+      "summary_en": "Franco Colapinto, Aston Martin driver, reflects on the 2026 season amid new regulations and his Baku clash. He finished 12th in the championship, scoring points on nine occasions while highlighting the challenges faced."
+    },
+    {
+      "id": "163dd784bb32",
+      "title": "Lewis Hamilton's 2026 Christmas present to Ferrari F1 staff revealed",
+      "title_fr": "Hamilton offre un cadeau de Noël à l'équipe Ferrari",
+      "title_en": "Hamilton gives Ferrari a Christmas gift",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7L438Y/s6/lewis-hamilton-ferrari-a10885591-b708-2.jpg",
+      "published_at": "2026-12-30T12:24:08+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Lewis Hamilton a offert à l'équipe Ferrari un coffret Fortnum & Mason contenant une carte de vœux. Le geste a été confirmé par un unboxing posté sur Instagram le 27 décembre.",
+      "summary_en": "Lewis Hamilton gave Ferrari a Fortnum & Mason box with a holiday card. The gift was confirmed by an Instagram unboxing video posted on December 27."
+    },
     {
       "id": "f958de7fec3b",
       "title": "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Massimo Rivola, ancien directeur sportif de Ferrari, affirme que Felipe Massa aurait pu remporter le championnat de pilotes 2007, titre remporté par Kimi Räikkönen.",
       "summary_en": "Massimo Rivola, former Ferrari sporting director, claims Felipe Massa could have won the 2007 drivers' championship, which was taken by Kimi Räikkönen."
-    },
-    {
-      "id": "8e37a4082d33",
-      "title": "The hidden reasons that affected Alpine's 2026 F1 season",
-      "title_fr": "Alpine : la raison cachée qui a impacté la saison 2026",
-      "title_en": "Alpine: hidden factors shaping the 2026 season",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/the-hidden-factors-that-affected-alpines-2026-f1-season/10885195/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2wlEneWY/s6/pierre-gasly-alpine-a526-2.jpg",
-      "published_at": "2026-12-28T10:30:02+00:00",
-      "race_id": "abudhabi",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Alpine a vu son positionnement en 2026 influencé par la localisation de son stand de hospitality à l'extrémité du paddock d'Abu Dhabi, conséquence des résultats de 2025. Le pilote Pierre Gasly a souligné cette situation lorsqu'il arrivait.",
-      "summary_en": "Alpine's 2026 season was shaped by the placement of its hospitality unit at the far end of Abu Dhabi's paddock, a consequence of its 2025 standings. Driver Pierre Gasly highlighted the issue upon arrival."
-    },
-    {
-      "id": "df7caba1ecd6",
-      "title": "The factors behind Red Bull's slow start to F1 2026",
-      "title_fr": "Red Bull débute lentement en 2026 après le changement de règlement",
-      "title_en": "Red Bull's Slow Start in 2026 After Regulation Change",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMX3RWG2/s6/max-verstappen-red-bull-racing-2.jpg",
-      "published_at": "2026-12-28T09:14:06+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a connu un début lent en 2026 après le passage aux nouvelles règles, sans podiums lors des quatre premiers tours, et Verstappen est tombé jusqu’à la sixième place.",
-      "summary_en": "Red Bull struggled early in 2026 after the new regulations, missing podiums in the first four races and seeing Verstappen drop to sixth place."
-    },
-    {
-      "id": "b970958db80f",
-      "title": "The three factors behind Red Bull's slow start to F1 2026",
-      "title_fr": "Red Bull en retard après le passage aux nouvelles règles 2026",
-      "title_en": "Red Bull's slow start after 2026 regulation change",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvmxvY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-28T09:12:14+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a débuté 2026 en difficulté, sans podiums lors des quatre premiers tours, et Verstappen a même chuté jusqu'au sixième. Malgré cela, il reste favori pour le titre 2027.",
-      "summary_en": "Red Bull struggled in the opening 2026 season, missing podiums in the first four rounds and seeing Verstappen drop to sixth. Yet he remains the favourite for the 2027 title."
-    },
-    {
-      "id": "e5a677781bed",
-      "title": "Stats: How Ocon measured up against his six Formula 1 team mates, 2016-26 | Formula 1",
-      "title_fr": "Ocon : bilan de ses six coéquipiers 2016-26",
-      "title_en": "Ocon: How He Stacked Up Against Six Teammates",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/28/stats-how-ocon-measured-up-against-his-six-formula-1-team-mates-2016-26/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2021/07/racefansdotnet-21-07-15-16-51-33-65.jpg",
-      "published_at": "2026-12-28T07:15:25+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Esteban Ocon, après près de 200 courses, voit son avenir en F1 remis en question. Ce bilan compare ses performances à celles de ses six coéquipiers depuis 2016.",
-      "summary_en": "Esteban Ocon's Formula 1 career, after nearly 200 races, looks uncertain. This analysis compares his results to those of his six teammates from 2016 to 2026."
     }
   ]
 }
