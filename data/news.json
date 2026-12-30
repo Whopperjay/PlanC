@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-30T14:59:02Z",
+  "last_updated": "2026-12-30T17:59:48Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "c1fbb7fbc705",
+      "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
+      "title_fr": "Racing Bulls mène le milieu après une saison record",
+      "title_en": "Racing Bulls tops midfield after record season",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdwM91Y/s6/arvid-lindblad-racing-bulls-al.jpg",
+      "published_at": "2026-12-30T17:00:05+00:00",
+      "race_id": "monaco",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Racing Bulls, après quatre sixièmes, mène le milieu pour la première fois. Liam Lawson et Arvid Lindblad ont pris respectivement cinquième et sixième à Monaco grâce à des pénalités.",
+      "summary_en": "Racing Bulls, after four sixth-place finishes, leads the midfield for the first time. Liam Lawson and Arvid Lindblad took fifth and sixth at Monaco thanks to penalties."
+    },
     {
       "id": "b67da728dc2d",
       "title": "Social Media: Boss of Alpine’s new title sponsor Gucci admits it ‘milks’ customers | Brief",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le directeur technique d'Haas, Andrea De Zordo, explique pourquoi l'equipe a alterné les freins Brembo et Carbone Industrie durant la saison 2026, soulignant l'impact sur la performance et la position septieme du championnat des constructeurs.",
       "summary_en": "Haas technical director Andrea De Zordo explains why the team switched between Brembo and Carbone Industrie brakes during the 2026 season, highlighting the impact on performance and the team's seventh-place finish in the constructors' championship."
-    },
-    {
-      "id": "f3f96d7afa43",
-      "title": "Ferrari Sporting Director: Felipe Massa could have won Kimi Räikkönen’s 2007 title",
-      "title_fr": "Massa aurait pu gagner le titre 2007 selon l'ancien directeur sportif",
-      "title_en": "Massa Could Have Won 2007 Title, Says Former Ferrari Sporting Director",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/either-one-could-have-won-former-ferrari-sporting-director-says-felipe-massa-had-kimi-raikkonens-sp/10885223/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKvaOY/s6/felipe-massa-michael-schumache-a10885223-b704-2.jpg",
-      "published_at": "2026-12-28T13:00:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Massimo Rivola, ancien directeur sportif de Ferrari, affirme que Felipe Massa aurait pu remporter le championnat de pilotes 2007, titre remporté par Kimi Räikkönen.",
-      "summary_en": "Massimo Rivola, former Ferrari sporting director, claims Felipe Massa could have won the 2007 drivers' championship, which was taken by Kimi Räikkönen."
     }
   ]
 }
