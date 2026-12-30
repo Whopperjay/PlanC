@@ -1,7 +1,45 @@
 {
-  "last_updated": "2026-12-30T17:59:48Z",
+  "last_updated": "2026-12-30T21:00:22Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "f022c70413b7",
+      "title": "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows 'should've been straight in a room'",
+      "title_fr": "Eddie Irvine critique la tension entre Hamilton et Leclerc chez Ferrari",
+      "title_en": "Eddie Irvine criticises tension between Hamilton and Leclerc at Ferrari",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/eddie-irvine-ferraris-lewis-hamilton-charles-leclerc-rows-shouldve-been-straight-in-a-room/10885624/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgddxY/s6/lewis-hamilton-charles-leclerc-a10885624-b704-2.jpg",
+      "published_at": "2026-12-30T20:00:04+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Eddie Irvine, ancien pilote de Formule 1, estime que Ferrari a laissé la rivalité entre Lewis Hamilton et Charles Leclerc se jouer trop publiquement cette saison, notamment lors du Grand Prix du Mexique.",
+      "summary_en": "Former F1 driver Eddie Irvine says Ferrari let the rivalry between Lewis Hamilton and Charles Leclerc play out too publicly this season, especially at the Mexican Grand Prix."
+    },
+    {
+      "id": "e056b3d7961a",
+      "title": "Ayrton Senna’s Monaco qualifying lap \"flow\" explained by nephew Bruno Senna",
+      "title_fr": "Bruno Senna révèle le secret mental derrière le tour de qualification de Senna à Monaco",
+      "title_en": "Bruno Senna explains the mental flow behind Senna's Monaco qualifying lap",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6xEDEKm0/s6/ayrton-senna-mclaren-mp4-4-hon-a10885618-b708-2.jpg",
+      "published_at": "2026-12-30T18:00:02+00:00",
+      "race_id": "monaco",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Bruno Senna explique comment son oncle, Ayrton Senna, a atteint un état d'esprit exceptionnel pour réaliser le tour de qualification le plus rapide de l’histoire de la F1 à Monaco en 1988.",
+      "summary_en": "Bruno Senna explains how his uncle, Ayrton Senna, achieved an exceptional mental state to set the fastest qualifying lap in F1 history at Monaco in 1988."
+    },
     {
       "id": "c1fbb7fbc705",
       "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Sergio Perez, champion à cinq titres avec Red Bull, a été relégué à la fin de 2024 après une saison marquée par un seul podium sur le RB20. Le pilote a tiré une leçon à Cadillac.",
       "summary_en": "Sergio Perez, five-time champion with Red Bull, was dropped after the 2024 season, having secured only one podium on the RB20. The driver learned a hard lesson at Cadillac."
-    },
-    {
-      "id": "b9c7200e800f",
-      "title": "Domenicali says F1 movie sequel is already being made with different projects following",
-      "title_fr": "Domenicali confirme la production d'un second film F1",
-      "title_en": "Domenicali confirms production of a second F1 film",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/domenicali-says-f1-movie-sequel-is-already-being-made-with-different-projects-following/10885291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6l9roDK0/s6/silvia-colombo-and-stefano-dom-a10885291-b708-2.jpg",
-      "published_at": "2026-12-28T14:05:02+00:00",
-      "race_id": "italy",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Stefano Domenicali a annoncé que le prochain film de la franchise F1 est déjà en cours de réalisation, avec un scénario différent du premier.",
-      "summary_en": "Stefano Domenicali announced that a sequel to the F1 film franchise is already in production, with a different storyline from the first."
-    },
-    {
-      "id": "5f3a97f46912",
-      "title": "Why Haas switched between Brembo and Carbone Industrie brakes throughout 2026",
-      "title_fr": "Haas alterne freins Brembo et Carbone Industrie en 2026",
-      "title_en": "Haas switches between Brembo and Carbone Industrie brakes in 2026",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-haas-switched-between-brembo-and-carbone-industrie-brakes-throughout-2026/10885242/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7wWvB2/s6/oliver-bearman-haas-f1-team-2.jpg",
-      "published_at": "2026-12-28T13:30:03+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Le directeur technique d'Haas, Andrea De Zordo, explique pourquoi l'equipe a alterné les freins Brembo et Carbone Industrie durant la saison 2026, soulignant l'impact sur la performance et la position septieme du championnat des constructeurs.",
-      "summary_en": "Haas technical director Andrea De Zordo explains why the team switched between Brembo and Carbone Industrie brakes during the 2026 season, highlighting the impact on performance and the team's seventh-place finish in the constructors' championship."
     }
   ]
 }
