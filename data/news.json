@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-31T15:05:19Z",
+  "last_updated": "2026-12-31T18:06:03Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "2dd865799994",
+      "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
+      "title_fr": "Cadillac doit prioriser le présent, avertit Sergio Perez",
+      "title_en": "Cadillac Must Prioritize Present, Warns Sergio Perez",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVxgN50/s6/sergio-perez-cadillac-racing.jpg",
+      "published_at": "2026-12-31T16:30:04+00:00",
+      "race_id": null,
+      "category": "stratégie",
+      "tags": [
+        "stratégie"
+      ],
+      "importance": 45,
+      "is_breaking": false,
+      "summary_fr": "Sergio Perez a déclaré que Cadillac ne peut pas sacrifier les progrès immédiats pour ses ambitions à long terme. L'équipe américaine construit un nouveau complexe à Fishers et développe ses propres moteurs à Charlotte.",
+      "summary_en": "Sergio Perez warned that Cadillac cannot sacrifice immediate progress for its long‑term ambitions. The US‑owned team is building a new factory in Fishers and developing its own power units in Charlotte."
+    },
+    {
+      "id": "8202f08130cd",
+      "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
+      "title_fr": "Cadillac suspend la vision à long terme pour progresser rapidement",
+      "title_en": "Cadillac Halts Long-Term Thinking to Accelerate Progress",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YXyp3RR6/s6/sergio-perez-cadillac-racing-2.jpg",
+      "published_at": "2026-12-31T16:30:04+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Sergio Pérez avertit que Cadillac ne peut pas sacrifier les progrès immédiats au nom de ses ambitions à long terme. L’équipe américaine construit un nouveau complexe à Fishers et développe ses propres moteurs à Charlotte.",
+      "summary_en": "Sergio Pérez warns that Cadillac cannot sacrifice immediate progress for long‑term ambitions. The US‑owned team is building a new factory in Fishers and developing its own power units in Charlotte."
+    },
+    {
+      "id": "f55536af46f9",
+      "title": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release",
+      "title_fr": "LEGO lance un tunnel à vent F1 avec Audi",
+      "title_en": "LEGO unveils F1 wind tunnel set featuring Audi",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGqAyOY/s6/nico-hulkenberg-audi-f1-team-a10885752-b708-2.jpg",
+      "published_at": "2026-12-31T16:00:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "LEGO pourrait ajouter un tunnel à vent à sa gamme F1, avec un modèle Audi, selon une fuite. Le set de 274 pièces serait disponible en mars 2027.",
+      "summary_en": "LEGO may add a wind tunnel to its F1 range, featuring an Audi car, after a leak. The 274‑piece set is slated for March 2027."
+    },
     {
       "id": "65cb5f4fb915",
       "title": "Max Verstappen reveals what stopped him from F1 exit in 2026",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Les ingénieurs Wache et Hodgkinson ont signé de nouveaux contrats avec Red Bull, assurant leur présence pour les prochaines saisons. L'équipe renforce son noyau technique.",
       "summary_en": "Engineers Wache and Hodgkinson have signed new contracts with Red Bull, securing their roles for the coming seasons. The team strengthens its technical core."
-    },
-    {
-      "id": "d1c92308e486",
-      "title": "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel",
-      "title_fr": "Alpine termine sixième malgré controverses",
-      "title_en": "Alpine finishes sixth amid controversy",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvLDDY/s6/pierre-gasly-alpine.jpg",
-      "published_at": "2026-12-29T09:04:15+00:00",
-      "race_id": "lasvegas",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Alpine a terminé sixième en 2026, 27 points derrière les Racing Bulls, malgré les controverses qui ont freiné ses chances de podium. Briatore a résumé la saison en déclarant que l'équipe a trouvé la lumière à la fin du tunnel.",
-      "summary_en": "Alpine finished sixth in 2026, 27 points behind Racing Bulls, despite controversies that dented its podium hopes. Briatore summed up the season by saying the team found light at the end of the tunnel."
-    },
-    {
-      "id": "97e57eb51bec",
-      "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
-      "title_fr": "Lindblad, de rêve à déception à Las Vegas",
-      "title_en": "Lindblad: From Dream Debut to Vegas Heartbreak",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07e0/live/7afdc2d0-fa29-11f1-89f2-4ff09550d950.jpg",
-      "published_at": "2026-12-29T08:59:30+00:00",
-      "race_id": "lasvegas",
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "Arvid Lindblad évoque les moments forts et les revers de sa première saison en Formule 1, depuis la première course à Melbourne jusqu'à l'erreur douloureuse à Las Vegas.",
-      "summary_en": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from the emotional first race in Melbourne to the painful mistake in Las Vegas."
-    },
-    {
-      "id": "0b8c44915f4c",
-      "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
-      "title_fr": "Red Bull prolonge Verstappen et Mekies",
-      "title_en": "Red Bull secures Verstappen and Mekies",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-29T08:56:45+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a prolongé le contrat de Max Verstappen jusqu'en 2030 et celui de Laurent Mekies jusqu'en 2031, assurant la stabilité de l’équipe pour 2026.",
-      "summary_en": "Red Bull has extended Max Verstappen’s contract through 2030 and Laurent Mekies’s through 2031, securing the team’s stability heading into 2026."
     }
   ]
 }
