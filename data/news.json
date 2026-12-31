@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-31T09:01:46Z",
+  "last_updated": "2026-12-31T12:03:10Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "18c06147592b",
+      "title": "Every F1 driver honoured in New Year Honours from knighthoods to MBEs",
+      "title_fr": "Norris nommé MBE pour services au sport automobile",
+      "title_en": "Norris named MBE for services to motorsport",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/every-f1-driver-honoured-in-new-year-honours-from-knighthoods-to-mbes/10885722/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq85G46/s6/lewis-hamilton-ferrari-a10885722-b708-2.jpg",
+      "published_at": "2026-12-31T11:50:40+00:00",
+      "race_id": "uk",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le champion 2025 Lando Norris a reçu le titre de Membre de l'Ordre du Saint-Émpire britannique pour ses services au sport automobile et à la charité. Il est le seul pilote de F1 honoré cette année.",
+      "summary_en": "2025 Formula 1 champion Lando Norris has been appointed a Member of the Order of the British Empire for services to motorsport and charity, making him the sole F1 driver honoured this year."
+    },
+    {
+      "id": "32b06fd45dbf",
+      "title": "Lando Norris awarded \"bigger achievement\" than F1 title in New Year's Honour list",
+      "title_fr": "Norris reçoit le MBE, un honneur plus grand que le titre de champion",
+      "title_en": "Norris awarded MBE, a greater honour than the F1 title",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/lando-norris-calls-receiving-his-mbe-almost-a-much-bigger-achievement-than-winning-the-f1-world-tit/10885695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5A4E7Y/s6/lando-norris-mclaren-a10885695-b708-3.jpg",
+      "published_at": "2026-12-31T09:53:53+00:00",
+      "race_id": "uk",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Le pilote McLaren Lando Norris a été nommé Membre de l'Ordre du Empire britannique pour services au sport automobile et à la charité, un accomplissement qu'il juge plus important que son titre de champion",
+      "summary_en": "McLaren driver Lando Norris was appointed Member of the Order of the British Empire for services to motorsport and charity, a milestone he says surpasses winning the F1 World Championship"
+    },
+    {
+      "id": "7c8504ebc223",
+      "title": "F1 2026 recap: McLaren’s title defence falls flat in a season of contrasts",
+      "title_fr": "McLaren : 3 victoires, défense de titre en berne",
+      "title_en": "McLaren: 3 wins, title defence falters",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdK19KY/s6/lando-norris-mclaren.jpg",
+      "published_at": "2026-12-31T09:13:06+00:00",
+      "race_id": "abudhabi",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "McLaren a remporté trois Grands Prix, mais a échoué à décrocher la troisième place en Abu Dhabi, laissant sa défense de titre en berne.",
+      "summary_en": "McLaren secured three Grand Prix wins, yet failed to secure third place in Abu Dhabi, leaving its title defence flat."
+    },
     {
       "id": "36ad03b7e449",
       "title": "RaceFans’ end-of-year Formula 1 Awards 2026 | Formula 1",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Ferrari a contacté l'ancien directeur de Red Bull Racing, Christian Horner, pour le poste vacant de directeur d'équipe.",
       "summary_en": "Ferrari has approached former Red Bull Racing chief Christian Horner for the vacant team‑boss role."
-    },
-    {
-      "id": "c688d8c971fa",
-      "title": "Bruno Senna: “No reason” a woman can’t be F1 champion",
-      "title_fr": "Bruno Senna : aucune raison qu'une femme ne devienne championne de F1",
-      "title_en": "Bruno Senna: No reason a woman can't be F1 champion",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/bruno-senna-no-reason-a-woman-cant-be-f1-champion/10885324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0k7JKAj0/s6/1-rebellion-racing-rebellion-r-a10885324-b708-2.jpg",
-      "published_at": "2026-12-28T16:22:06+00:00",
-      "race_id": "uk",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Bruno Senna affirme qu'il n'y a aucune raison qu'une femme ne puisse devenir championne de Formule 1, rappelant que la dernière pilote à participer à un week-end de F1 était Susie Wolff en 2015.",
-      "summary_en": "Bruno Senna says there's no reason a woman cannot become a Formula 1 champion, noting that the last female driver to race in an F1 weekend was Susie Wolff in 2015."
-    },
-    {
-      "id": "d9fa7d3273e3",
-      "title": "The crucial lesson Sergio Perez didn’t expect to learn at Cadillac",
-      "title_fr": "Perez quitte Red Bull après une saison difficile",
-      "title_en": "Perez leaves Red Bull after a tough season",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNodQ0/s6/sergio-perez-cadillac-racing.jpg",
-      "published_at": "2026-12-28T15:00:03+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Sergio Perez, champion à cinq titres avec Red Bull, a été relégué à la fin de 2024 après une saison marquée par des difficultés avec le RB20 et un seul podium. Le pilote se prépare à un nouveau défi.",
-      "summary_en": "Sergio Perez, a five-time champion with Red Bull, was dropped at the end of 2024 after a season plagued by struggles with the RB20 and only one podium finish. The driver is now looking for a new challenge."
-    },
-    {
-      "id": "839a51ee2d38",
-      "title": "Ex-Ferrari academy boss clears up rumours Maranello “missed” Kimi Antonelli",
-      "title_fr": "Régulateur Ferrari dissipe les rumeurs sur Kimi Antonelli",
-      "title_en": "Ferrari ex-Director clears rumours about Kimi Antonelli",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAx440/s6/andrea-kimi-antonelli-mercedes-a10885246-b704-2.jpg",
-      "published_at": "2026-12-28T15:00:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Massimo Rivola, directeur Ferrari, a expliqué que Maranello n’a pas « manqué » Kimi Antonelli, qui a remporté le championnat des pilotes F1 en 2024 avec Mercedes. Il a précisé que la décision était liée à des critères techniques.",
-      "summary_en": "Massimo Rivola, former Ferrari Driver Academy director, clarified that Maranello did not 'miss' Kimi Antonelli, who won the 2024 F1 Drivers' Championship with Mercedes. He said the decision was based on technical criteria."
     }
   ]
 }
