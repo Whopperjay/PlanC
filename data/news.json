@@ -1,7 +1,26 @@
 {
-  "last_updated": "2026-12-31T06:01:23Z",
+  "last_updated": "2026-12-31T09:01:46Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "36ad03b7e449",
+      "title": "RaceFans’ end-of-year Formula 1 Awards 2026 | Formula 1",
+      "title_fr": "RaceFans décerne ses prix de fin d'année 2026",
+      "title_en": "RaceFans Announces 2026 End‑of‑Year F1 Awards",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2026/12/31/racefans-end-of-year-formula-1-awards-2026/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/03/racefansdotnet-24-03-29-16-01-58-3-32-sunday-suzuka-2026.jpg",
+      "published_at": "2026-12-31T07:15:11+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "RaceFans a annoncé les lauréats de ses prix de fin d'année 2026, incluant le Meilleur Acteur, le Maître de la Chance et la Meilleure Excuse pour un tour lent.",
+      "summary_en": "RaceFans announced its 2026 end‑of‑year Formula 1 awards, naming winners for Best Actor, Luckiest Marshal and Best Excuse for a Slow Lap, among others."
+    },
     {
       "id": "f022c70413b7",
       "title": "Eddie Irvine: Ferrari’s Lewis Hamilton-Charles Leclerc rows 'should've been straight in a room'",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Massimo Rivola, directeur Ferrari, a expliqué que Maranello n’a pas « manqué » Kimi Antonelli, qui a remporté le championnat des pilotes F1 en 2024 avec Mercedes. Il a précisé que la décision était liée à des critères techniques.",
       "summary_en": "Massimo Rivola, former Ferrari Driver Academy director, clarified that Maranello did not 'miss' Kimi Antonelli, who won the 2024 F1 Drivers' Championship with Mercedes. He said the decision was based on technical criteria."
-    },
-    {
-      "id": "df66e2a86ba0",
-      "title": "The crucial lesson Perez didn’t expect to learn at Cadillac",
-      "title_fr": "Perez largué par Red Bull après 2024",
-      "title_en": "Perez Dropped by Red Bull After 2024 Season",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/the-crucial-lesson-perez-didnt-expect-to-learn-at-cadillac/10885311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNx4q0/s6/sergio-perez-cadillac-2.jpg",
-      "published_at": "2026-12-28T15:00:03+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Sergio Perez, champion à cinq titres avec Red Bull, a été relégué à la fin de 2024 après une saison marquée par un seul podium sur le RB20. Le pilote a tiré une leçon à Cadillac.",
-      "summary_en": "Sergio Perez, five-time champion with Red Bull, was dropped after the 2024 season, having secured only one podium on the RB20. The driver learned a hard lesson at Cadillac."
     }
   ]
 }
