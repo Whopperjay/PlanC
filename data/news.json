@@ -1,7 +1,121 @@
 {
-  "last_updated": "2026-12-31T12:03:10Z",
+  "last_updated": "2026-12-31T15:05:19Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "65cb5f4fb915",
+      "title": "Max Verstappen reveals what stopped him from F1 exit in 2026",
+      "title_fr": "Verstappen révèle ce qui l’a retenu en F1 en 2026",
+      "title_en": "Verstappen reveals what kept him in F1 in 2026",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKqdoY/s6/max-verstappen-red-bull-racing-a10885739-b707-2.jpg",
+      "published_at": "2026-12-31T14:00:04+00:00",
+      "race_id": "netherlands",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le champion Max Verstappen a expliqué que la course sur la Nordschleife l’a empêché de quitter la F1 en 2026. Il a partagé cette révélation lors d’une interview de fin d’année.",
+      "summary_en": "The four‑time Formula One champion Max Verstappen said racing on the Nordschleife kept him from leaving the sport in 2026. He shared the insight in a year‑end interview."
+    },
+    {
+      "id": "ddf8b32a682c",
+      "title": "F1 power units in 2026: The striking differences between manufacturers",
+      "title_fr": "Différences marquantes entre les moteurs F1 en 2026",
+      "title_en": "Striking differences between F1 power units in 2026",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-power-units-in-2026-the-striking-differences-between-manufacturers/10885711/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YE9EQnLY/s6/start-action.jpg",
+      "published_at": "2026-12-31T13:30:05+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Seuls trois pilotes ont respecté la limite de pièces de moteur en 2026, tandis que les autres ont dû en ajouter au moins une. 118 pièces supplémentaires ont été utilisées, soulignant les écarts entre les cinq constructeurs.",
+      "summary_en": "Only three drivers stayed within the 2026 power-unit component limits, while the rest needed at least one extra part. A total of 118 additional components were used, highlighting the gaps between the five manufacturers."
+    },
+    {
+      "id": "57f68f8641e8",
+      "title": "Isack Hadjar reveals the lucky charm that never leaves his pre-race routine",
+      "title_fr": "Hadjar révèle son talisman de course",
+      "title_en": "Hadjar reveals his lucky charm",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/isack-hadjar-reveals-the-lucky-charm-that-never-leaves-his-pre-race-routine/10885737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVPxW70/s6/isack-hadjar-red-bull-racing-a10885737-b707-2.jpg",
+      "published_at": "2026-12-31T13:00:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le pilote Red Bull Isack Hadjar ne part jamais en course sans son talisman qu’il possède depuis l’âge de cinq ans, toujours placé au même endroit.",
+      "summary_en": "Red Bull driver Isack Hadjar never races without his lucky charm, which he has owned since he was five and always keeps in the same spot."
+    },
+    {
+      "id": "6f58d00eb26f",
+      "title": "LEGO’s new F1 collector’s pack puts the whole 2026 grid in one box",
+      "title_fr": "LEGO présente le pack F1 2026, tout le grid en un coffret",
+      "title_en": "LEGO unveils 2026 F1 Collector’s Pack, all grid in one box",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/legos-new-f1-collectors-pack-puts-the-whole-2026-grid-in-one-box/10885734/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2jEAkX90/s6/lego-speed-champions-a10885734-b708-2.jpg",
+      "published_at": "2026-12-31T12:24:35+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "LEGO a lancé un pack Speed Champions F1 2026, contenant 11 voitures et 22 figurines de pilotes, pour 2 331 pièces et un poster exclusif.",
+      "summary_en": "LEGO has released a Speed Champions 2026 F1 Collector’s Pack featuring 11 cars and 22 driver minifigures, 2,331 pieces and an exclusive poster."
+    },
+    {
+      "id": "6e5c213deee4",
+      "title": "How Red Bull made major strides with its F1 engine in 2026 without ADUO upgrades",
+      "title_fr": "Red Bull fait des progrès majeurs sur son moteur en 2026 sans mises à jour supplémentaires",
+      "title_en": "Red Bull makes major strides with its 2026 engine without ADUO upgrades",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-in-2026-without-aduo-upgrades/10885659/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6lmAxw80/s6/max-verstappen-red-bull-racing-3.jpg",
+      "published_at": "2026-12-31T12:00:03+00:00",
+      "race_id": "monaco",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a surpassé Mercedes en classement FIA pour le moteur, grâce à des améliorations internes sans recours aux opportunités de développement supplémentaires. Toto Wolff a confirmé la performance du constructeur.",
+      "summary_en": "Red Bull outpaced Mercedes in FIA engine ranking, thanks to internal upgrades without ADUO opportunities. Toto Wolff confirmed the team's performance."
+    },
+    {
+      "id": "e1c253161d8d",
+      "title": "How Red Bull made major strides with its F1 engine without ADUO upgrades",
+      "title_fr": "Red Bull progresse sans upgrades ADUO",
+      "title_en": "Red Bull Advances Without ADUO Upgrades",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lLDxL2/s6/max-verstappen-red-bull-racing-4.jpg",
+      "published_at": "2026-12-31T12:00:03+00:00",
+      "race_id": "monaco",
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a surpassé Mercedes en classement FIA pour la période ADUO, grâce à son moteur à combustion interne. La société a ainsi fait des progrès significatifs sans recourir aux upgrades ADUO.",
+      "summary_en": "Red Bull topped the FIA ranking for the ADUO period, outperforming Mercedes thanks to its internal combustion engine. The team made significant strides without using ADUO upgrades."
+    },
     {
       "id": "18c06147592b",
       "title": "Every F1 driver honoured in New Year Honours from knighthoods to MBEs",
@@ -647,120 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Red Bull a prolongé le contrat de Max Verstappen jusqu'en 2030 et celui de Laurent Mekies jusqu'en 2031, assurant la stabilité de l’équipe pour 2026.",
       "summary_en": "Red Bull has extended Max Verstappen’s contract through 2030 and Laurent Mekies’s through 2031, securing the team’s stability heading into 2026."
-    },
-    {
-      "id": "16d504548271",
-      "title": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
-      "title_fr": "Red Bull sécurise Verstappen et Mekies jusqu'en 2030/31",
-      "title_en": "Red Bull secures Verstappen and Mekies until 2030/31",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YMXbjZg2/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-28T20:25:41+00:00",
-      "race_id": null,
-      "category": "transfert",
-      "tags": [
-        "transfert"
-      ],
-      "importance": 68,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a prolongé le contrat de Max Verstappen jusqu'en 2030 et celui de Laurent Mekies jusqu'en 2031, assurant la stabilité de l'équipe pour 2026.",
-      "summary_en": "Red Bull has extended Max Verstappen's contract through 2030 and Laurent Mekies' through 2031, securing the team's stability for 2026."
-    },
-    {
-      "id": "d105ac75e19e",
-      "title": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
-      "title_fr": "Hamilton et Mission 44 réclament des données pour mesurer la diversité en F1",
-      "title_en": "Hamilton and Mission 44 call for data to gauge F1 diversity efforts",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVx9rJ0/s6/lewis-hamilton-ferrari-a10885343-b708-2.jpg",
-      "published_at": "2026-12-28T19:00:04+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton, champion sept fois, a souligné que la Formule 1 doit mesurer ses actions pour la diversité. Sa fondation Mission 44 demande des indicateurs concrets.",
-      "summary_en": "Lewis Hamilton, a seven‑time champion, says Formula 1 must measure its diversity initiatives. His Mission 44 charity calls for concrete metrics."
-    },
-    {
-      "id": "25b60749fe13",
-      "title": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
-      "title_fr": "Mekies apporte calme et harmonie à Red Bull",
-      "title_en": "Mekies brings calm and harmony to Red Bull",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0arEV5G2/s6/laurent-mekies-red-bull-racing-a10885334-b707-2.jpg",
-      "published_at": "2026-12-28T18:00:03+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Laurent Mekies, nouveau directeur de Red Bull, est salué pour avoir instauré calme et harmonie dans l'équipe de Milton Keynes, selon le commentateur David Croft.",
-      "summary_en": "Laurent Mekies, Red Bull's new team principal, is praised for bringing calm and harmony to the Milton Keynes outfit, according to commentator David Croft."
-    },
-    {
-      "id": "7ec46abf4124",
-      "title": "F1 2026 recap: Haas making steps forward despite turmoil",
-      "title_fr": "Haas démarre fort en 2026 malgré les turbulences",
-      "title_en": "Haas starts strong in 2026 amid turmoil",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0R7wmkZ2/s6/oliver-bearman-haas-f1-team-es.jpg",
-      "published_at": "2026-12-28T17:55:04+00:00",
-      "race_id": null,
-      "category": "résultat",
-      "tags": [
-        "résultat"
-      ],
-      "importance": 60,
-      "is_breaking": false,
-      "summary_fr": "La Haas a bien démarré la saison 2026, affichant un pack solide dès le départ, grâce notamment à Oliver Bearman, malgré les turbulences internes.",
-      "summary_en": "Haas began the 2026 season strongly, showcasing a solid package from the start thanks to Oliver Bearman, despite internal turmoil."
-    },
-    {
-      "id": "09281bd7b5f8",
-      "title": "Isack Hadjar delighted as Max Verstappen recalls his first F1 pole lap time",
-      "title_fr": "Hadjar ravi après que Verstappen rappelle son premier tour de pole",
-      "title_en": "Hadjar delighted as Verstappen recalls his first pole lap",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/isack-hadjar-delighted-as-max-verstappen-recalls-his-first-f1-pole-lap-time/10885330/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YWKAW1VY/s6/isack-hadjar-red-bull-racing-a10885330-b707-2.jpg",
-      "published_at": "2026-12-28T17:00:05+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Isack Hadjar a été ravi lorsque Max Verstappen a rappelé le temps de son premier tour de pole en Formule 1. Le duo a partagé un jeu de devinettes dans une vidéo publiée par Red Bull.",
-      "summary_en": "Isack Hadjar was delighted when teammate Max Verstappen recalled the lap time that earned him his first F1 pole position. The pair shared a playful guessing game in a video posted by Red Bull."
-    },
-    {
-      "id": "6e6245f220eb",
-      "title": "Horner in the running to be Ferrari team boss",
-      "title_fr": "Horner candidat à la direction de Ferrari",
-      "title_en": "Horner in line to lead Ferrari",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f6c0/live/a41f46d0-0202-11f2-a9ee-63164e9a10c6.jpg",
-      "published_at": "2026-12-28T16:25:32+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Ferrari a contacté l'ancien directeur de Red Bull Racing, Christian Horner, pour le poste vacant de directeur d'équipe.",
-      "summary_en": "Ferrari has approached former Red Bull Racing chief Christian Horner for the vacant team‑boss role."
     }
   ]
 }
