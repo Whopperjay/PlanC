@@ -1,7 +1,26 @@
 {
-  "last_updated": "2027-01-01T06:07:21Z",
+  "last_updated": "2027-01-01T09:07:41Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "295ba2a2fa42",
+      "title": "What’s new in Formula 1 for the 2027 season | Formula 1",
+      "title_fr": "Nouveautés de la Formule 1 pour la saison 2027",
+      "title_en": "What's new in Formula 1 for the 2027 season",
+      "source": "racefans.net",
+      "url": "https://www.racefans.net/2027/01/01/whats-new-in-formula-1-for-the-2027-season/",
+      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-24-12-30-11-18-18-1-SI202602190654.jpg",
+      "published_at": "2027-01-01T08:30:26+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "La saison 2027 de Formule 1 approche avec de nouvelles règles, des pistes vides et des moteurs silencieux. Découvrez les changements attendus pour la prochaine saison.",
+      "summary_en": "The 2027 Formula 1 season is coming with new regulations, empty tracks, and silent engines. Here’s what to expect for the upcoming season."
+    },
     {
       "id": "2dd865799994",
       "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Ferrari aurait contacté l’ancien directeur Christian Horner, ex‑chef de l’équipe de la Scuderia, pour le poste de directeur de l’équipe, remplaçant ainsi Frédéric Vasseur.",
       "summary_en": "Ferrari reportedly approached former Red Bull chief Christian Horner to replace Frédéric Vasseur as team principal."
-    },
-    {
-      "id": "11d38bb971cb",
-      "title": "Spotlight: New deals for key Red Bull technical staff Wache and Hodgkinson | Spotlight",
-      "title_fr": "Wache et Hodgkinson prolongent chez Red Bull",
-      "title_en": "Wache and Hodgkinson extend Red Bull contracts",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/29/spotlight-new-deals-for-key-red-bull-technical-staff-wache-and-hodgkinson/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-12-29-09-28-07-1.jpg",
-      "published_at": "2026-12-29T09:31:12+00:00",
-      "race_id": null,
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Les ingénieurs Wache et Hodgkinson ont signé de nouveaux contrats avec Red Bull, assurant leur présence pour les prochaines saisons. L'équipe renforce son noyau technique.",
-      "summary_en": "Engineers Wache and Hodgkinson have signed new contracts with Red Bull, securing their roles for the coming seasons. The team strengthens its technical core."
     }
   ]
 }
