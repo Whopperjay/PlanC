@@ -1,7 +1,26 @@
 {
-  "last_updated": "2027-01-01T12:08:36Z",
+  "last_updated": "2027-01-01T15:08:57Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "899898d1f227",
+      "title": "F1 2027 regulations: The key rule changes explained",
+      "title_fr": "F1 2027 : les grandes révisions de la réglementation",
+      "title_en": "F1 2027: Key rule changes explained",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKkxOY/s6/george-russell-mercedes.jpg",
+      "published_at": "2027-01-01T14:52:08+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "La FIA a révisé les règles de la Formule 1 pour 2027, après l’introduction de la nouvelle génération de voitures en 2026. Les changements touchent surtout les aspects sportifs et techniques, avec quelques nouveautés hors piste.",
+      "summary_en": "The FIA has revised Formula 1 regulations for 2027 following the launch of the 2026 car generation. The changes mainly affect sporting and technical aspects, with a few new rules off the track."
+    },
     {
       "id": "25b51e7bcd4f",
       "title": "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag",
@@ -742,25 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Williams marque son 50e anniversaire le 8 février avec un événement à Londres, mêlant fierté pour son héritage et culpabilité pour ses performances récentes.",
       "summary_en": "Williams marks its 50th anniversary on February 8 with a London event, mixing pride in its legacy with guilt over recent results."
-    },
-    {
-      "id": "c010e6edefe5",
-      "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
-      "title_fr": "Williams fete son 50e anniversaire avec fierte et culpabilite",
-      "title_en": "Williams celebrates 50th anniversary amid pride and guilt",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885390/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
-      "published_at": "2026-12-29T11:54:39+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Williams marque son 50e anniversaire le 8 febrier avec un evenement a Londres, melant fierte pour ses succes et culpabilite pour ses eches passes.",
-      "summary_en": "Williams marks its 50th anniversary on February 8 with a London event, mixing pride for its successes and guilt over past failures."
     }
   ]
 }
