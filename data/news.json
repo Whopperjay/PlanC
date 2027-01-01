@@ -1,7 +1,45 @@
 {
-  "last_updated": "2027-01-01T15:08:57Z",
+  "last_updated": "2027-01-01T18:09:43Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "f89a86d4d1fe",
+      "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
+      "title_fr": "FIA : les changements 2027 feront la différence",
+      "title_en": "FIA: 2027 tweaks will make a difference",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YP74kZA2/s6/george-russell-mercedes.jpg",
+      "published_at": "2027-01-01T16:59:59+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Les modifications du système de propulsion pour 2027 devraient apporter plus de 40 bhp, selon le directeur de la FIA, Nikolas Tombazis, qui s'attend à ce que les équipes en bénéficient dès l'hiver.",
+      "summary_en": "The FIA's power-train changes for 2027 are expected to add over 40 bhp, says director Nikolas Tombazis, who anticipates teams will gain the boost during the winter."
+    },
+    {
+      "id": "af7ea5f2739e",
+      "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
+      "title_fr": "FIA annonce des ajustements 2027 qui feront la différence",
+      "title_en": "FIA announces 2027 tweaks that will make a difference",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YP74kZA2/s6/george-russell-mercedes.jpg",
+      "published_at": "2027-01-01T16:59:22+00:00",
+      "race_id": null,
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Les ajustements du système de propulsion pour 2027 devraient apporter plus de 40 bhp, selon le directeur de la FIA, Nikolas Tombazis, qui s'attend à ce que les équipes en bénéficient dès l'hiver.",
+      "summary_en": "The FIA's power-train tweaks for 2027 are expected to add over 40 bhp, according to director Nikolas Tombazis, who says teams should see the gains over the winter."
+    },
     {
       "id": "899898d1f227",
       "title": "F1 2027 regulations: The key rule changes explained",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le circuit de Sepang a rejeté les rumeurs selon lesquelles il négocierait l'ouverture de la saison 2027 ou le transfert des essais pré-saison de Bahreïn. Liberty Media aurait sollicité les organisateurs, mais Sepang a refusé.",
       "summary_en": "Sepang has rejected rumors that it is negotiating to host the opening round of the 2027 Formula 1 season or to take over pre‑season testing from Bahrain. Liberty Media reportedly asked organisers to be ready, but Sepang declined."
-    },
-    {
-      "id": "ba3b760a3f91",
-      "title": "Bruno Senna on missing out on Brawn’s title-winning F1 seat: “You have to take the gambles”",
-      "title_fr": "Bruno Senna se souvient de son échec à Brawn",
-      "title_en": "Bruno Senna recalls missing Brawn seat",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6D1wQR90/s6/1-rebellion-racing-rebellion-r-a10885425-b708-2.jpg",
-      "published_at": "2026-12-29T12:08:31+00:00",
-      "race_id": "brazil",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Bruno Senna, ancien pilote de Formule 1, se souvient de son échec à obtenir un siège chez Brawn, l'équipe qui a remporté le championnat 2009. Il évoque la nécessité de prendre des risques.",
-      "summary_en": "Bruno Senna, former F1 driver, recalls missing a seat with Brawn, the 2009 title‑winning team. He stresses the need to take gambles."
-    },
-    {
-      "id": "5bf3f3ed8cdc",
-      "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
-      "title_fr": "Williams fête ses 50 ans : fierté et culpabilité",
-      "title_en": "Williams celebrates 50th anniversary amid pride and guilt",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5Agw7Y/s6/carlos-sainz-williams.jpg",
-      "published_at": "2026-12-29T11:55:55+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Williams marque son 50e anniversaire le 8 février avec un événement à Londres, mêlant fierté pour son héritage et culpabilité pour ses performances récentes.",
-      "summary_en": "Williams marks its 50th anniversary on February 8 with a London event, mixing pride in its legacy with guilt over recent results."
     }
   ]
 }
