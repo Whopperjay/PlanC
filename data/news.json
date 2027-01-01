@@ -1,7 +1,64 @@
 {
-  "last_updated": "2027-01-01T09:07:41Z",
+  "last_updated": "2027-01-01T12:08:36Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "25b51e7bcd4f",
+      "title": "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag",
+      "title_fr": "Red Bull se relève après un départ difficile pour devenir favori 2027",
+      "title_en": "Red Bull recovers from tough start to become 2027 favourite",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEo4aDY/s6/verstappen-at-abu-dhabi-3.jpg",
+      "published_at": "2027-01-01T11:01:40+00:00",
+      "race_id": "bahrain",
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Red Bull a surmonté un début difficile en 2026, grâce à Max Verstappen, et s'est imposé comme favori pour 2027. Le pilote a critiqué les nouvelles règles, les comparant à la Formule E.",
+      "summary_en": "Red Bull overcame a rough start in 2026, with Max Verstappen leading the charge, and has been named the favourite for 2027. The driver slammed the new regulations, likening them to Formula E."
+    },
+    {
+      "id": "f0ca22116c33",
+      "title": "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari",
+      "title_fr": "Verstappen prolonge chez Red Bull, rêve de Ferrari en suspens",
+      "title_en": "Verstappen extends Red Bull deal, Ferrari dream in limbo",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dLjXn0/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2027-01-01T09:12:13+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a signé une prolongation de contrat avec Red Bull avant la course de Zandvoort, tout en évoquant son rêve partagé avec Dietrich Mateschitz de rejoindre Ferrari, mais il reste incertain.",
+      "summary_en": "Max Verstappen extended his Red Bull contract before the Zandvoort race, while recalling a dream shared with Dietrich Mateschitz of joining Ferrari, though the prospect remains uncertain."
+    },
+    {
+      "id": "69c7b3374dbe",
+      "title": "The dream Max Verstappen shared with Dietrich Mateschitz and why he may never drive for Ferrari",
+      "title_fr": "Verstappen rêve de Ferrari, Mateschitz l'en dissuade",
+      "title_en": "Verstappen dreams of Ferrari, Mateschitz puts brakes",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885790/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/25dLjXn0/s6/max-verstappen-red-bull-racing.jpg",
+      "published_at": "2027-01-01T09:08:35+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Max Verstappen a évoqué son rêve de rejoindre Ferrari, mais le fondateur de Red Bull, Dietrich Mateschitz, l'a dissuadé. Le pilote reste engagé chez Red Bull pour la saison 2026.",
+      "summary_en": "Max Verstappen has spoken about his dream of joining Ferrari, but Red Bull founder Dietrich Mateschitz has put a stop to it. The driver remains committed to Red Bull for 2026."
+    },
     {
       "id": "295ba2a2fa42",
       "title": "What’s new in Formula 1 for the 2027 season | Formula 1",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Williams marque son 50e anniversaire le 8 febrier avec un evenement a Londres, melant fierte pour ses succes et culpabilite pour ses eches passes.",
       "summary_en": "Williams marks its 50th anniversary on February 8 with a London event, mixing pride for its successes and guilt over past failures."
-    },
-    {
-      "id": "68e5d3758389",
-      "title": "Zak Brown puts McLaren Speedtail production prototype up for sale",
-      "title_fr": "Zak Brown met en vente le prototype Speedtail de McLaren",
-      "title_en": "Zak Brown puts McLaren Speedtail prototype up for sale",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/zak-brown-puts-mclaren-speedtail-production-prototype-up-for-sale/10885415/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6l9rEnN0/s6/zak-brown-mclaren-a10885415-b708-2.jpg",
-      "published_at": "2026-12-29T11:50:05+00:00",
-      "race_id": "uk",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le directeur général de McLaren, Zak Brown, propose à la vente son Speedtail, prototype de production PP1, sans prix annoncé.",
-      "summary_en": "McLaren Racing CEO Zak Brown is selling his Speedtail prototype PP1, with no price disclosed."
-    },
-    {
-      "id": "d048db16dd44",
-      "title": "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report",
-      "title_fr": "Ferrari envisage Christian Horner comme directeur d'équipe malgré l'opposition de Vigna",
-      "title_en": "Ferrari considers Christian Horner for team chief role despite CEO opposition",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6l9rvQ10/s6/christian-horner-red-bull-raci-a10885409-b704-2.jpg",
-      "published_at": "2026-12-29T11:16:50+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Ferrari a contacté l'ancien directeur général de Red Bull Racing, Christian Horner, pour le poste de directeur d'équipe, mais Benedetto Vigna s'oppose à cette nomination. Le président John Elkann et Piero Ferrari soutiennent la candidature.",
-      "summary_en": "Ferrari has approached former Red Bull Racing CEO Christian Horner for the team chief position, but CEO Benedetto Vigna opposes the move. Chairman John Elkann and vice‑chairman Piero Ferrari back the proposal."
-    },
-    {
-      "id": "14d06896398c",
-      "title": "Ferrari ‘approached Horner over team principal role’ – report | Formula 1",
-      "title_fr": "Ferrari envisage Christian Horner comme remplaçant de Vasseur",
-      "title_en": "Ferrari eyeing Christian Horner as Vasseur replacement",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/29/ferrari-approached-horner-over-team-principal-role-report/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2025/05/racefansdotnet-24-05-03-11-20-55-1-SI202504181037.jpg",
-      "published_at": "2026-12-29T09:55:55+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Ferrari aurait contacté l’ancien directeur Christian Horner, ex‑chef de l’équipe de la Scuderia, pour le poste de directeur de l’équipe, remplaçant ainsi Frédéric Vasseur.",
-      "summary_en": "Ferrari reportedly approached former Red Bull chief Christian Horner to replace Frédéric Vasseur as team principal."
     }
   ]
 }
