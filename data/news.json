@@ -1,7 +1,45 @@
 {
-  "last_updated": "2027-01-01T18:09:43Z",
+  "last_updated": "2027-01-01T21:10:16Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "ea15e7d0359c",
+      "title": "How winning the F1 title early affected Kimi Antonelli's focus",
+      "title_fr": "Kimi Antonelli : l'impact d'un titre gagné à l'avance sur sa concentration",
+      "title_en": "Kimi Antonelli: How an Early Title Win Affected His Focus",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0o5A4GoY/s6/andrea-kimi-antonelli-mercedes.jpg",
+      "published_at": "2027-01-01T20:37:31+00:00",
+      "race_id": "mexico",
+      "category": "réglementation",
+      "tags": [
+        "réglementation"
+      ],
+      "importance": 50,
+      "is_breaking": false,
+      "summary_fr": "Kimi Antonelli explique que remporter le championnat de F1 avec quatre courses d'avance a altéré sa concentration lors des derniers tours. Le pilote Mercedes a dominé les six premiers tours de 2026.",
+      "summary_en": "Kimi Antonelli said that clinching the F1 title with four races to spare altered his focus in the closing stages. The Mercedes driver dominated the first six rounds of 2026."
+    },
+    {
+      "id": "d52042498fd9",
+      "title": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
+      "title_fr": "Bortoleto loue la saison d'Audi en F1",
+      "title_en": "Bortoleto praises Audi's debut F1 season",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YK15W1B0/s6/gabriel-bortoleto-audi-f1-team.jpg",
+      "published_at": "2027-01-01T18:37:09+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Gabriel Bortoleto estime que la première saison d'Audi en Formule 1 a dépassé les attentes, soulignant que l'équipe aurait pu se retrouver à la fin du peloton avec Aston Martin et Cadillac.",
+      "summary_en": "Gabriel Bortoleto says Audi's first Formula 1 season exceeded expectations, noting the team could have struggled at the back of the grid alongside Aston Martin and Cadillac."
+    },
     {
       "id": "f89a86d4d1fe",
       "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le président de la FIA, Mohammed Ben Sulayem, a suggéré de limiter les salaires des pilotes de Formule 1, citant les montants astronomiques versés aux meilleurs. Il a plaisanté que l’idée le rendrait impopulaire.",
       "summary_en": "FIA president Mohammed Ben Sulayem suggested capping Formula 1 driver salaries, citing the huge payouts to top earners. He joked the proposal would make him unpopular again."
-    },
-    {
-      "id": "1206ffda4f88",
-      "title": "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi",
-      "title_fr": "Hamilton fait un tour café à New York avec la Ferrari Amalfi",
-      "title_en": "Hamilton takes a coffee run in New York with the Ferrari Amalfi",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/01QNyxv0/s6/lewis-hamilton-ferrari-a10885423-b708-2.jpg",
-      "published_at": "2026-12-29T13:35:03+00:00",
-      "race_id": "italy",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a quitté le garage Ferrari pour les rues de New York, apparaissant aux côtés de la Ferrari Amalfi dans une série de photos inédites. Le pilote se retrouve devant le nouveau flagship Ferrari Style à SoHo.",
-      "summary_en": "Lewis Hamilton swapped the Ferrari garage for the streets of New York, posing with the Ferrari Amalfi in a fresh photo shoot. The driver was photographed outside Ferrari Style’s new flagship in SoHo."
-    },
-    {
-      "id": "7be34978911b",
-      "title": "Sepang denies talks over hosting F1’s 2027 season opener",
-      "title_fr": "Sepang nie les négociations pour ouvrir la saison 2027",
-      "title_en": "Sepang denies talks to host 2027 season opener",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0qgKpWBY/s6/lewis-hamilton-ferrari-a10885434-b708-2.jpg",
-      "published_at": "2026-12-29T12:39:40+00:00",
-      "race_id": "bahrain",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le circuit de Sepang a rejeté les rumeurs selon lesquelles il négocierait l'ouverture de la saison 2027 ou le transfert des essais pré-saison de Bahreïn. Liberty Media aurait sollicité les organisateurs, mais Sepang a refusé.",
-      "summary_en": "Sepang has rejected rumors that it is negotiating to host the opening round of the 2027 Formula 1 season or to take over pre‑season testing from Bahrain. Liberty Media reportedly asked organisers to be ready, but Sepang declined."
     }
   ]
 }
