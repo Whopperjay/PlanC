@@ -1,7 +1,83 @@
 {
-  "last_updated": "2027-01-02T09:12:35Z",
+  "last_updated": "2027-01-02T12:13:30Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "3c6e0b0cedf7",
+      "title": "TAG Heuer celebrates 56 of F1’s 77 world titles with Heroes of Speed theme",
+      "title_fr": "TAG Heuer célèbre 56 titres mondiaux F1 avec le thème Heroes of Speed",
+      "title_en": "TAG Heuer celebrates 56 F1 world titles with Heroes of Speed theme",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/tag-heuer-celebrates-56-of-f1s-77-world-titles-with-heroes-of-speed-theme/10885974/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/Y9lN1pP2/s6/max-verstappen-red-bull-racing-a10885974-b708-2.jpg",
+      "published_at": "2027-01-02T11:08:40+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "TAG Heuer a lancé en 2027 le thème Heroes of Speed, affirmant que 56 des 77 championnats mondiaux de Formule 1 ont été remportés par des pilotes ayant un lien avec la marque.",
+      "summary_en": "TAG Heuer launched its 2027 Heroes of Speed theme, claiming that 56 of the 77 Formula 1 world championships have been won by drivers linked to the brand."
+    },
+    {
+      "id": "0a6e437311af",
+      "title": "Valtteri Bottas: Cadillac reliability failures cost me 50% of the season",
+      "title_fr": "Bottas critique les défaillances de Cadillac",
+      "title_en": "Bottas Blames Cadillac Reliability for Half-Season Loss",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/valtteri-bottas-cadillac-reliability-failures-cost-me-50-of-the-season-/10885969/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8kaM6/s6/valtteri-bottas-cadillac-racin.jpg",
+      "published_at": "2027-01-02T11:00:16+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Valtteri Bottas déclare que les problèmes mécaniques de Cadillac durant sa première saison de F1 lui ont coûté la moitié de la saison. Le pilote finlandais se plaint de la fiabilité insuffisante.",
+      "summary_en": "Valtteri Bottas says Cadillac's mechanical failures during its debut F1 season cost him half the year. The Finnish driver complains about the team's lack of reliability."
+    },
+    {
+      "id": "345ddf18e10a",
+      "title": "Bottas: Cadillac reliability woes cost me 50% of 2026 F1 season",
+      "title_fr": "Bottas : la fiabilité de Cadillac lui a coûté la moitié de la saison 2026",
+      "title_en": "Bottas: Cadillac reliability woes cost him half of 2026 season",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/bottas-cadillac-reliability-woes-cost-me-50-of-2026-f1-season/10885971/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YP74kwX2/s6/valtteri-bottas-cadillac-racin-2.jpg",
+      "published_at": "2027-01-02T11:00:11+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "Valtteri Bottas dénonce les problèmes mécaniques de Cadillac qui ont réduit sa performance de moitié durant la saison 2026. Le pilote finlandais estime que la fiabilité insuffisante a freiné son potentiel.",
+      "summary_en": "Valtteri Bottas blames Cadillac's mechanical issues for halving his 2026 season performance. The Finnish driver says the team's reliability problems have limited his potential."
+    },
+    {
+      "id": "218cec345121",
+      "title": "F1 2026 recap: Stronger Ferrari showing ends in classic Maranello maelstrom",
+      "title_fr": "Ferrari 2026 : innovation mais défauts, progrès sous Vasseur",
+      "title_en": "Ferrari 2026: Innovation, Flaws, and Progress Under Vasseur",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-stronger-ferrari-showing-ends-in-classic-maranello-maelstrom/10885928/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjNwzY/s6/lewis-hamilton-ferrari.jpg",
+      "published_at": "2027-01-02T09:35:00+00:00",
+      "race_id": null,
+      "category": "technique",
+      "tags": [
+        "technique"
+      ],
+      "importance": 48,
+      "is_breaking": false,
+      "summary_fr": "La saison 2026 de Ferrari a été marquée par une innovation mais aussi des défauts. Sous Fred Vasseur et Loic Serra, le SF‑26 a montré des progrès, et la décision de se concentrer dès avril 2025 a porté ses fruits.",
+      "summary_en": "Ferrari's 2026 season was marked by innovation and flaws. Under Fred Vasseur and Loic Serra, the SF‑26 showed tangible progress, and the early focus on 2026 paid off."
+    },
     {
       "id": "66525883fe06",
       "title": "Spotlight: Fresh strikes on Bahrain and Saudi Arabia as Iran war escalates | Formula 1",
@@ -685,82 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Red Bull a expliqué que la dégradation arrière de la RB22 de Max Verstappen provoquait une perte de performance durant les sessions et les courses.",
       "summary_en": "Red Bull explained that the rear degradation of Max Verstappen's RB22 caused a loss of performance during sessions and races."
-    },
-    {
-      "id": "b06fa6c590be",
-      "title": "Red Bull explains what was behind Max Verstappen's mysterious issue in 2026",
-      "title_fr": "Red Bull révèle la cause de la perte de performance de Verstappen",
-      "title_en": "Red Bull explains cause of Verstappen's performance drop",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/red-bull-explains-what-was-behind-max-verstappens-mysterious-issue-in-2026/10885524/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2y7Qzyg6/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-30T09:09:04+00:00",
-      "race_id": "netherlands",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a expliqué que la dégradation de la RB22, surtout à l'arrière, était à l'origine de la perte de performance de Max Verstappen à Monza.",
-      "summary_en": "Red Bull said the RB22's degradation, especially at the rear, caused Max Verstappen's performance drop during qualifying at Monza."
-    },
-    {
-      "id": "f2c52f410d59",
-      "title": "Ben Sulayem warned drivers they could “lose their position” if they missed Middle East races | Formula 1",
-      "title_fr": "Ben Sulayem avertit les pilotes : risque de perdre leur place",
-      "title_en": "Ben Sulayem warns drivers of losing seats if they skip Middle East races",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/30/ben-sulayem-warned-drivers-they-could-lose-their-position-if-they-missed-middle-east-races/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/12/racefansdotnet-21-09-05-11-43-16-1.jpg",
-      "published_at": "2026-12-30T09:08:35+00:00",
-      "race_id": null,
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le président de la FIA, Mohammed Ben Sulayem, a déclaré que les pilotes qui refuseraient de participer aux courses du Moyen-Orient courraient le risque de perdre leur place en Formule 1.",
-      "summary_en": "FIA president Mohammed Ben Sulayem warned that drivers who skip Middle East races risk losing their Formula 1 seats."
-    },
-    {
-      "id": "2b895d397fea",
-      "title": "Alonso races on and no points for Cadillac: Our readers’ right and wrong 2026 predictions | Formula 1",
-      "title_fr": "Alonso sans points pour Cadillac : nos prédictions 2026 évaluées",
-      "title_en": "Alonso races on, no points for Cadillac: Our 2026 predictions reviewed",
-      "source": "racefans.net",
-      "url": "https://www.racefans.net/2026/12/30/alonso-races-on-and-no-points-for-cadillac-our-readers-right-and-wrong-2026-predictions/",
-      "image_url": "https://www.racefans.net/wp-content/uploads/2026/11/racefansdotnet-24-11-21-14-54-19-2-2306273805.jpg",
-      "published_at": "2026-12-30T07:15:07+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Alonso poursuit la saison sans points pour Cadillac, tandis que nos lecteurs ont prédit la saison 2026 avec un mélange de justes et d’erreurs. L’analyse révèle les points forts et les faiblesses de leurs prévisions.",
-      "summary_en": "Alonso continues without points for Cadillac, while our readers' 2026 predictions mixed accuracy and errors. The analysis highlights the strengths and weaknesses of their forecasts."
-    },
-    {
-      "id": "0a2262636fcb",
-      "title": "How Formula 1's drivers spent Christmas during the winter shutdown",
-      "title_fr": "Les pilotes de F1 passent Noël pendant la pause hivernale",
-      "title_en": "F1 Drivers Spend Christmas During Winter Shutdown",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/culture/news/from-the-vatican-to-la-bombonera-how-every-formula-1-driver-spent-christmas-2026/10885417/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0rVxZXW0/s6/the-2026-f1-drivers-photo-a10885417-b708-2.jpg",
-      "published_at": "2026-12-29T23:18:22+00:00",
-      "race_id": "bahrain",
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Pendant la pause hivernale de la FIA, les pilotes de Formule 1 ont profité de la semaine la plus calme de l'année pour passer Noël. Kimi Antonelli, Mercedes, a notamment participé à une réunion",
-      "summary_en": "During the FIA's winter shutdown, F1 drivers took advantage of the quietest week of the year to spend Christmas. Mercedes' Kimi Antonelli, among others, enjoyed a relaxed holiday"
     }
   ]
 }
