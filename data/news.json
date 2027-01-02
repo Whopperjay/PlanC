@@ -1,7 +1,45 @@
 {
-  "last_updated": "2027-01-02T00:10:35Z",
+  "last_updated": "2027-01-02T03:11:20Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "d11d09daf9a4",
+      "title": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
+      "title_fr": "Rivola évoque l’alerte Bianchi sur Leclerc",
+      "title_en": "Rivola recalls Bianchi’s tip on Leclerc",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YK15knk0/s6/charles-leclerc-ferrari-a10885230-b704-4.jpg",
+      "published_at": "2027-01-02T03:00:03+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Massimo Rivola, ancien directeur de l'Académie Ferrari, rappelle comment Jules Bianchi avait alerté Maranello sur Charles Leclerc avant son passage chez Ferrari, et évoque le duel F2 de 2017.",
+      "summary_en": "Massimo Rivola, former Ferrari Driver Academy director, recalls how Jules Bianchi had tipped Maranello about Charles Leclerc before his Ferrari debut, and discusses the 2017 F2 shootout."
+    },
+    {
+      "id": "ded66b9bdfbf",
+      "title": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+      "title_fr": "Leclerc révèle l'influence de Hamilton sur sa carrière",
+      "title_en": "Leclerc opens up on Hamilton's influence",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6AlvmAwY/s6/charles-leclerc-ferrari-lewis-a10885865-b704-2.jpg",
+      "published_at": "2027-01-02T01:00:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Charles Leclerc parle de son enfance de pilote et de l'inspiration qu'il a tirée de Lewis Hamilton, son coéquipier à Ferrari. Il souligne la rivalité interne et la différence entre la compétition et le badge.",
+      "summary_en": "Charles Leclerc discusses how Lewis Hamilton inspired his early racing days while sharing a Ferrari garage. He highlights the internal rivalry and the distinction between competition and the badge."
+    },
     {
       "id": "ea15e7d0359c",
       "title": "How winning the F1 title early affected Kimi Antonelli's focus",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen, mécontent des règles actuelles, a déclaré qu'il se sentait comme Pogacar en F1, évoquant la course yo-yo de 2026 après avoir maîtrisé la gestion énergétique à Las Vegas et Abu Dhabi.",
       "summary_en": "Max Verstappen, unhappy with current F1 rules, joked that he feels like Pogacar, teasing 2026 yo-yo racing after mastering energy management in Las Vegas and Abu Dhabi."
-    },
-    {
-      "id": "7822477cfdf4",
-      "title": "\"Then I'm like the Pogacar of F1\" – Max Verstappen jokes about yo-yo racing in 2026",
-      "title_fr": "Verstappen se compare à Pogacar, critique les règles de 2026",
-      "title_en": "Verstappen likens himself to Pogacar, critiques 2026 rules",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885397/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YBVjdjBY/s6/max-verstappen-red-bull-racing.jpg",
-      "published_at": "2026-12-29T15:32:41+00:00",
-      "race_id": "netherlands",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Max Verstappen se compare à Pogacar et se moque de la course yo-yo prévue en 2026, tout en soulignant son contrôle de la gestion énergétique à Las Vegas et Abu Dhabi.",
-      "summary_en": "Max Verstappen likens himself to Pogacar, jokes about yo-yo racing in 2026, while highlighting his mastery of energy management in Las Vegas and Abu Dhabi."
-    },
-    {
-      "id": "02ea82cf59d5",
-      "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
-      "title_fr": "FIA propose plafonnement des salaires des pilotes de F1",
-      "title_en": "FIA proposes cap on F1 driver salaries",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6VRqpe76/s6/mohammed-bin-sulayem-president-a10885454-b708-2.jpg",
-      "published_at": "2026-12-29T14:11:46+00:00",
-      "race_id": "brazil",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Le président de la FIA, Mohammed Ben Sulayem, a suggéré de limiter les salaires des pilotes de Formule 1, citant les montants astronomiques versés aux meilleurs. Il a plaisanté que l’idée le rendrait impopulaire.",
-      "summary_en": "FIA president Mohammed Ben Sulayem suggested capping Formula 1 driver salaries, citing the huge payouts to top earners. He joked the proposal would make him unpopular again."
     }
   ]
 }
