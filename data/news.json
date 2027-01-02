@@ -1,7 +1,45 @@
 {
-  "last_updated": "2027-01-02T12:13:30Z",
+  "last_updated": "2027-01-02T15:14:14Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "3fa92563d7c0",
+      "title": "Bruno Senna on how he named McLaren's hypercar: “Why don’t we call it the Senna?”",
+      "title_fr": "Bruno Senna révèle l'origine du nom du McLaren Senna",
+      "title_en": "Bruno Senna explains naming of McLaren Senna",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/bruno-senna-on-how-he-named-mclarens-hypercar-why-dont-we-call-it-the-senna/10885997/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/6DGgL3OY/s6/original-16228-mclarensemprese.jpg",
+      "published_at": "2027-01-02T14:35:02+00:00",
+      "race_id": "monaco",
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Bruno Senna, ambassadeur McLaren, explique comment il a choisi le nom du hypercar McLaren Senna, hommage à son oncle Ayrton. L’idée est née lors d’une séance de design.",
+      "summary_en": "Bruno Senna, McLaren ambassador, explains how he chose the name for the McLaren Senna hypercar, a tribute to his uncle Ayrton. The idea came during a design session."
+    },
+    {
+      "id": "2beeb4213fec",
+      "title": "The Lego room every F1 fan will want to walk into",
+      "title_fr": "Le salon LEGO de Bricks Within : un musée de Formule 1",
+      "title_en": "Bricks Within's LEGO room: a Formula 1 museum",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/the-lego-room-every-f1-fan-will-want-to-walk-into/10885992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/254MwmQ0/s6/full-size-lego-f1-cars-a10885992-b708-2.jpg",
+      "published_at": "2027-01-02T13:35:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Le collectionneur Bricks Within a dévoilé un salon rempli de voitures de Formule 1 et d'autres légendes du sport, recréées en LEGO. La vidéo a dépassé 1,7 million de vues sur TikTok.",
+      "summary_en": "Collector Bricks Within unveiled a room full of Formula 1 cars and other racing legends built from LEGO bricks. The 16-second tour has already racked up 1.7 million views on TikTok."
+    },
     {
       "id": "3c6e0b0cedf7",
       "title": "TAG Heuer celebrates 56 of F1’s 77 world titles with Heroes of Speed theme",
@@ -723,44 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Le champion à sept titres, Michael Schumacher, met son Bugatti EB110 Super Sport en vente à Paris. L’estimation est de 7 à 8 millions d’euros.",
       "summary_en": "Michael Schumacher’s Bugatti EB110 Super Sport is headed to a Paris auction with an estimated €7‑8 million."
-    },
-    {
-      "id": "913c3e2d1301",
-      "title": "Charles Leclerc spotted in what could be latest luxury car in his collection",
-      "title_fr": "Leclerc ajoute un Range Rover à sa collection familiale",
-      "title_en": "Leclerc Adds a Range Rover to His Collection",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/charles-leclerc-spotted-with-alexandra-and-bianca-in-what-could-be-latest-car-in-his-collection/10885568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0Zq8Wp86/s6/charles-leclerc-ferrari-a10885568-b708-2.jpg",
-      "published_at": "2026-12-30T11:18:08+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le pilote Ferrari Charles Leclerc a été aperçu avec un Range Rover argenté, un SUV familial, dans son garage. Le véhicule est présenté comme une nouvelle acquisition pour lui et sa femme Alexandra.",
-      "summary_en": "Ferrari driver Charles Leclerc was spotted with a silver Range Rover, a family SUV, in his garage. The car is said to be a new addition for him and his wife Alexandra."
-    },
-    {
-      "id": "dfb2d6eb6805",
-      "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
-      "title_fr": "Red Bull révèle la cause de la perte de performance de Verstappen",
-      "title_en": "Red Bull explains cause of Verstappen's performance loss",
-      "source": "autosport.com",
-      "url": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/2dEoAP3Y/s6/max-verstappen-red-bull-racing-2.jpg",
-      "published_at": "2026-12-30T09:13:33+00:00",
-      "race_id": "netherlands",
-      "category": "technique",
-      "tags": [
-        "technique"
-      ],
-      "importance": 48,
-      "is_breaking": false,
-      "summary_fr": "Red Bull a expliqué que la dégradation arrière de la RB22 de Max Verstappen provoquait une perte de performance durant les sessions et les courses.",
-      "summary_en": "Red Bull explained that the rear degradation of Max Verstappen's RB22 caused a loss of performance during sessions and races."
     }
   ]
 }
