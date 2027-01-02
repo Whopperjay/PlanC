@@ -1,7 +1,64 @@
 {
-  "last_updated": "2027-01-02T15:14:14Z",
+  "last_updated": "2027-01-02T18:14:58Z",
   "model": "openai/gpt-oss-20b",
   "articles": [
+    {
+      "id": "2d308c8fd503",
+      "title": "Charles Leclerc says Ferrari loyalty outweighs prospect of leaving without a title",
+      "title_fr": "Leclerc : la loyauté Ferrari prime sur le risque de partir sans titre",
+      "title_en": "Leclerc says Ferrari loyalty outweighs risk of leaving title-less",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/leclerc-makes-ferrari-admission-hed-rather-leave-with-zero-titles-having-given-everything-than-win-/10885858/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2QedknJ2/s6/charles-leclerc-ferrari-a10885858-b704-2.jpg",
+      "published_at": "2027-01-02T16:00:02+00:00",
+      "race_id": null,
+      "category": "rumeur",
+      "tags": [
+        "rumeur"
+      ],
+      "importance": 42,
+      "is_breaking": false,
+      "summary_fr": "Charles Leclerc, 29 ans, a déclaré que la loyauté envers Ferrari prime sur la perspective de quitter l’équipe sans championnats. Il a insisté sur son attachement à Maranello malgré les frustrations.",
+      "summary_en": "Charles Leclerc, 29, said Ferrari loyalty outweighs the prospect of leaving the team without a title. He stressed his attachment to Maranello despite frustrations."
+    },
+    {
+      "id": "998891bc5b63",
+      "title": "What's next for Racing Bulls after leading F1's midfield",
+      "title_fr": "Racing Bulls mène le milieu de piste pour la première fois",
+      "title_en": "Racing Bulls leads midfield for first time",
+      "source": "autosport.com",
+      "url": "https://www.autosport.com/f1/news/whats-next-for-racing-bulls-after-leading-f1s-midfield/10885965/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/2GdKkblY/s6/arvid-lindblad-racing-bulls-2.jpg",
+      "published_at": "2027-01-02T15:53:45+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Après quatre sixièmes places, Racing Bulls a franchi une étape en menant le milieu de piste pour la première fois en 2026. Sa constance et ses quatre mises à jour majeures ont permis de dépasser Alpine.",
+      "summary_en": "After four sixth-place finishes, Racing Bulls broke new ground by topping the midfield for the first time in 2026. Consistent performance and four major upgrade packages allowed the team to overtake Alpine."
+    },
+    {
+      "id": "cdae2136bbf3",
+      "title": "What's next for Racing Bulls after leading F1's midfield",
+      "title_fr": "Racing Bulls prend la tête du milieu de piste en 2026",
+      "title_en": "Racing Bulls tops midfield in 2026",
+      "source": "motorsport.com",
+      "url": "https://www.motorsport.com/f1/news/whats-next-for-racing-bulls-after-leading-f1s-midfield/10885756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+      "image_url": "https://cdn-1.motorsport.com/images/amp/YvKB4N16/s6/liam-lawson-racing-bulls.jpg",
+      "published_at": "2027-01-02T15:53:40+00:00",
+      "race_id": null,
+      "category": "résultat",
+      "tags": [
+        "résultat"
+      ],
+      "importance": 60,
+      "is_breaking": false,
+      "summary_fr": "Après quatre sixièmes places, Racing Bulls a mené le milieu de piste pour la première fois en 2026 grâce à une cohérence remarquable et quatre paquets d'amélioration majeurs.",
+      "summary_en": "After four sixth-place finishes, Racing Bulls topped the midfield for the first time in 2026, thanks to consistent performance and four major upgrade packages."
+    },
     {
       "id": "3fa92563d7c0",
       "title": "Bruno Senna on how he named McLaren's hypercar: “Why don’t we call it the Senna?”",
@@ -704,63 +761,6 @@
       "is_breaking": false,
       "summary_fr": "Max Verstappen a perdu son cinquième titre en 2026, finissant à 101 points de derrière le nouveau champion Kimi Antonelli. Pourtant, il reste le modèle de référence pour les responsables d'équipe, ayant gagné le vote pour la sixième saison consécutive.",
       "summary_en": "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Nevertheless, he remains the benchmark for team bosses, winning the poll for a sixth straight season."
-    },
-    {
-      "id": "a0cdfc3f3c12",
-      "title": "\"We were on the floor, but got back up again\" – Franco Colapinto on Baku clash and F1 2026",
-      "title_fr": "Colapinto : 'Nous étions au sol, mais nous nous sommes relevés'",
-      "title_en": "Colapinto: 'We were on the floor, but got back up again'",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/we-were-on-the-floor-but-got-back-up-again-franco-colapinto-on-baku-clash-and-f1-2026/10885514/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/0Lde97P0/s6/franco-colapinto-alpine.jpg",
-      "published_at": "2026-12-30T13:00:03+00:00",
-      "race_id": "azerbaijan",
-      "category": "réglementation",
-      "tags": [
-        "réglementation"
-      ],
-      "importance": 50,
-      "is_breaking": false,
-      "summary_fr": "Franco Colapinto, pilote argentin de l'Aston Martin, évoque la saison 2026, marquée par les nouvelles règles et son combat à Baku. Il a terminé 12e du championnat, mais souligne les défis et les points obtenus.",
-      "summary_en": "Franco Colapinto, Aston Martin driver, reflects on the 2026 season amid new regulations and his Baku clash. He finished 12th in the championship, scoring points on nine occasions while highlighting the challenges faced."
-    },
-    {
-      "id": "163dd784bb32",
-      "title": "Lewis Hamilton's 2026 Christmas present to Ferrari F1 staff revealed",
-      "title_fr": "Hamilton offre un cadeau de Noël à l'équipe Ferrari",
-      "title_en": "Hamilton gives Ferrari a Christmas gift",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/lewis-hamiltons-2026-christmas-present-to-ferrari-f1-staff-revealed/10885591/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/6x7L438Y/s6/lewis-hamilton-ferrari-a10885591-b708-2.jpg",
-      "published_at": "2026-12-30T12:24:08+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Lewis Hamilton a offert à l'équipe Ferrari un coffret Fortnum & Mason contenant une carte de vœux. Le geste a été confirmé par un unboxing posté sur Instagram le 27 décembre.",
-      "summary_en": "Lewis Hamilton gave Ferrari a Fortnum & Mason box with a holiday card. The gift was confirmed by an Instagram unboxing video posted on December 27."
-    },
-    {
-      "id": "f958de7fec3b",
-      "title": "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate",
-      "title_fr": "Schumacher vend son Bugatti EB110 Super Sport à Paris",
-      "title_en": "Schumacher's Bugatti EB110 Super Sport heads to Paris auction",
-      "source": "motorsport.com",
-      "url": "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-      "image_url": "https://cdn-1.motorsport.com/images/amp/YXyKrp76/s6/cc892a21eb67d1f184b1ba0fcfb5d7-a10885574-b708-2.jpg",
-      "published_at": "2026-12-30T11:47:50+00:00",
-      "race_id": null,
-      "category": "rumeur",
-      "tags": [
-        "rumeur"
-      ],
-      "importance": 42,
-      "is_breaking": false,
-      "summary_fr": "Le champion à sept titres, Michael Schumacher, met son Bugatti EB110 Super Sport en vente à Paris. L’estimation est de 7 à 8 millions d’euros.",
-      "summary_en": "Michael Schumacher’s Bugatti EB110 Super Sport is headed to a Paris auction with an estimated €7‑8 million."
     }
   ]
 }
